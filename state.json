@@ -1,22 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/news/report-nvidia-plans-to-invest-in-inference-chip-startup-d-matrix/",
-  "https://www.datacenterdynamics.com/en/news/spacex-to-acquire-grains-800mhz-spectrum-assets-to-further-advance-carrier-ambitions/",
-  "https://www.datacenterdynamics.com/en/news/iraqi-govt-reveals-plans-for-five-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/thisway-global-plans-73mw-ai-and-hpc-data-center-in-bryan-texas/",
-  "https://www.datacenterdynamics.com/en/news/psiquantum-receives-150m-conditional-loan-commitment-from-us-govt-to-expand-manufacturing-and-prototyping-efforts/",
-  "https://www.datacenterdynamics.com/en/news/bitdeer-ai-signs-67mw-ai-cloud-agreement-in-malaysia/",
-  "https://www.datacenterdynamics.com/en/news/it-service-provider-infomaniak-lists-on-swiss-stock-exchange/",
-  "https://www.datacenterdynamics.com/en/news/verizon-exec-overhaul-claims-chief-network-officer-adam-koeppe/",
-  "https://www.datacenterdynamics.com/en/news/second-yandex-data-center-hit-in-drone-strikes-in-russia/",
-  "https://www.datacenterdynamics.com/en/videos/dcd-talks-building-ai-training-clusters-with-keith-sullivan-afl/",
-  "https://www.datacenterdynamics.com/en/whitepapers/new-battery-capability-for-dual-use-ups-and-ai-factory-dynamic-power-management/",
-  "https://www.datacenterdynamics.com/en/marketwatch/how-800-vdc-could-change-the-liquid-cooling-game/",
-  "https://www.datacenterdynamics.com/en/product-news/csb-energy-technology-receives-frost-sullivans-2026-apac-data-center-battery-systems-company-of-the-year-award-recognition/",
-  "https://www.datacenterdynamics.com/en/news/neocloud-firmus-cancels-ipo-blames-market-volatility/",
-  "https://www.datacenterdynamics.com/en/dcd-downloads/dcdconnect-london-2026-post-show-report/",
-  "https://www.theregister.com/offbeat/2026/10/09/us-navy-bets-another-150m-on-fighter-drone-that-skips-the-runway/5302237",
   "https://www.theregister.com/security/2026/10/09/citrix-gives-netscaler-admins-another-critical-reason-to-patch/5302212",
   "https://www.theregister.com/ai-and-ml/2026/10/09/anthropic-asks-users-to-stop-being-mean-to-claude/5302218",
   "https://www.theregister.com/paas-and-iaas/2026/10/09/microsoft-and-anthropic-play-invoice-tennis-with-startups-17600-claude-bill/5302041",
@@ -2992,83 +2976,33 @@
   "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
   "https://www.filfre.net/2026/11/diablo-ii/",
   "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-  "https://research.google/blog/supercharging-transformer-residual-connections/"
+  "https://research.google/blog/supercharging-transformer-residual-connections/",
+  "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+  "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+  "https://cs.stanford.edu/~knuth/moratorium.html",
+  "https://tinysfo.com/",
+  "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+  "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+  "https://trost.co/venndetta/",
+  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+  "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+  "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+  "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+  "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+  "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+  "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+  "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+  "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+  "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
+  "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
+  "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
+  "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
+  "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
+  "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
+  "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
  ],
  "stories": [
-  {
-   "id": 1222,
-   "ts": "2026-11-15T04:49:40.336225+07:00",
-   "title": "Lovable apps expose passport details and more than 200K private messages",
-   "link": "https://www.crissyfield.de/research/lovable-en/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "An investigation found thousands of AI-built applications leaking backend database data due to missing authentication controls.",
-   "summary": "A security analysis of over 150,000 apps built on the Lovable AI platform revealed widespread exposure of sensitive data like emails and private messages. The issue stems from default frontend database queries lacking proper row-level access control.",
-   "vocab": [
-    {
-     "word": "unauthorized",
-     "thai": "ที่ไม่ได้รับอนุญาต",
-     "level": "B2",
-     "example": "Is that data protected against unauthorized access?"
-    },
-    {
-     "word": "confidential",
-     "thai": "ที่เป็นความลับ",
-     "level": "B2",
-     "example": "We found many cases where personal and confidential information was accessible without logging in."
-    },
-    {
-     "word": "misconfigurations",
-     "thai": "การกำหนดค่าระบบที่ผิดพลาด",
-     "level": "C1",
-     "example": "Similar misconfigurations may occur there too, but we did not examine them."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8,
-   "msg_id": 758,
-   "sent_ts": "2026-11-15T14:46:58.299722+07:00"
-  },
-  {
-   "id": 1223,
-   "ts": "2026-11-15T04:49:40.336314+07:00",
-   "title": "Will we put data centers in space?",
-   "link": "https://www.forethought.org/research/will-we-really-put-data-centers-in-space",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Analysis of orbital data centers as an alternative solution to severe terrestrial grid and cooling bottlenecks.",
-   "summary": "A technical study evaluated the economic and practical feasibility of placing AI compute clusters in orbit to bypass power grid delays. While orbital solar and radiative cooling show promise, bandwidth limits and unserviceable hardware will likely restrict early space facilities to inference.",
-   "vocab": [
-    {
-     "word": "disentangle",
-     "thai": "คลี่คลาย หรือแยกแยะออกจากกัน",
-     "level": "C1",
-     "example": "Here we try to disentangle the hype from reality."
-    },
-    {
-     "word": "feasibility",
-     "thai": "ความเป็นไปได้ในการปฏิบัติ",
-     "level": "B2",
-     "example": "The study provides a sober assessment of technical and economic feasibility."
-    },
-    {
-     "word": "exfiltration",
-     "thai": "การลักลอบนำข้อมูลออกจากระบบ",
-     "level": "C2",
-     "example": "Orbital facilities may be more secure against physical data exfiltration."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 8
-  },
   {
    "id": 1224,
    "ts": "2026-11-15T15:37:44.578112+07:00",
@@ -14377,9 +14311,153 @@
    "urgency": 3,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 1529,
+   "ts": "2026-11-29T05:19:57.201762+07:00",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Relevant to system administrators and engineers using Gmail with custom domain routing (such as Cloudflare Email Routing).",
+   "summary": "Google will discontinue Gmail's 'Send as' capability for third-party unhosted addresses and POP mail fetching in January 2027. This change breaks setups relying on Cloudflare Email Routing into personal Gmail accounts unless users migrate to dedicated mailboxes or alternate SMTP sending methods.",
+   "vocab": [
+    {
+     "word": "catch-all",
+     "thai": "ครอบคลุมทั้งหมด (ในระบบอีเมลคือการรับอีเมลทุกชื่อที่ส่งมายังโดเมน)",
+     "level": "C1",
+     "example": "My setup was catch-all forwarding into Gmail."
+    },
+    {
+     "word": "plainly",
+     "thai": "อย่างชัดเจนและตรงไปตรงมา",
+     "level": "B2",
+     "example": "Google says plainly that you can keep auto-forwarding another provider’s mail."
+    },
+    {
+     "word": "alias",
+     "thai": "ชื่อแทนหรือนามแฝง (เช่น ที่อยู่อีเมลสำรอง)",
+     "level": "B2",
+     "example": "Send as will still work for aliases on a Google Workspace account."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1530,
+   "ts": "2026-11-29T05:21:45.553787+07:00",
+   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+   "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Database performance benchmarks directly affect database administration and infrastructure capacity planning.",
+   "summary": "Benchmarks comparing PostgreSQL versions highlight significant speedups for foreign-key bulk inserts and negative subqueries. These internal database improvements help DBAs evaluate query execution speed and plan upcoming version upgrades.",
+   "vocab": [
+    {
+     "word": "overhead",
+     "thai": "ภาระค่าใช้จ่ายในการประมวลผล",
+     "level": "C1",
+     "example": "The extra overhead of the foreign-key check itself fell roughly in half."
+    },
+    {
+     "word": "constraint",
+     "thai": "ข้อจำกัด",
+     "level": "C1",
+     "example": "That is an estimate of the added constraint cost rather than a direct timer."
+    },
+    {
+     "word": "partitioned",
+     "thai": "ที่ถูกแบ่งส่วน",
+     "level": "B2",
+     "example": "That shortcut does not apply to partitioned parents or range-based foreign keys."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 1531,
+   "ts": "2026-11-29T05:24:26.591260+07:00",
+   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+   "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Government intervention in major chipmakers like Intel and Nvidia affects the broader semiconductor supply chain for data centers.",
+   "summary": "Court documents reveal that the Trump administration pressured Intel into surrendering a 10 percent equity stake under threat of unspecified consequences. This aggressive intervention highlights growing political risks facing key semiconductor and hardware suppliers.",
+   "vocab": [
+    {
+     "word": "coercion",
+     "thai": "การบีบบังคับ",
+     "level": "C1",
+     "example": "Critics described the government's aggressive demands on the company as pure coercion."
+    },
+    {
+     "word": "extortion",
+     "thai": "การกรรโชกทรัพย์หรือข่มขู่เอาผลประโยชน์",
+     "level": "C1",
+     "example": "The lawsuit alleges that the board gave in to government extortion."
+    },
+    {
+     "word": "overriding",
+     "thai": "ที่สำคัญเหนือสิ่งอื่นใด",
+     "level": "C1",
+     "example": "A single overriding concern was whether private firms would provide direct cash returns to the state."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1532,
+   "ts": "2026-11-29T05:24:26.591385+07:00",
+   "title": "Backblaze explains why it's sharing customer information with advertisers",
+   "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Backblaze is widely used for offsite server and cloud backup; changes to its privacy policy directly concern infrastructure and ops administrators.",
+   "summary": "Backblaze faced criticism after updating its privacy policy to indicate that certain customer metadata could be shared with advertisers. The cloud storage company clarified that internal user surveillance and call records are not shared for advertising.",
+   "vocab": [
+    {
+     "word": "surveillance",
+     "thai": "การเฝ้าระวังหรือการสอดแนม",
+     "level": "B2",
+     "example": "Customers expressed concern about broad clauses mentioning surveillance data in the contract."
+    },
+    {
+     "word": "identifier",
+     "thai": "ข้อมูลระบุตัวตน",
+     "level": "B2",
+     "example": "The policy lists online identifiers like IP addresses as shareable marketing information."
+    },
+    {
+     "word": "disclose",
+     "thai": "เปิดเผย",
+     "level": "B2",
+     "example": "The firm insisted that it does not disclose sensitive customer recordings to advertising partners."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 1529,
+ "next_id": 1533,
  "vocab": [
   {
    "word": "corrosion",
