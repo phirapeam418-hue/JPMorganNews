@@ -1,26 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/ai-and-ml/2026/10/08/there-can-be-only-one-google-cloud-casts-gemini-as-your-enterprise-ai-hero/5302086",
-  "https://www.theregister.com/offbeat/2026/10/08/nasa-taps-doe-to-help-it-build-nuclear-space-reactors/5302096",
-  "https://blog.cloudflare.com/workers-on-demand-profiling/",
-  "https://blog.cloudflare.com/deno-joins-cloudflare/",
-  "https://blog.cloudflare.com/radar-redesign/",
-  "https://blog.cloudflare.com/agentic-security-operations/",
-  "https://blog.cloudflare.com/root-ksk-2024-rollover/",
-  "https://blog.cloudflare.com/birthday-week-2026-wrap-up/",
-  "https://blog.cloudflare.com/one-year-later-1111-interns/",
-  "https://blog.cloudflare.com/one-observability-platform/",
-  "https://blog.cloudflare.com/streamline/",
-  "https://blog.cloudflare.com/introducing-web-search-api/",
-  "https://blog.cloudflare.com/cloudflare-tracing/",
-  "https://blog.cloudflare.com/enterprise-for-all-update/",
-  "https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/",
-  "https://blog.cloudflare.com/account-abuse-protection-dashboard/",
-  "https://blog.cloudflare.com/protected-quick-tunnels/",
-  "https://deno.com/blog/cloudflare",
-  "https://oxide.computer/blog/our-445m-series-d",
-  "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
   "https://www.nobelprize.org/prizes/peace/2026/press-release/",
   "https://iminafleeting.com/",
   "https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/",
@@ -3000,85 +2980,29 @@
   "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
   "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
   "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-  "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/"
+  "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+  "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
+  "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
+  "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+  "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337",
+  "https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478",
+  "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+  "https://ifuckinghatesnaps.com/",
+  "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+  "https://economy.fogpier.com/",
+  "https://bencane.com/posts/2026-11-25-failover-often/",
+  "https://arxiv.org/abs/2611.27425",
+  "https://www.expressvpn.com/research/2billion-credentials-exposed",
+  "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "https://idw-online.de/en/news881452",
+  "https://dynomight.net/thanks-6/",
+  "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+  "https://ailately.com/articles/chip-smuggling-route-to-china",
+  "https://github.com/abedegno/borland-reborn",
+  "https://vedder.io/misc/end_of_robot_learning.html",
+  "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
  ],
  "stories": [
-  {
-   "id": 1227,
-   "ts": "2026-11-16T05:18:44.511725+07:00",
-   "title": "Eclipse Mosquitto – An open source MQTT broker",
-   "link": "https://github.com/eclipse-mosquitto/mosquitto",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "General documentation for an open-source MQTT message broker, not breaking operational news.",
-   "summary": "Eclipse Mosquitto is an open-source message broker implementing multiple versions of the MQTT protocol. The document outlines basic setup, topic publishing, configuration guidelines, and security requirements.",
-   "vocab": [
-    {
-     "word": "broker",
-     "thai": "ตัวกลางจัดการการส่งต่อข้อมูลหรือข้อความ",
-     "level": "B2",
-     "example": "Mosquitto is an open source implementation of a server for the MQTT protocol acting as a broker."
-    },
-    {
-     "word": "administer",
-     "thai": "จัดการหรือดูแลระบบ",
-     "level": "B2",
-     "example": "The package includes applications for helping administer the broker."
-    },
-    {
-     "word": "unauthenticated",
-     "thai": "ที่ไม่ได้รับการยืนยันตัวตน",
-     "level": "B2",
-     "example": "Starting the broker like this allows unauthenticated access only from the local computer."
-    }
-   ],
-   "status": "sent",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9,
-   "msg_id": 773,
-   "sent_ts": "2026-11-16T14:53:24.980575+07:00"
-  },
-  {
-   "id": 1228,
-   "ts": "2026-11-16T05:18:44.511772+07:00",
-   "title": "Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests",
-   "link": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": true,
-   "reason": "Highlights a critical physical-world downstream consequence of an IT cloud outage affecting automated facility monitoring.",
-   "summary": "An outage affecting Microsoft 365 and Outlook prevented automated pool maintenance alerts from reaching hotel staff at a German theme park. Because the system failed to deliver warnings, excessive chlorine was pumped into the pool, poisoning 15 guests.",
-   "vocab": [
-    {
-     "word": "chlorine",
-     "thai": "คลอรีน",
-     "level": "B2",
-     "example": "The automatic dosing system had pumped too much chlorine into the pool."
-    },
-    {
-     "word": "poisoning",
-     "thai": "ภาวะได้รับสารพิษ",
-     "level": "B2",
-     "example": "A Microsoft 365 outage led to chlorine gas poisoning of 15 hotel guests."
-    },
-    {
-     "word": "irritation",
-     "thai": "การระคายเคือง",
-     "level": "B2",
-     "example": "Thirteen guests complained of respiratory irritation caused by elevated chemical levels."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 774,
-   "sent_ts": "2026-11-16T19:12:15.852097+07:00"
-  },
   {
    "id": 1229,
    "ts": "2026-11-16T19:18:53.507445+07:00",
@@ -14470,9 +14394,189 @@
    "credibility": 8,
    "msg_id": 1028,
    "sent_ts": "2026-11-29T15:38:33.464910+07:00"
+  },
+  {
+   "id": 1536,
+   "ts": "2026-11-30T05:23:11.821965+07:00",
+   "title": "AI data center developer Lian plans $500m IPO in London, UK",
+   "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Significant financing news for AI data center capacity, directly affecting European and Middle Eastern capacity builds.",
+   "summary": "AI infrastructure developer Lian Group plans to raise $500 million through an upcoming IPO on the London Stock Exchange. The capital will support large-scale AI data center developments across Norway, Israel, and broader Europe.",
+   "vocab": [
+    {
+     "word": "ambition",
+     "thai": "ความทะเยอทะยานหรือเป้าหมายอันยิ่งใหญ่",
+     "level": "B2",
+     "example": "London was chosen to support the firm's long-term ambition of building a global platform."
+    },
+    {
+     "word": "peninsula",
+     "thai": "คาบสมุทร",
+     "level": "B2",
+     "example": "The operator plans to build a facility on a peninsula on the country's southeast coast."
+    },
+    {
+     "word": "sparse",
+     "thai": "เบาบางหรือมีน้อยมาก",
+     "level": "C1",
+     "example": "Details regarding contracted power across those European sites remain sparse."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1537,
+   "ts": "2026-11-30T05:25:50.210570+07:00",
+   "title": "If you want failover to work well, use it often",
+   "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Offers practical architectural and operational advice for infrastructure failovers, high availability, and disaster recovery.",
+   "summary": "The author argues that failover systems must be exercised regularly during routine deployments to prevent undetected configuration drift and stale connections. Relying on idle warm standby or assuming active-active setups can absorb sudden failover spikes often leads to real outages.",
+   "vocab": [
+    {
+     "word": "failover",
+     "thai": "การสลับการทำงานไปยังระบบสำรองเมื่อระบบหลักมีปัญหา",
+     "level": "B2",
+     "example": "If you want failover to work well, you should use it often."
+    },
+    {
+     "word": "stale",
+     "thai": "เก่า, ค้าง, หมดอายุหรือไม่สามารถใช้การได้แล้ว",
+     "level": "B2",
+     "example": "Those database connections could become stale without your application realizing it."
+    },
+    {
+     "word": "incorporate",
+     "thai": "รวมเข้าด้วยกันหรือนำมารวมในกระบวนการ",
+     "level": "B2",
+     "example": "These challenges become easier to address when you incorporate failover into normal operations."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1538,
+   "ts": "2026-11-30T05:25:50.210602+07:00",
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "link": "https://arxiv.org/abs/2611.27425",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Presents security research on backdooring vision-language models without retraining, relevant to AI infrastructure and model supply chain security.",
+   "summary": "Researchers introduced TrojanMaxxing, an attack technique using LLM agents to inject backdoors directly into vision-language model weights without retraining. This method achieved high attack success rates across content moderation and OCR tasks while remaining undetectable on normal benchmarks.",
+   "vocab": [
+    {
+     "word": "backdoor",
+     "thai": "ประตูลับหรือช่องทางลับที่จงใจเปิดไว้เพื่อเข้าถึงระบบ",
+     "level": "B2",
+     "example": "The agents co-design an imperceptible visual trigger that activates the backdoor."
+    },
+    {
+     "word": "imperceptible",
+     "thai": "แทบสังเกตไม่เห็นหรือไม่สามารถรับรู้ได้ง่าย",
+     "level": "C2",
+     "example": "The attack embeds an imperceptible trigger that standard audits might miss."
+    },
+    {
+     "word": "consequentially",
+     "thai": "อย่างมีนัยสำคัญหรือส่งผลกระทบอย่างมาก",
+     "level": "C1",
+     "example": "Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 7
+  },
+  {
+   "id": 1539,
+   "ts": "2026-11-30T05:25:50.210622+07:00",
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Massive credential exposure includes active session tokens and credentials that can compromise enterprise and server environments.",
+   "summary": "A security researcher uncovered an unauthenticated database exposing roughly 2 billion credentials collected by malware, including plain-text passwords and session cookies. The data poses severe risks because valid session tokens and device fingerprints allow attackers to bypass standard authentication controls.",
+   "vocab": [
+    {
+     "word": "unencrypted",
+     "thai": "ที่ไม่ได้เข้ารหัส",
+     "level": "B2",
+     "example": "The researcher discovered a database that was completely unencrypted."
+    },
+    {
+     "word": "artifacts",
+     "thai": "ร่องรอยหรือข้อมูลตกค้างทางดิจิทัล",
+     "level": "C1",
+     "example": "The leaked logs contained authentication artifacts and session tokens."
+    },
+    {
+     "word": "whistleblower",
+     "thai": "ผู้แจ้งเบาะแสการกระทำผิด",
+     "level": "C1",
+     "example": "Legitimate whistleblower platforms use onion services to protect sensitive communications."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 9,
+   "credibility": 7
+  },
+  {
+   "id": 1540,
+   "ts": "2026-11-30T05:27:34.577104+07:00",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Federal prosecutors have exposed major smuggling rings routing nearly $1B in restricted Nvidia AI hardware and servers to China.",
+   "summary": "Federal prosecutors have charged multiple individuals in four cases for illicitly exporting nearly $1 billion worth of restricted Nvidia AI chips to China. The operations bypassed US export controls by using shell companies and falsified shipping paperwork routed through Southeast Asia.",
+   "vocab": [
+    {
+     "word": "diverted",
+     "thai": "ที่ถูกเบี่ยงเบนเส้นทาง/ที่ถูกยักยอก",
+     "level": "B2",
+     "example": "Prosecutors have charged eleven people, naming roughly $974 million in diverted chips and servers."
+    },
+    {
+     "word": "smuggling",
+     "thai": "การลักลอบนำเข้าหรือส่งออกสินค้าผิดกฎหมาย",
+     "level": "B2",
+     "example": "A violation carries up to 20 years in prison, plus separate smuggling and money laundering counts."
+    },
+    {
+     "word": "scheme",
+     "thai": "แผนการฉ้อฉล/อุบาย",
+     "level": "B2",
+     "example": "The scheme moved $160 million in chips before agents caught it."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 9
   }
  ],
- "next_id": 1536,
+ "next_id": 1541,
  "vocab": [
   {
    "word": "pivoting",
