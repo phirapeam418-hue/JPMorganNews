@@ -3004,44 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1226,
-   "ts": "2026-11-15T23:47:53.617956+07:00",
-   "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-   "link": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Directly impacts international data center compliance, GPU export controls, and AI hardware supply chains.",
-   "summary": "US Commerce Secretary Howard Lutnick is reportedly pushing to soften proposed restrictions on AI chip sales to Southeast Asian data centers serving Chinese clients. These export policies significantly affect global AI server procurement and international facility hosting rules.",
-   "vocab": [
-    {
-     "word": "stringent",
-     "thai": "เข้มงวด",
-     "level": "C1",
-     "example": "He has been advocating a less stringent version of those controls under consideration."
-    },
-    {
-     "word": "recuse",
-     "thai": "ถอนตัวออก (เพื่อหลีกเลี่ยงผลประโยชน์ทับซ้อน)",
-     "level": "C2",
-     "example": "He steered the firm for decades before recusing himself when joining the administration."
-    },
-    {
-     "word": "sidestep",
-     "thai": "หลีกเลี่ยง, เลี่ยง",
-     "level": "C1",
-     "example": "The setup will sidestep US rules that ban sales of advanced chips directly to Chinese firms."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 771,
-   "sent_ts": "2026-11-16T14:53:24.036508+07:00"
-  },
-  {
    "id": 1227,
    "ts": "2026-11-16T05:18:44.511725+07:00",
    "title": "Eclipse Mosquitto – An open source MQTT broker",
@@ -14987,7 +14949,7 @@
    "thai": "ตรวจสอบหรือสืบสวน",
    "level": "B2",
    "example": "Investigators continue to probe the unauthorized network intrusion.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15407,7 +15369,7 @@
    "thai": "การพึ่งพา",
    "level": "B2",
    "example": "The session will explore modern society’s reliance on cloud resilience.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15667,7 +15629,7 @@
    "thai": "สิทธิพิเศษเฉพาะตัว",
    "level": "C1",
    "example": "The operator signed an exclusivity agreement to progress two renewable energy projects.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17037,7 +16999,7 @@
    "thai": "การโฆษณาชวนเชื่อ",
    "level": "B2",
    "example": "The US takes down Iranian propaganda sites.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17537,7 +17499,7 @@
    "thai": "ที่ชดเชยหรือเสริมมาตรการหลัก",
    "level": "C1",
    "example": "The WAF is a compensating control, not a replacement for patching.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19519,26 +19481,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6053037993122333403": {
-   "word": "prosecute",
-   "correct": 3
-  },
-  "6053037993122333404": {
-   "word": "surpass",
-   "correct": 2
-  },
-  "6053037993122333405": {
-   "word": "litigation",
-   "correct": 2
-  },
-  "6053037993122333406": {
-   "word": "almighty",
-   "correct": 0
-  },
-  "6053037993122333407": {
-   "word": "resilience",
-   "correct": 2
-  },
   "6053349700373840858": {
    "word": "loitering",
    "correct": 3
@@ -19718,6 +19660,26 @@
   "6077952381146891237": {
    "word": "cleanup",
    "correct": 2
+  },
+  "6082592869971919843": {
+   "word": "exclusivity",
+   "correct": 1
+  },
+  "6082592869971919844": {
+   "word": "probe",
+   "correct": 1
+  },
+  "6082592869971919845": {
+   "word": "propaganda",
+   "correct": 2
+  },
+  "6082592869971919846": {
+   "word": "reliance",
+   "correct": 3
+  },
+  "6082592869971919847": {
+   "word": "compensating",
+   "correct": 1
   }
  },
  "fail": {
