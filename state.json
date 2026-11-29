@@ -3004,82 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1224,
-   "ts": "2026-11-15T15:37:44.578112+07:00",
-   "title": "Memory Safety Bugs in Rust Standard Library",
-   "link": "https://forge-blog.github.io/posts/rust-std-memory-safety/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Microsoft researchers found memory safety bugs in the Rust standard library, which underpins critical infrastructure and operating system code.",
-   "summary": "Microsoft's FORGE Lab identified multiple memory safety flaws in Rust's standard library using AI-assisted analysis tools. These flaws are significant because they can cause undefined behavior even in code written entirely in safe Rust.",
-   "vocab": [
-    {
-     "word": "recurring",
-     "thai": "ที่เกิดขึ้นซ้ำๆ",
-     "level": "B2",
-     "example": "The findings reveal three recurring patterns of misplaced trust in unsafe code."
-    },
-    {
-     "word": "foundational",
-     "thai": "ที่เป็นรากฐานสำคัญ",
-     "level": "C1",
-     "example": "Much of this software relies on Rust’s foundational libraries, core and std."
-    },
-    {
-     "word": "soundness",
-     "thai": "ความถูกต้องสมบูรณ์เชิงระบบ",
-     "level": "C1",
-     "example": "This post focuses on soundness bugs in the standard library’s unsafe code."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 772,
-   "sent_ts": "2026-11-16T14:53:24.510173+07:00"
-  },
-  {
-   "id": 1225,
-   "ts": "2026-11-15T15:37:44.578161+07:00",
-   "title": "Court denies motion to dismiss DRAM price fixing case",
-   "link": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "DRAM and HBM production shifts and pricing directly affect hardware procurement budgets for server fleets and AI clusters.",
-   "summary": "A federal judge refused to dismiss an antitrust lawsuit against Samsung, SK Hynix, and Micron over alleged DRAM price-fixing. The suit claims the chipmakers intentionally restricted conventional DDR5 memory supplies while shifting manufacturing capacity to high-bandwidth memory for AI.",
-   "vocab": [
-    {
-     "word": "conspired",
-     "thai": "สมคบคิดหรือร่วมมือกันทำสิ่งผิด",
-     "level": "C1",
-     "example": "The lawsuit alleges the chipmakers conspired to cut conventional DRAM supply."
-    },
-    {
-     "word": "plausible",
-     "thai": "สมเหตุสมผลและน่าเชื่อถือ",
-     "level": "B2",
-     "example": "The judge found the evidence supported a plausible inference of conspiracy."
-    },
-    {
-     "word": "cartel",
-     "thai": "กลุ่มผู้ผลิตที่รวมหัวกันผูกขาดตลาด",
-     "level": "C1",
-     "example": "The court took into account the companies' prior cartel history in the memory market."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 770,
-   "sent_ts": "2026-11-16T14:53:23.556992+07:00"
-  },
-  {
    "id": 1226,
    "ts": "2026-11-15T23:47:53.617956+07:00",
    "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
@@ -14129,11 +14053,13 @@
      "example": "ASHRAE TC 9.9 thermal guidelines place moisture limits inside the environmental envelope designers must hold."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1025,
+   "sent_ts": "2026-11-29T15:38:31.952897+07:00"
   },
   {
    "id": 1524,
@@ -14165,11 +14091,13 @@
      "example": "It asks whether a deliberately initiated event spreads to neighboring equipment."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1029,
+   "sent_ts": "2026-11-29T15:38:33.953015+07:00"
   },
   {
    "id": 1525,
@@ -14201,7 +14129,7 @@
      "example": "Poorly protected application layers can be breached in minutes."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 8,
@@ -14237,7 +14165,7 @@
      "example": "Other engineers tried to replicate the unusual training curve degradation."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -14273,11 +14201,13 @@
      "example": "Indicators, YARA rules and a MITRE mapping close the post."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1026,
+   "sent_ts": "2026-11-29T15:38:32.450235+07:00"
   },
   {
    "id": 1528,
@@ -14309,11 +14239,13 @@
      "example": "The original learning signal can become severely degraded or lost by the time it reaches all layers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1030,
+   "sent_ts": "2026-11-29T15:38:34.428831+07:00"
   },
   {
    "id": 1529,
@@ -14345,11 +14277,13 @@
      "example": "Send as will still work for aliases on a Google Workspace account."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1031,
+   "sent_ts": "2026-11-29T15:38:34.907805+07:00"
   },
   {
    "id": 1530,
@@ -14381,11 +14315,13 @@
      "example": "That shortcut does not apply to partitioned parents or range-based foreign keys."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1027,
+   "sent_ts": "2026-11-29T15:38:32.970871+07:00"
   },
   {
    "id": 1531,
@@ -14417,11 +14353,13 @@
      "example": "A single overriding concern was whether private firms would provide direct cash returns to the state."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1032,
+   "sent_ts": "2026-11-29T15:38:35.381067+07:00"
   },
   {
    "id": 1532,
@@ -14453,7 +14391,7 @@
      "example": "The firm insisted that it does not disclose sensitive customer recordings to advertising partners."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -14527,7 +14465,7 @@
      "example": "You declare a single platform object and the operator provisions the service."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 5,
    "scale": 5,
@@ -14563,225 +14501,17 @@
      "example": "The cost of the munition is extremely low compared to the massive disruption caused to cloud operations."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1028,
+   "sent_ts": "2026-11-29T15:38:33.464910+07:00"
   }
  ],
  "next_id": 1536,
  "vocab": [
-  {
-   "word": "paramount",
-   "thai": "มีความสำคัญสูงสุด",
-   "level": "C1",
-   "example": "The Board prioritizes U.S. national and economic security, which is paramount to the interests of NVIDIA.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "inquiry",
-   "thai": "การไต่สวน, การตรวจสอบ",
-   "level": "B2",
-   "example": "The Board's inquiry will examine all available information.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "prompt",
-   "thai": "ข้อความแจ้งเตือนที่รอการตอบรับจากผู้ใช้",
-   "level": "B2",
-   "example": "This nice little prompt is displayed in the terminal waiting for user approval.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "underwriter",
-   "thai": "ผู้รับประกันการจำหน่ายหลักทรัพย์",
-   "level": "C1",
-   "example": "The bank barred its Hong Kong bankers from Claude in April and is now a lead underwriter on Anthropic's IPO.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "arrangement",
-   "thai": "การจัดเตรียมข้อตกลง",
-   "level": "B2",
-   "example": "That arrangement let the people closest to a problem build a first version without waiting for engineering time.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "frustrated",
-   "thai": "รู้สึกหงุดหงิดผิดหวัง",
-   "level": "B2",
-   "example": "The change has frustrated some traders, a person familiar with the matter told Bloomberg.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "backdoor",
-   "thai": "ช่องทางลับหรือประตูลับที่ผู้บุกรุกสร้างขึ้น",
-   "level": "B2",
-   "example": "Attackers attempted to backdoor trusted integrations to maintain persistent access.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "integration",
-   "thai": "การผสานระบบหรือเชื่อมต่อระบบเข้าด้วยกัน",
-   "level": "B2",
-   "example": "Third-party integrations require careful auditing to prevent unauthorized data exposure.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "phishing",
-   "thai": "การหลอกลวงทางไซเบอร์เพื่อขโมยข้อมูล",
-   "level": "B2",
-   "example": "Hostile groups carried out phishing campaigns disguised as technical support messages.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "almighty",
-   "thai": "ยิ่งใหญ่หรือมหาศาล",
-   "level": "C1",
-   "example": "The operating system received an almighty security update covering hundreds of vulnerabilities.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "cleanup",
-   "thai": "การเก็บกวาดหรือการสะสางปัญหา",
-   "level": "B2",
-   "example": "The maintainers executed a thorough certificate cleanup alongside the CVE fixes.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "moratorium",
-   "thai": "การสั่งระงับชั่วคราว",
-   "level": "C1",
-   "example": "The move effectively acts as a moratorium on new grid-connected data center developments until regulations are in place.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "societal",
-   "thai": "เกี่ยวกับสังคม",
-   "level": "B2",
-   "example": "We must control the growth and ensure that Norway gets the data centers that provide the greatest societal benefit.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scarce",
-   "thai": "ขาดแคลนหรือมีจำกัด",
-   "level": "B2",
-   "example": "It becomes necessary to align policy so that we get the most out of scarce resources.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unenforceable",
-   "thai": "ไม่สามารถบังคับใช้ได้ตามกฎหมาย",
-   "level": "C1",
-   "example": "The bill describes data center NDAs as against public policy and unenforceable.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "animosity",
-   "thai": "ความรู้สึกเป็นปรปักษ์หรือความเกลียดชัง",
-   "level": "C1",
-   "example": "Amid growing animosity towards data centers, the use of secrecy agreements has become increasingly controversial.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "surpass",
-   "thai": "เกินกว่าหรือมากกว่า",
-   "level": "B2",
-   "example": "The company is anticipating that total revenue could surpass $7 billion in 2028.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "synchronous",
-   "thai": "ที่เกิดขึ้นพร้อมกันหรือประสานเวลาตรงกัน",
-   "level": "C1",
-   "example": "Data-intensive workloads like synchronous storage replication generate substantial traffic.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "interoperability",
-   "thai": "ความสามารถในการทำงานร่วมกันของระบบ",
-   "level": "C1",
-   "example": "AI infrastructure is evolving at a pace that makes interoperability increasingly complex.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "containment",
-   "thai": "การกักเก็บหรือควบคุมพื้นที่ (เช่น อุณหภูมิหรือลม)",
-   "level": "C1",
-   "example": "The lab includes chilled-water cooling and containment systems for testing.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "dummy",
-   "thai": "แบบจำลอง, สิ่งจำลองขึ้นเพื่อทดสอบ",
-   "level": "B2",
-   "example": "They test against their own workloads using only dummy data for testing.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "pivoting",
    "thai": "การปรับเปลี่ยนทิศทางหรือกลยุทธ์",
@@ -19567,6 +19297,216 @@
    "thai": "ปรากฏให้เห็นหรือแสดงผล",
    "level": "B2",
    "example": "The newest PHP version was released recently and is barely registering in usage statistics.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intermittent",
+   "thai": "ติดๆ ดับๆ หรือเป็นระยะๆ ไม่ต่อเนื่อง",
+   "level": "C1",
+   "example": "A facility can still lose availability to an intermittent sensor connection.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "envelope",
+   "thai": "ขอบเขตหรือกรอบจำกัด",
+   "level": "C1",
+   "example": "ASHRAE TC 9.9 thermal guidelines place moisture limits inside the environmental envelope designers must hold.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "appended",
+   "thai": "ต่อท้ายหรือเพิ่มเข้าไปข้างท้าย",
+   "level": "C1",
+   "example": "The malicious program travels inside the model file itself, appended after the last tensor.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "indicators",
+   "thai": "ดัชนีชี้วัดหรือสัญญาณบ่งชี้ (เช่น ภัยคุกคามทางไซเบอร์)",
+   "level": "B2",
+   "example": "Indicators, YARA rules and a MITRE mapping close the post.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "overhead",
+   "thai": "ภาระค่าใช้จ่ายในการประมวลผล",
+   "level": "C1",
+   "example": "The extra overhead of the foreign-key check itself fell roughly in half.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "constraint",
+   "thai": "ข้อจำกัด",
+   "level": "C1",
+   "example": "That is an estimate of the added constraint cost rather than a direct timer.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "partitioned",
+   "thai": "ที่ถูกแบ่งส่วน",
+   "level": "B2",
+   "example": "That shortcut does not apply to partitioned parents or range-based foreign keys.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dual-use",
+   "thai": "ที่ใช้งานได้สองประเภท (ทั้งทางทหารและพลเรือน)",
+   "level": "C1",
+   "example": "Public cloud infrastructure faces targeting risks due to its dual-use nature by military and civilian entities.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "disproportionate",
+   "thai": "ที่ไม่ได้สัดส่วนกัน",
+   "level": "C1",
+   "example": "Relatively cheap kamikaze drones can inflict disproportionate economic costs on hyperscale facilities.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "munition",
+   "thai": "ยุทธภัณฑ์/อาวุธ",
+   "level": "C2",
+   "example": "The cost of the munition is extremely low compared to the massive disruption caused to cloud operations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "thermal runaway",
+   "thai": "ภาวะความร้อนขึ้นสูงจนควบคุมไม่ได้ในระบบแบตเตอรี่",
+   "level": "C1",
+   "example": "Thermal runaway can release heat and flammable gases, damaging nearby equipment.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "deliberately",
+   "thai": "อย่างเจตนาหรือตั้งใจ",
+   "level": "B2",
+   "example": "It asks whether a deliberately initiated event spreads to neighboring equipment.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dilution",
+   "thai": "การเจือจางหรือลดทอนความเข้มข้น",
+   "level": "C1",
+   "example": "This dynamically combines outputs from previous layers, preventing the information dilution seen in traditional residual connections.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "negligible",
+   "thai": "เล็กน้อยมากจนแทบไม่มีนัยสำคัญ",
+   "level": "C1",
+   "example": "This architectural improvement allows models to achieve the same quality up to three times faster with a negligible increase in parameters.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "degraded",
+   "thai": "เสื่อมสภาพหรือลดทอนคุณภาพลง",
+   "level": "B2",
+   "example": "The original learning signal can become severely degraded or lost by the time it reaches all layers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "catch-all",
+   "thai": "ครอบคลุมทั้งหมด (ในระบบอีเมลคือการรับอีเมลทุกชื่อที่ส่งมายังโดเมน)",
+   "level": "C1",
+   "example": "My setup was catch-all forwarding into Gmail.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "plainly",
+   "thai": "อย่างชัดเจนและตรงไปตรงมา",
+   "level": "B2",
+   "example": "Google says plainly that you can keep auto-forwarding another provider’s mail.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "alias",
+   "thai": "ชื่อแทนหรือนามแฝง (เช่น ที่อยู่อีเมลสำรอง)",
+   "level": "B2",
+   "example": "Send as will still work for aliases on a Google Workspace account.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "coercion",
+   "thai": "การบีบบังคับ",
+   "level": "C1",
+   "example": "Critics described the government's aggressive demands on the company as pure coercion.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "extortion",
+   "thai": "การกรรโชกทรัพย์หรือข่มขู่เอาผลประโยชน์",
+   "level": "C1",
+   "example": "The lawsuit alleges that the board gave in to government extortion.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "overriding",
+   "thai": "ที่สำคัญเหนือสิ่งอื่นใด",
+   "level": "C1",
+   "example": "A single overriding concern was whether private firms would provide direct cash returns to the state.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
