@@ -1,18 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/security/2026/10/09/citrix-gives-netscaler-admins-another-critical-reason-to-patch/5302212",
-  "https://www.theregister.com/ai-and-ml/2026/10/09/anthropic-asks-users-to-stop-being-mean-to-claude/5302218",
-  "https://www.theregister.com/paas-and-iaas/2026/10/09/microsoft-and-anthropic-play-invoice-tennis-with-startups-17600-claude-bill/5302041",
-  "https://www.theregister.com/bofh/2026/10/09/bofh-smells-like-team-spirit/5301871",
-  "https://www.theregister.com/software/2026/10/09/sponsored-whose-roadmap-is-your-software-estate-running-on/5301111",
-  "https://www.theregister.com/systems/2026/10/09/rejecting-a-promotion-sent-field-service-tech-into-support-hell/5301300",
-  "https://www.theregister.com/devops/2026/10/09/so-long-spokes-github-rewrites-storage-to-restore-reliability-just-in-time-for-agentic-hordes/5302148",
-  "https://www.theregister.com/legal/2026/10/09/indias-tech-giants-shrug-off-changes-to-usas-skilled-visa-program/5302154",
-  "https://www.theregister.com/off-prem/2026/10/09/ukrainian-drone-attack-takes-out-russian-datacenter/5302137",
-  "https://www.theregister.com/ai-and-ml/2026/10/09/ai-company-moves-to-defend-critical-infrastructure-and-open-source-projects-from-ai/5302128",
-  "https://www.theregister.com/security/2026/10/08/us-disrupts-chinese-hacking-tools-as-7-govts-warn-of-prc-spies-stealing-sensitive-data-worldwide/5302107",
-  "https://www.theregister.com/hpc/2026/10/08/nvidia-found-1b-under-the-couch-to-help-secure-american-scientific-computing-dominance/5302110",
   "https://www.theregister.com/ai-and-ml/2026/10/08/there-can-be-only-one-google-cloud-casts-gemini-as-your-enterprise-ai-hero/5302086",
   "https://www.theregister.com/offbeat/2026/10/08/nasa-taps-doe-to-help-it-build-nuclear-space-reactors/5302096",
   "https://blog.cloudflare.com/workers-on-demand-profiling/",
@@ -3000,7 +2988,19 @@
   "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
   "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
   "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-  "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+  "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+  "https://www.attentionshoppers.net/",
+  "https://github.com/pocketbase/pocketbase/issues/7872",
+  "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+  "https://blog.jsbarretto.com/post/understanding",
+  "https://remy.wang/blog/lua-ql.html",
+  "https://adamgreenough.net/blog/wordpress-php-versions/",
+  "https://github.com/Zabaca/peat",
+  "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+  "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+  "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
+  "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+  "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/"
  ],
  "stories": [
   {
@@ -13724,7 +13724,10 @@
    "scale": 9,
    "credibility": 9,
    "msg_id": 997,
-   "sent_ts": "2026-11-27T22:53:40.254065+07:00"
+   "sent_ts": "2026-11-27T22:53:40.254065+07:00",
+   "extra_links": [
+    "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/"
+   ]
   },
   {
    "id": 1513,
@@ -14455,40 +14458,120 @@
    "urgency": 4,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 1533,
+   "ts": "2026-11-29T11:28:40.319509+07:00",
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Highlighting unpatched EOL PHP software hosting over half of WordPress sites represents a significant server vulnerability and operational security risk.",
+   "summary": "Over half of all WordPress websites are running unsupported or soon-to-be unsupported versions of PHP. Running end-of-life software leaves server infrastructure vulnerable to critical unpatched remote code execution flaws.",
+   "vocab": [
+    {
+     "word": "precaution",
+     "thai": "การป้องกันไว้ก่อน",
+     "level": "B2",
+     "example": "Government websites were taken offline as a security precaution."
+    },
+    {
+     "word": "snapshot",
+     "thai": "ภาพรวมข้อมูล ณ จุดเวลาหนึ่ง",
+     "level": "B2",
+     "example": "Between the snapshot date and today, the share of outdated sites fell slightly."
+    },
+    {
+     "word": "register",
+     "thai": "ปรากฏให้เห็นหรือแสดงผล",
+     "level": "B2",
+     "example": "The newest PHP version was released recently and is barely registering in usage statistics."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 8,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1023,
+   "sent_ts": "2026-11-29T11:28:41.227975+07:00"
+  },
+  {
+   "id": 1534,
+   "ts": "2026-11-29T11:28:41.228188+07:00",
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "link": "https://github.com/Zabaca/peat",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "An open-source serverless Postgres system updated for Postgres 18/19 with a Kubernetes operator directly aids DevOps and cloud database operations.",
+   "summary": "Developers introduced Peat, an open-source fork of Neon serverless Postgres updated for modern PostgreSQL versions. It provides a Kubernetes operator to manage scale-to-zero databases, instant branching, and point-in-time recovery.",
+   "vocab": [
+    {
+     "word": "throwaway",
+     "thai": "ซึ่งใช้ครั้งเดียวแล้วทิ้ง",
+     "level": "B2",
+     "example": "The test script creates a throwaway Kubernetes cluster for demonstration."
+    },
+    {
+     "word": "gateway",
+     "thai": "ทางผ่านหรือตัวเชื่อมต่อระบบ",
+     "level": "B2",
+     "example": "The platform uses a custom gateway to manage database sleep and wake cycles."
+    },
+    {
+     "word": "declare",
+     "thai": "ระบุหรือกำหนดค่า",
+     "level": "B2",
+     "example": "You declare a single platform object and the operator provisions the service."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1535,
+   "ts": "2026-11-29T11:29:00.355923+07:00",
+   "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
+   "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+   "source": "Ars Technica",
+   "score": 7,
+   "watch": false,
+   "reason": "Analyzes physical security risks and drone strikes targeting cloud data centers, directly impacting cloud resilience strategy.",
+   "summary": "A panel of defense analysts warned that military attacks on public cloud data centers are likely to persist. Because defense forces rely on cloud compute, adversaries use low-cost drones to cause massive economic and operational disruption.",
+   "vocab": [
+    {
+     "word": "dual-use",
+     "thai": "ที่ใช้งานได้สองประเภท (ทั้งทางทหารและพลเรือน)",
+     "level": "C1",
+     "example": "Public cloud infrastructure faces targeting risks due to its dual-use nature by military and civilian entities."
+    },
+    {
+     "word": "disproportionate",
+     "thai": "ที่ไม่ได้สัดส่วนกัน",
+     "level": "C1",
+     "example": "Relatively cheap kamikaze drones can inflict disproportionate economic costs on hyperscale facilities."
+    },
+    {
+     "word": "munition",
+     "thai": "ยุทธภัณฑ์/อาวุธ",
+     "level": "C2",
+     "example": "The cost of the munition is extremely low compared to the massive disruption caused to cloud operations."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 8
   }
  ],
- "next_id": 1533,
+ "next_id": 1536,
  "vocab": [
-  {
-   "word": "corrosion",
-   "thai": "การกัดกร่อน",
-   "level": "B2",
-   "example": "Those differences should guide the material selection to protect against corrosion and extend the working life of the tank.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "saturate",
-   "thai": "ทำให้อิ่มตัวหรือใช้งานจนเต็มขีดจำกัด",
-   "level": "B2",
-   "example": "Register tiling saturates 8-channel DDR5 memory bandwidth.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "initiate",
-   "thai": "เริ่มต้น, ริเริ่ม",
-   "level": "B2",
-   "example": "The NVIDIA Board is initiating an independent investigation in light of recent reporting.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "paramount",
    "thai": "มีความสำคัญสูงสุด",
@@ -19454,6 +19537,36 @@
    "thai": "ที่เติบโตจากภายในธุรกิจเอง",
    "level": "B2",
    "example": "Service revenue increased significantly on an organic basis.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "precaution",
+   "thai": "การป้องกันไว้ก่อน",
+   "level": "B2",
+   "example": "Government websites were taken offline as a security precaution.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "snapshot",
+   "thai": "ภาพรวมข้อมูล ณ จุดเวลาหนึ่ง",
+   "level": "B2",
+   "example": "Between the snapshot date and today, the share of outdated sites fell slightly.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "register",
+   "thai": "ปรากฏให้เห็นหรือแสดงผล",
+   "level": "B2",
+   "example": "The newest PHP version was released recently and is barely registering in usage statistics.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
