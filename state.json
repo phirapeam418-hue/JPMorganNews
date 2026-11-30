@@ -14425,11 +14425,13 @@
      "example": "Details regarding contracted power across those European sites remain sparse."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1044,
+   "sent_ts": "2026-11-30T16:45:38.005928+07:00"
   },
   {
    "id": 1537,
@@ -14461,11 +14463,13 @@
      "example": "These challenges become easier to address when you incorporate failover into normal operations."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1043,
+   "sent_ts": "2026-11-30T16:45:37.436628+07:00"
   },
   {
    "id": 1538,
@@ -14497,11 +14501,13 @@
      "example": "Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1045,
+   "sent_ts": "2026-11-30T16:45:38.549157+07:00"
   },
   {
    "id": 1539,
@@ -14533,11 +14539,13 @@
      "example": "Legitimate whistleblower platforms use onion services to protect sensitive communications."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 9,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1041,
+   "sent_ts": "2026-11-30T16:45:36.333188+07:00"
   },
   {
    "id": 1540,
@@ -14569,145 +14577,17 @@
      "example": "The scheme moved $160 million in chips before agents caught it."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1042,
+   "sent_ts": "2026-11-30T16:45:36.870350+07:00"
   }
  ],
  "next_id": 1541,
  "vocab": [
-  {
-   "word": "pivoting",
-   "thai": "การปรับเปลี่ยนทิศทางหรือกลยุทธ์",
-   "level": "B2",
-   "example": "The company has been pivoting towards AI and HPC data centers since 2024.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "discipline",
-   "thai": "ความมีวินัยหรือการควบคุมอย่างเคร่งครัด",
-   "level": "B2",
-   "example": "We will allocate our capital with discipline to whichever use creates the most value.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "gantry",
-   "thai": "โครงเหล็กคร่อมเหนือถนนสำหรับติดป้ายจราจรหรืออุปกรณ์",
-   "level": "C2",
-   "example": "Cable theft affected overhead gantry signs along the country's main highway.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "premises",
-   "thai": "อาคารสถานที่หรือบ้านเรือน",
-   "level": "B2",
-   "example": "Openreach is pushing ahead with its fiber rollout, passing 24 million premises.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "nirvana",
-   "thai": "สภาวะสมบูรณ์แบบหรือความสงบสุขสูงสุด",
-   "level": "C2",
-   "example": "The software project reached nirvana after decades of steady development.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "surveillance",
-   "thai": "การสอดส่องดูแลอย่างใกล้ชิด",
-   "level": "B2",
-   "example": "Security teams monitored the network for any signs of unauthorized surveillance tools.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "energized",
-   "thai": "จ่ายกระแสไฟฟ้า",
-   "level": "C1",
-   "example": "The utility has connected two data centers and energized 300MW of contracted load.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "affordability",
-   "thai": "ความสามารถในการจ่ายได้",
-   "level": "B2",
-   "example": "These projects help meet rising energy demand while supporting long-term energy affordability.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "burden",
-   "thai": "ภาระ",
-   "level": "B2",
-   "example": "Large load tariffs require data centers to cover costs so existing customers don't bear that burden.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "convergence",
-   "thai": "การบรรจบกัน การหลอมรวม",
-   "level": "C1",
-   "example": "In an era of rapid IT/OT convergence, modern circuit breakers are no longer isolated mechanical switches.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "compromised",
-   "thai": "ถูกเจาะระบบ ถูกบุกรุก",
-   "level": "B2",
-   "example": "They are connected digital endpoints that, if compromised, can trigger catastrophic outages.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "mitigating",
-   "thai": "บรรเทา ลดความรุนแรง",
-   "level": "C1",
-   "example": "Key insights cover mitigating IT/OT cyber risks across connected electrical systems.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "intertwined",
-   "thai": "เกี่ยวพันกันอย่าง 100%",
-   "level": "C1",
-   "example": "Their behavior during grid events has become intertwined with overall system stability.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "inertia",
    "thai": "ความเฉื่อย",
@@ -19573,6 +19453,136 @@
    "thai": "ที่สำคัญเหนือสิ่งอื่นใด",
    "level": "C1",
    "example": "A single overriding concern was whether private firms would provide direct cash returns to the state.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unencrypted",
+   "thai": "ที่ไม่ได้เข้ารหัส",
+   "level": "B2",
+   "example": "The researcher discovered a database that was completely unencrypted.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "artifacts",
+   "thai": "ร่องรอยหรือข้อมูลตกค้างทางดิจิทัล",
+   "level": "C1",
+   "example": "The leaked logs contained authentication artifacts and session tokens.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "whistleblower",
+   "thai": "ผู้แจ้งเบาะแสการกระทำผิด",
+   "level": "C1",
+   "example": "Legitimate whistleblower platforms use onion services to protect sensitive communications.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "diverted",
+   "thai": "ที่ถูกเบี่ยงเบนเส้นทาง/ที่ถูกยักยอก",
+   "level": "B2",
+   "example": "Prosecutors have charged eleven people, naming roughly $974 million in diverted chips and servers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scheme",
+   "thai": "แผนการฉ้อฉล/อุบาย",
+   "level": "B2",
+   "example": "The scheme moved $160 million in chips before agents caught it.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "failover",
+   "thai": "การสลับการทำงานไปยังระบบสำรองเมื่อระบบหลักมีปัญหา",
+   "level": "B2",
+   "example": "If you want failover to work well, you should use it often.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stale",
+   "thai": "เก่า, ค้าง, หมดอายุหรือไม่สามารถใช้การได้แล้ว",
+   "level": "B2",
+   "example": "Those database connections could become stale without your application realizing it.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "incorporate",
+   "thai": "รวมเข้าด้วยกันหรือนำมารวมในกระบวนการ",
+   "level": "B2",
+   "example": "These challenges become easier to address when you incorporate failover into normal operations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "ambition",
+   "thai": "ความทะเยอทะยานหรือเป้าหมายอันยิ่งใหญ่",
+   "level": "B2",
+   "example": "London was chosen to support the firm's long-term ambition of building a global platform.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "peninsula",
+   "thai": "คาบสมุทร",
+   "level": "B2",
+   "example": "The operator plans to build a facility on a peninsula on the country's southeast coast.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "backdoor",
+   "thai": "ประตูลับหรือช่องทางลับที่จงใจเปิดไว้เพื่อเข้าถึงระบบ",
+   "level": "B2",
+   "example": "The agents co-design an imperceptible visual trigger that activates the backdoor.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "imperceptible",
+   "thai": "แทบสังเกตไม่เห็นหรือไม่สามารถรับรู้ได้ง่าย",
+   "level": "C2",
+   "example": "The attack embeds an imperceptible trigger that standard audits might miss.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "consequentially",
+   "thai": "อย่างมีนัยสำคัญหรือส่งผลกระทบอย่างมาก",
+   "level": "C1",
+   "example": "Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
