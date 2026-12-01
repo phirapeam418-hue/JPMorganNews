@@ -3004,672 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1260,
-   "ts": "2026-11-17T22:09:52.869425+07:00",
-   "title": "Oak Ridge National Laboratory unveils Lux supercomputer",
-   "link": "https://www.datacenterdynamics.com/en/news/oak-ridge-national-laboratory-unveils-lux-supercomputer/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "High-performance computing news is relevant to AI infrastructure trends, though specific to a national lab.",
-   "summary": "Oak Ridge National Laboratory has launched 'Lux,' a new supercomputer powered by AMD GPUs to support national scientific research. The system is part of a government initiative to advance 'super intelligence' for scientific discovery.",
-   "vocab": [
-    {
-     "word": "initiative",
-     "thai": "ความคิดริเริ่ม",
-     "level": "B2",
-     "example": "Lux is the first major addition to the DOE’s computing infrastructure in support of the Genesis Mission initiative."
-    },
-    {
-     "word": "accelerated",
-     "thai": "ที่ถูกเร่งความเร็ว",
-     "level": "B2",
-     "example": "Standing up a system of this scale on an accelerated timeline is an extraordinary accomplishment."
-    },
-    {
-     "word": "collaboration",
-     "thai": "การร่วมมือ",
-     "level": "B2",
-     "example": "This achievement reflects what is possible through strong public-private collaboration."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 3,
-   "credibility": 10
-  },
-  {
-   "id": 1261,
-   "ts": "2026-11-17T22:09:52.869465+07:00",
-   "title": "Rakuten Mobile, JTower pair to expand infra sharing to more than 1,000 sites in Japan",
-   "link": "https://www.datacenterdynamics.com/en/news/rakuten-mobile-jtower-pair-to-expand-infra-sharing-to-more-than-1000-sites-in-japan/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Infrastructure sharing is a key strategy for network operators to manage capital expenditure.",
-   "summary": "Rakuten Mobile and JTower are expanding their infrastructure sharing partnership to over 1,000 sites across Japan by 2027. This move aims to improve network coverage and operational efficiency using AI-managed antenna systems.",
-   "vocab": [
-    {
-     "word": "leverage",
-     "thai": "ใช้ประโยชน์จาก",
-     "level": "B2",
-     "example": "The company will leverage its RAN Intelligent Controller to automatically adjust antenna angles."
-    },
-    {
-     "word": "expenditure",
-     "thai": "รายจ่าย",
-     "level": "C1",
-     "example": "The RIC helps in improving capital expenditure efficiency."
-    },
-    {
-     "word": "synchronizing",
-     "thai": "การทำให้สอดคล้องกัน",
-     "level": "B2",
-     "example": "The companies are accelerating development by synchronizing with ongoing 4G equipment modernization projects."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 10,
-   "msg_id": 816,
-   "sent_ts": "2026-11-18T15:28:11.437658+07:00"
-  },
-  {
-   "id": 1262,
-   "ts": "2026-11-17T22:09:52.869491+07:00",
-   "title": "Nokia, Nscale, Skeleton, Telia, and Verda form gigafactory consortium",
-   "link": "https://www.datacenterdynamics.com/en/news/nokia-nscale-skeleton-telia-and-verda-form-gigafactory-consortium/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "This consortium represents a significant regional effort to build sovereign AI infrastructure.",
-   "summary": "A group of European tech firms has formed a consortium to build 'AI gigafactory' data centers in the Nordic and Baltic regions. The project aims to provide secure, sovereign AI computing power to support European innovation.",
-   "vocab": [
-    {
-     "word": "consortium",
-     "thai": "กลุ่มบริษัท",
-     "level": "C1",
-     "example": "A consortium of European companies is coming together for a series of planned data centers."
-    },
-    {
-     "word": "sovereign",
-     "thai": "ที่มีอำนาจอธิปไตย",
-     "level": "C1",
-     "example": "Europe’s AI ambitions depend on infrastructure it can trust, control and scale for technological sovereignty."
-    },
-    {
-     "word": "resilient",
-     "thai": "ที่ยืดหยุ่น/ทนทาน",
-     "level": "B2",
-     "example": "By linking strengths across borders, we can build a more resilient foundation for European innovation."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1263,
-   "ts": "2026-11-17T22:09:52.869514+07:00",
-   "title": "Google inks 50MW geothermal PPA with Quaise in Oregon",
-   "link": "https://www.datacenterdynamics.com/en/news/google-inks-50mw-geothermal-ppa-with-quaise-in-oregon/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Power procurement is critical for data center operations, especially as hyperscalers seek carbon-free energy.",
-   "summary": "Google has signed a 50MW geothermal power agreement with Quaise Energy to support its Oregon data centers. This deal highlights the growing interest among hyperscalers in advanced geothermal technology to provide reliable, clean energy.",
-   "vocab": [
-    {
-     "word": "abundant",
-     "thai": "มากมาย",
-     "level": "B2",
-     "example": "We started Quaise to make the Earth’s most abundant energy source universally accessible."
-    },
-    {
-     "word": "permeability",
-     "thai": "ความสามารถในการซึมผ่าน",
-     "level": "C2",
-     "example": "EGS techniques create permeability in reservoirs that would otherwise be inaccessible."
-    },
-    {
-     "word": "conventional",
-     "thai": "ตามธรรมเนียม/แบบดั้งเดิม",
-     "level": "B2",
-     "example": "Unlike conventional geothermal systems, which rely on naturally occurring hot water, EGS uses new techniques."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 10,
-   "msg_id": 817,
-   "sent_ts": "2026-11-18T15:28:12.019724+07:00"
-  },
-  {
-   "id": 1264,
-   "ts": "2026-11-17T22:09:52.869534+07:00",
-   "title": "The future of direct-to-die is dielectric",
-   "link": "https://www.datacenterdynamics.com/en/whitepapers/the-future-of-direct-to-die-is-dielectric/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Advanced cooling is a top priority for data center operators managing high-density AI hardware.",
-   "summary": "A new whitepaper explores how two-phase dielectric cooling can improve thermal management for high-performance AI hardware. This technology may allow data centers to operate at higher temperatures, reducing cooling costs and energy usage.",
-   "vocab": [
-    {
-     "word": "evolution",
-     "thai": "วิวัฒนาการ",
-     "level": "B2",
-     "example": "The rapid evolution of AI is driving demand for more advanced cooling technologies."
-    },
-    {
-     "word": "uniformity",
-     "thai": "ความสม่ำเสมอ",
-     "level": "C1",
-     "example": "Dielectric refrigerants offer improved thermal uniformity compared to water-based cooling."
-    },
-    {
-     "word": "mission-critical",
-     "thai": "สำคัญต่อภารกิจ",
-     "level": "B2",
-     "example": "Two-phase cooling could support the transition of technology into mission-critical data centers."
-    }
-   ],
-   "status": "skipped",
-   "impact": 8,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 7
-  },
-  {
-   "id": 1265,
-   "ts": "2026-11-17T22:09:52.869546+07:00",
-   "title": "NTT Docomo hit by third 5G Standalone outage in just over a week in Japan",
-   "link": "https://www.datacenterdynamics.com/en/news/ntt-docomo-hit-by-third-5g-standalone-outage-in-just-over-a-week-in-japan/",
-   "source": "DCD",
-   "score": 8,
-   "watch": true,
-   "reason": "Frequent outages in a major carrier's 5G SA network are a significant operational concern for infrastructure reliability.",
-   "summary": "NTT Docomo experienced its third 5G Standalone network outage in just over a week. The company is investigating the cause, though it has ruled out cyberattacks for the time being.",
-   "vocab": [
-    {
-     "word": "fortnight",
-     "thai": "สองสัปดาห์",
-     "level": "B2",
-     "example": "The carrier was hit by another outage, its third in less than a fortnight."
-    },
-    {
-     "word": "downtime",
-     "thai": "เวลาที่ระบบหยุดทำงาน",
-     "level": "B2",
-     "example": "The operator apologized for the downtime that impacted users nationwide."
-    },
-    {
-     "word": "unauthorized",
-     "thai": "ที่ไม่ได้รับอนุญาต",
-     "level": "B2",
-     "example": "The investigation hasn't found any evidence of unauthorized access or cyberattacks."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 9,
-   "scale": 5,
-   "credibility": 10,
-   "msg_id": 799,
-   "sent_ts": "2026-11-17T22:09:53.544049+07:00"
-  },
-  {
-   "id": 1266,
-   "ts": "2026-11-17T22:10:15.679726+07:00",
-   "title": "GIC and Saudi Telecom compete on Pure DC minority stake bid",
-   "link": "https://www.datacenterdynamics.com/en/news/gic-and-saudi-telecom-compete-on-pure-dc-minority-stake-bid/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "This is a financial news item regarding data center ownership and investment, which has low immediate impact on daily infrastructure operations.",
-   "summary": "GIC and Saudi Telecom are bidding for a minority stake in Pure Data Centres to support its global expansion. The deal reflects the ongoing high valuation and investor interest in large-scale data center developers.",
-   "vocab": [
-    {
-     "word": "sovereign",
-     "thai": "ที่มีอำนาจสูงสุด, ของรัฐ",
-     "level": "C1",
-     "example": "Singapore’s sovereign wealth fund is investing heavily in global data center infrastructure."
-    },
-    {
-     "word": "valuation",
-     "thai": "การประเมินมูลค่า",
-     "level": "B2",
-     "example": "Oaktree is seeking an $8 billion valuation for its data center business."
-    },
-    {
-     "word": "strategic",
-     "thai": "เชิงกลยุทธ์",
-     "level": "B2",
-     "example": "GIC and Macquarie formed a strategic partnership to develop data center capacity."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1267,
-   "ts": "2026-11-17T22:10:15.679802+07:00",
-   "title": "China's LineShine retains supercomputing crown as both Top500 and Green500 lists remain largely unchanged",
-   "link": "https://www.datacenterdynamics.com/en/news/chinas-lineshine-retains-supercomputing-crown-as-both-top500-and-green500-lists-remain-largely-unchanged/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "This report tracks the state of high-performance computing, which influences future AI and server hardware trends.",
-   "summary": "The latest Top500 list shows minimal changes, with China's LineShine retaining the top spot. The industry is seeing fewer new system entries as focus shifts toward upgrading existing high-performance infrastructure.",
-   "vocab": [
-    {
-     "word": "turnover",
-     "thai": "อัตราการเปลี่ยนแปลง",
-     "level": "B2",
-     "example": "The November list saw new system turnover fall to a historic low."
-    },
-    {
-     "word": "wholesale",
-     "thai": "ทั้งหมด, ขนานใหญ่",
-     "level": "C1",
-     "example": "Improvements are coming from upgrades rather than wholesale replacements of supercomputers."
-    },
-    {
-     "word": "consequently",
-     "thai": "ดังนั้น, เป็นผลให้",
-     "level": "B2",
-     "example": "Consequently, for the second edition in a row, the Top500 was topped by China’s LineShine."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 1,
-   "scale": 8,
-   "credibility": 10
-  },
-  {
-   "id": 1268,
-   "ts": "2026-11-17T22:10:15.679837+07:00",
-   "title": "Digital Realty launches liquid cooling lab in Singapore",
-   "link": "https://www.datacenterdynamics.com/en/news/digital-realty-launches-liquid-cooling-lab-in-singapore/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Liquid cooling is a critical operational trend for high-density AI infrastructure, making this highly relevant.",
-   "summary": "Digital Realty has opened a new liquid cooling lab in Singapore to help enterprises test AI infrastructure. The facility allows customers to validate high-density rack configurations before full-scale deployment.",
-   "vocab": [
-    {
-     "word": "validate",
-     "thai": "ตรวจสอบความถูกต้อง",
-     "level": "B2",
-     "example": "The lab allows customers to validate integrated AI infrastructure solutions."
-    },
-    {
-     "word": "production-grade",
-     "thai": "ระดับที่ใช้งานจริง",
-     "level": "C1",
-     "example": "The lab provides a production-grade testing environment for new architectures."
-    },
-    {
-     "word": "commit",
-     "thai": "ตกลงทำ, มอบหมาย",
-     "level": "B2",
-     "example": "Enterprises want to test performance before committing to infrastructure at scale."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 10
-  },
-  {
-   "id": 1269,
-   "ts": "2026-11-17T22:10:15.679869+07:00",
-   "title": "Italian startup targets data centers with offshore energy storage",
-   "link": "https://www.datacenterdynamics.com/en/news/italian-startup-targets-data-centers-with-offshore-energy-storage/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Energy storage innovation is relevant to data center sustainability, though this specific technology is in early stages.",
-   "summary": "Startup Sizable Energy is testing an offshore gravity-based energy storage system to power data centers. The technology uses hydrostatic pressure to store renewable energy for grid stability.",
-   "vocab": [
-    {
-     "word": "resilient",
-     "thai": "ยืดหยุ่น, ฟื้นตัวเร็ว",
-     "level": "C1",
-     "example": "The ocean-based system makes the grid more stable and resilient."
-    },
-    {
-     "word": "excess",
-     "thai": "ส่วนเกิน",
-     "level": "B2",
-     "example": "Excess energy is used to pump fluid into a reservoir for storage."
-    },
-    {
-     "word": "demonstrator",
-     "thai": "เครื่องสาธิต",
-     "level": "C1",
-     "example": "The company is planning an integrated demonstrator project with a data center in 2027."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1270,
-   "ts": "2026-11-17T22:10:15.679899+07:00",
-   "title": "Vodafone joint venture to develop two major data center projects in Egypt",
-   "link": "https://www.datacenterdynamics.com/en/news/vodafone-joint-venture-to-develop-two-major-data-center-projects-in-egypt/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "This is a major regional infrastructure project announcement relevant to global cloud expansion.",
-   "summary": "Vodacom and partners are investing $1 billion to build a large-scale data center in Egypt. The facility aims to support local AI applications and international cloud service providers.",
-   "vocab": [
-    {
-     "word": "subsidiary",
-     "thai": "บริษัทลูก",
-     "level": "B2",
-     "example": "Vodafone’s African subsidiary plans to develop Egypt’s largest data center."
-    },
-    {
-     "word": "initiative",
-     "thai": "ความคิดริเริ่ม",
-     "level": "B2",
-     "example": "The initiative will be developed through a joint venture with multinational partners."
-    },
-    {
-     "word": "leveraging",
-     "thai": "การใช้ประโยชน์จาก",
-     "level": "C1",
-     "example": "The strategy is built on leveraging global expertise to bring advanced technologies to the local market."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 10
-  },
-  {
-   "id": 1271,
-   "ts": "2026-11-17T22:10:15.679917+07:00",
-   "title": "FAA ground stop saga: Lumen highlights legacy network rut as HPE bats away Juniper blame",
-   "link": "https://www.datacenterdynamics.com/en/news/faa-ground-stop-saga-lumen-highlights-legacy-network-rut-as-hpe-bats-away-juniper-blame/",
-   "source": "DCD",
-   "score": 8,
-   "watch": true,
-   "reason": "This incident highlights critical risks in legacy network infrastructure and vendor interoperability, which is vital for ops teams.",
-   "summary": "A major FAA network outage caused a nationwide ground stop, raising concerns about aging copper infrastructure and router upgrades. Investigations are ongoing to determine if specific hardware or configuration errors triggered the failure.",
-   "vocab": [
-    {
-     "word": "disturbance",
-     "thai": "การรบกวน, ความวุ่นวาย",
-     "level": "B2",
-     "example": "The incident was triggered by a network disturbance during a routine upgrade."
-    },
-    {
-     "word": "refute",
-     "thai": "โต้แย้ง, ปฏิเสธ",
-     "level": "C1",
-     "example": "HPE strongly refuted claims that their networking device was to blame for the outage."
-    },
-    {
-     "word": "modernizing",
-     "thai": "ทำให้ทันสมัย",
-     "level": "B2",
-     "example": "The contractor is modernizing the communications infrastructure supporting the National Airspace System."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 5,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 811,
-   "sent_ts": "2026-11-18T15:28:08.613777+07:00",
-   "extra_links": [
-    "https://www.datacenterdynamics.com/en/news/faa-grounds-hpe-juniper-routers-after-outage-halted-us-flights/"
-   ]
-  },
-  {
-   "id": 1272,
-   "ts": "2026-11-17T22:11:42.662271+07:00",
-   "title": "Website owners thumb their noses at EU privacy rules, researcher finds",
-   "link": "https://www.theregister.com/legal/2026/11/17/website-owners-thumb-their-noses-at-eu-privacy-rules-researcher-finds/5310265",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "This is a privacy compliance issue rather than a direct infrastructure or security threat to data center operations.",
-   "summary": "A study shows that many websites are ignoring EU privacy regulations by failing to respect user opt-outs. This highlights a growing trend of companies prioritizing data collection over legal compliance.",
-   "vocab": [
-    {
-     "word": "compliance",
-     "thai": "การปฏิบัติตามกฎระเบียบ",
-     "level": "B2",
-     "example": "The company must ensure full compliance with the new data privacy laws."
-    },
-    {
-     "word": "regulatory",
-     "thai": "เกี่ยวกับกฎข้อบังคับ",
-     "level": "C1",
-     "example": "The firm faces increased regulatory pressure to protect user information."
-    },
-    {
-     "word": "oversight",
-     "thai": "การกำกับดูแล",
-     "level": "C1",
-     "example": "There is a lack of effective oversight regarding how these websites handle user data."
-    }
-   ],
-   "status": "skipped",
-   "impact": 2,
-   "urgency": 1,
-   "scale": 8,
-   "credibility": 9
-  },
-  {
-   "id": 1273,
-   "ts": "2026-11-17T22:11:42.662325+07:00",
-   "title": "Optimizely hack turns world's biggest websites into malware dispensers",
-   "link": "https://www.theregister.com/cyber-crime/2026/11/17/optimizely-hack-turns-worlds-biggest-websites-into-malware-dispensers/5310448",
-   "source": "www.theregister.com - Articles",
-   "score": 9,
-   "watch": false,
-   "reason": "Supply chain attacks on major platforms pose a critical risk to any infrastructure that relies on third-party scripts or services.",
-   "summary": "Hackers compromised the Optimizely platform to inject malicious code into major websites like the BBC and GitLab. This supply chain attack allowed attackers to steal sensitive user data directly from visitors' browsers.",
-   "vocab": [
-    {
-     "word": "compromise",
-     "thai": "ทำให้เสียหายหรือตกอยู่ในอันตราย",
-     "level": "B2",
-     "example": "The attackers managed to compromise the platform to distribute malware."
-    },
-    {
-     "word": "malicious",
-     "thai": "ที่เป็นอันตราย",
-     "level": "B2",
-     "example": "The website was infected with malicious code designed to steal credit card details."
-    },
-    {
-     "word": "mitigate",
-     "thai": "บรรเทา",
-     "level": "C1",
-     "example": "Companies must implement better security controls to mitigate the risk of supply chain attacks."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 10,
-   "scale": 9,
-   "credibility": 9,
-   "extra_links": [
-    "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
-   ],
-   "msg_id": 810,
-   "sent_ts": "2026-11-18T15:28:08.043767+07:00"
-  },
-  {
-   "id": 1274,
-   "ts": "2026-11-17T22:11:42.662368+07:00",
-   "title": "'Not rocket surgery' claims researcher who found six Danfoss fridge controller zero-days in under an hour",
-   "link": "https://www.theregister.com/security/2026/11/17/not-rocket-surgery-claims-researcher-who-found-six-danfoss-fridge-controller-zero-days-in-under-an-hour/5310197",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Vulnerabilities in industrial control hardware like fridge controllers can be entry points for attackers into sensitive facility networks.",
-   "summary": "A researcher discovered six critical security flaws in Danfoss refrigeration controllers that allow unauthorized access. These devices lack basic security protections, making them easy targets for attackers to exploit.",
-   "vocab": [
-    {
-     "word": "exploit",
-     "thai": "ช่องโหว่ที่ถูกนำไปใช้โจมตี",
-     "level": "B2",
-     "example": "The researcher found a way to exploit the firmware to gain control of the device."
-    },
-    {
-     "word": "unauthorized",
-     "thai": "ไม่ได้รับอนุญาต",
-     "level": "B2",
-     "example": "The vulnerability allows unauthorized access to the controller's settings."
-    },
-    {
-     "word": "remediation",
-     "thai": "การแก้ไข",
-     "level": "C2",
-     "example": "The manufacturer is working on a firmware update for the remediation of these security holes."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 8,
-   "scale": 5,
-   "credibility": 8,
-   "msg_id": 812,
-   "sent_ts": "2026-11-18T15:28:09.170898+07:00"
-  },
-  {
-   "id": 1275,
-   "ts": "2026-11-17T22:11:42.662493+07:00",
-   "title": "Opinion pollster Ipsos 'fesses up to 'cybersecurity incident'",
-   "link": "https://www.theregister.com/security/2026/11/17/opinion-pollster-ipsos-fesses-up-to-cybersecurity-incident/5310405",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "While a security incident, it is a corporate data breach rather than an infrastructure-wide threat.",
-   "summary": "Market research firm Ipsos has confirmed a cybersecurity incident and is working with external experts to investigate. The company is currently assessing the scope of the breach to determine what data was accessed.",
-   "vocab": [
-    {
-     "word": "incident",
-     "thai": "เหตุการณ์",
-     "level": "B2",
-     "example": "The company is investigating the security incident to prevent future occurrences."
-    },
-    {
-     "word": "assess",
-     "thai": "ประเมิน",
-     "level": "B2",
-     "example": "Security teams are working to assess the full impact of the data breach."
-    },
-    {
-     "word": "investigation",
-     "thai": "การสืบสวน",
-     "level": "B2",
-     "example": "A formal investigation is underway to identify the source of the attack."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 4,
-   "scale": 3,
-   "credibility": 9
-  },
-  {
-   "id": 1276,
-   "ts": "2026-11-17T22:11:42.662509+07:00",
-   "title": "Up to 99% of UK civil servants rely on Microsoft for comms, minister admits",
-   "link": "https://www.theregister.com/software/2026/11/17/up-to-99-of-uk-civil-servants-rely-on-microsoft-for-comms-minister-admits/5310385",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": true,
-   "reason": "This highlights the risks of vendor lock-in for critical government infrastructure, relevant to operations strategy.",
-   "summary": "The UK government has admitted that nearly all civil servants rely on Microsoft for communications. This high level of dependency has raised concerns about resilience following recent major service outages.",
-   "vocab": [
-    {
-     "word": "dependency",
-     "thai": "การพึ่งพา",
-     "level": "B2",
-     "example": "The government is concerned about its heavy dependency on a single cloud provider."
-    },
-    {
-     "word": "resilience",
-     "thai": "ความสามารถในการฟื้นตัว",
-     "level": "C1",
-     "example": "Improving system resilience is a priority after the recent service outage."
-    },
-    {
-     "word": "diversification",
-     "thai": "การกระจายความเสี่ยง",
-     "level": "C1",
-     "example": "Officials are discussing the need for supplier diversification to avoid future disruptions."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1277,
-   "ts": "2026-11-17T22:11:42.662542+07:00",
-   "title": "MPs ask what the break clause was for as Palantir wins two more years in the NHS",
-   "link": "https://www.theregister.com/public-sector/2026/11/17/mps-ask-what-the-break-clause-was-for-as-palantir-wins-two-more-years-in-the-nhs/5310348",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "This is a procurement and policy issue regarding public sector IT infrastructure contracts.",
-   "summary": "The UK government has extended its contract with Palantir for NHS data services by two years. Critics argue that this extension limits competition and increases reliance on a single foreign supplier.",
-   "vocab": [
-    {
-     "word": "procurement",
-     "thai": "การจัดซื้อจัดจ้าง",
-     "level": "C1",
-     "example": "The government is reviewing its procurement process for large-scale IT contracts."
-    },
-    {
-     "word": "contract",
-     "thai": "สัญญา",
-     "level": "B2",
-     "example": "The company signed a new contract to provide data services for the next two years."
-    },
-    {
-     "word": "competition",
-     "thai": "การแข่งขัน",
-     "level": "B2",
-     "example": "Critics argue that the deal reduces competition in the public sector software market."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
    "id": 1278,
    "ts": "2026-11-18T06:19:11.573927+07:00",
    "title": "Optimum skips $102.5m debt payment as company continues debt negotiations",
@@ -13467,7 +12801,7 @@
      "example": "Having EIFO back that vision is an important validation of what we are building."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 4,
@@ -13503,7 +12837,7 @@
      "example": "Private networks that have leverage mmWave bands have begun gaining traction for high-speed internet access."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
@@ -13539,11 +12873,13 @@
      "example": "Have you tested agentic workloads under sustained rather than peak utilisation?"
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1056,
+   "sent_ts": "2026-12-02T00:16:38.087884+07:00"
   },
   {
    "id": 1544,
@@ -13575,7 +12911,7 @@
      "example": "He believes there are three main barriers hindering British startups from becoming scale-ups."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -13611,7 +12947,7 @@
      "example": "Cumberland is ideally positioned to support the delivery of UK Government's ambitions."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 5,
@@ -13647,11 +12983,13 @@
      "example": "Core Scientific began as a cryptomining operator, but has now pivoted to AI data center development."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1057,
+   "sent_ts": "2026-12-02T00:16:38.708731+07:00"
   },
   {
    "id": 1547,
@@ -13683,7 +13021,7 @@
      "example": "Ministers are able to overrule local planners and give projects the green light."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 5,
@@ -13719,11 +13057,13 @@
      "example": "The main artery of the cable will span 1,147 kilometers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1058,
+   "sent_ts": "2026-12-02T00:16:39.316993+07:00"
   },
   {
    "id": 1549,
@@ -13755,7 +13095,7 @@
      "example": "The site is currently occupied by an established pine plantation."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 2,
    "scale": 6,
@@ -13829,7 +13169,7 @@
      "example": "As a precautionary measure, the site was temporarily evacuated due to smoke."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 6,
    "scale": 4,
@@ -13865,11 +13205,13 @@
      "example": "Strengthening our ability to serve the evolving needs of cloud and AI customers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1059,
+   "sent_ts": "2026-12-02T00:16:39.924453+07:00"
   },
   {
    "id": 1553,
@@ -13901,11 +13243,13 @@
      "example": "Keppel counts a portfolio of 39 data centers with 800MW in gross capacity."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1060,
+   "sent_ts": "2026-12-02T00:16:40.530808+07:00"
   },
   {
    "id": 1554,
@@ -13975,7 +13319,7 @@
      "example": "Verizon's rival AT&T has plans to reach 60 million fiber locations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 8,
@@ -14011,7 +13355,7 @@
      "example": "Regulator has plenty of practice issuing penalties."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 7,
    "scale": 5,
@@ -14047,7 +13391,7 @@
      "example": "Canonical's stretch goal is to make the immutable OS standard."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
@@ -14071,11 +13415,13 @@
      "example": "Microsoft keeps Agent Framework offline after malware mess."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 7,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1061,
+   "sent_ts": "2026-12-02T00:16:41.310030+07:00"
   },
   {
    "id": 1559,
@@ -14095,7 +13441,7 @@
      "example": "Norway's biggest universities resist an identity crisis made in America."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14119,7 +13465,7 @@
      "example": "Regulator has plenty of practice issuing penalties."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 5,
    "scale": 6,
@@ -14155,7 +13501,7 @@
      "example": "Tuxedo OS is a Debian derivative."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -14191,11 +13537,13 @@
      "example": "No other companies tendered for the work."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1062,
+   "sent_ts": "2026-12-02T00:16:42.041441+07:00"
   },
   {
    "id": 1563,
@@ -14227,11 +13575,13 @@
      "example": "Between Sam Altman's brief ouster from OpenAI."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1063,
+   "sent_ts": "2026-12-02T00:16:42.713651+07:00"
   },
   {
    "id": 1564,
@@ -14263,7 +13613,7 @@
      "example": "Batteries allow data centers to mitigate power price fluctuations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -14299,7 +13649,7 @@
      "example": "The telco will leverage network automation to improve system reliability."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14335,7 +13685,7 @@
      "example": "The business unit will operate as a standalone entity."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14371,7 +13721,7 @@
      "example": "Inventory tracking helps bolster compliance oversight."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -14407,7 +13757,7 @@
      "example": "The malware attempts to masquerade as a legitimate security utility."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
@@ -14446,7 +13796,7 @@
      "example": "Advanced chip packaging relies on multi-node assembly techniques."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -14482,7 +13832,7 @@
      "example": "The team plans to make the immutable operating system a standard choice."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -14518,7 +13868,7 @@
      "example": "Security experts use reverse engineering to inspect malicious binaries."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -14554,7 +13904,7 @@
      "example": "Suspected banking malware masquerades as a legitimate security product."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 5,
    "scale": 5,
@@ -14628,7 +13978,7 @@
      "example": "The telecom operator can no longer provide services in US jurisdiction."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 7,
    "scale": 6,
@@ -14664,7 +14014,7 @@
      "example": "Delaying the transition would prolong reliance on existing systems."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 8,
@@ -14703,7 +14053,7 @@
      "example": "Administrators can apply mitigations such as disabling mass storage driver auto-loading."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 7,
    "scale": 6,
@@ -14712,176 +14062,6 @@
  ],
  "next_id": 1577,
  "vocab": [
-  {
-   "word": "transcripts",
-   "thai": "สำเนาข้อความบทสนทนา",
-   "level": "B2",
-   "example": "Some unattributable chat sessions with Notion AI may have been exposed in this incident.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "retrieve",
-   "thai": "เรียกคืน, กู้คืน",
-   "level": "C1",
-   "example": "Affected customers will be able to retrieve and review the affected data securely.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "uplift",
-   "thai": "การเพิ่มขึ้น",
-   "level": "C1",
-   "example": "The new architecture provides a 27 percent uplift in performance.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "differentiator",
-   "thai": "สิ่งที่ทำให้แตกต่าง",
-   "level": "C1",
-   "example": "Clock speed is the main differentiator between the two core types.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "rival",
-   "thai": "คู่แข่ง",
-   "level": "B2",
-   "example": "AMD is creating a superchip to rival Nvidia's latest hardware.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "balanced",
-   "thai": "สมดุล",
-   "level": "B2",
-   "example": "The components are perfectly balanced for the mission of AI training.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "mission",
-   "thai": "ภารกิจ",
-   "level": "B2",
-   "example": "The chip has a singular mission of keeping AI systems fed with data.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "zero-day",
-   "thai": "ช่องโหว่ที่ไม่เคยเปิดเผยและยังไม่มีแพตช์ทางการมาก่อน",
-   "level": "B2",
-   "example": "Attackers exploited a zero-day flaw before the vendor could release a fix.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "recurrent",
-   "thai": "ที่เกิดขึ้นซ้ำๆ",
-   "level": "C1",
-   "example": "Browser vendors face recurrent zero-day exploits in complex rendering engines.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "blare",
-   "thai": "ส่งเสียงดังลั่น",
-   "level": "B2",
-   "example": "Ransomware threat blares from Vanderbilt University computers during cyberattack.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "ransomware",
-   "thai": "มัลแวร์เรียกค่าไถ่",
-   "level": "B2",
-   "example": "Ten years since the first corporate ransomware, analysts see no end in sight.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "underpins",
-   "thai": "เป็นรากฐานสนับสนุน",
-   "level": "C1",
-   "example": "Modernizing the critical infrastructure that underpins Canada’s economy.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "ecosystem",
-   "thai": "ระบบนิเวศทางธุรกิจหรือเทคโนโลยี",
-   "level": "B2",
-   "example": "The RTR gives the payment ecosystem a modern foundation to build on.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "hampering",
-   "thai": "ขัดขวาง หน่วงเหนี่ยว",
-   "level": "C1",
-   "example": "Technical issues are hampering the European Union’s AI gigafactories program.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "irrespective",
-   "thai": "โดยไม่คำนึงถึง",
-   "level": "C1",
-   "example": "All submissions will not be considered, irrespective of the lot for which they have been prepared.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "intersection",
-   "thai": "จุดตัด ทางแยก",
-   "level": "B2",
-   "example": "Singapore sits at the intersection of global commerce, digital technology and sustainable development.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "testament",
-   "thai": "เครื่องยืนยัน หลักฐาน",
-   "level": "C1",
-   "example": "Our continued investment here is a testament to the central role it plays in the digital economy.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "facade",
    "thai": "ด้านหน้าอาคาร",
@@ -19707,6 +18887,176 @@
    "thai": "การปฏิบัติตามกฎระเบียบ",
    "level": "B2",
    "example": "Operators must comply with strict trade compliance regulations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "persistent",
+   "thai": "ที่คงอยู่, ต่อเนื่อง",
+   "level": "B2",
+   "example": "Agentic AI behaves like a persistent, autonomous colleague.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hinge",
+   "thai": "ขึ้นอยู่กับ",
+   "level": "C1",
+   "example": "Success now hinges on whether the entire environment can support sustained activity.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "selective",
+   "thai": "เลือกสรร, เข้มงวดในการเลือก",
+   "level": "B2",
+   "example": "Securing this agreement provides meaningful capital in an increasingly selective market.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "expenditures",
+   "thai": "รายจ่าย, ค่าใช้จ่าย",
+   "level": "C1",
+   "example": "The financing may be used to fund eligible data center development expenditures.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "pivoted",
+   "thai": "เปลี่ยนทิศทางกลยุทธ์",
+   "level": "C1",
+   "example": "Core Scientific began as a cryptomining operator, but has now pivoted to AI data center development.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "consortium",
+   "thai": "กลุ่มบริษัทร่วมทุน",
+   "level": "C1",
+   "example": "The submarine cable is being constructed by a consortium led by Viettel and Singtel.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "proactively",
+   "thai": "อย่างเชิงรุก",
+   "level": "C1",
+   "example": "That is the reason that motivated Viettel to proactively initiate the VTS project.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "artery",
+   "thai": "เส้นทางหลัก, เส้นเลือดใหญ่",
+   "level": "C1",
+   "example": "The main artery of the cable will span 1,147 kilometers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "groundbreaking",
+   "thai": "พิธีวางศิลาฤกษ์หรือเริ่มก่อสร้าง",
+   "level": "B2",
+   "example": "Proud to announce the groundbreaking of CHN-2 – a 24.8 MW facility.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "evolve",
+   "thai": "วิวัฒนาการ, พัฒนา",
+   "level": "B2",
+   "example": "Strengthening our ability to serve the evolving needs of cloud and AI customers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "span",
+   "thai": "ครอบคลุม, มีพื้นที่ยาว",
+   "level": "B2",
+   "example": "The facility will span 52,620 square meters of floor space.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "gross",
+   "thai": "รวมทั้งหมด, ทั้งหมด",
+   "level": "B2",
+   "example": "Keppel counts a portfolio of 39 data centers with 800MW in gross capacity.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mess",
+   "thai": "ความยุ่งเหยิง",
+   "level": "B2",
+   "example": "Microsoft keeps Agent Framework offline after malware mess.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "procurement",
+   "thai": "การจัดซื้อจัดจ้าง",
+   "level": "C1",
+   "example": "The delay raises questions over whether the department complied with procurement law.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "decommissioning",
+   "thai": "การปลดระวาง",
+   "level": "C1",
+   "example": "The Register revealed continuing delays to the decommissioning of the PNC.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tendered",
+   "thai": "ยื่นซองประมูล",
+   "level": "C1",
+   "example": "No other companies tendered for the work.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intervened",
+   "thai": "เข้าแทรกแซง",
+   "level": "C1",
+   "example": "The highest echelons of the US government have personally intervened.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
