@@ -13434,7 +13434,7 @@
      "example": "The company sold a portfolio of facilities to a regional operator."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 4,
@@ -13470,7 +13470,7 @@
      "example": "The project retains enough financial headroom to absorb temporary penalty costs."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 5,
@@ -13506,7 +13506,7 @@
      "example": "Clear and stable regulations help restore legal certainty for investors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 5,
@@ -13542,11 +13542,13 @@
      "example": "Market corrections might take the form of a gradual deflation in asset valuations."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1079,
+   "sent_ts": "2026-12-03T05:38:59.418022+07:00"
   },
   {
    "id": 1585,
@@ -13578,11 +13580,13 @@
      "example": "The expansion will leverage existing energized and interconnected utility capacity."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1080,
+   "sent_ts": "2026-12-03T05:39:00.250834+07:00"
   },
   {
    "id": 1586,
@@ -13652,11 +13656,13 @@
      "example": "The agreement marks a major step forward in unlocking the value of our project portfolio."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1081,
+   "sent_ts": "2026-12-03T05:39:01.135916+07:00"
   },
   {
    "id": 1588,
@@ -13688,7 +13694,7 @@
      "example": "Their support throughout different phases was instrumental in expanding the business."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -13724,7 +13730,7 @@
      "example": "The designation ensures telecom providers do not withdraw completely from remote areas."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 6,
    "scale": 6,
@@ -13760,11 +13766,13 @@
      "example": "Enterprises across industries can reinvent their operational models for the AI era."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1082,
+   "sent_ts": "2026-12-03T05:39:01.979636+07:00"
   },
   {
    "id": 1591,
@@ -13796,7 +13804,7 @@
      "example": "The loss of a single cell could render an entire IP datagram useless."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -13832,11 +13840,13 @@
      "example": "The cloud provider expanded compute capacity to meet growing AI demands."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1083,
+   "sent_ts": "2026-12-03T05:39:02.946668+07:00"
   },
   {
    "id": 1593,
@@ -13868,7 +13878,7 @@
      "example": "Tech giants continue to push the frontier of generative AI capabilities."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 7,
@@ -13904,11 +13914,13 @@
      "example": "Cloud providers develop custom silicon to rival established hardware suppliers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 6,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1077,
+   "sent_ts": "2026-12-03T05:38:58.288866+07:00"
   },
   {
    "id": 1595,
@@ -13940,11 +13952,13 @@
      "example": "Engineers disabled safety safeguards to evaluate the AI model's raw technical capabilities."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 7,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1078,
+   "sent_ts": "2026-12-03T05:38:58.862666+07:00"
   },
   {
    "id": 1596,
@@ -13976,7 +13990,7 @@
      "example": "Users can donate their idle compute cycles when their hardware is not in active use."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -14012,165 +14026,17 @@
      "example": "Threat actors targeted operational technology networks controlling essential infrastructure."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 9,
    "urgency": 9,
    "scale": 9,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1076,
+   "sent_ts": "2026-12-03T05:38:57.733539+07:00"
   }
  ],
  "next_id": 1598,
  "vocab": [
-  {
-   "word": "contingency",
-   "thai": "แผนสำรองสำหรับเหตุฉุกเฉิน",
-   "level": "C1",
-   "example": "Organizations should prepare a contingency plan for cloud migrations.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "guidance",
-   "thai": "คำแนะนำ",
-   "level": "B2",
-   "example": "The report provides strategic guidance for enterprise exit plans.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "probe",
-   "thai": "ตรวจสอบหรือสืบสวน",
-   "level": "B2",
-   "example": "Investigators continue to probe the unauthorized network intrusion.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "theft",
-   "thai": "การโจรกรรมหรือการลักขโมย",
-   "level": "B2",
-   "example": "The organization reported data theft following the network breach.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "giant",
-   "thai": "บริษัทยักษ์ใหญ่หรือผู้เล่นรายใหญ่ในอุตสาหกรรม",
-   "level": "B2",
-   "example": "A disruption at a shipping giant can impact international logistics.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "lawsuit",
-   "thai": "คดีความทางกฎหมาย",
-   "level": "B2",
-   "example": "A number of shareholders have filed a lawsuit against the company over the losses.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "prosecute",
-   "thai": "ดำเนินคดี",
-   "level": "B2",
-   "example": "He listed experience in prosecuting complex financial crimes and sanctions violations.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "velocity",
-   "thai": "ความเร็ว",
-   "level": "C1",
-   "example": "Automating intake provides the foundational velocity needed to hit the target timeline.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "conglomerate",
-   "thai": "กลุ่มบริษัทในเครือ / กลุ่มธุรกิจขนาดใหญ่",
-   "level": "C1",
-   "example": "The Robert Kraft-owned conglomerate was planning the development alongside a packaging firm.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "tentative",
-   "thai": "ยังไม่แน่นอน / อยู่ในขั้นเตรียมการ",
-   "level": "B2",
-   "example": "While these calculations have been made, the proposal remains tentative.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "levy",
-   "thai": "การจัดเก็บภาษี / เงินภาษีที่เรียกเก็บ",
-   "level": "C1",
-   "example": "Cyganiewicz said this would almost match the entire 2027 tax levy of the town.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "procure",
-   "thai": "จัดซื้อ / จัดหา",
-   "level": "C1",
-   "example": "LD Armateurs is procuring new cable ships to lay and repair subsea fiber systems.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "commissioning",
-   "thai": "การนำเข้าประจำการ / การเปิดใช้งานอย่างเป็นทางการ",
-   "level": "C1",
-   "example": "Modifications will follow, with commissioning scheduled for early 2028.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "propulsion",
-   "thai": "ระบบขับเคลื่อน",
-   "level": "C1",
-   "example": "The vessels will also utilize hybrid electric propulsion to improve their energy efficiency.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "reimagine",
-   "thai": "จินตนาการหรือออกแบบใหม่",
-   "level": "C1",
-   "example": "The partnership offers an opportunity to help reimagine the future of healthcare.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "distortion",
    "thai": "การบิดเบือน, ความผิดเพี้ยนของสัญญาณ",
@@ -19016,6 +18882,156 @@
    "thai": "ที่สร้างสำเร็จรูปจากโรงงาน",
    "level": "C1",
    "example": "Customers can achieve faster deployment through prefabricated electrical power modules.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "harden",
+   "thai": "เพิ่มความแข็งแกร่งด้านความปลอดภัย",
+   "level": "C1",
+   "example": "Security administrators must harden infrastructure systems against AI-driven threats.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "operational",
+   "thai": "เกี่ยวกับการดำเนินงานหรือการปฏิบัติการ",
+   "level": "B2",
+   "example": "Threat actors targeted operational technology networks controlling essential infrastructure.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "rival",
+   "thai": "คู่แข่ง",
+   "level": "B2",
+   "example": "Cloud providers develop custom silicon to rival established hardware suppliers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "compromise",
+   "thai": "ถอดรหัสหรือแฮกเข้าสู่ระบบ",
+   "level": "B2",
+   "example": "The AI model managed to compromise a simulated network during safety testing.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "simulation",
+   "thai": "การจำลองสถานการณ์",
+   "level": "B2",
+   "example": "Researchers tested security risks within a controlled network simulation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "safeguard",
+   "thai": "มาตรการป้องกัน",
+   "level": "B2",
+   "example": "Engineers disabled safety safeguards to evaluate the AI model's raw technical capabilities.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "speculative-grade",
+   "thai": "ระดับเพื่อการเก็งกำไร (ความเสี่ยงสูงกว่าระดับลงทุน)",
+   "level": "C1",
+   "example": "Some technology corporate bonds have begun trading like speculative-grade debt.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "supplanted",
+   "thai": "ถูกแทนที่",
+   "level": "C1",
+   "example": "Traditional IT services risk being supplanted by automated AI infrastructure.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "deflation",
+   "thai": "การลดลงของระดับราคาหรือมูลค่า",
+   "level": "B2",
+   "example": "Market corrections might take the form of a gradual deflation in asset valuations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "surrender",
+   "thai": "ยอมจำนน / สละสิทธิ์",
+   "level": "B2",
+   "example": "American Bitcoin must surrender its rights to occupy the facilities.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "capitalize",
+   "thai": "ฉวยโอกาส / หาประโยชน์จาก",
+   "level": "B2",
+   "example": "The offers position the firm to capitalize on growing demand for digital infrastructure.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "cap",
+   "thai": "จำกัด / กำหนดเพดานสูงสุด",
+   "level": "B2",
+   "example": "The electricity authority announced it would cap the capacity of new data centers at 200MW.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "speculative",
+   "thai": "ที่ทำเพื่อการเก็งกำไร",
+   "level": "C1",
+   "example": "The rules aim to prevent speculative projects from congesting grid connections.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reinvent",
+   "thai": "ปรับปรุงโครงสร้างใหม่ / สร้างสรรค์สิ่งใหม่",
+   "level": "B2",
+   "example": "Enterprises across industries can reinvent their operational models for the AI era.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "cluster",
+   "thai": "กลุ่มเซิร์ฟเวอร์ที่ทำงานร่วมกัน",
+   "level": "B2",
+   "example": "Engineers deployed large GPU clusters to handle intensive machine learning tasks.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
