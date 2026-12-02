@@ -15296,7 +15296,7 @@
    "thai": "การค้นพบสิ่งใหม่",
    "level": "B2",
    "example": "Faster simulation means faster discovery for agents tackling science and engineering problems.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15376,7 +15376,7 @@
    "thai": "บีบบังคับ",
    "level": "C1",
    "example": "Officials denied coercing partner nations into trade agreements.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17006,7 +17006,7 @@
    "thai": "ที่ต่อเนื่องกัน",
    "level": "B2",
    "example": "Stride prefetchers track consecutive memory accesses from the same instruction.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17286,7 +17286,7 @@
    "thai": "ที่กำลังพัฒนาหรือเปลี่ยนแปลง",
    "level": "B2",
    "example": "Facilities are designed to serve the evolving needs of tech enterprises.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17746,7 +17746,7 @@
    "thai": "เกี่ยวกับการโจมตีทางไซเบอร์",
    "level": "B2",
    "example": "An agentic offensive framework automates familiar attack techniques.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19028,26 +19028,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6057450556622898661": {
-   "word": "hypervisor",
-   "correct": 3
-  },
-  "6057450556622898662": {
-   "word": "aggregate",
-   "correct": 2
-  },
-  "6057450556622898663": {
-   "word": "interim",
-   "correct": 1
-  },
-  "6057450556622898664": {
-   "word": "shipment",
-   "correct": 2
-  },
-  "6057450556622898665": {
-   "word": "initiate",
-   "correct": 2
-  },
   "6059702356436583829": {
    "word": "baseline",
    "correct": 3
@@ -19227,6 +19207,26 @@
   "6084712109914981246": {
    "word": "recurring",
    "correct": 1
+  },
+  "6089081908426179468": {
+   "word": "coercing",
+   "correct": 0
+  },
+  "6089081908426179469": {
+   "word": "consecutive",
+   "correct": 3
+  },
+  "6089081908426179470": {
+   "word": "evolving",
+   "correct": 2
+  },
+  "6089081908426179471": {
+   "word": "offensive",
+   "correct": 0
+  },
+  "6089081908426179472": {
+   "word": "discovery",
+   "correct": 2
   }
  },
  "fail": {
