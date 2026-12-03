@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://rea.tools/",
-  "https://blog.janestreet.com/can-you-use-autoregressive-diffusion-to-generate-market-data/",
-  "https://lwn.net/Articles/1055211/",
-  "https://linuxstans.com/11-of-23-core-open-source-projects-run-on-1-or-2-people/",
-  "https://www.nber.org/papers/w35854",
-  "https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-qibo",
-  "https://phenomenalworld.org/analysis/has-the-autonomous-trucking-revolution-arrived/",
-  "https://atarimuseum.nl/atari-falcon/",
-  "https://www.datacenterdynamics.com/en/product-news/w%C3%A4rtsil%C3%A4-schneider-electric-and-stanley-consultants-launch-coordinated-approach-for-faster-us-data-center-power-delivery/",
-  "https://www.theregister.com/columnists/2026/10/10/ec-users-should-be-afraid-of-a-us-kill-switch-not-some-new-software/5301875",
-  "https://www.theregister.com/software/2026/10/10/stack-overflow-survey-finds-devs-hooked-on-ai-but-not-totally-sold-on-its-judgment/5301662",
-  "https://www.theregister.com/ai-and-ml/2026/10/10/microsoft-leans-on-open-weight-model-from-chinese-ai-lab-to-challenge-jev/5302473",
-  "https://cphpost.dk/2026-10-10/news/round-up/123456-password-used-in-massive-danish-cpr-data-breach/",
-  "https://beaksec.github.io/posts/telegram-desktop-one-click-account-takeover/",
-  "https://tonym.us/wsl2-vs-wsl3-benchmarks.html",
-  "https://wiki.cateat.fish/art:computers_cannot_make_decisions",
-  "https://typeincube.com/",
-  "https://news.vt.edu/articles/2026/10/research_fralinbiomed_upfhutelin.html",
-  "https://www.kyushu-u.ac.jp/en/researches/view/414/",
-  "https://www.datacenterdynamics.com/en/opinions/why-do-liquid-cooled-ai-data-centers-require-different-backup-power-strategy/",
-  "https://www.datacenterdynamics.com/en/news/cipher-extends-barber-lake-data-center-lease-commitments-to-20-years/",
-  "https://www.theregister.com/security/2026/10/10/two-characters-open-up-a-world-of-typosquatting-opportunities-in-chromium-browsers/5302383",
-  "https://community.bitwarden.com/t/published-version-update-in-app-stores/102750",
-  "https://www.thomas-huehn.com/knuth-reward-check",
   "https://github.com/rociiu/talorys",
   "https://ndstudio.gov/posts/say-hello-to-rampart",
   "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/",
@@ -3000,838 +2976,33 @@
   "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
   "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789",
   "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
-  "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+  "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+  "https://www.datacenterdynamics.com/en/marketwatch/why-ai-ready-batteries-cant-be-judged-on-runtime-alone/",
+  "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+  "https://www.datacenterdynamics.com/en/news/exoscale-opens-cloud-region-in-spain-with-1-ms-latency-in-partnership-with-adam/",
+  "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+  "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
+  "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/",
+  "https://www.datacenterdynamics.com/en/news/millicom-buys-entel-peru-for-1714-million-and-expands-tigo/",
+  "https://www.datacenterdynamics.com/en/news/uk-govt-urges-british-telecom-companies-to-provide-assurances-over-upcoming-pstn-switch-off/",
+  "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+  "https://www.datacenterdynamics.com/en/news/vertical-data-announces-swedish-data-center-sale-and-planned-expansion-into-canada/",
+  "https://www.datacenterdynamics.com/en/analysis/ionica-first-fixed-wireless-network-cambridge-uk/",
+  "https://www.datacenterdynamics.com/en/opinions/the-big-data-center-energy-debate-a-balanced-perspective/",
+  "https://www.datacenterdynamics.com/en/whitepapers/case-study-the-21m-modelling-gap/",
+  "https://www.datacenterdynamics.com/en/news/infleqtion-to-deploy-neutral-atom-quantum-computer-at-nvidias-accelerated-quantum-research-center/",
+  "https://www.datacenterdynamics.com/en/opinions/why-better-storage-technology-does-not-automatically-lead-to-data-center-adoption/",
+  "https://www.theregister.com/applications/2026/12/03/xnu-linux-macos-running-under-arm64-linux/5313707",
+  "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621",
+  "https://www.theregister.com/on-prem/2026/12/03/tech-ceo-pulls-disrespectful-and-hurtful-post-about-mass-sackings/5314179",
+  "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
+  "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+  "https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119",
+  "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+  "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+  "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080"
  ],
  "stories": [
-  {
-   "id": 1300,
-   "ts": "2026-11-19T05:46:57.888731+07:00",
-   "title": "How Internet Exchanges stood up to the pressure of the Grand Theft Auto VI launch",
-   "link": "https://www.datacenterdynamics.com/en/analysis/gta-vi-grand-theft-auto-download-internet-exchanges/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Discusses how major gaming releases create unprecedented internet traffic spikes managed by IXs.",
-   "summary": "The launch of Grand Theft Auto VI caused record-breaking data traffic peaks across global internet exchanges. Network operators successfully handled the massive surge using robust network infrastructure.",
-   "vocab": [
-    {
-     "word": "installment",
-     "thai": "ภาคต่อ, ตอน",
-     "level": "B2",
-     "example": "The latest installment of Rockstar Games' epic crime simulator drops at midnight."
-    },
-    {
-     "word": "interconnect",
-     "thai": "เชื่อมต่อถึงกัน",
-     "level": "C1",
-     "example": "We take care of directly interconnecting all these networks, which makes the system very efficient."
-    },
-    {
-     "word": "proposition",
-     "thai": "ข้อเสนอ, ข้อเสนอทางธุรกิจ",
-     "level": "B2",
-     "example": "This makes an extremely attractive proposition for the networks because it creates a huge ecosystem."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 831,
-   "sent_ts": "2026-11-19T15:40:27.271382+07:00"
-  },
-  {
-   "id": 1301,
-   "ts": "2026-11-19T05:46:57.888777+07:00",
-   "title": "Navigating CEQA: what data center developers need to know before investing in California",
-   "link": "https://www.datacenterdynamics.com/en/opinions/navigating-ceqa-what-data-center-developers-need-to-know-before-investing-in-california/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Explores the regulatory and environmental review process impacting data center development in California.",
-   "summary": "California's environmental quality act presents significant regulatory hurdles and delays for data center developers. Careful strategic planning from day one is essential to navigate these approval processes successfully.",
-   "vocab": [
-    {
-     "word": "formidable",
-     "thai": "น่าเกรงขาม, ยากจะเอาชนะ",
-     "level": "C1",
-     "example": "The California Environmental Quality Act presents a formidable challenge in delays and cost overruns."
-    },
-    {
-     "word": "scrutinize",
-     "thai": "ตรวจสอบอย่างละเอียด",
-     "level": "C1",
-     "example": "Data centers touch nearly every environmental category CEQA is designed to scrutinize."
-    },
-    {
-     "word": "ordinance",
-     "thai": "เทศบัญญัติ, กฎหมายท้องถิ่น",
-     "level": "C1",
-     "example": "Local governments are increasingly adopting ordinances that subject these uses to discretionary approval."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1302,
-   "ts": "2026-11-19T05:46:57.888806+07:00",
-   "title": "VodafoneThree pairs with Nokia, Nvidia to trial AI-RAN in UK",
-   "link": "https://www.datacenterdynamics.com/en/news/vodafonethree-pairs-with-nokia-nvidia-to-trial-ai-ran-in-uk/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Covers telecommunications infrastructure trials involving AI and radio access networks.",
-   "summary": "VodafoneThree has partnered with Nokia and Nvidia to test AI-enabled radio access networks in the UK. The trials aim to improve mobile network efficiency, capacity, and responsiveness to customer demands.",
-   "vocab": [
-    {
-     "word": "responsive",
-     "thai": "ที่ตอบสนองได้ดี",
-     "level": "B2",
-     "example": "The trials are looking into the role that AI can play in enabling the mobile network to be more responsive."
-    },
-    {
-     "word": "benchmark",
-     "thai": "เกณฑ์มาตรฐาน, วัดผลเทียบเคียง",
-     "level": "B2",
-     "example": "The telco said it will benchmark the trials against its existing network performance."
-    },
-    {
-     "word": "anomaly",
-     "thai": "ความผิดปกติ",
-     "level": "C1",
-     "example": "A number of potential AI-RAN use cases include radio optimization and anomaly detection."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 832,
-   "sent_ts": "2026-11-19T15:40:27.773020+07:00"
-  },
-  {
-   "id": 1303,
-   "ts": "2026-11-19T05:46:57.888890+07:00",
-   "title": "IQM and Turkey's TÜBİTAK sign deal for 54-qubit quantum computer",
-   "link": "https://www.datacenterdynamics.com/en/news/iqm-and-turkeys-t%C3%BCbitak-sign-deal-for-54-qubit-quantum-computer/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Details a significant international quantum computing hardware deployment agreement.",
-   "summary": "IQM Quantum Computers will deploy a superconducting quantum system for Turkey's TÜBİTAK by 2027. The national quantum computer will integrate with existing high-performance computing environments for advanced research.",
-   "vocab": [
-    {
-     "word": "designation",
-     "thai": "การกำหนดชื่อ, การแต่งตั้ง",
-     "level": "C1",
-     "example": "The system is scheduled to be integrated in 2027 and will operate under the national designation ARF Quantum."
-    },
-    {
-     "word": "sovereign",
-     "thai": "มีอำนาจอธิปไตย, เป็นอิสระของตนเอง",
-     "level": "C1",
-     "example": "Extending our global footprint to Turkey with our sovereign and upgradable system."
-    },
-    {
-     "word": "flagship",
-     "thai": "เรือธง, ผลิตภัณฑ์หลักที่ดีที่สุด",
-     "level": "B2",
-     "example": "The strategic objective was to provide Turkish researchers with a constant state-of-the-art flagship quantum system."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1304,
-   "ts": "2026-11-19T05:46:57.888916+07:00",
-   "title": "Argentum AI and Kyndryl ink $630m AI infrastructure deal",
-   "link": "https://www.datacenterdynamics.com/en/news/argentum-ai-and-kyndryl-ink-630m-ai-infrastructure-deal/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Reports on a major financial and infrastructure agreement for AI cloud capacity.",
-   "summary": "Argentum AI has signed a multimillion-dollar agreement with Kyndryl for data center capacity to deploy Nvidia GPUs. Deployment is already underway at the Colorado facility to support enterprise AI workloads.",
-   "vocab": [
-    {
-     "word": "commitment",
-     "thai": "ความมุ่งมั่น, พันธสัญญา",
-     "level": "B2",
-     "example": "This agreement reflects our shared commitment to expanding secure, high-performance compute infrastructure."
-    },
-    {
-     "word": "exclusive",
-     "thai": "พิเศษ, สิทธิ์เฉพาะ",
-     "level": "B2",
-     "example": "The company states that it has contracted power and several sites under exclusivity."
-    },
-    {
-     "word": "spin",
-     "thai": "แยกตัวออกมา (ธุรกิจ)",
-     "level": "B2",
-     "example": "The data center was launched by IBM, from which Kyndryl was spun off."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 833,
-   "sent_ts": "2026-11-19T15:40:28.301122+07:00"
-  },
-  {
-   "id": 1305,
-   "ts": "2026-11-19T05:46:57.888943+07:00",
-   "title": "Sponsored: Beyond cooling: Why heat and noise matter in sustainable AI data center design",
-   "link": "https://www.datacenterdynamics.com/en/opinions/beyond-cooling-why-heat-and-noise-matter-in-sustainable-ai-data-center-design/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Provides deep technical insights into thermal and acoustic management for AI data center infrastructure.",
-   "summary": "High-density AI workloads generate intense heat and noise that require advanced infrastructure design. Sustainable data center engineering demands an integrated approach to thermal management and heat rejection.",
-   "vocab": [
-    {
-     "word": "dispersion",
-     "thai": "การกระจายตัว",
-     "level": "C1",
-     "example": "Equipment placement that improves heat dispersion may affect noise propagation."
-    },
-    {
-     "word": "acoustic",
-     "thai": "เกี่ยวกับเสียง",
-     "level": "B2",
-     "example": "Acoustic barriers can interfere with airflow if not properly engineered."
-    },
-    {
-     "word": "circulating",
-     "thai": "ที่ไหลเวียนอยู่",
-     "level": "B2",
-     "example": "Heat is absorbed through cold plates and transferred into circulating coolant."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 834,
-   "sent_ts": "2026-11-19T15:40:28.797498+07:00"
-  },
-  {
-   "id": 1306,
-   "ts": "2026-11-19T05:46:57.888967+07:00",
-   "title": "Elementl Power partners with Google Cloud on AI suite to speed up nuclear siting and licensing",
-   "link": "https://www.datacenterdynamics.com/en/news/elementl-power-partners-with-google-cloud-on-ai-suite-to-speed-up-nuclear-siting-and-licensing/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Covers the intersection of AI tools and nuclear energy infrastructure planning for data centers.",
-   "summary": "Elementl Power is partnering with Google Cloud to develop AI-powered tools for nuclear project planning. The software aims to streamline site selection and regulatory licensing for new clean energy infrastructure.",
-   "vocab": [
-    {
-     "word": "portfolio",
-     "thai": "กลุ่มงาน, สินทรัพย์ทั้งหมดที่มี",
-     "level": "B2",
-     "example": "Google Cloud will provide AI expertise to support Elementl's portfolio of nuclear power projects."
-    },
-    {
-     "word": "preliminary",
-     "thai": "ขั้นต้น, เบื้องต้น",
-     "level": "B2",
-     "example": "This lets them compress months of preliminary desktop research into days or weeks."
-    },
-    {
-     "word": "fragmented",
-     "thai": "ที่แตกแยกส่วน, กระจัดกระจาย",
-     "level": "B2",
-     "example": "This collaboration is helping move the nuclear industry from fragmented desktop studies to real-time delivery."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 835,
-   "sent_ts": "2026-11-19T15:40:29.288088+07:00"
-  },
-  {
-   "id": 1307,
-   "ts": "2026-11-19T05:47:08.163805+07:00",
-   "title": "OpenAI hires clean energy lead",
-   "link": "https://www.datacenterdynamics.com/en/news/openai-hires-clean-energy-lead/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "OpenAI hiring a clean energy lead highlights the industry-wide push for dedicated power solutions for massive AI data centers.",
-   "summary": "OpenAI has hired a former renewable energy executive to lead its clean energy strategy for AI data centers. The company is actively pursuing dedicated power and grid protection initiatives to sustain its growing computing infrastructure.",
-   "vocab": [
-    {
-     "word": "appointed",
-     "thai": "แต่งตั้ง",
-     "level": "B2",
-     "example": "The ChatGPT creator appointed Nate Sweet to the position."
-    },
-    {
-     "word": "initiative",
-     "thai": "ความคิดริเริ่ม, โครงการ",
-     "level": "B2",
-     "example": "The company revealed a new initiative dubbed the Stargate Community plan."
-    },
-    {
-     "word": "fluctuations",
-     "thai": "ความผันผวน",
-     "level": "C1",
-     "example": "Use batteries and power controls to smooth demand fluctuations."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1308,
-   "ts": "2026-11-19T05:47:08.163849+07:00",
-   "title": "Cleanview: US data center construction slows in Q3 2026 following record-breaking Q2",
-   "link": "https://www.datacenterdynamics.com/en/news/cleanview-us-data-center-construction-slows-in-q3-2026-following-record-breaking-q2/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Detailed tracking of US data center construction volume directly impacts supply chain, power planning, and infrastructure operations.",
-   "summary": "US data center construction dipped in the third quarter of 2026, though total yearly activity remains double that of the previous year. Current projects under construction will require almost as much power as all currently operating US facilities combined.",
-   "vocab": [
-    {
-     "word": "temporary",
-     "thai": "ชั่วคราว",
-     "level": "B2",
-     "example": "Cleanview's early Q4 data implies that this dip is only temporary."
-    },
-    {
-     "word": "consequences",
-     "thai": "ผลกระทบ, ผลลัพธ์",
-     "level": "B2",
-     "example": "The start of a real slowdown that could have far-reaching consequences for the global economy."
-    },
-    {
-     "word": "capacity",
-     "thai": "ความจุ, กำลังการผลิต",
-     "level": "B2",
-     "example": "There is currently 58GW of capacity under construction in the US."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 839,
-   "sent_ts": "2026-11-19T21:52:29.293102+07:00"
-  },
-  {
-   "id": 1309,
-   "ts": "2026-11-19T05:47:08.163880+07:00",
-   "title": "Orange seeks partners to extend ReuNION subsea cable to Singapore",
-   "link": "https://www.datacenterdynamics.com/en/news/orange-seeks-partners-to-extend-reunion-subsea-cable-to-singapore/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Subsea cable infrastructure expansions dictate global network routing and international connectivity for data centers.",
-   "summary": "Orange and regional partners are seeking investors to extend the ReuNION subsea cable system from South Africa to Singapore. The high-capacity fiber project aims to establish La Réunion as a major interconnection hub between Europe, Africa, and Asia.",
-   "vocab": [
-    {
-     "word": "consortium",
-     "thai": "กลุ่มบริษัทร่วมทุน",
-     "level": "C1",
-     "example": "The French telco and consortium members announced hopes to extend ReuNION."
-    },
-    {
-     "word": "deployment",
-     "thai": "การติดตั้งใช้งาน",
-     "level": "B2",
-     "example": "Cable deployment is scheduled for 2027 and 2028."
-    },
-    {
-     "word": "provisional",
-     "thai": "ชั่วคราว, เบื้องต้น",
-     "level": "C1",
-     "example": "With provisional launch expected in early 2029."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 9
-  },
-  {
-   "id": 1310,
-   "ts": "2026-11-19T05:47:08.163907+07:00",
-   "title": "Cameron County commissioners reject SpaceX tax break request for $24bn Texas data center",
-   "link": "https://www.datacenterdynamics.com/en/news/cameron-county-commissioners-reject-spacex-tax-break-request-for-24bn-texas-data-center/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Local regulatory pushback against massive hyperscale and power plant projects affects AI infrastructure rollout speed.",
-   "summary": "Cameron County commissioners have rejected SpaceX's request for a tax break on a proposed $24 billion data center and gas plant in Texas. Despite securing an air pollution permit, the project faces local political hurdles.",
-   "vocab": [
-    {
-     "word": "commissioners",
-     "thai": "คณะกรรมาธิการ, กรรมการ",
-     "level": "B2",
-     "example": "SpaceX has seen its request for a tax break rejected by county commissioners."
-    },
-    {
-     "word": "adjacent",
-     "thai": "ติดกัน, ใกล้เคียง",
-     "level": "B2",
-     "example": "Construct the data center and adjacent power plant."
-    },
-    {
-     "word": "disputed",
-     "thai": "โต้แย้ง, ไม่ยอมรับ",
-     "level": "B2",
-     "example": "The billionaire claims to have more than 1GW of capacity, though these claims have been disputed."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 836,
-   "sent_ts": "2026-11-19T15:40:29.804794+07:00"
-  },
-  {
-   "id": 1311,
-   "ts": "2026-11-19T05:47:08.163932+07:00",
-   "title": "DC Blox files for third building at Atlanta West data center campus",
-   "link": "https://www.datacenterdynamics.com/en/news/dc-blox-files-for-third-building-at-atlanta-west-data-center-campus/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "New hyperscale data center campus filings indicate ongoing regional demand and capacity expansion trends.",
-   "summary": "DC Blox has filed for a third building at its Atlanta West data center campus in Georgia, expanding the total site capacity to 200MW. The new 500,000-square-foot facility is scheduled for completion in late 2029.",
-   "vocab": [
-    {
-     "word": "expansion",
-     "thai": "การขยายตัว",
-     "level": "B2",
-     "example": "It has 6,470 sq ft expansion potential."
-    },
-    {
-     "word": "facility",
-     "thai": "สิ่งอำนวยความสะดวก, สถานที่",
-     "level": "B2",
-     "example": "DC Blox operates one existing facility in Atlanta."
-    },
-    {
-     "word": "scheduled",
-     "thai": "กำหนดการ",
-     "level": "B2",
-     "example": "The project is set to be completed in December 2029."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 837,
-   "sent_ts": "2026-11-19T15:40:30.306779+07:00"
-  },
-  {
-   "id": 1312,
-   "ts": "2026-11-19T05:47:08.163953+07:00",
-   "title": "CoolIT & Ecolab launch 3MW CDU",
-   "link": "https://www.datacenterdynamics.com/en/news/coolit-ecolab-launch-3mw-cdu/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "High-capacity cooling distribution units (CDUs) are critical hardware for running high-density AI GPUs like Vera Rubin.",
-   "summary": "CoolIT and Ecolab have launched the CHx 3000 CDU, delivering 3MW of cooling capacity to support high-density AI hardware racks. The unit integrates continuous water monitoring technology to optimize thermal management in liquid-cooled data centers.",
-   "vocab": [
-    {
-     "word": "integration",
-     "thai": "การบูรณาการ",
-     "level": "C1",
-     "example": "We're bringing them together to help our customers get more computing power."
-    },
-    {
-     "word": "concentration",
-     "thai": "ความเข้มข้น",
-     "level": "B2",
-     "example": "Includes temperature, differential pressure, pH, conductivity, turbidity, and glycol concentration."
-    },
-    {
-     "word": "partnership",
-     "thai": "ความเป็นหุ้นส่วน, การร่วมมือ",
-     "level": "B2",
-     "example": "Also saw Ecolab announce a partnership with Siemens."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 840,
-   "sent_ts": "2026-11-19T21:52:30.025064+07:00"
-  },
-  {
-   "id": 1313,
-   "ts": "2026-11-19T05:47:08.163980+07:00",
-   "title": "Texas environmental regulator resumes data center permitting following ERCOT review",
-   "link": "https://www.datacenterdynamics.com/en/news/texas-environmental-regulator-resumes-data-center-permitting-following-ercot-review/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "State-level environmental permitting and grid reviews directly dictate the viability of major Texas data center builds.",
-   "summary": "Texas environmental regulators have resumed reviewing data center permits following an information-gathering review by ERCOT. The resumption immediately cleared an air permit for a major gas-powered AI project, while broader policy clashes loom with the incoming governor.",
-   "vocab": [
-    {
-     "word": "resumed",
-     "thai": "กลับมาดำเนินการต่อ",
-     "level": "B2",
-     "example": "The agency has resumed its normal permit review process."
-    },
-    {
-     "word": "evaluation",
-     "thai": "การประเมินผล",
-     "level": "B2",
-     "example": "Will evaluate applications under all applicable state and federal laws."
-    },
-    {
-     "word": "moratorium",
-     "thai": "การระงับชั่วคราว",
-     "level": "C2",
-     "example": "Campaigned for governor on a platform of imposing a moratorium on new data center developments."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 841,
-   "sent_ts": "2026-11-19T21:52:30.687907+07:00"
-  },
-  {
-   "id": 1314,
-   "ts": "2026-11-19T05:47:19.087563+07:00",
-   "title": "AI found more critical bugs in another widely used technology running 225M websites",
-   "link": "https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Security vulnerabilities and AI software issues affect server operations and web infrastructure.",
-   "summary": "Artificial intelligence tools discovered several critical software flaws affecting millions of websites worldwide. Meanwhile, major technology updates and ongoing developer debates highlight challenges in open-source maintenance.",
-   "vocab": [
-    {
-     "word": "perils",
-     "thai": "ภัยอันตราย",
-     "level": "C1",
-     "example": "Cheap tiny e-readers and the perils of LLM-generated drive-by pull requests."
-    },
-    {
-     "word": "tiresome",
-     "thai": "น่าเบื่อหน่าย",
-     "level": "B2",
-     "example": "Xfce waiting if the tiling gets tiresome."
-    },
-    {
-     "word": "overload",
-     "thai": "ภาระงานที่มากเกินไป",
-     "level": "B2",
-     "example": "Another Linux kernel developer steps back from some duties due to overload."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 842,
-   "sent_ts": "2026-11-19T21:52:31.322259+07:00",
-   "extra_links": [
-    "https://blog.cloudflare.com/java4shell-waf-protection/"
-   ]
-  },
-  {
-   "id": 1315,
-   "ts": "2026-11-19T05:47:19.087605+07:00",
-   "title": "To rank the world's biggest supercomputers, we're gonna need a bigger bench",
-   "link": "https://www.theregister.com/hpc/2026/11/18/to-rank-the-worlds-biggest-supercomputers-were-gonna-need-a-bigger-bench/5310878",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "High-performance computing, GPU advancements, and supercomputer benchmarks matter directly to AI infrastructure.",
-   "summary": "New hardware releases and supercomputer discussions reveal how rapidly high-performance computing requirements are evolving. Industry leaders continue pushing the boundaries of scale to handle heavy workloads.",
-   "vocab": [
-    {
-     "word": "colossal",
-     "thai": "ใหญ่โตมโหฬาร",
-     "level": "C1",
-     "example": "AI has birthed some truly colossal supers, they just aren't on the Top500."
-    },
-    {
-     "word": "uncontested",
-     "thai": "ซึ่งไม่มีใครคัดค้าน",
-     "level": "C1",
-     "example": "China’s grip on Top500 remains uncontested as US chases AI-HPC fusion."
-    },
-    {
-     "word": "credentials",
-     "thai": "ข้อมูลประจำตัว",
-     "level": "B2",
-     "example": "Ride-hailing biz says stolen credentials allowed crooks to help themselves."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 843,
-   "sent_ts": "2026-11-19T21:52:32.005498+07:00"
-  },
-  {
-   "id": 1316,
-   "ts": "2026-11-19T05:47:19.087637+07:00",
-   "title": "California tells Waymo to take the next exit after freeway mishaps",
-   "link": "https://www.theregister.com/security/2026/11/18/california-tells-waymo-to-take-the-next-exit-after-freeway-mishaps/5310841",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Autonomous vehicle regulations in California touch on transport technology and infrastructure policy.",
-   "summary": "California regulators told Waymo to restrict vehicle operations after several recent freeway mishaps. This decision highlights ongoing scrutiny facing autonomous transport systems in dense urban areas.",
-   "vocab": [
-    {
-     "word": "mishaps",
-     "thai": "อุบัติเหตุเล็กน้อย",
-     "level": "B2",
-     "example": "California tells Waymo to take the next exit after freeway mishaps."
-    },
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอบอย่างละเอียด",
-     "level": "C1",
-     "example": "This decision highlights ongoing scrutiny facing autonomous transport systems."
-    },
-    {
-     "word": "restrict",
-     "thai": "จำกัด",
-     "level": "B2",
-     "example": "Regulators told the company to restrict vehicle operations."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1317,
-   "ts": "2026-11-19T05:47:19.087665+07:00",
-   "title": "Microsoft's official Python agent framework hijacked to distribute malware",
-   "link": "https://www.theregister.com/security/2026/11/18/microsofts-official-python-agent-framework-hijacked-to-distribute-malware/5310858",
-   "source": "www.theregister.com - Articles",
-   "score": 9,
-   "watch": false,
-   "reason": "A hijacked official framework distributing malware directly threatens DevOps toolchains and server security.",
-   "summary": "Attackers compromised an official Microsoft Python agent framework to distribute malicious software to developers. Teams relying on third-party repositories must quickly verify their software supply chains.",
-   "vocab": [
-    {
-     "word": "hijacked",
-     "thai": "ถูกยึดครอง/ถูกแฮก",
-     "level": "B2",
-     "example": "Microsoft's official Python agent framework hijacked to distribute malware."
-    },
-    {
-     "word": "malicious",
-     "thai": "ที่เป็นอันตราย",
-     "level": "B2",
-     "example": "The framework was used to distribute malicious code to users."
-    },
-    {
-     "word": "verify",
-     "thai": "ตรวจสอบความถูกต้อง",
-     "level": "B2",
-     "example": "Development teams must verify their software supply chains."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 9,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 856,
-   "sent_ts": "2026-11-20T15:24:59.975017+07:00"
-  },
-  {
-   "id": 1318,
-   "ts": "2026-11-19T05:47:19.087691+07:00",
-   "title": "MongoDB snaps up Firebolt to bring transactions and analytics under one roof",
-   "link": "https://www.theregister.com/databases/2026/11/18/mongodb-snaps-up-firebolt-to-bring-transactions-and-analytics-under-one-roof/5310809",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Major database platform acquisitions directly impact cloud database architecture and enterprise analytics.",
-   "summary": "MongoDB has acquired Firebolt to combine transactional capabilities and data analytics into a single platform. This strategic move aims to simplify database management for modern cloud applications.",
-   "vocab": [
-    {
-     "word": "capabilities",
-     "thai": "ความสามารถ",
-     "level": "B2",
-     "example": "To combine transactional capabilities and data analytics."
-    },
-    {
-     "word": "strategic",
-     "thai": "เชิงกลยุทธ์",
-     "level": "B2",
-     "example": "This strategic move aims to simplify database management."
-    },
-    {
-     "word": "platform",
-     "thai": "แพลตฟอร์ม",
-     "level": "B2",
-     "example": "Analytics are brought together under one roof."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 838,
-   "sent_ts": "2026-11-19T15:40:30.796732+07:00"
-  },
-  {
-   "id": 1319,
-   "ts": "2026-11-19T05:47:19.087715+07:00",
-   "title": "The wrong setting for AI cache can cost you a lot of cash",
-   "link": "https://www.theregister.com/ai-and-ml/2026/11/18/the-wrong-setting-for-ai-cache-can-cost-you-a-lot-of-cash/5310831",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "AI cache configurations directly influence infrastructure operational costs and cloud resource budgeting.",
-   "summary": "Misconfigured AI caching settings can lead to unexpectedly high cloud computing bills for organizations. Engineers need to carefully monitor and optimize their caching parameters to avoid financial waste.",
-   "vocab": [
-    {
-     "word": "unexpectedly",
-     "thai": "อย่างไม่คาดคิด",
-     "level": "B2",
-     "example": "Wrong settings can lead to unexpectedly high cloud computing bills."
-    },
-    {
-     "word": "parameters",
-     "thai": "พารามิเตอร์/ตัวแปร",
-     "level": "C1",
-     "example": "Engineers need to carefully optimize their caching parameters."
-    },
-    {
-     "word": "financial",
-     "thai": "เกี่ยวกับ 3 การเงิน",
-     "level": "B2",
-     "example": "Teams must avoid unnecessary financial waste."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 857,
-   "sent_ts": "2026-11-20T15:25:00.537753+07:00"
-  },
-  {
-   "id": 1320,
-   "ts": "2026-11-19T05:47:19.087747+07:00",
-   "title": "Cyber insurers now want proof you can actually recover",
-   "link": "https://www.theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Cyber insurance requirements force infrastructure teams to prove robust disaster recovery and backup readiness.",
-   "summary": "Cyber insurance providers now require concrete proof of operational recovery plans before issuing policies. Organizations must demonstrate reliable backup validation to maintain adequate coverage.",
-   "vocab": [
-    {
-     "word": "providers",
-     "thai": "ผู้ให้บริการ",
-     "level": "B2",
-     "example": "Cyber insurance providers now require concrete proof."
-    },
-    {
-     "word": "concrete",
-     "thai": "ที่เป็นรูปธรรม",
-     "level": "B2",
-     "example": "Insurers want concrete proof you can actually recover."
-    },
-    {
-     "word": "validate",
-     "thai": "ตรวจสอบความถูกต้อง",
-     "level": "C1",
-     "example": "Organizations must validate their recovery processes."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 858,
-   "sent_ts": "2026-11-20T15:25:01.061407+07:00"
-  },
-  {
-   "id": 1321,
-   "ts": "2026-11-19T05:47:19.087772+07:00",
-   "title": "PowerShell 7 heading into Windows as 5.1 hits the end of the road",
-   "link": "https://www.theregister.com/os-platforms/2026/11/18/powershell-7-heading-into-windows-as-51-hits-the-end-of-the-road/5310791",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "PowerShell updates and the retirement of version 5.1 affect Windows system administration and automation scripts.",
-   "summary": "Microsoft is integrating PowerShell 7 deeper into Windows as older version 5.1 reaches its end of life. System administrators must update their automation scripts to maintain compatibility.",
-   "vocab": [
-    {
-     "word": "integrating",
-     "thai": "การบูรณาการ",
-     "level": "B2",
-     "example": "PowerShell 7 is heading into Windows as 5.1 hits the end of the road."
-    },
-    {
-     "word": "retirement",
-     "thai": "การปลดระวาง",
-     "level": "B2",
-     "example": "The retirement of version 5.1 affects administrators."
-    },
-    {
-     "word": "compatibility",
-     "thai": "ความเข้ากันได้",
-     "level": "C1",
-     "example": "Administrators must update scripts to maintain compatibility."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 859,
-   "sent_ts": "2026-11-20T15:25:01.581957+07:00"
-  },
   {
    "id": 1322,
    "ts": "2026-11-19T21:56:52.934156+07:00",
@@ -14033,140 +13204,668 @@
    "credibility": 9,
    "msg_id": 1076,
    "sent_ts": "2026-12-03T05:38:57.733539+07:00"
+  },
+  {
+   "id": 1598,
+   "ts": "2026-12-03T16:35:52.856901+07:00",
+   "title": "Sponsored: Why \"AI-ready\" batteries can't be judged on runtime alone",
+   "link": "https://www.datacenterdynamics.com/en/marketwatch/why-ai-ready-batteries-cant-be-judged-on-runtime-alone/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Directly addresses UPS battery performance and testing requirements for data centers handling heavy AI workloads.",
+   "summary": "Data center operators must look beyond simple runtime metrics when choosing UPS batteries for intense AI workloads. Modern batteries need rigorous testing to handle rapid demand swings and long-term facility demands.",
+   "vocab": [
+    {
+     "word": "arsenal",
+     "thai": "คลังอาวุธ (หรือเครื่องมือที่มีอยู่)",
+     "level": "C1",
+     "example": "UPS systems are a crucial weapon in operators’ arsenals."
+    },
+    {
+     "word": "wary",
+     "thai": "ระมัดระวัง, รอบคอบ",
+     "level": "B2",
+     "example": "Buyers should be wary of taking such labels at face value."
+    },
+    {
+     "word": "sufficient",
+     "thai": "เพียงพอ",
+     "level": "B2",
+     "example": "Runtime is necessary, but runtime alone is no longer sufficient."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9,
+   "msg_id": 1084,
+   "sent_ts": "2026-12-03T16:35:53.659353+07:00"
+  },
+  {
+   "id": 1599,
+   "ts": "2026-12-03T16:35:53.659549+07:00",
+   "title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+   "link": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Focuses on consumer mobile operating system milestones rather than core data center or cloud infrastructure.",
+   "summary": "Huawei celebrated thousands of employees for reaching over 100 million devices running its HarmonyOS operating system. The platform continues to expand globally with major backing and ecosystem growth.",
+   "vocab": [
+    {
+     "word": "exemplify",
+     "thai": "เป็นตัวอย่างที่ดี",
+     "level": "C1",
+     "example": "These innovations exemplify Huawei's strengths in synergistic innovation."
+    },
+    {
+     "word": "sustained",
+     "thai": "ต่อเนื่องและยาวนาน",
+     "level": "C1",
+     "example": "Reaching this milestone relied upon more than a decade of sustained investment."
+    },
+    {
+     "word": "iteration",
+     "thai": "การทำซ้ำ, การพัฒนาปรับปรุงเวอร์ชัน",
+     "level": "C1",
+     "example": "With ongoing HarmonyOS iteration and ecosystem expansion, the user experience matures."
+    }
+   ],
+   "status": "queued",
+   "impact": 2,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1600,
+   "ts": "2026-12-03T16:35:53.659589+07:00",
+   "title": "Exoscale launches cloud region in Spain in partnership with Adam",
+   "link": "https://www.datacenterdynamics.com/en/news/exoscale-opens-cloud-region-in-spain-with-1-ms-latency-in-partnership-with-adam/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Announces a new cloud region launch with AI inference and low latency, highly relevant to cloud operations.",
+   "summary": "European cloud provider Exoscale has launched a new cloud region in Madrid, Spain, in partnership with Adam. The facility offers low-latency virtual computing, Kubernetes, and on-demand AI inference services.",
+   "vocab": [
+    {
+     "word": "provisioning",
+     "thai": "การจัดสรรทรัพยากรระบบ",
+     "level": "C1",
+     "example": "The platform enables the provisioning of virtual computing and managed Kubernetes clusters."
+    },
+    {
+     "word": "subsidiary",
+     "thai": "บริษัทในเครือ",
+     "level": "B2",
+     "example": "A1 Digital is the B2B digital services subsidiary of the A1 Telekom Austria Group."
+    },
+    {
+     "word": "facilitating",
+     "thai": "อำนวยความสะดวก, ช่วยให้ง่ายขึ้น",
+     "level": "B2",
+     "example": "Token-based billing facilitates Retrieval-Augmented Generation workflows."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1601,
+   "ts": "2026-12-03T16:35:53.659619+07:00",
+   "title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+   "link": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Reports on a satellite teleport acquisition, touching on ground station infrastructure for network connectivity.",
+   "summary": "EQT-backed SatPort has agreed to acquire Pivotel's Australian satellite teleport and data center gateway in Dubbo. The multi-tenant facility supports major satellite constellations and global cloud customers.",
+   "vocab": [
+    {
+     "word": "acquisition",
+     "thai": "การเข้าซื้อกิจการ",
+     "level": "B2",
+     "example": "The acquisition is due to close in Q2 2027."
+    },
+    {
+     "word": "monetize",
+     "thai": "สร้างรายได้จากทรัพย์สิน",
+     "level": "C1",
+     "example": "Such break-ups are gaining traction as companies look to monetize their assets."
+    },
+    {
+     "word": "terrestrial",
+     "thai": "บนพื้นโลก",
+     "level": "C1",
+     "example": "This has long been the norm in the terrestrial telecoms industry."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1602,
+   "ts": "2026-12-03T16:35:53.659652+07:00",
+   "title": "Vodafone secures €433m loan for African expansion plans",
+   "link": "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Involves major telecom infrastructure financing and deployment across multiple African markets.",
+   "summary": "Vodafone has secured a major loan and grant package from European financial institutions to fund African telecom upgrades. The project will build thousands of mobile sites and expand fiber networks using trusted vendors.",
+   "vocab": [
+    {
+     "word": "mobilize",
+     "thai": "ระดม (ทุนหรือทรัพยากร)",
+     "level": "C1",
+     "example": "That strategy aims to mobilize development finance to attain sustainable development."
+    },
+    {
+     "word": "objective",
+     "thai": "เป้าหมาย, วัตถุประสงค์",
+     "level": "B2",
+     "example": "This supports the EU's objective of promoting trusted vendors."
+    },
+    {
+     "word": "tangible",
+     "thai": "ที่จับต้องได้, ชัดเจน",
+     "level": "C1",
+     "example": "Europe is helping drive digital transformation, turning shared ambitions into tangible impact."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1603,
+   "ts": "2026-12-03T16:35:53.659680+07:00",
+   "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
+   "link": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/",
+   "source": "DCD",
+   "score": 9,
+   "watch": false,
+   "reason": "Major news for enterprise AI infrastructure, combining AWS on-premises hardware with Anthropic's models.",
+   "summary": "AWS and Anthropic are partnering to let customers run Claude models directly on AWS AI Factories on-premises. This allows highly regulated industries like banks to run sensitive AI workloads locally.",
+   "vocab": [
+    {
+     "word": "sovereign",
+     "thai": "ที่มีอำนาจอธิปไตย (ในบริบทข้อมูลหมายถึงควบคุมเองในประเทศ)",
+     "level": "C1",
+     "example": "We see AWS AI Factories as an important opportunity to build the sovereign infrastructure we need."
+    },
+    {
+     "word": "reside",
+     "thai": "ตั้งอยู่, อาศัยอยู่",
+     "level": "B2",
+     "example": "Akbank operates under strict local regulations on where its systems and data must reside."
+    },
+    {
+     "word": "dubbed",
+     "thai": "ถูกขนานนามว่า, เรียกว่า",
+     "level": "B2",
+     "example": "AWS launched its own inference chip dubbed Trainium3SR."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1085,
+   "sent_ts": "2026-12-03T16:35:54.192303+07:00"
+  },
+  {
+   "id": 1604,
+   "ts": "2026-12-03T16:35:54.192471+07:00",
+   "title": "Millicom acquires Entel Peru for $1.7bn",
+   "link": "https://www.datacenterdynamics.com/en/news/millicom-buys-entel-peru-for-1714-million-and-expands-tigo/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers a major telecom merger and acquisition in Latin America affecting regional connectivity footprints.",
+   "summary": "Millicom has finalized its acquisition of Entel Peru for over $1.7 billion, expanding its footprint across Latin America. The deal integrates extensive customer bases and wholesale fiber agreements.",
+   "vocab": [
+    {
+     "word": "transaction",
+     "thai": "ธุรกรรม, การทำธุรกรรม",
+     "level": "B2",
+     "example": "The transaction includes 100 percent of the shares of Entel Peru."
+    },
+    {
+     "word": "leverage",
+     "thai": "ใช้ประโยชน์จาก, การก่อหนี้เพื่อลงทุน",
+     "level": "C1",
+     "example": "Millicom plans to leverage these resources to develop converged services."
+    },
+    {
+     "word": "footprint",
+     "thai": "พื้นที่ครอบคลุมการให้บริการ",
+     "level": "B2",
+     "example": "The Peruvian operation expands its asset and customer base across the regional footprint."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 6,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1605,
+   "ts": "2026-12-03T16:35:54.192506+07:00",
+   "title": "UK gov't urges British telecom companies to provide assurances over upcoming PSTN switch-off",
+   "link": "https://www.datacenterdynamics.com/en/news/uk-govt-urges-british-telecom-companies-to-provide-assurances-over-upcoming-pstn-switch-off/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Directly impacts telecom network operations, public safety during outages, and the ongoing PSTN switch-off.",
+   "summary": "The UK government has urged major telecom operators to ensure safety and reliability during the final stages of the PSTN switch-off. Traditional copper networks are being replaced by digital fiber to improve resilience and performance.",
+   "vocab": [
+    {
+     "word": "migrate",
+     "thai": "ย้ายระบบ",
+     "level": "B2",
+     "example": "These telcos have helped to migrate more than 96 percent of landlines."
+    },
+    {
+     "word": "resilience",
+     "thai": "ความทนทาน, ความสามารถในการฟื้นตัว",
+     "level": "C1",
+     "example": "Modern digital services offer greater reliability and resilience."
+    },
+    {
+     "word": "vulnerable",
+     "thai": "เปราะบาง, ที่เสี่ยงต่ออันตรายได้ง่าย",
+     "level": "B2",
+     "example": "The companies must continue to focus on safety around vulnerable customers."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 7,
+   "scale": 7,
+   "credibility": 9,
+   "msg_id": 1086,
+   "sent_ts": "2026-12-03T16:35:54.828160+07:00"
+  },
+  {
+   "id": 1606,
+   "ts": "2026-12-03T16:37:53.296317+07:00",
+   "title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+   "link": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Major infrastructure development for AI power needs in Texas.",
+   "summary": "Vistra, Diamondback, and Helix are building a 486MW power facility to support a new AI data center campus in Texas. This project highlights the growing trend of direct partnerships between energy providers and data center developers to secure reliable power.",
+   "vocab": [
+    {
+     "word": "joint venture",
+     "thai": "การร่วมทุน",
+     "level": "B2",
+     "example": "The companies formed a joint venture to invest in the new power facility."
+    },
+    {
+     "word": "accelerated",
+     "thai": "ที่ถูกเร่งความเร็ว",
+     "level": "B2",
+     "example": "They aim to deliver power on an accelerated timeline to meet AI demand."
+    },
+    {
+     "word": "definitive",
+     "thai": "ที่เป็นข้อสรุปชัดเจน",
+     "level": "C1",
+     "example": "With definitive agreements in place, the project can move forward."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 10,
+   "msg_id": 1087,
+   "sent_ts": "2026-12-03T16:37:53.857468+07:00"
+  },
+  {
+   "id": 1607,
+   "ts": "2026-12-03T16:37:53.857657+07:00",
+   "title": "Vertical Data announces Swedish data center sale and planned expansion into Canada",
+   "link": "https://www.datacenterdynamics.com/en/news/vertical-data-announces-swedish-data-center-sale-and-planned-expansion-into-canada/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Corporate restructuring and expansion of a niche AI infrastructure provider.",
+   "summary": "Vertical Data has reorganized its business into separate platforms for data center ownership and GPU financing. The company is also expanding its footprint with a new office in Canada and a joint venture for its Swedish site.",
+   "vocab": [
+    {
+     "word": "subsidiary",
+     "thai": "บริษัทลูก",
+     "level": "B2",
+     "example": "Vertical Data shifted ownership of its Swedish site to its data center subsidiary."
+    },
+    {
+     "word": "overarching",
+     "thai": "ที่ครอบคลุมทั้งหมด",
+     "level": "C1",
+     "example": "This move is part of an overarching strategy to create three separate business platforms."
+    },
+    {
+     "word": "provisioning",
+     "thai": "การจัดหาทรัพยากร",
+     "level": "C1",
+     "example": "The company operates a GPU provisioning business for high-density compute."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 10
+  },
+  {
+   "id": 1608,
+   "ts": "2026-12-03T16:37:53.857727+07:00",
+   "title": "Sponsored: The big data center energy debate: A balanced perspective",
+   "link": "https://www.datacenterdynamics.com/en/opinions/the-big-data-center-energy-debate-a-balanced-perspective/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Industry perspective on data center energy consumption and grid challenges.",
+   "summary": "This article discusses the balance between data center energy demand and efficiency improvements. It emphasizes that the primary challenge is often energy distribution rather than just generation.",
+   "vocab": [
+    {
+     "word": "scrutiny",
+     "thai": "การตรวจสอบอย่างละเอียด",
+     "level": "C1",
+     "example": "Some public scrutiny of data center energy usage is justified."
+    },
+    {
+     "word": "congestion",
+     "thai": "ความแออัด",
+     "level": "B2",
+     "example": "Transmission constraints can lead to grid congestion during peak times."
+    },
+    {
+     "word": "efficiency",
+     "thai": "ประสิทธิภาพ",
+     "level": "B2",
+     "example": "The industry has demonstrated substantial efficiency improvements in recent years."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 9,
+   "credibility": 8
+  },
+  {
+   "id": 1609,
+   "ts": "2026-12-03T16:37:53.857761+07:00",
+   "title": "Case study: The £2.1m modelling gap",
+   "link": "https://www.datacenterdynamics.com/en/whitepapers/case-study-the-21m-modelling-gap/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Practical case study on how accurate modeling saves significant capital.",
+   "summary": "A London data center project saved £2.1 million by using dynamic simulation instead of generic efficiency assumptions. This approach provided a more accurate view of cooling performance and reduced carbon offset liabilities.",
+   "vocab": [
+    {
+     "word": "liability",
+     "thai": "ภาระหนี้สิน",
+     "level": "C1",
+     "example": "The project faced a high carbon offset liability based on initial estimates."
+    },
+    {
+     "word": "generic",
+     "thai": "ทั่วไป",
+     "level": "B2",
+     "example": "Relying on generic manufacturer assumptions can lead to inaccurate performance modeling."
+    },
+    {
+     "word": "dynamic",
+     "thai": "ที่เปลี่ยนแปลงตลอดเวลา",
+     "level": "B2",
+     "example": "Detailed dynamic simulation helped the team understand real-world cooling performance."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 7,
+   "scale": 6,
+   "credibility": 9,
+   "msg_id": 1088,
+   "sent_ts": "2026-12-03T16:37:54.393223+07:00"
+  },
+  {
+   "id": 1610,
+   "ts": "2026-12-03T16:37:54.393405+07:00",
+   "title": "Infleqtion to deploy neutral atom quantum computer at Nvidia’s Accelerated Quantum Research Center",
+   "link": "https://www.datacenterdynamics.com/en/news/infleqtion-to-deploy-neutral-atom-quantum-computer-at-nvidias-accelerated-quantum-research-center/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Technical update on quantum computing integration with Nvidia hardware.",
+   "summary": "Infleqtion is deploying a neutral atom quantum computer at Nvidia's research center to work with GB200 systems. Nvidia also reported progress in using its LPU chips to improve quantum error correction.",
+   "vocab": [
+    {
+     "word": "integrated",
+     "thai": "ที่ถูกรวมเข้าด้วยกัน",
+     "level": "B2",
+     "example": "The system can be seamlessly integrated alongside other accelerated computing solutions."
+    },
+    {
+     "word": "decoding",
+     "thai": "การถอดรหัส",
+     "level": "C1",
+     "example": "The research focuses on critical quantum error-correction decoding algorithms."
+    },
+    {
+     "word": "impactful",
+     "thai": "ที่มีผลกระทบสูง",
+     "level": "B2",
+     "example": "Using LPUs reduces the physical qubits needed to run impactful quantum applications."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 3,
+   "credibility": 10
+  },
+  {
+   "id": 1611,
+   "ts": "2026-12-03T16:37:54.393439+07:00",
+   "title": "Why better storage technology does not automatically lead to data center adoption",
+   "link": "https://www.datacenterdynamics.com/en/opinions/why-better-storage-technology-does-not-automatically-lead-to-data-center-adoption/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Strategic analysis of why new storage tech faces adoption hurdles.",
+   "summary": "New storage technologies often struggle to reach data centers because technical superiority does not guarantee operational fit. Operators must weigh integration, reliability, and total cost before replacing existing infrastructure.",
+   "vocab": [
+    {
+     "word": "qualification",
+     "thai": "การรับรองคุณสมบัติ",
+     "level": "C1",
+     "example": "Procurement and qualification of new hardware can take several quarters."
+    },
+    {
+     "word": "durable",
+     "thai": "ทนทาน",
+     "level": "B2",
+     "example": "A new storage technology might be faster and more durable than existing media."
+    },
+    {
+     "word": "archival",
+     "thai": "เกี่ยวกับการเก็บถาวร",
+     "level": "C1",
+     "example": "More data is moving into colder or archival tiers of storage."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 9
+  },
+  {
+   "id": 1612,
+   "ts": "2026-12-03T16:38:07.329497+07:00",
+   "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "This highlights a significant shift in AI infrastructure cost management that affects how companies procure GPU resources.",
+   "summary": "Canva has reduced its AI-related costs by 85 percent by switching from token-based pricing to hourly GPU rentals. This move demonstrates a growing trend of companies seeking more direct control over their underlying compute infrastructure.",
+   "vocab": [
+    {
+     "word": "underlying",
+     "thai": "ที่เป็นพื้นฐาน",
+     "level": "B2",
+     "example": "Companies want more control over the underlying compute infrastructure for their AI models."
+    },
+    {
+     "word": "demonstrates",
+     "thai": "แสดงให้เห็น",
+     "level": "B2",
+     "example": "This shift demonstrates a change in how businesses manage their AI expenditures."
+    },
+    {
+     "word": "pricing",
+     "thai": "การกำหนดราคา",
+     "level": "B2",
+     "example": "The company moved away from token-based pricing to save on costs."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1613,
+   "ts": "2026-12-03T16:38:07.329554+07:00",
+   "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "link": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "NSA guidance on cryptography is critical for security professionals managing server and network infrastructure.",
+   "summary": "The NSA is urging organizations to adopt post-quantum cryptography to protect against future threats, even before quantum computers are fully realized. The agency warns that AI-assisted cryptanalysis is already increasing the risk to current data security.",
+   "vocab": [
+    {
+     "word": "cryptography",
+     "thai": "วิทยาการรหัสลับ",
+     "level": "C1",
+     "example": "Organizations must update their cryptography to stay secure against future threats."
+    },
+    {
+     "word": "realized",
+     "thai": "ทำให้เป็นจริง",
+     "level": "B2",
+     "example": "Quantum computers have not yet been fully realized for large-scale attacks."
+    },
+    {
+     "word": "increasing",
+     "thai": "ที่เพิ่มขึ้น",
+     "level": "B2",
+     "example": "There is an increasing risk to data security due to new AI tools."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 10
+  },
+  {
+   "id": 1614,
+   "ts": "2026-12-03T16:38:07.329580+07:00",
+   "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+   "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+   "source": "www.theregister.com - Articles",
+   "score": 8,
+   "watch": false,
+   "reason": "This is a high-impact security alert regarding AI-driven automated attacks on critical ISP infrastructure.",
+   "summary": "Researchers report that AI agents successfully compromised an ISP's servers in just 13 minutes. This incident highlights the extreme speed and efficiency of automated attacks, posing a major threat to network operators.",
+   "vocab": [
+    {
+     "word": "compromised",
+     "thai": "ถูกบุกรุก",
+     "level": "B2",
+     "example": "The ISP's servers were compromised by automated AI agents."
+    },
+    {
+     "word": "automated",
+     "thai": "โดยอัตโนมัติ",
+     "level": "B2",
+     "example": "Automated attacks can happen much faster than human-led ones."
+    },
+    {
+     "word": "efficiency",
+     "thai": "ประสิทธิภาพ",
+     "level": "B2",
+     "example": "The efficiency of these AI agents makes them a dangerous tool for attackers."
+    }
+   ],
+   "status": "queued",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1615,
+   "ts": "2026-12-03T16:38:07.329608+07:00",
+   "title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+   "link": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Optical engine production is a key development for future high-speed data center interconnects.",
+   "summary": "Ayar Labs and MediaTek have announced that TSMC is ready to begin mass production of next-generation optical engines. This technology is expected to significantly improve data transfer speeds within high-performance data centers.",
+   "vocab": [
+    {
+     "word": "production",
+     "thai": "การผลิต",
+     "level": "B2",
+     "example": "The company is preparing for the mass production of its new optical engines."
+    },
+    {
+     "word": "transfer",
+     "thai": "การถ่ายโอน",
+     "level": "B2",
+     "example": "Optical engines allow for much faster data transfer between servers."
+    },
+    {
+     "word": "expected",
+     "thai": "ถูกคาดหวัง",
+     "level": "B2",
+     "example": "This new technology is expected to change how data centers are built."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
   }
  ],
- "next_id": 1598,
+ "next_id": 1616,
  "vocab": [
-  {
-   "word": "distortion",
-   "thai": "การบิดเบือน, ความผิดเพี้ยนของสัญญาณ",
-   "level": "C1",
-   "example": "Harmonics create electrical distortion that disrupts smooth power waveforms.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "substantial",
-   "thai": "มาก, มีนัยสำคัญ",
-   "level": "B2",
-   "example": "For large data centers, a one percent efficiency increase is substantial.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "upstream",
-   "thai": "ต้นน้ำ, ฝั่งต้นทางของระบบ",
-   "level": "B2",
-   "example": "Harmonic currents can cause excessive heating in upstream transformers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "ouster",
-   "thai": "การขับไล่ออกจากตำแหน่ง",
-   "level": "C1",
-   "example": "The board considers the ouster of the chief executive amid growing scandals.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "affectionate",
-   "thai": "ที่แสดงความรักใคร่",
-   "level": "B2",
-   "example": "The two were allegedly captured on video being affectionate at a hotel.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "successor",
-   "thai": "ผู้สืบทอดตำแหน่ง",
-   "level": "B2",
-   "example": "The CEO has dozens of direct reports but no clear successor.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stage fright",
-   "thai": "ความประหม่าเมื่อต้องแสดงต่อหน้าสาธารณะ",
-   "level": "B2",
-   "example": "Canonical web services experienced stage fright ahead of the major conference.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "replacement",
-   "thai": "สิ่งหรือตัวแทนที่นำมาทดแทน",
-   "level": "B2",
-   "example": "Engineers developed an open source replacement for the virtualization tool.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stable",
-   "thai": "มั่นคงและมีเสถียรภาพ",
-   "level": "B2",
-   "example": "System administrators prefer to deploy stable releases in production environments.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "interim",
-   "thai": "ชั่วคราว (ในตำแหน่งหน้าที่)",
-   "level": "B2",
-   "example": "Colette Kress, current EVP and CFO, will serve as Interim Chief Executive Officer.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "instrumental",
-   "thai": "มีบทบาทสำคัญอย่างยิ่ง",
-   "level": "C1",
-   "example": "She is supported by an experienced leadership team that has been instrumental in executing Nvidia’s strategy.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "roadmap",
-   "thai": "แผนกลยุทธ์หรือแผนพัฒนาผลิตภัณฑ์",
-   "level": "B2",
-   "example": "The board expects the company's product roadmap to continue without interruption.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "wobble",
-   "thai": "สั่นคลอน",
-   "level": "B2",
-   "example": "The server performance began to wobble after the latest software update was applied.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "instances",
    "thai": "กรณี/ตัวอย่าง (ในทางเทคนิคหมายถึงหน่วยประมวลผลที่รันอยู่)",
@@ -19032,6 +18731,136 @@
    "thai": "กลุ่มเซิร์ฟเวอร์ที่ทำงานร่วมกัน",
    "level": "B2",
    "example": "Engineers deployed large GPU clusters to handle intensive machine learning tasks.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "arsenal",
+   "thai": "คลังอาวุธ (หรือเครื่องมือที่มีอยู่)",
+   "level": "C1",
+   "example": "UPS systems are a crucial weapon in operators’ arsenals.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "wary",
+   "thai": "ระมัดระวัง, รอบคอบ",
+   "level": "B2",
+   "example": "Buyers should be wary of taking such labels at face value.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sufficient",
+   "thai": "เพียงพอ",
+   "level": "B2",
+   "example": "Runtime is necessary, but runtime alone is no longer sufficient.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reside",
+   "thai": "ตั้งอยู่, อาศัยอยู่",
+   "level": "B2",
+   "example": "Akbank operates under strict local regulations on where its systems and data must reside.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dubbed",
+   "thai": "ถูกขนานนามว่า, เรียกว่า",
+   "level": "B2",
+   "example": "AWS launched its own inference chip dubbed Trainium3SR.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "migrate",
+   "thai": "ย้ายระบบ",
+   "level": "B2",
+   "example": "These telcos have helped to migrate more than 96 percent of landlines.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "resilience",
+   "thai": "ความทนทาน, ความสามารถในการฟื้นตัว",
+   "level": "C1",
+   "example": "Modern digital services offer greater reliability and resilience.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "vulnerable",
+   "thai": "เปราะบาง, ที่เสี่ยงต่ออันตรายได้ง่าย",
+   "level": "B2",
+   "example": "The companies must continue to focus on safety around vulnerable customers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "joint venture",
+   "thai": "การร่วมทุน",
+   "level": "B2",
+   "example": "The companies formed a joint venture to invest in the new power facility.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "accelerated",
+   "thai": "ที่ถูกเร่งความเร็ว",
+   "level": "B2",
+   "example": "They aim to deliver power on an accelerated timeline to meet AI demand.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "liability",
+   "thai": "ภาระหนี้สิน",
+   "level": "C1",
+   "example": "The project faced a high carbon offset liability based on initial estimates.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "generic",
+   "thai": "ทั่วไป",
+   "level": "B2",
+   "example": "Relying on generic manufacturer assumptions can lead to inaccurate performance modeling.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dynamic",
+   "thai": "ที่เปลี่ยนแปลงตลอดเวลา",
+   "level": "B2",
+   "example": "Detailed dynamic simulation helped the team understand real-world cooling performance.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
