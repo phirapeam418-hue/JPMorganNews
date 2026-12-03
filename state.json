@@ -3004,550 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1322,
-   "ts": "2026-11-19T21:56:52.934156+07:00",
-   "title": "Non-profit claims 60% of Anthropic’s mapped US data center power demand is tied to natural gas",
-   "link": "https://www.datacenterdynamics.com/en/news/non-profit-claims-60-of-anthropics-mapped-us-data-center-power-demand-is-tied-to-natural-gas/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Highlights the massive power demands and natural gas dependence of major AI clusters, which influences future data center power strategies.",
-   "summary": "A non-profit report revealed that about 60 percent of Anthropic's mapped data center capacity relies on natural gas generation. This reliance highlights how AI hyperscalers are turning to fossil fuels on-site to bypass long utility connection queues.",
-   "vocab": [
-    {
-     "word": "consortium",
-     "thai": "สมาคมหรือกลุ่มพันธมิตรทางธุรกิจ",
-     "level": "C1",
-     "example": "The AI firm joined the carbon emission buying consortium Frontier."
-    },
-    {
-     "word": "speculative",
-     "thai": "เป็นการคาดเดาหรือไม่แน่นอน",
-     "level": "C1",
-     "example": "Anthropic doesn't disclose its sites, and some attributions are speculative."
-    },
-    {
-     "word": "debut",
-     "thai": "การเปิดตัวสู่สาธารณะเป็นครั้งแรก",
-     "level": "B2",
-     "example": "Shares were priced at $83 ahead of its debut on the Nasdaq."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1323,
-   "ts": "2026-11-19T21:56:52.934197+07:00",
-   "title": "Employees at AT&T fiber subsidiary could strike if contract agreement isn't reached",
-   "link": "https://www.datacenterdynamics.com/en/news/employees-at-att-fiber-subsidiary-could-strike-if-contract-agreement-isnt-reached/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "A strike could affect fiber optic deployment and maintenance schedules for infrastructure dependent on AT&T lines.",
-   "summary": "Union workers at AT&T's fiber subsidiary Forged Fiber 37 have voted to authorize a strike over contract disputes. If a work stoppage happens, it could delay nationwide fiber rollouts and maintenance operations.",
-   "vocab": [
-    {
-     "word": "shoddy",
-     "thai": "ไม่ได้มาตรฐานหรือมีคุณภาพต่ำ",
-     "level": "C2",
-     "example": "I've seen the shoddy, and even dangerous, work done by contractors."
-    },
-    {
-     "word": "tentative",
-     "thai": "ชั่วคราวหรือไม่เป็นทางการ",
-     "level": "B2",
-     "example": "The union notes that AT&T withdrew a tentative agreement."
-    },
-    {
-     "word": "subsidiary",
-     "thai": "บริษัทลูกหรือบริษัทย่อย",
-     "level": "B2",
-     "example": "Workers at a subsidiary of US telecoms giant AT&T could go on strike."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 6,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1324,
-   "ts": "2026-11-19T21:56:52.934242+07:00",
-   "title": "Merlin pauses development on two data centers near Bilbao, Spain, due to grid issues",
-   "link": "https://www.datacenterdynamics.com/en/news/merlin-pauses-development-on-two-data-centers-near-bilbao-spain-due-to-grid-issues/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Directly illustrates current European power availability hurdles and regulatory impacts halting data center expansion.",
-   "summary": "Merlin Properties has paused construction on two Spanish data centers after regulatory rejections blocked planned solar power supplies. The developer is re-evaluating expansion plans as grid constraints and proposed national battery storage mandates threaten project economics.",
-   "vocab": [
-    {
-     "word": "compromise",
-     "thai": "ทำให้ตกอยู่ในความเสี่ยงหรือทำให้เสียเปรียบ",
-     "level": "B2",
-     "example": "Administrative issues are affecting solar projects, compromising part of the energy supply."
-    },
-    {
-     "word": "jeopardize",
-     "thai": "เป็นอันตรายต่อหรือทำให้ตกอยู่ในภาวะเสี่ยง",
-     "level": "C1",
-     "example": "The CEO warned that energy conditions could jeopardize the project's full development."
-    },
-    {
-     "word": "recoup",
-     "thai": "กู้คืนหรือชดเชยต้นทุนที่เสียไป",
-     "level": "C1",
-     "example": "Merlin expects to recoup approximately 35 percent of that additional cost."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1325,
-   "ts": "2026-11-19T21:56:52.934282+07:00",
-   "title": "North Carolina utility Duke Energy secures regulatory approval for new data center rate class",
-   "link": "https://www.datacenterdynamics.com/en/news/north-carolina-utility-duke-energy-secures-regulatory-approval-for-new-data-center-rate-class/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Creates massive financial and operational obligations (take-or-pay thresholds, 15-year terms) for large operators in North Carolina.",
-   "summary": "Regulators have approved Duke Energy's new power tariff requiring data centers above 100MW to sign 15-year contracts. The rules mandate paying for at least 75 percent of contracted power and covering upfront transmission upgrade costs.",
-   "vocab": [
-    {
-     "word": "threshold",
-     "thai": "เกณฑ์ขั้นต่ำหรือจุดเปลี่ยน",
-     "level": "B2",
-     "example": "Operators must pay a minimum billing threshold of 75 percent of their contracted demand."
-    },
-    {
-     "word": "curtailment",
-     "thai": "การลดทอนหรือการจำกัดการจ่ายไฟชั่วคราว",
-     "level": "C2",
-     "example": "The rules include provisions for interim power curtailment during capacity shortages."
-    },
-    {
-     "word": "affordability",
-     "thai": "ความสามารถในการจ่ายได้หรือความคุ้มค่าด้านราคา",
-     "level": "B2",
-     "example": "This outcome keeps affordability at the forefront while allowing necessary grid investments."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 861,
-   "sent_ts": "2026-11-20T15:25:02.724091+07:00"
-  },
-  {
-   "id": 1326,
-   "ts": "2026-11-19T22:00:51.567436+07:00",
-   "title": "Viridis Data launches, touting offgrid renewable powered data center solution",
-   "link": "https://www.datacenterdynamics.com/en/news/viridis-data-launches-touting-offgrid-renewable-powered-data-center-solution/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Startup concept for off-grid modular data centers directly addresses grid interconnection queues and cooling constraints.",
-   "summary": "Startup Viridis Data launched with an off-grid concept combining modular data centers, renewable power, and closed-loop cooling. The design aims to bypass lengthy national grid interconnection queues while lowering water consumption.",
-   "vocab": [
-    {
-     "word": "tout",
-     "thai": "โฆษณาชวนเชื่อหรือโอ้อวดสรรพคุณ",
-     "level": "C1",
-     "example": "A new company has launched, touting an off-grid clean-energy approach for data center power."
-    },
-    {
-     "word": "speculative",
-     "thai": "เชิงเก็งกำไรหรือคาดเดา",
-     "level": "B2",
-     "example": "Its model deploys units in phases rather than building based on speculative demand."
-    },
-    {
-     "word": "colliding",
-     "thai": "ปะทะกันหรือขัดแย้งกัน",
-     "level": "B2",
-     "example": "Right now, economic and environmental goals are colliding in major capitals."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 7
-  },
-  {
-   "id": 1327,
-   "ts": "2026-11-19T22:00:51.567464+07:00",
-   "title": "Intel secures first external customer for 18A-P process node",
-   "link": "https://www.datacenterdynamics.com/en/news/intel-secures-first-external-customer-for-18a-p-process-node/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Semiconductor manufacturing milestone for Intel 18A-P nodes shapes future server chip supply chains.",
-   "summary": "Intel confirmed it has secured its first external customer for its 18A-P process node featuring RibbonFET and PowerVia architecture. The win supports Intel's contract foundry ambitions as it gears up for volume manufacturing by year-end.",
-   "vocab": [
-    {
-     "word": "longevity",
-     "thai": "อายุการใช้งานที่ยาวนาน",
-     "level": "B2",
-     "example": "Intel 18A-P was designed to deliver enhanced performance and add longevity to the 18A node."
-    },
-    {
-     "word": "yields",
-     "thai": "ผลผลิตที่ใช้งานได้ (ในกระบวนการผลิตชิป)",
-     "level": "C1",
-     "example": "Intel 3 and Intel 18A yields both increased again at a double-digit rate."
-    },
-    {
-     "word": "exceeded",
-     "thai": "เกินกว่าหรือเหนือกว่า",
-     "level": "B2",
-     "example": "Wafer output on both nodes exceeded expectations."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1328,
-   "ts": "2026-11-19T22:00:51.567479+07:00",
-   "title": "NexGen Cloud hires Nscale's Dan Thomas as chief infrastructure officer",
-   "link": "https://www.datacenterdynamics.com/en/news/nexgen-cloud-hires-nscales-dan-thomas-as-chief-infrastructure-officer/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Executive move and new European data center deployment directly relevant to GPU cloud infrastructure expansion.",
-   "summary": "Neocloud provider NexGen Cloud appointed former Nscale executive Dan Thomas as chief infrastructure officer and opened its EU2 region in Finland. The hire will supervise large-scale GPU deployments across Europe to satisfy soaring sovereign AI compute demand.",
-   "vocab": [
-    {
-     "word": "trajectory",
-     "thai": "เส้นทางวิวัฒนาการหรือแนวโน้มสายอาชีพ",
-     "level": "C1",
-     "example": "If you look at my career trajectory, I've stayed at a couple of locations for a long time."
-    },
-    {
-     "word": "pragmatic",
-     "thai": "เน้นการปฏิบัติจริงและสมเหตุสมผล",
-     "level": "C1",
-     "example": "What I love about NexGen is that they are very pragmatic and very sensible."
-    },
-    {
-     "word": "candid",
-     "thai": "ตรงไปตรงมาและจริงใจ",
-     "level": "C1",
-     "example": "When we are talking to customers, we are not promising what we can't deliver because our team is candid."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1329,
-   "ts": "2026-11-19T22:00:51.567491+07:00",
-   "title": "Microsoft begins work on Westgate data center in New Zealand",
-   "link": "https://www.datacenterdynamics.com/en/news/microsoft-begins-work-on-westgate-data-center-in-new-zealand/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Hyperscale cloud expansion news tracking Microsoft's physical data center construction in New Zealand.",
-   "summary": "Microsoft has initiated site construction on its Westgate data center campus in Auckland, New Zealand. The facility expands the local cloud region launched in late 2024 and is supported by long-term geothermal power contracts.",
-   "vocab": [
-    {
-     "word": "excavation",
-     "thai": "การขุดเจาะหรือการขุดดิน",
-     "level": "B2",
-     "example": "Current and upcoming works include site establishment, piling, earthworks, and excavation."
-    },
-    {
-     "word": "expansion",
-     "thai": "การขยายตัวหรือการต่อเติม",
-     "level": "B2",
-     "example": "Details are limited, but it seems to be an expansion of the existing cloud region."
-    },
-    {
-     "word": "geothermal",
-     "thai": "เกี่ยวกับพลังงานความร้อนใต้พิภพ",
-     "level": "B2",
-     "example": "The company signed a 51.4MW ten-year geothermal PPA with Contact Energy."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1330,
-   "ts": "2026-11-19T22:00:51.567506+07:00",
-   "title": "T-Mobile files to acquire 600MHz spectrum from Bluewater",
-   "link": "https://www.datacenterdynamics.com/en/news/t-mobile-files-to-acquire-600mhz-spectrum-from-bluewater/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Cellular spectrum acquisition affects mobile network coverage, with negligible impact on core data center ops.",
-   "summary": "T-Mobile has filed to acquire 58 licenses in the 600MHz band from Bluewater Wireless covering 435 US counties. The transaction enhances low-band building penetration and coverage across its national mobile network.",
-   "vocab": [
-    {
-     "word": "propagate",
-     "thai": "แพร่กระจายหรือเดินทาง (ของสัญญาณคลื่น)",
-     "level": "C1",
-     "example": "Signals in low-band spectrum generally propagate much further than signals in mid-band spectrum."
-    },
-    {
-     "word": "penetrate",
-     "thai": "ทะลุผ่านหรือแทรกซึม",
-     "level": "B2",
-     "example": "Lower frequency radio signals can better penetrate buildings."
-    },
-    {
-     "word": "auction",
-     "thai": "การประมูล",
-     "level": "B2",
-     "example": "Bluewater previously paid $568 million during the 2017 spectrum auction."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1331,
-   "ts": "2026-11-19T22:00:51.567519+07:00",
-   "title": "Phononic raises $100m debt facility to fund solid-state cooling system",
-   "link": "https://www.datacenterdynamics.com/en/news/phononic-raises-100m-debt-facility-to-fund-solid-state-cooling-system/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Directly impacts thermal management and server hardware design through chip-level solid-state cooling.",
-   "summary": "Phononic secured $100 million in debt financing to scale production of its thermoelectric solid-state cooling hardware. The solution mounts directly on memory and optical transceivers to relieve thermal hotspots in dense AI servers.",
-   "vocab": [
-    {
-     "word": "thermoelectric",
-     "thai": "เทอร์โมอิเล็กทริก (การเปลี่ยนความร้อนเป็นไฟฟ้าหรือกลับกัน)",
-     "level": "C2",
-     "example": "Phononic is marketing a thermoelectric cooling solution using calorics."
-    },
-    {
-     "word": "supplementary",
-     "thai": "เสริมหรือเพิ่มเติม",
-     "level": "B2",
-     "example": "Phononic provides supplementary cooling products that sit directly on optical components."
-    },
-    {
-     "word": "expelling",
-     "thai": "ขับออกหรือระบายออกไป",
-     "level": "C1",
-     "example": "These caloric materials absorb heat from hardware and cool rapidly, expelling the heat elsewhere."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1332,
-   "ts": "2026-11-19T22:05:44.369265+07:00",
-   "title": "Qualcomm offers test drive of its rack-scale Nvidia AI challenger",
-   "link": "https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Qualcomm releasing a rack-scale AI hardware solution to challenge Nvidia directly impacts AI data center deployment options.",
-   "summary": "Qualcomm has opened its Dragonfly AI200 rack-scale AI system for customer testing via Cirrascale's cloud platform. This offers data center operators an alternative hardware architecture to Nvidia's dominant AI compute clusters.",
-   "vocab": [
-    {
-     "word": "paces",
-     "thai": "จังหวะหรือประสิทธิภาพการทำงาน (มักใช้ในวลี put through its paces)",
-     "level": "B2",
-     "example": "Selected customers can put the new AI hardware through its paces on the cloud."
-    },
-    {
-     "word": "unveils",
-     "thai": "เปิดตัว",
-     "level": "B2",
-     "example": "Nvidia unveils an HPC-optimized GPU to challenge competitors."
-    },
-    {
-     "word": "harden",
-     "thai": "เสริมความปลอดภัยให้แข็งแกร่งขึ้น",
-     "level": "B2",
-     "example": "Security teams work to harden critical infrastructure against cyber threats."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 862,
-   "sent_ts": "2026-11-20T15:25:03.265635+07:00"
-  },
-  {
-   "id": 1333,
-   "ts": "2026-11-19T22:05:44.369324+07:00",
-   "title": "Cyberattack on service provider exposes payee data at 40 Irish credit unions",
-   "link": "https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "A third-party vendor cyberattack compromising financial data highlights supply chain risks for infrastructure security teams.",
-   "summary": "A security incident at a third-party service provider compromised payee records across 40 Irish credit unions. The breach highlights the importance of managing third-party operational and supply chain security risks.",
-   "vocab": [
-    {
-     "word": "compromise",
-     "thai": "ทำให้ระบบหรือข้อมูลตกอยู่ในความเสี่ยง",
-     "level": "B2",
-     "example": "Attackers managed to compromise customer accounts through a vendor breach."
-    },
-    {
-     "word": "payee",
-     "thai": "ผู้รับเงิน",
-     "level": "C1",
-     "example": "The cyberattack exposed sensitive payee data across several financial institutions."
-    },
-    {
-     "word": "harden",
-     "thai": "เสริมความปลอดภัยระบบ",
-     "level": "B2",
-     "example": "Organizations must harden their supply chain network against breaches."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1334,
-   "ts": "2026-11-19T22:05:44.369342+07:00",
-   "title": "TfL takes Oyster photocard website offline after attackers compromise customer accounts",
-   "link": "https://www.theregister.com/security/2026/11/19/tfl-takes-oyster-photocard-website-offline-after-attackers-compromise-customer-accounts/5310985",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "An emergency website shutdown due to account breaches is a web operations issue, though limited to a regional transport system.",
-   "summary": "Transport for London took its Oyster photocard website offline following unauthorized access to user accounts. Operations staff shut down the portal to contain the breach and protect customer data.",
-   "vocab": [
-    {
-     "word": "compromise",
-     "thai": "ล่วงรู้ข้อมูลหรือเจาะระบบ",
-     "level": "B2",
-     "example": "The transport agency acted after attackers compromised user credentials."
-    },
-    {
-     "word": "suspicious",
-     "thai": "น่าสงสัย",
-     "level": "B2",
-     "example": "Operators noticed suspicious traffic patterns targeting customer portals."
-    },
-    {
-     "word": "portal",
-     "thai": "เว็บพอร์ทัลหรือช่องทางเข้าสู่ระบบ",
-     "level": "B2",
-     "example": "The public photocard portal was taken offline to prevent unauthorized access."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 5,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1335,
-   "ts": "2026-11-19T22:05:44.369371+07:00",
-   "title": "Uncensored AI models are thriving on code hosting platforms",
-   "link": "https://www.theregister.com/ai-and-ml/2026/11/19/uncensored-ai-models-are-thriving-on-code-hosting-platforms/5310891",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Widespread public distribution of uncensored AI models poses governance and supply-chain security risks for enterprise deployments.",
-   "summary": "Researchers identified over 22,000 uncensored AI models available on public model repositories like Hugging Face. The lack of standard safety guardrails poses security risks for organizations integrating open-source models.",
-   "vocab": [
-    {
-     "word": "safeguards",
-     "thai": "มาตรการป้องกันความปลอดภัย",
-     "level": "B2",
-     "example": "Uncensored AI models often lack safety safeguards present in standard LLMs."
-    },
-    {
-     "word": "readily",
-     "thai": "อย่างง่ายดาย",
-     "level": "B2",
-     "example": "These powerful open-source models are readily available on public platforms."
-    },
-    {
-     "word": "coaxed",
-     "thai": "ถูกหว่านล้อมหรือหลอกล่อ",
-     "level": "C1",
-     "example": "Commercial models can sometimes be coaxed into generating restricted output."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1336,
-   "ts": "2026-11-19T22:05:44.369384+07:00",
-   "title": "Google continues model chemistry experiment with Neon",
-   "link": "https://www.theregister.com/ai-and-ml/2026/11/19/google-continues-model-chemistry-experiment-with-neon/5310934",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Experimental AI model research from Google is relevant to AI trends but lacks immediate data center operational details.",
-   "summary": "Google is pursuing new experimental AI architecture work under its Neon research program. The effort focuses on model chemistry and design rather than immediate infrastructure deployment.",
-   "vocab": [
-    {
-     "word": "initiatives",
-     "thai": "โครงการหรือความคิดริเริ่ม",
-     "level": "B2",
-     "example": "Tech companies run experimental initiatives to explore new model architectures."
-    },
-    {
-     "word": "unveils",
-     "thai": "เปิดตัว",
-     "level": "B2",
-     "example": "The vendor unveils novel experimental frameworks for researchers."
-    },
-    {
-     "word": "harden",
-     "thai": "เสริมความปลอดภัย",
-     "level": "B2",
-     "example": "Developers strive to harden AI deployment pipelines."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
    "id": 1337,
    "ts": "2026-11-20T05:54:11.161488+07:00",
    "title": "Everpure revenues surge 51% as AI demand drives more hyperscaler wins",
@@ -16031,7 +15487,7 @@
    "thai": "โปรแกรมแก้ไขจุดบกพร่อง",
    "level": "B2",
    "example": "The security patch failed to completely resolve the vulnerability on local servers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16041,7 +15497,7 @@
    "thai": "ได้รับการระบุหรือแต่งตั้ง",
    "level": "B2",
    "example": "Microsoft is under review to see if it should be designated with strategic market status.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18531,7 +17987,7 @@
    "thai": "ปริมาณการส่งข้อมูล (แบนด์วิดท์)",
    "level": "B2",
    "example": "The new chip architecture offers five times more memory bandwidth.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18561,7 +18017,7 @@
    "thai": "ผู้ให้บริการระบบคลาวด์ขนาดใหญ่ระดับโลก",
    "level": "C1",
    "example": "Deep customer relationships benefit hyperscalers expanding their AI workloads.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18671,7 +18127,7 @@
    "thai": "การลดลงของระดับราคาหรือมูลค่า",
    "level": "B2",
    "example": "Market corrections might take the form of a gradual deflation in asset valuations.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18873,26 +18329,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6059702356436583829": {
-   "word": "baseline",
-   "correct": 3
-  },
-  "6059702356436583830": {
-   "word": "notification",
-   "correct": 3
-  },
-  "6059702356436583831": {
-   "word": "breakneck",
-   "correct": 0
-  },
-  "6059702356436583832": {
-   "word": "retirement",
-   "correct": 2
-  },
-  "6059702356436583833": {
-   "word": "forge",
-   "correct": 0
-  },
   "6064391395571925910": {
    "word": "excessive",
    "correct": 2
@@ -19071,6 +18507,26 @@
   },
   "6089081908426179472": {
    "word": "discovery",
+   "correct": 2
+  },
+  "6091333708239864605": {
+   "word": "hyperscaler",
+   "correct": 1
+  },
+  "6091333708239864606": {
+   "word": "patch",
+   "correct": 3
+  },
+  "6091333708239864607": {
+   "word": "designated",
+   "correct": 3
+  },
+  "6091333708239864608": {
+   "word": "deflation",
+   "correct": 1
+  },
+  "6091333708239864609": {
+   "word": "bandwidth",
    "correct": 2
   }
  },
