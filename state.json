@@ -14046,7 +14046,7 @@
    "thai": "ความมุ่งมั่น, พันธะสัญญา",
    "level": "B2",
    "example": "Reflects our commitment to investing ahead of customer demand.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14416,7 +14416,7 @@
    "thai": "ที่เกิดขึ้นพร้อมกัน",
    "level": "B2",
    "example": "This post shows how to measure behavior under concurrent load.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14736,7 +14736,7 @@
    "thai": "ไร้คู่แข่ง หรือไม่มีใครคัดค้าน",
    "level": "C1",
    "example": "China’s grip on the top supercomputer list remains uncontested.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16026,7 +16026,7 @@
    "thai": "มอบหมายให้ดูแลด้วยความไว้วางใจ",
    "level": "B2",
    "example": "Researchers tested what happened to sensitive information entrusted to AI services.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18116,7 +18116,7 @@
    "thai": "ที่คงอยู่, ต่อเนื่อง",
    "level": "B2",
    "example": "Agentic AI behaves like a persistent, autonomous colleague.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18828,26 +18828,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6064391395571925910": {
-   "word": "excessive",
-   "correct": 2
-  },
-  "6064391395571925911": {
-   "word": "spruced",
-   "correct": 0
-  },
-  "6064391395571925912": {
-   "word": "autonomous",
-   "correct": 2
-  },
-  "6064391395571925913": {
-   "word": "akin",
-   "correct": 0
-  },
-  "6064391395571925914": {
-   "word": "affectionate",
-   "correct": 2
-  },
   "6066735670326461137": {
    "word": "read-only",
    "correct": 3
@@ -19026,6 +19006,26 @@
   },
   "6091333708239864609": {
    "word": "bandwidth",
+   "correct": 2
+  },
+  "6095746314690102601": {
+   "word": "entrusted",
+   "correct": 1
+  },
+  "6095746314690102602": {
+   "word": "persistent",
+   "correct": 1
+  },
+  "6095746314690102603": {
+   "word": "concurrent",
+   "correct": 0
+  },
+  "6095746314690102604": {
+   "word": "commitment",
+   "correct": 1
+  },
+  "6095746314690102605": {
+   "word": "uncontested",
    "correct": 2
   }
  },
