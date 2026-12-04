@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://github.com/othermod/PSPi-Version-6",
-  "https://www.nature.com/articles/s41586-026-11111-4",
-  "https://hangul.ink/blog/hangul-day",
-  "https://celld.dev/docs/engineering/deterministic-simulation-testing/",
-  "https://github.com/moritzwilksch/diffle",
-  "https://www.datacenterdynamics.com/en/news/hyperscale-data-plans-patriot-btc-subsidiary-for-bitcoin-mining-business/",
-  "https://www.theregister.com/security/2026/10/11/ai-systems-are-fully-capable-of-carrying-out-nightmare-attacks-against-infrastructure-and-nobodys-ready/5302450",
-  "https://www.theregister.com/networks/2026/10/11/hpes-networking-boss-says-ai-will-handle-all-trouble-tickets-without-humans-in-two-years/5302179",
-  "https://www.theregister.com/science/2026/10/11/researchers-work-out-how-to-control-2d-semiconductor-growth-for-future-chips/5301666",
-  "https://shkspr.mobi/blog/2026/10/i-paid-people-to-try-and-follow-my-readme/",
-  "https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf",
-  "https://disconnect3d.pl//2026/10/02/dont-put-tilde-in-your-path/",
-  "https://lineageos.org/Changelog-32/",
-  "https://nitter.net",
-  "https://verdagon.dev/blog/valen-group-borrowing",
-  "https://ircv3.net/",
-  "https://jobs.ashbyhq.com/weave-os",
-  "http://adolfoalvarez.cl/blog/2021-09-16-plumbers-chains-and-famous-painters-the-history-of-the-pipe-operator-in-r/",
-  "https://hexrat.cc/pages/blog/2026_10_07",
-  "https://www.datacenterdynamics.com/en/opinions/legacy-data-center-efficiency-now-has-a-compliance-deadline/",
-  "https://nanolathe.gg",
-  "https://www.nyc.gov/main/click-to-cancel",
-  "https://www.ways-of-seeing.com/ch1",
-  "https://github.com/rogerbinns/apsw",
   "https://medium.com/@timventura/akhetonics-photonic-computing-1-000x-faster-cpus-b9e91c470079",
   "http://epestr.com/blog/reverse-engineering-a-commercial-spatial-audio-effect/",
   "https://news.mit.edu/2026/shape-sensing-sheet-digitally-tracks-movement-bends-twists-1008",
@@ -3000,7 +2976,31 @@
   "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
   "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
   "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-  "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385"
+  "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+  "https://www.datacenterdynamics.com/en/opinions/your-projects-neighbors-now-decide-what-gets-built/",
+  "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/",
+  "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+  "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+  "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
+  "https://www.datacenterdynamics.com/en/news/vodafone-group-reshuffles-executive-committee-ahead-of-2027/",
+  "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/",
+  "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+  "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+  "https://www.datacenterdynamics.com/en/news/berkshire-partners-sells-its-stake-in-south-african-operator-teraco-to-digital-realty/",
+  "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+  "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
+  "https://www.datacenterdynamics.com/en/news/uk-govt-launches-1bn-public-sector-cloud-spend-program/",
+  "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+  "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+  "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
+  "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+  "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
+  "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+  "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+  "https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576",
+  "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+  "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+  "https://www.theregister.com/offbeat/2026/12/04/microsoft-techie-recreates-365-companion-apps-destined-for-the-redmond-scrapheap/5314260"
  ],
  "stories": [
   {
@@ -13133,9 +13133,693 @@
    "urgency": 4,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 1634,
+   "ts": "2026-12-04T23:37:05.906064+07:00",
+   "title": "AMD appoints Ampere’s Jeff Wittich to lead its data center GPU Business",
+   "link": "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Strategic leadership change within AMD to expand its data center GPU market share against Nvidia.",
+   "summary": "AMD has hired former Ampere co-CEO Jeff Wittich to lead its data center GPU business unit. Wittich will oversee the execution of AMD's Instinct accelerator roadmap to grow adoption among major cloud and AI customers.",
+   "vocab": [
+    {
+     "word": "stint",
+     "thai": "ช่วงระยะเวลาในการทำงาน",
+     "level": "C1",
+     "example": "Before that, he had a 15-year stint at Intel, which saw him hold senior positions across Xeon processor divisions."
+    },
+    {
+     "word": "momentum",
+     "thai": "แรงขับเคลื่อนหรือความก้าวหน้าอย่างต่อเนื่อง",
+     "level": "C1",
+     "example": "Our data center AI business has strong momentum as customers rapidly expand Instinct and Helios deployments."
+    },
+    {
+     "word": "ecosystem",
+     "thai": "ระบบนิเวศ (ของคู่ค้าและพันธมิตร)",
+     "level": "B2",
+     "example": "Wittich will work closely with engineering teams, customers, and ecosystem partners to drive roadmap execution."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1635,
+   "ts": "2026-12-04T23:37:05.906124+07:00",
+   "title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+   "link": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Early-stage development permit for a large AI data center and dedicated gas plant in Texas.",
+   "summary": "SoftBank has filed environmental permits to build a large data center campus and natural gas power plant at a former industrial site in Texas. The project will expand regional AI hosting capacity but is drawing pushback from local residents concerned about the new gas plant.",
+   "vocab": [
+    {
+     "word": "smelter",
+     "thai": "โรงถลุงโลหะ",
+     "level": "C2",
+     "example": "SoftBank is set to develop a data center campus at a former aluminum smelter site outside Austin, near Rockdale, Texas."
+    },
+    {
+     "word": "repurpose",
+     "thai": "นำกลับมาดัดแปลงใช้ประโยชน์ใหม่",
+     "level": "B2",
+     "example": "The former cryptomine site is being repurposed and is set to host AI firm Anthropic."
+    },
+    {
+     "word": "opposition",
+     "thai": "การคัดค้านหรือกลุ่มผู้ต่อต้าน",
+     "level": "B2",
+     "example": "Move the Gas Plant, an opposition group against the gas plant, has voiced its concern over the recent application."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1636,
+   "ts": "2026-12-04T23:37:05.906148+07:00",
+   "title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+   "link": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Details power generation hardware supply for a significant off-grid bridge power project serving AI infrastructure.",
+   "summary": "ERock has agreed to supply modular natural gas generators for a 486MW bridge-to-grid power project at a Texas data center campus. The deployment will power an AI research lab beginning in 2027 while waiting for public utility grid connections to finalize.",
+   "vocab": [
+    {
+     "word": "dispatchable",
+     "thai": "สั่งจ่ายพลังงานได้ตามความต้องการ",
+     "level": "C2",
+     "example": "If the campus later connects to the grid, the systems are expected to transition to backup power and dispatchable power."
+    },
+    {
+     "word": "interconnection",
+     "thai": "การเชื่อมต่อเข้ากับโครงข่ายระบบส่งไฟฟ้า",
+     "level": "C1",
+     "example": "It provides bridge power at the start and could continue on as backup capacity designed to support grid reliability after interconnection."
+    },
+    {
+     "word": "modular",
+     "thai": "แบบแยกส่วนประกอบหรือปรับขยายขนาดได้",
+     "level": "B2",
+     "example": "The joint venture will invest up to $2.3 billion into a 486MW modular gas generation and battery storage facility."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1637,
+   "ts": "2026-12-04T23:37:05.906169+07:00",
+   "title": "Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling",
+   "link": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "High-profile congressional investigation into AI chip smuggling and vendor leadership conduct.",
+   "summary": "Nvidia CEO Jensen Huang faced intense questioning by US senators regarding unauthorized chip shipments to China and company governance. The hearing highlights increasing regulatory pressure on hardware supply chains and sanctions enforcement.",
+   "vocab": [
+    {
+     "word": "felony",
+     "thai": "ความผิดทางอาญาขั้นร้ายแรง",
+     "level": "C1",
+     "example": "I have made clear that Jensen Huang, in my view, demonstrably lied to Congress; that is a felony."
+    },
+    {
+     "word": "embargoed",
+     "thai": "ที่ถูกสั่งห้ามส่งออกหรือถูกคว่ำบาตรทางการค้า",
+     "level": "C1",
+     "example": "Singapore-based data center firm Megaspeed has been publicly accused of helping ship embargoed Nvidia hardware into China."
+    },
+    {
+     "word": "reinstate",
+     "thai": "คืนสู่ตำแหน่งเดิม",
+     "level": "C1",
+     "example": "Nvidia’s Huang resigned on November 12 but was reinstated on November 23 after Nvidia’s board received government input."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 1638,
+   "ts": "2026-12-04T23:37:05.906185+07:00",
+   "title": "Vodafone Group reshuffles executive committee ahead of 2027",
+   "link": "https://www.datacenterdynamics.com/en/news/vodafone-group-reshuffles-executive-committee-ahead-of-2027/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Standard corporate leadership restructuring at a telecom operator with minimal operational impact.",
+   "summary": "Vodafone Group announced changes to its executive committee, including the departure of its European and Business division heads. The restructuring consolidates platform and regional roles as the carrier prepares for its 2027 strategic phase.",
+   "vocab": [
+    {
+     "word": "reshuffle",
+     "thai": "การปรับเปลี่ยนโครงสร้างหรือตำแหน่งบุคคล",
+     "level": "B2",
+     "example": "Vodafone Group reshuffles executive committee ahead of 2027."
+    },
+    {
+     "word": "pursue",
+     "thai": "มุ่งมั่นทำตามหรือแสวงหา (โอกาสใหม่)",
+     "level": "B2",
+     "example": "Both will be pursuing the next step in their careers, noted Vodafone."
+    },
+    {
+     "word": "dedication",
+     "thai": "การอุทิศตนและความทุ่มเท",
+     "level": "B2",
+     "example": "I want to thank Ahmed and Marika for their significant dedication and contribution."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1639,
+   "ts": "2026-12-04T23:37:05.906216+07:00",
+   "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+   "link": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Massive capital expenditure plan expanding data center capacity by nearly 1GW across Japan.",
+   "summary": "AirTrunk has announced a $20 billion plan to build 900MW of data center capacity across Tokyo, Osaka, and regional Japan. The investment supports rising cloud and AI demand while placing large facilities closer to regional power generation sources.",
+   "vocab": [
+    {
+     "word": "footprint",
+     "thai": "ขนาดพื้นที่หรือขอบข่ายการดำเนินงาน",
+     "level": "B2",
+     "example": "AirTrunk is expanding its footprint in Japan with plans to add nearly 1GW of capacity."
+    },
+    {
+     "word": "designate",
+     "thai": "กำหนดหรือแต่งตั้งอย่างเป็นทางการ",
+     "level": "B2",
+     "example": "The nine designated GX data center regions cover ten sites across Hokkaido, Akita, and other prefectures."
+    },
+    {
+     "word": "competitive",
+     "thai": "ที่สามารถแข่งขันในระดับสากลได้",
+     "level": "B2",
+     "example": "We support the Government’s vision for a competitive digital economy and are committed to delivering infrastructure responsibly."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 3,
+   "scale": 8,
+   "credibility": 9
+  },
+  {
+   "id": 1640,
+   "ts": "2026-12-04T23:38:15.387496+07:00",
+   "title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+   "link": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Relevant to AI infrastructure, though from a non-traditional player in gaming expanding into self-hosted GPU clusters.",
+   "summary": "South Korean game developer Krafton has established a new subsidiary to build its own AI data centers and GPU clusters. The company plans to invest around $400 million by 2027 to lower costs and support its proprietary AI models.",
+   "vocab": [
+    {
+     "word": "subsidiary",
+     "thai": "บริษัทย่อย",
+     "level": "B2",
+     "example": "The company announced the establishment of its AI data center subsidiary."
+    },
+    {
+     "word": "proprietary",
+     "thai": "ซึ่งเป็นกรรมสิทธิ์ของตนเอง",
+     "level": "C1",
+     "example": "The GPUs will be utilized for the development of Krafton's proprietary AI models."
+    },
+    {
+     "word": "footprint",
+     "thai": "ขอบเขตพื้นที่หรือการดำเนินงาน",
+     "level": "B2",
+     "example": "Krafton’s full data center footprint remains unclear."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1641,
+   "ts": "2026-12-04T23:38:15.387528+07:00",
+   "title": "Berkshire Partners sells its stake in South African operator Teraco to Digital Realty",
+   "link": "https://www.datacenterdynamics.com/en/news/berkshire-partners-sells-its-stake-in-south-african-operator-teraco-to-digital-realty/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Important data center M&A news consolidating Digital Realty's ownership in Africa's largest operator.",
+   "summary": "Digital Realty has acquired Berkshire Partners' remaining stake in African operator Teraco, increasing its ownership to 77 percent. The transaction completes Berkshire's multi-year exit while Teraco continues expanding its total capacity toward 191MW.",
+   "vocab": [
+    {
+     "word": "transaction",
+     "thai": "การทำธุรกรรมหรือการซื้อขาย",
+     "level": "B2",
+     "example": "Digital Realty built on its relationship through this transaction."
+    },
+    {
+     "word": "deployment",
+     "thai": "การติดตั้งใช้งาน",
+     "level": "C1",
+     "example": "Teraco has expanded its deployments and grown its revenue."
+    },
+    {
+     "word": "ecosystem",
+     "thai": "ระบบนิเวศ",
+     "level": "B2",
+     "example": "Teraco plays an important role in the global digital infrastructure ecosystem."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1642,
+   "ts": "2026-12-04T23:38:15.387546+07:00",
+   "title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+   "link": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Highlights novel power and cooling designs for AI inference infrastructure, though commercial scale is far off.",
+   "summary": "Floating data center startup Panthalassa raised $250 million to develop wave-powered vessels for AI inference workloads. The ocean-based nodes use ocean water for cooling and wave turbines for power generation.",
+   "vocab": [
+    {
+     "word": "vessel",
+     "thai": "เรือหรือยานพาหนะทางน้ำ",
+     "level": "B2",
+     "example": "The firm launched its latest test vessel capable of generating hydro power."
+    },
+    {
+     "word": "pressurized",
+     "thai": "ที่ถูกอัดความดัน",
+     "level": "B2",
+     "example": "Waves push water into a pressurized reservoir to drive turbines."
+    },
+    {
+     "word": "autonomous",
+     "thai": "ซึ่งเป็นอิสระหรือทำงานอัตโนมัติ",
+     "level": "C1",
+     "example": "The nodes have an autonomous system to avoid collisions at sea."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 3,
+   "credibility": 8
+  },
+  {
+   "id": 1643,
+   "ts": "2026-12-04T23:38:15.387562+07:00",
+   "title": "Microsoft proposes data center campus in Aurora, Colorado",
+   "link": "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Standard hyperscale development news showing ongoing regional capacity expansions.",
+   "summary": "Microsoft has submitted plans to build a four-building data center campus in Aurora, Colorado, spanning 260 acres. The application was filed just days before the city enacted a moratorium on new data center developments.",
+   "vocab": [
+    {
+     "word": "moratorium",
+     "thai": "การสั่งพักหรือการชะลอชั่วคราว",
+     "level": "C2",
+     "example": "The application was submitted before Aurora enacted a moratorium against data centers."
+    },
+    {
+     "word": "modest",
+     "thai": "ปานกลางหรือไม่ใหญ่โต",
+     "level": "B2",
+     "example": "Colorado has a modest data center market focused around Denver."
+    },
+    {
+     "word": "anticipate",
+     "thai": "คาดหวังหรือคาดการณ์",
+     "level": "B2",
+     "example": "City staff anticipate referring the case for a public hearing."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1644,
+   "ts": "2026-12-04T23:38:15.387586+07:00",
+   "title": "UK Gov't launches £1bn public-sector cloud spend program",
+   "link": "https://www.datacenterdynamics.com/en/news/uk-govt-launches-1bn-public-sector-cloud-spend-program/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Directly touches public sector cloud procurement strategies and sovereign cloud initiatives in the UK.",
+   "summary": "The UK government is launching a one billion pound program to consolidate public sector cloud procurement across departments. The initiative aims to lower reliance on individual cloud providers and support UK-based infrastructure options.",
+   "vocab": [
+    {
+     "word": "collaboration",
+     "thai": "การร่วมมือ",
+     "level": "B2",
+     "example": "The program is being established through a collaboration between government departments."
+    },
+    {
+     "word": "jurisdiction",
+     "thai": "เขตอำนาจศาลหรืออำนาจทางกฎหมาย",
+     "level": "C1",
+     "example": "The critical utility should be free from global legal dominance or global jurisdiction."
+    },
+    {
+     "word": "sovereign",
+     "thai": "ที่มีอธิปไตยหรือเป็นเอกราช",
+     "level": "C1",
+     "example": "It will take more than policy to build a sovereign digital economy."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1645,
+   "ts": "2026-12-04T23:38:15.387605+07:00",
+   "title": "Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree'",
+   "link": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Crucial legal update on Spanish data center regulations that affect grid connection timelines and project compliance.",
+   "summary": "Spain's Supreme Court has agreed to hear appeals from industry groups against a decree imposing strict power and environmental rules on data centers. The court will also consider granting an injunction that could temporarily suspend the regulation's strict compliance deadlines.",
+   "vocab": [
+    {
+     "word": "injunction",
+     "thai": "คำสั่งคุ้มครองชั่วคราวของศาล",
+     "level": "C2",
+     "example": "The court opened proceedings to review requests for a preliminary injunction."
+    },
+    {
+     "word": "proceeding",
+     "thai": "กระบวนการทางกฎหมาย",
+     "level": "C1",
+     "example": "The chamber opened separate proceedings to review the regulatory appeals."
+    },
+    {
+     "word": "challenge",
+     "thai": "ท้าทายหรือคัดค้าน",
+     "level": "B2",
+     "example": "The trade association challenges the compliance deadlines and lack of public consultation."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1646,
+   "ts": "2026-12-04T23:38:15.387621+07:00",
+   "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+   "link": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Immediate high impact on European infrastructure operations due to a multi-gigawatt grid connection freeze in Sweden.",
+   "summary": "Sweden's national grid operator has paused all new power connection decisions for loads of 50MW or more through mid-2027. The freeze directly affects nearly 3 gigawatts of pending requests driven largely by surging data center demand.",
+   "vocab": [
+    {
+     "word": "surge",
+     "thai": "การเพิ่มขึ้นอย่างรวดเร็ว",
+     "level": "B2",
+     "example": "Data center demand in Sweden continues to surge."
+    },
+    {
+     "word": "preliminary",
+     "thai": "เบื้องต้น",
+     "level": "B2",
+     "example": "The pause applies to preliminary approvals and connection decisions."
+    },
+    {
+     "word": "reserved",
+     "thai": "ที่ถูกสำรองไว้",
+     "level": "B2",
+     "example": "Previously reserved capacity arrangements will remain in place."
+    }
+   ],
+   "status": "night",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 10
+  },
+  {
+   "id": 1647,
+   "ts": "2026-12-04T23:38:15.387640+07:00",
+   "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
+   "link": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "General news digest covering multiple short stories across security, AI hardware, and open source.",
+   "summary": "The Register's latest news roundup covers a security breach at DoorDash alongside updates on European sovereign AI servers and AWS chip developments. Additional items highlight Microsoft 365 phishing tactics and law enforcement action against cybercrime money laundering.",
+   "vocab": [
+    {
+     "word": "intruder",
+     "thai": "ผู้บุกรุก",
+     "level": "B2",
+     "example": "Delivery giant turns technology against intruders after a data breach."
+    },
+    {
+     "word": "evict",
+     "thai": "ขับไล่ให้ออก",
+     "level": "C1",
+     "example": "Password resets alone will not evict attackers from compromised corporate networks."
+    },
+    {
+     "word": "strategic",
+     "thai": "ทางยุทธศาสตร์",
+     "level": "B2",
+     "example": "Adopting post-quantum cryptography is a strategic call to arms."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1648,
+   "ts": "2026-12-04T23:38:37.923154+07:00",
+   "title": "Your coding agents are burying you in pull requests. Now what?",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Discusses AI coding agents and pull request bottlenecks in software engineering workflows.",
+   "summary": "AI coding tools are generating code faster than engineering teams can manually review and test pull requests. Software solutions like dedicated review agents aim to automate code validation and security checks before deployment.",
+   "vocab": [
+    {
+     "word": "adversarial",
+     "thai": "เชิงตรงกันข้ามหรือการตรวจสอบแบบจับผิด",
+     "level": "C1",
+     "example": "Pair your coding agent with an adversarial review to catch bugs before production."
+    },
+    {
+     "word": "relay",
+     "thai": "ส่งต่อข้อมูล",
+     "level": "B2",
+     "example": "Developers do not need to manually relay every finding between tools."
+    },
+    {
+     "word": "harness",
+     "thai": "ระบบควบคุมและสภาพแวดล้อมการทำงานของโมเดล",
+     "level": "B2",
+     "example": "A specialized review agent uses a dedicated harness to test software code."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 7
+  },
+  {
+   "id": 1649,
+   "ts": "2026-12-04T23:38:37.923201+07:00",
+   "title": "AI-wielding crooks help themselves to DoorDash user data",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Reports on cybercriminals using AI to breach corporate user data.",
+   "summary": "Attackers used artificial intelligence tools to breach customer data at food delivery company DoorDash. The company is deploying AI defenses to detect and stop intruders.",
+   "vocab": [
+    {
+     "word": "wield",
+     "thai": "ใช้อาวุธหรือเครื่องมืออย่างมีประสิทธิภาพ",
+     "level": "C1",
+     "example": "AI-wielding crooks targeted corporate databases for user information."
+    },
+    {
+     "word": "intruder",
+     "thai": "ผู้บุกรุก",
+     "level": "C1",
+     "example": "The company turned the technology against unauthorized intruders."
+    },
+    {
+     "word": "crook",
+     "thai": "คนคดโกงหรือมิจฉาชีพ",
+     "level": "B2",
+     "example": "Cyber crooks stole sensitive information from corporate accounts."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1650,
+   "ts": "2026-12-04T23:38:37.923222+07:00",
+   "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+   "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+   "source": "www.theregister.com - Articles",
+   "score": 8,
+   "watch": false,
+   "reason": "Critical active security risk involving identity persistence in Microsoft Entra ID corporate environments.",
+   "summary": "Phishers have compromised hundreds of corporate networks by registering rogue devices in Microsoft Entra ID environments. Standard password resets are insufficient to remove attackers once they establish persistence.",
+   "vocab": [
+    {
+     "word": "evict",
+     "thai": "ขับไล่ออกไป",
+     "level": "C1",
+     "example": "Password resets alone will not evict attackers from compromised networks."
+    },
+    {
+     "word": "corporate",
+     "thai": "เกี่ยวกับองค์กรหรือบริษัท",
+     "level": "B2",
+     "example": "Phishers made themselves at home in hundreds of corporate networks."
+    },
+    {
+     "word": "register",
+     "thai": "ลงทะเบียน",
+     "level": "B2",
+     "example": "Attackers registered their own malicious devices in the enterprise directory."
+    }
+   ],
+   "status": "night",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1651,
+   "ts": "2026-12-04T23:38:37.923257+07:00",
+   "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+   "link": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Law enforcement action against ransomware financial networks, relevant to global cybersecurity context.",
+   "summary": "European police shut down a major cryptocurrency laundering platform used by top ransomware syndicates like Conti and Trickbot. Four key operators were arrested for facilitating illicit financial transfers.",
+   "vocab": [
+    {
+     "word": "launder",
+     "thai": "ฟอกเงิน",
+     "level": "C1",
+     "example": "The service allegedly laundered billions in proceeds from ransomware attacks."
+    },
+    {
+     "word": "transaction",
+     "thai": "ธุรกรรมทางการเงิน",
+     "level": "B2",
+     "example": "Police tracked illegal criminal transactions through the online network."
+    },
+    {
+     "word": "allegedly",
+     "thai": "ตามที่ถูกกล่าวหา",
+     "level": "B2",
+     "example": "The suspects allegedly processed stolen funds for cybercrime syndicates."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1652,
+   "ts": "2026-12-04T23:38:37.923292+07:00",
+   "title": "Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap",
+   "link": "https://www.theregister.com/offbeat/2026/12/04/microsoft-techie-recreates-365-companion-apps-destined-for-the-redmond-scrapheap/5314260",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Focuses on desktop utility software replacements for retiring Microsoft 365 apps.",
+   "summary": "A Microsoft developer created open-source alternatives for desktop companion apps scheduled for retirement in December. The project gives enterprise users lightweight local options for managing calendar and contacts.",
+   "vocab": [
+    {
+     "word": "destined",
+     "thai": "ถูกกำหนดชะตากรรมไว้",
+     "level": "B2",
+     "example": "The software apps were destined for retirement by the end of the year."
+    },
+    {
+     "word": "scrapheap",
+     "thai": "กองขยะหรือการเลิกใช้งาน",
+     "level": "C2",
+     "example": "An engineer rescued retiring features from the corporate scrapheap."
+    },
+    {
+     "word": "recreate",
+     "thai": "สร้างขึ้นมาใหม่",
+     "level": "B2",
+     "example": "He decided to recreate simple utility apps using open-source tools."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 9
   }
  ],
- "next_id": 1634,
+ "next_id": 1653,
  "vocab": [
   {
    "word": "composite",
