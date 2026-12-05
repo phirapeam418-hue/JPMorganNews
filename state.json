@@ -11738,7 +11738,7 @@
      "example": "The announcement comes as the fiber firm this week landed its latest subsea cable in Sweden."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -11774,7 +11774,7 @@
      "example": "We are making sure new projects help lower power prices and protect our water and data sovereignty."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 6,
@@ -11810,7 +11810,7 @@
      "example": "Munters said the acquisition adds a new digital aftermarket offering that can drive significant efficiency gains."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -11846,7 +11846,7 @@
      "example": "The site is set to be adjacent to Tesla’s headquarters and run as a joint venture."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 7,
@@ -11882,7 +11882,7 @@
      "example": "Air-cooled solutions have traditionally provided ample thermal management capacity."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
@@ -11918,7 +11918,7 @@
      "example": "Heat management is becoming one of the key bottlenecks in the infrastructure of AI."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -11954,7 +11954,7 @@
      "example": "Every service provider now has the chance to own the gateway to sovereign AI."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -11990,7 +11990,7 @@
      "example": "The combination will help utilities build AI agents grounded in industry knowledge."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -12026,7 +12026,7 @@
      "example": "That deal is currently being probed by both the Department of Justice and the FTC."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
@@ -12062,11 +12062,13 @@
      "example": "Unjustified charges inhibit customers from switching providers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1115,
+   "sent_ts": "2026-12-05T15:57:07.688539+07:00"
   },
   {
    "id": 1626,
@@ -12098,7 +12100,7 @@
      "example": "The modular unit integrates cooling and IT infrastructure into a single modular footprint."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
@@ -12134,7 +12136,7 @@
      "example": "Crux AI plans to bring 500MW online and quickly scale to 2GW."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
@@ -12170,7 +12172,7 @@
      "example": "The new product serves as an alternative to traditional virtualization stacks."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
@@ -12206,7 +12208,7 @@
      "example": "The technical lag between open models and top proprietary systems has shrunk."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -12242,11 +12244,13 @@
      "example": "Establishing unified security standards makes clear encryption guidelines imperative."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1116,
+   "sent_ts": "2026-12-05T15:57:08.398963+07:00"
   },
   {
    "id": 1631,
@@ -12278,7 +12282,7 @@
      "example": "Building local hardware reduces reliance on foreign semiconductor supply chains."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
@@ -12314,11 +12318,13 @@
      "example": "Security teams investigated the data breach to assess the potential damage."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1117,
+   "sent_ts": "2026-12-05T15:57:09.101506+07:00"
   },
   {
    "id": 1633,
@@ -12350,7 +12356,7 @@
      "example": "Securing code repositories protects the automated software deployment pipeline."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
@@ -12386,7 +12392,7 @@
      "example": "Wittich will work closely with engineering teams, customers, and ecosystem partners to drive roadmap execution."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -12422,7 +12428,7 @@
      "example": "Move the Gas Plant, an opposition group against the gas plant, has voiced its concern over the recent application."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -12458,7 +12464,7 @@
      "example": "The joint venture will invest up to $2.3 billion into a 486MW modular gas generation and battery storage facility."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
@@ -12494,7 +12500,7 @@
      "example": "Nvidia’s Huang resigned on November 12 but was reinstated on November 23 after Nvidia’s board received government input."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 8,
@@ -12530,7 +12536,7 @@
      "example": "I want to thank Ahmed and Marika for their significant dedication and contribution."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
@@ -12566,11 +12572,13 @@
      "example": "We support the Government’s vision for a competitive digital economy and are committed to delivering infrastructure responsibly."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1118,
+   "sent_ts": "2026-12-05T15:57:09.825033+07:00"
   },
   {
    "id": 1640,
@@ -12602,7 +12610,7 @@
      "example": "Krafton’s full data center footprint remains unclear."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -12638,7 +12646,7 @@
      "example": "Teraco plays an important role in the global digital infrastructure ecosystem."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -12674,7 +12682,7 @@
      "example": "The nodes have an autonomous system to avoid collisions at sea."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 3,
@@ -12710,7 +12718,7 @@
      "example": "City staff anticipate referring the case for a public hearing."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -12746,7 +12754,7 @@
      "example": "It will take more than policy to build a sovereign digital economy."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -12782,11 +12790,13 @@
      "example": "The trade association challenges the compliance deadlines and lack of public consultation."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1119,
+   "sent_ts": "2026-12-05T15:57:10.539527+07:00"
   },
   {
    "id": 1646,
@@ -12856,7 +12866,7 @@
      "example": "Adopting post-quantum cryptography is a strategic call to arms."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -12892,7 +12902,7 @@
      "example": "A specialized review agent uses a dedicated harness to test software code."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -12928,7 +12938,7 @@
      "example": "Cyber crooks stole sensitive information from corporate accounts."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 5,
    "scale": 6,
@@ -13002,7 +13012,7 @@
      "example": "The suspects allegedly processed stolen funds for cybercrime syndicates."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -13038,7 +13048,7 @@
      "example": "He decided to recreate simple utility apps using open-source tools."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 4,
@@ -13074,7 +13084,7 @@
      "example": "Concerns have been raised about the proposed data center's low-carbon credentials."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -13110,7 +13120,7 @@
      "example": "The deal includes 140MW of IT load with 100MW of potential expansion."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -13146,7 +13156,7 @@
      "example": "The company has pledged to cover costs for the campus's energy, infrastructure, and water."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -13182,7 +13192,7 @@
      "example": "The expanded roadmap builds on the existing 2GW data center portfolio and pipeline."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
@@ -13218,7 +13228,7 @@
      "example": "I want to attempt to leverage my domain expertise to help steer these models."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -13254,7 +13264,7 @@
      "example": "The development in Rincon has been rife with controversy."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -13290,7 +13300,7 @@
      "example": "AT&T questioned whether Grain served as an intermediary to obtain favorable conditions."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 6,
@@ -13326,7 +13336,7 @@
      "example": "CRESS is a Malaysian government-led initiative that allows businesses to purchase renewable energy directly."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -13362,11 +13372,13 @@
      "example": "They may add more PoP locations to enhance the latency between some of the last miles in the regions."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1120,
+   "sent_ts": "2026-12-05T15:57:11.235822+07:00"
   },
   {
    "id": 1662,
@@ -13398,14 +13410,16 @@
      "example": "AWS is attempting to anticipate the constraints that are going to hold back infrastructure development."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 8,
    "credibility": 9,
    "extra_links": [
     "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
-   ]
+   ],
+   "msg_id": 1121,
+   "sent_ts": "2026-12-05T15:57:11.944572+07:00"
   },
   {
    "id": 1663,
@@ -13437,11 +13451,13 @@
      "example": "The company emphasized the detrimental impact of the decision on customers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 7,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1122,
+   "sent_ts": "2026-12-05T15:57:12.932281+07:00"
   },
   {
    "id": 1664,
@@ -13473,7 +13489,7 @@
      "example": "Delivery giant turns the same technology against intruders attempting to access data."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 8,
    "scale": 4,
@@ -13585,7 +13601,7 @@
      "example": "The schema adds security guardrails so agents interact safely with secrets."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -13621,7 +13637,7 @@
      "example": "Experts debated whether the attack could be optimized to break larger curves imminently."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
@@ -13630,186 +13646,6 @@
  ],
  "next_id": 1669,
  "vocab": [
-  {
-   "word": "procuring",
-   "thai": "การจัดหา",
-   "level": "C1",
-   "example": "The company is currently procuring new hardware to expand its data center capacity.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "strategic",
-   "thai": "เชิงกลยุทธ์",
-   "level": "B2",
-   "example": "Choosing the right cloud provider is a strategic decision for long-term infrastructure growth.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "constraints",
-   "thai": "ข้อจำกัด",
-   "level": "C1",
-   "example": "Data centers are facing growing power constraints as demand for AI-driven compute accelerates.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "defer",
-   "thai": "เลื่อนออกไป",
-   "level": "C1",
-   "example": "Free approximately 6 MW of power for compute while helping defer capital investment.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "requisite",
-   "thai": "ซึ่งจำเป็น, ที่ต้องมี",
-   "level": "C1",
-   "example": "Tested market depth based on discussions with market participants for the requisite financings.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "negotiate",
-   "thai": "เจรจาต่อรอง",
-   "level": "B2",
-   "example": "Have 60 days to negotiate an agreement in good faith.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "elevated",
-   "thai": "ที่สูงขึ้น (กว่าปกติ)",
-   "level": "B2",
-   "example": "The platform reported elevated error rates for API requests.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "notification",
-   "thai": "การแจ้งเตือน",
-   "level": "B2",
-   "example": "Users receive email notifications when incidents update.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "workflow",
-   "thai": "ขั้นตอนการทำงาน",
-   "level": "B2",
-   "example": "Automated workflows relying on the AI service experienced failures.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "proliferate",
-   "thai": "แพร่พันธุ์หรือเพิ่มจำนวนอย่างรวดเร็ว",
-   "level": "C1",
-   "example": "Automated attack frameworks continue to proliferate across public code repositories.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "lineage",
-   "thai": "สายตระกูลหรือสายพันธุ์ที่สืบทอดมา",
-   "level": "C1",
-   "example": "Dozens of unique forks retain direct lineage from the original exploit tool.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "inauguration",
-   "thai": "พิธีเปิดอย่างเป็นทางการ",
-   "level": "C1",
-   "example": "The company last week announced the inauguration of STTGDC NOI2.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "commitment",
-   "thai": "ความมุ่งมั่น, พันธะสัญญา",
-   "level": "B2",
-   "example": "Reflects our commitment to investing ahead of customer demand.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "caliber",
-   "thai": "คุณภาพระดับสูง, ความสามารถระดับสูง",
-   "level": "C1",
-   "example": "Securing corporate financing from banks of this caliber is a milestone.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "inaugural",
-   "thai": "ครั้งแรก, เพื่อเปิดประเดิม",
-   "level": "C1",
-   "example": "Provides scalable relationship capital on Rowan’s inaugural syndicated corporate credit facilities.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "issuance",
-   "thai": "การออก (หุ้น, ตราสารหนี้, พันธบัตร)",
-   "level": "C1",
-   "example": "Our successful bond issuance provides the financial foundation for our Norwegian developments.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "asset",
-   "thai": "ทรัพย์สิน",
-   "level": "B2",
-   "example": "Alternative asset manager focused on structured investments in mission-critical digital infrastructure assets.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exclusivity",
-   "thai": "สิทธิพิเศษเฉพาะตัว",
-   "level": "C1",
-   "example": "The operator signed an exclusivity agreement to progress two renewable energy projects.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "acquisition",
    "thai": "การเข้าซื้อกิจการ",
@@ -18625,6 +18461,186 @@
    "thai": "โพรโทคอล ระเบียบวิธีสื่อสาร",
    "level": "B2",
    "example": "Engineers began upgrading the protocol that secures connections to websites.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "prohibit",
+   "thai": "ห้ามหรือสั่งห้ามตามกฎหมาย",
+   "level": "B2",
+   "example": "Cloud switching fees will be prohibited in the EU from January 2027.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reversibility",
+   "thai": "ความสามารถในการย้อนกลับคืนสู่สภาพเดิมหรือการเปลี่ยนระบบกลับ",
+   "level": "C1",
+   "example": "Reversibility is something you prepare for, not something a law can grant you.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "inhibit",
+   "thai": "ขัดขวางหรือยับยั้ง",
+   "level": "C1",
+   "example": "Unjustified charges inhibit customers from switching providers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "obsolete",
+   "thai": "ล้าสมัย",
+   "level": "B2",
+   "example": "Legacy encryption methods risk becoming obsolete as computing power advances.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "imperative",
+   "thai": "ซึ่งจำเป็นอย่างยิ่ง",
+   "level": "C1",
+   "example": "Establishing unified security standards makes clear encryption guidelines imperative.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "exfiltrate",
+   "thai": "แอบดึงข้อมูลออก",
+   "level": "C2",
+   "example": "Attackers claimed to exfiltrate proprietary software code from internal servers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "designate",
+   "thai": "กำหนดหรือแต่งตั้งอย่างเป็นทางการ",
+   "level": "B2",
+   "example": "The nine designated GX data center regions cover ten sites across Hokkaido, Akita, and other prefectures.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "competitive",
+   "thai": "ที่สามารถแข่งขันในระดับสากลได้",
+   "level": "B2",
+   "example": "We support the Government’s vision for a competitive digital economy and are committed to delivering infrastructure responsibly.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "injunction",
+   "thai": "คำสั่งคุ้มครองชั่วคราวของศาล",
+   "level": "C2",
+   "example": "The court opened proceedings to review requests for a preliminary injunction.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "proceeding",
+   "thai": "กระบวนการทางกฎหมาย",
+   "level": "C1",
+   "example": "The chamber opened separate proceedings to review the regulatory appeals.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "challenge",
+   "thai": "ท้าทายหรือคัดค้าน",
+   "level": "B2",
+   "example": "The trade association challenges the compliance deadlines and lack of public consultation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "redundant",
+   "thai": "ซ้ำซ้อนเพื่อเป็นระบบสำรอง",
+   "level": "B2",
+   "example": "The connection is provisioned by default across two physically diverse locations with four redundant links.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "provision",
+   "thai": "จัดสรร, จัดเตรียมระบบ",
+   "level": "B2",
+   "example": "Network administrators can click a button to provision bandwidth in the same physical circuit.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "latency",
+   "thai": "ความหน่วงเวลาในการส่งข้อมูล",
+   "level": "B2",
+   "example": "They may add more PoP locations to enhance the latency between some of the last miles in the regions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "parallel",
+   "thai": "ดำเนินการไปพร้อมกัน, ขนานกัน",
+   "level": "B2",
+   "example": "Millions of hours of engineering work are happening in parallel to the data centers being built.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "monolithic",
+   "thai": "เป็นชิ้นเดียวขนาดใหญ่ที่เปลี่ยนแปลงยาก",
+   "level": "C1",
+   "example": "You have all tried to build big monolithic systems that you push out once a year.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "arbitrary",
+   "thai": "ตามอำเภอใจ, ไร้หลักเกณฑ์ที่แน่นอน",
+   "level": "B2",
+   "example": "The CEO argued that this is a baseless, arbitrary decision by the government.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "detrimental",
+   "thai": "ที่ก่อให้เกิดความเสียหาย, เป็นผลร้าย",
+   "level": "B2",
+   "example": "The company emphasized the detrimental impact of the decision on customers.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
