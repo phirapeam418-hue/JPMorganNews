@@ -3004,309 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1381,
-   "ts": "2026-11-22T03:18:34.050035+07:00",
-   "title": "Sponsored: The hidden efficiency gap in data center containment",
-   "link": "https://www.datacenterdynamics.com/en/opinions/the-hidden-efficiency-gap-in-data-center-containment/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Directly explains the operational tension between fire sprinkler codes and aisle containment leakage in data center cooling.",
-   "summary": "Data center aisle containment systems often include deliberate ceiling gaps to comply with fire sprinkler dispersal codes. This safety trade-off leads to continuous cooling air loss and higher operational energy costs.",
-   "vocab": [
-    {
-     "word": "unobtrusive",
-     "thai": "ที่ไม่สะดุดตาหรือไม่เด่นชัด",
-     "level": "C2",
-     "example": "An unobtrusive gap above the hot contained aisle has been leaking conditioned air."
-    },
-    {
-     "word": "detriment",
-     "thai": "ความเสียหายหรือผลเสีย",
-     "level": "C1",
-     "example": "No one has been measuring its detriment to cooling performance."
-    },
-    {
-     "word": "impede",
-     "thai": "ขัดขวางหรือหน่วงเหนี่ยว",
-     "level": "C1",
-     "example": "A fully sealed ceiling impedes sprinkler coverage during a fire."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 907,
-   "sent_ts": "2026-11-22T14:56:45.847094+07:00"
-  },
-  {
-   "id": 1382,
-   "ts": "2026-11-22T03:18:34.050073+07:00",
-   "title": "Securing the turbine is only half the battle: the emissions monitoring path to data center power",
-   "link": "https://www.datacenterdynamics.com/en/opinions/securing-the-turbine-is-only-half-the-battle-the-emissions-monitoring-path-to-data-center-power/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Highlights a critical bottleneck in data center on-site power generation: emissions monitoring and environmental permitting.",
-   "summary": "Securing gas turbines is not the only obstacle for behind-the-meter data center power; environmental permitting and emissions monitoring introduce major schedule risks. Continuous emissions monitoring systems (CEMS) must be planned from site selection to prevent commissioning delays.",
-   "vocab": [
-    {
-     "word": "underestimate",
-     "thai": "ประเมินค่าต่ำเกินไป",
-     "level": "B2",
-     "example": "What happens next is a different kind of problem and one that project teams often underestimate."
-    },
-    {
-     "word": "obligation",
-     "thai": "ข้อผูกพันหรือพันธกรณี",
-     "level": "B2",
-     "example": "Every point of growth from on-site combustion carries a new permitting and monitoring obligation."
-    },
-    {
-     "word": "finite",
-     "thai": "มีจำกัด",
-     "level": "C1",
-     "example": "Integrators are scaling up, but shop floor and bench capacity are finite."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 905,
-   "sent_ts": "2026-11-22T14:56:44.773094+07:00"
-  },
-  {
-   "id": 1383,
-   "ts": "2026-11-22T03:18:34.050087+07:00",
-   "title": "AWS got hit by an outage too. Here's why you didn't hear about it",
-   "link": "https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": true,
-   "reason": "The snippet contains only headline aggregations and no actual article body about the AWS outage.",
-   "summary": "A headline mentions an unreported AWS outage alongside various other technology and security updates. However, the article body text is missing from the feed.",
-   "vocab": [
-    {
-     "word": "phishing",
-     "thai": "การหลอกลวงทางอินเทอร์เน็ตเพื่อขโมยข้อมูลส่วนบุคคล",
-     "level": "B2",
-     "example": "Russians are posing as Signal support to launch phishing attacks."
-    },
-    {
-     "word": "immutable",
-     "thai": "ไม่สามารถเปลี่ยนแปลงได้",
-     "level": "C2",
-     "example": "Canonical aims to make the immutable OS standard in future releases."
-    },
-    {
-     "word": "excessive",
-     "thai": "มากเกินไป",
-     "level": "B2",
-     "example": "Another Linux kernel developer stepped back due to excessive workload."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 3,
-   "msg_id": 898,
-   "sent_ts": "2026-11-22T08:45:59.230884+07:00"
-  },
-  {
-   "id": 1384,
-   "ts": "2026-11-22T03:20:20.906221+07:00",
-   "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-   "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-   "source": "Cloudflare Blog",
-   "score": 8,
-   "watch": false,
-   "reason": "Directly impacts server security ops running Ruby/Rails stacks (GitLab, Discourse, etc.) with critical unauthenticated RCE risk.",
-   "summary": "A critical heap buffer overflow dubbed ruby2shell affects Ruby's string case conversion and allows remote code execution in default Rails and Sinatra apps. Cloudflare deployed WAF mitigation rules, but administrators must urgently patch Ruby runtimes across self-hosted services.",
-   "vocab": [
-    {
-     "word": "compensating",
-     "thai": "ที่ชดเชยหรือเสริมมาตรการหลัก",
-     "level": "C1",
-     "example": "The WAF is a compensating control, not a replacement for patching."
-    },
-    {
-     "word": "adjacent",
-     "thai": "ติดกัน, ชิดกัน",
-     "level": "B2",
-     "example": "A single byte written past the end of a heap buffer can corrupt an adjacent object."
-    },
-    {
-     "word": "metadata",
-     "thai": "ข้อมูลอภิพันธุ์ (ข้อมูลที่ใช้อธิบายข้อมูลอื่น)",
-     "level": "C1",
-     "example": "A memory exploit can corrupt an adjacent object or allocator metadata."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 899,
-   "sent_ts": "2026-11-22T08:45:59.893025+07:00"
-  },
-  {
-   "id": 1385,
-   "ts": "2026-11-22T03:20:20.906264+07:00",
-   "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-   "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-   "source": "Cloudflare Blog",
-   "score": 8,
-   "watch": false,
-   "reason": "Affects widespread PHP infrastructure and hosting environments with a critical session deserialization RCE vulnerability.",
-   "summary": "A critical 9.2-rated flaw called phpAfterShell in PHP's default session handler allows remote code execution, alongside 16 other security fixes. Cloudflare updated its WAF protections, but infrastructure operators need to upgrade PHP versions and restart workers.",
-   "vocab": [
-    {
-     "word": "smuggling",
-     "thai": "การลักลอบส่ง (ในทางเทคนิค: การซ่อนคำขอซ้อนในโพรโทคอล)",
-     "level": "C1",
-     "example": "We added three new rules, including one for a request smuggling flaw in PHP-FPM."
-    },
-    {
-     "word": "legitimate",
-     "thai": "ถูกต้องตามกฎหมายหรือปกติวิสัย",
-     "level": "B2",
-     "example": "Blocking by default could disrupt legitimate traffic."
-    },
-    {
-     "word": "interrupted",
-     "thai": "ถูกขัดจังหวะ, ถูกระงับชั่วคราว",
-     "level": "B2",
-     "example": "phpAfterShell is triggered when that write is interrupted."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 901,
-   "sent_ts": "2026-11-22T14:56:42.694096+07:00"
-  },
-  {
-   "id": 1386,
-   "ts": "2026-11-22T03:20:20.906296+07:00",
-   "title": "Inkling-2-Mini in 5.4 GB Memory",
-   "link": "https://github.com/ShinMegamiBoson/lookatmyquant",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Pertains to AI model quantization methods, which is tangential to core data center ops unless deploying local inference servers.",
-   "summary": "The LookAtMyQuant tool achieves extreme low-bit model quantization, allowing models like Inkling-2-Mini to fit into 5.4 GB of memory. It provides competitive accuracy and faster inference speeds compared to standard quant methods.",
-   "vocab": [
-    {
-     "word": "quantization",
-     "thai": "การลดทอนความละเอียดข้อมูล (ในการบีบอัดโมเดล AI)",
-     "level": "C2",
-     "example": "LookAtMyQuant is a quantization compiler."
-    },
-    {
-     "word": "calibrated",
-     "thai": "ได้รับการปรับเทียบหรือสอบเทียบ",
-     "level": "C1",
-     "example": "The recipe is post-training quantization, calibrated on the model's own worked math solutions."
-    },
-    {
-     "word": "distillation",
-     "thai": "การกลั่นกรองความรู้ (ใน AI: การถ่ายโอนความรู้จากโมเดลใหญ่สู่โมเดลเล็ก)",
-     "level": "C2",
-     "example": "4,000 steps of distillation follow, in which every layer is re-quantized."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 8,
-   "extra_links": [
-    "https://thinkingmachines.ai/news/inkling-2-mini/"
-   ]
-  },
-  {
-   "id": 1387,
-   "ts": "2026-11-22T03:20:20.906360+07:00",
-   "title": "PostgreSQL Extensions in Go",
-   "link": "https://jespino.github.io/gopgext/",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "DevOps/database tooling news for building custom PostgreSQL extensions using Go instead of C.",
-   "summary": "A new framework named gopgext allows developers to write PostgreSQL extensions directly in Go using TinyGo. It provides safe memory handling and auto-generates SQL bindings, simplifying database module maintenance.",
-   "vocab": [
-    {
-     "word": "composite",
-     "thai": "เชิงประกอบ, ผสมผสาน",
-     "level": "B2",
-     "example": "Define your own data types and composite types in Go."
-    },
-    {
-     "word": "aggregates",
-     "thai": "การรวบรวมข้อมูลหรือฟังก์ชันรวมผล",
-     "level": "C1",
-     "example": "Write triggers, aggregates, and index access methods directly."
-    },
-    {
-     "word": "coexistence",
-     "thai": "การอยู่ร่วมกัน",
-     "level": "C1",
-     "example": "Safe coexistence ensures several Go extensions load in one backend without crashing."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1388,
-   "ts": "2026-11-22T03:21:51.145228+07:00",
-   "title": "Upload2Shell · CVE-2026-125396",
-   "link": "https://pwn.ai/upload2shell",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Critical sandbox escape vulnerability in Ghostscript leading to unauthenticated RCE across print queues, web apps, and document processors.",
-   "summary": "Security researchers revealed Upload2Shell (CVE-2026-125396), a critical use-after-free vulnerability in Ghostscript that escapes its sandbox to execute arbitrary commands. The flaw impacts Linux printing services, web applications, and backend image conversion pipelines, requiring prompt patching.",
-   "vocab": [
-    {
-     "word": "flaw",
-     "thai": "ข้อบกพร่องหรือช่องโหว่",
-     "level": "B2",
-     "example": "We filed the Type 1 loader flaw upstream as Artifex Bug 709684."
-    },
-    {
-     "word": "unauthenticated",
-     "thai": "ที่ไม่ได้รับการตรวจสอบสิทธิ์หรือไม่ต้องยืนยันตัวตน",
-     "level": "C1",
-     "example": "Researchers confirmed unauthenticated remote command execution via IPP print jobs."
-    },
-    {
-     "word": "boundary",
-     "thai": "ขอบเขตหรือเส้นแบ่ง",
-     "level": "B2",
-     "example": "We found a Type 1 font-loader path out of Ghostscript's sandbox boundary."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 902,
-   "sent_ts": "2026-11-22T14:56:43.214216+07:00"
-  },
-  {
    "id": 1389,
    "ts": "2026-11-22T08:50:35.148053+07:00",
    "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
@@ -16073,7 +15770,7 @@
    "thai": "ประเมินค่าต่ำเกินไป",
    "level": "B2",
    "example": "What happens next is a different kind of problem and one that project teams often underestimate.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17073,7 +16770,7 @@
    "thai": "เกี่ยวกับเคมีไฟฟ้า",
    "level": "C1",
    "example": "It converts fuels into electricity through an electrochemical process without combustion.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17593,7 +17290,7 @@
    "thai": "การล้างข้อมูลอย่างปลอดภัย",
    "level": "C1",
    "example": "Retired drives require sanitization before being moved offsite.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18123,7 +17820,7 @@
    "thai": "ขึ้นอยู่กับ",
    "level": "C1",
    "example": "Success now hinges on whether the entire environment can support sustained activity.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19093,7 +18790,7 @@
    "thai": "ที่ก่อให้เกิดความเสียหาย, เป็นผลร้าย",
    "level": "B2",
    "example": "The company emphasized the detrimental impact of the decision on customers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19135,26 +18832,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6066735670326461137": {
-   "word": "read-only",
-   "correct": 3
-  },
-  "6066735670326461138": {
-   "word": "recurrent",
-   "correct": 1
-  },
-  "6066735670326461139": {
-   "word": "mainstream",
-   "correct": 0
-  },
-  "6066735670326461140": {
-   "word": "graceful",
-   "correct": 2
-  },
-  "6066735670326461141": {
-   "word": "circular",
-   "correct": 2
-  },
   "6068987470140146919": {
    "word": "fragmented",
    "correct": 1
@@ -19334,6 +19011,26 @@
   "6095746314690102605": {
    "word": "uncontested",
    "correct": 2
+  },
+  "6100455218049188626": {
+   "word": "hinge",
+   "correct": 0
+  },
+  "6100455218049188627": {
+   "word": "underestimate",
+   "correct": 3
+  },
+  "6100455218049188628": {
+   "word": "detrimental",
+   "correct": 0
+  },
+  "6100455218049188629": {
+   "word": "sanitization",
+   "correct": 1
+  },
+  "6100455218049188630": {
+   "word": "electrochemical",
+   "correct": 3
   }
  },
  "fail": {
