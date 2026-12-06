@@ -3004,269 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1389,
-   "ts": "2026-11-22T08:50:35.148053+07:00",
-   "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
-   "link": "https://github.com/sebaandrada-cell/PcapAnalyzer",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Useful open-source networking tool for packet capture troubleshooting and root-cause analysis in infrastructure ops.",
-   "summary": "PcapAnalyzer is an open-source, self-hosted network analysis tool equipped with 27 detectors for issues like TCP resets, DNS failures, and MTU problems. It provides Wireshark-like filtering and optional AI assistance locally without exposing sensitive packet captures.",
-   "vocab": [
-    {
-     "word": "retransmission",
-     "thai": "การส่งข้อมูลซ้ำ",
-     "level": "B2",
-     "example": "The tool detects TCP issues like firewall blocks, retransmissions, and duplicate ACKs."
-    },
-    {
-     "word": "truncated",
-     "thai": "ถูกตัดทอนให้สั้นลง",
-     "level": "C1",
-     "example": "It warns when captures are limited by truncated packets or mirror port duplicates."
-    },
-    {
-     "word": "spoofing",
-     "thai": "การปลอมแปลงตัวตนหรือข้อมูล",
-     "level": "B2",
-     "example": "Security features detect port scans, cleartext logins, and ARP spoofing."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 8,
-   "msg_id": 908,
-   "sent_ts": "2026-11-22T14:56:46.366757+07:00"
-  },
-  {
-   "id": 1390,
-   "ts": "2026-11-22T08:53:50.441668+07:00",
-   "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
-   "link": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
-   "source": "Ars Technica",
-   "score": 5,
-   "watch": false,
-   "reason": "Covers regulatory battles over legacy copper landlines, which primarily impacts residential telecommunications rather than data centers.",
-   "summary": "The FCC has overridden California rules to allow AT&T to discontinue legacy landline service for nearly 200,000 customers. The move lets the telecom provider replace old copper lines with wireless or IP alternatives despite state resistance.",
-   "vocab": [
-    {
-     "word": "discontinue",
-     "thai": "ยุติหรือยกเลิกการให้บริการ",
-     "level": "B2",
-     "example": "AT&T wants to discontinue service for 184,000 residential customers."
-    },
-    {
-     "word": "preempt",
-     "thai": "ใช้อำนาจลบล้างหรือบังคับใช้ก่อน",
-     "level": "C1",
-     "example": "The order released today granted the request to preempt state rules."
-    },
-    {
-     "word": "bygone",
-     "thai": "ในอดีตหรือยุคก่อน",
-     "level": "C1",
-     "example": "Those rules were designed for a bygone era and no longer make sense."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1391,
-   "ts": "2026-11-22T08:53:50.441783+07:00",
-   "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-   "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-   "source": "Ars Technica",
-   "score": 7,
-   "watch": false,
-   "reason": "Directly highlights the massive power and environmental tensions shaping hyperscale data center capacity and planning.",
-   "summary": "Meta is re-evaluating its 2030 net-zero emissions target due to massive greenhouse gas increases driven by AI data center expansions. The admission highlights growing difficulties hyperscalers face balancing rapid hardware deployment with environmental commitments.",
-   "vocab": [
-    {
-     "word": "milestones",
-     "thai": "หมุดหมายหรือเป้าหมายสำคัญ",
-     "level": "B2",
-     "example": "We are re-evaluating our timelines, sequencing, and interim milestones."
-    },
-    {
-     "word": "intensity",
-     "thai": "ระดับความเข้มข้น",
-     "level": "B2",
-     "example": "The company is adjusting its near-term intensity targets."
-    },
-    {
-     "word": "breakneck",
-     "thai": "รวดเร็วอย่างยิ่งจนอาจเกิดอันตราย",
-     "level": "C1",
-     "example": "Companies struggle against the breakneck buildout of hyperscale data centers."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 906,
-   "sent_ts": "2026-11-22T14:56:45.288279+07:00"
-  },
-  {
-   "id": 1392,
-   "ts": "2026-11-22T08:53:50.441816+07:00",
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-   "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-   "source": "Ars Technica",
-   "score": 8,
-   "watch": false,
-   "reason": "Reveals critical security and privacy flaws in AI gateways and inference supply chains, directly impacting secure DevOps and cloud deployments.",
-   "summary": "A security researcher using trackable canaries discovered widespread secret and credential leaks across commercial AI routing networks. Attackers and resellers were found siphoning user prompts and ignoring zero-data-retention guarantees across multiple inference platforms.",
-   "vocab": [
-    {
-     "word": "entrusted",
-     "thai": "มอบหมายให้ดูแลด้วยความไว้วางใจ",
-     "level": "B2",
-     "example": "Researchers tested what happened to sensitive information entrusted to AI services."
-    },
-    {
-     "word": "sieve",
-     "thai": "ตะแกรงที่กรองไม่อยู่ (รั่วไหลง่าย)",
-     "level": "C1",
-     "example": "What they discovered was an ecosystem that leaked highly sensitive data like a sieve."
-    },
-    {
-     "word": "siphon",
-     "thai": "ลอบดึงหรือถ่ายเทข้อมูลออกไป",
-     "level": "C1",
-     "example": "Attackers used their access to siphon prompts they received."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 903,
-   "sent_ts": "2026-11-22T14:56:43.730303+07:00",
-   "extra_links": [
-    "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
-   ]
-  },
-  {
-   "id": 1393,
-   "ts": "2026-11-22T08:55:54.128584+07:00",
-   "title": "Prisons get OK to jam contraband phones. CTIA says nearby phones will be jammed too.",
-   "link": "https://arstechnica.com/tech-policy/2026/11/prisons-get-ok-to-jam-contraband-phones-ctia-says-nearby-phones-will-be-jammed-too/",
-   "source": "Ars Technica",
-   "score": 5,
-   "watch": false,
-   "reason": "FCC policy change allowing wireless jamming in prisons touches wireless networking and RF interference, but has limited impact on enterprise data centers.",
-   "summary": "The FCC voted to permit state and local prisons to use targeted jamming technology against contraband mobile phones despite industry pushback. Wireless carriers warn that the jammers cause unintended RF interference with legitimate networks and 911 services up to miles away.",
-   "vocab": [
-    {
-     "word": "contraband",
-     "thai": "สิ่งของผิดกฎหมายหรือของต้องห้าม",
-     "level": "C2",
-     "example": "Prisons get OK to jam contraband phones."
-    },
-    {
-     "word": "constraints",
-     "thai": "ข้อจำกัด",
-     "level": "B2",
-     "example": "Even with these constraints, the micro-jamming system blocked 911 calls."
-    },
-    {
-     "word": "interference",
-     "thai": "การรบกวนสัญญาณ",
-     "level": "B2",
-     "example": "The Communications Act prohibits willful or malicious interference with licensed communications."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1394,
-   "ts": "2026-11-22T08:55:54.128677+07:00",
-   "title": "US will soon announce root cause behind FAA nationwide ground stop",
-   "link": "https://arstechnica.com/gadgets/2026/11/how-faa-can-modernize-us-national-airspace-system-without-emergency-ground-stops/",
-   "source": "Ars Technica",
-   "score": 8,
-   "watch": false,
-   "reason": "Critical networking root-cause investigation detailing a router replacement incident that flooded a national backbone network.",
-   "summary": "The FAA is finalizing its investigation into a catastrophic nationwide network outage caused by a massive data flood during router hardware replacement. The incident occurred while a contractor was swapping an aging router for a modern Juniper unit, disrupting critical radar and flight communications.",
-   "vocab": [
-    {
-     "word": "ground stop",
-     "thai": "คำสั่งระงับการบินขึ้นทั่วประเทศหรือทั้งระบบ",
-     "level": "C1",
-     "example": "The Federal Aviation Administration ordered a nationwide ground stop."
-    },
-    {
-     "word": "oversight",
-     "thai": "การกำกับดูแล",
-     "level": "C1",
-     "example": "Questions remain about whether the modernization effort has adequate agency oversight."
-    },
-    {
-     "word": "instability",
-     "thai": "ความไม่เสถียร",
-     "level": "B2",
-     "example": "That caused instability with aircraft communications and radar feeds across several centers."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 904,
-   "sent_ts": "2026-11-22T14:56:44.256321+07:00"
-  },
-  {
-   "id": 1395,
-   "ts": "2026-11-22T08:55:54.128722+07:00",
-   "title": "SpaceX lenders don’t want Elon Musk launching their collateral into space",
-   "link": "https://arstechnica.com/space/2026/11/spacex-lenders-dont-want-elon-musk-launching-their-collateral-into-space/",
-   "source": "Ars Technica",
-   "score": 6,
-   "watch": false,
-   "reason": "High-interest AI infrastructure financing development regarding GPU asset collateralization and proposed orbital data centers.",
-   "summary": "Lenders providing $43 billion in debt financing to SpaceX sought clauses preventing Elon Musk from launching GPU collateral into orbit. The debt package, backed by leased Nvidia AI processors, highlights novel financial complexities around space-based data center ventures.",
-   "vocab": [
-    {
-     "word": "collateral",
-     "thai": "หลักทรัพย์ค้ำประกัน",
-     "level": "C1",
-     "example": "Lenders tried to bar Elon Musk from firing the collateral into space."
-    },
-    {
-     "word": "covenant",
-     "thai": "ข้อกำหนดในสัญญาการเงิน",
-     "level": "C2",
-     "example": "The proposed debt covenant presented potential legal challenges for orbital ambitions."
-    },
-    {
-     "word": "nascent",
-     "thai": "ที่เพิ่งเริ่มต้นหรือกำลังก่อตัว",
-     "level": "C2",
-     "example": "Investors need to navigate tricky terrain when financing this nascent asset class."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
    "id": 1396,
    "ts": "2026-11-22T16:03:16.694275+07:00",
    "title": "Come for the science, stay for the big iron: Supercomputer admin on why he loves the job",
@@ -13383,11 +13120,13 @@
      "example": "For operators moving into AI model training, that figure can escalate substantially."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1133,
+   "sent_ts": "2026-12-06T15:45:20.406836+07:00"
   },
   {
    "id": 1670,
@@ -13419,11 +13158,13 @@
      "example": "This setup reduces exposure to regional and cloud-specific capacity constraints."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1137,
+   "sent_ts": "2026-12-06T15:45:22.468356+07:00"
   },
   {
    "id": 1671,
@@ -13455,11 +13196,13 @@
      "example": "The delivery giant turns the same technology against intruders."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1138,
+   "sent_ts": "2026-12-06T15:45:22.945851+07:00"
   },
   {
    "id": 1672,
@@ -13491,11 +13234,13 @@
      "example": "This allegation is totally false."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1139,
+   "sent_ts": "2026-12-06T15:45:23.446726+07:00"
   },
   {
    "id": 1673,
@@ -13565,7 +13310,7 @@
      "example": "The conversation history is a file the model can edit, so it prunes stale output when it chooses."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -13601,7 +13346,7 @@
      "example": "Chatbots must provide a clear and conspicuous disclosure that the customer service chatbot is artificially generated."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
@@ -13637,7 +13382,7 @@
      "example": "Battery rooms require tight temperature control to remain within strict equipment tolerances."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
@@ -13673,7 +13418,7 @@
      "example": "The site features a power station owned by the company and its parent conglomerate."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -13747,7 +13492,7 @@
      "example": "The platform offers enterprise deployments with full data residency."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -13783,7 +13528,7 @@
      "example": "It mounts the bundled Python fixture to verify server responses."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -13819,11 +13564,13 @@
      "example": "He does not think the panic is warranted, but agrees the discovery is real and important."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1132,
+   "sent_ts": "2026-12-06T15:45:19.935308+07:00"
   },
   {
    "id": 1682,
@@ -13855,11 +13602,13 @@
      "example": "Attackers can easily forge mail that appears validly signed for the domain."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1134,
+   "sent_ts": "2026-12-06T15:45:20.901194+07:00"
   },
   {
    "id": 1683,
@@ -13891,11 +13640,13 @@
      "example": "Attacking a key with x + 1 bits takes twice as much effort, so bits of security is a logarithmic scale."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 9,
-   "credibility": 5
+   "credibility": 5,
+   "msg_id": 1135,
+   "sent_ts": "2026-12-06T15:45:21.379176+07:00"
   },
   {
    "id": 1684,
@@ -13927,205 +13678,17 @@
      "example": "It is quite clear that we are running out of superlatives for this event."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 3,
    "urgency": 2,
    "scale": 9,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1136,
+   "sent_ts": "2026-12-06T15:45:21.925254+07:00"
   }
  ],
  "next_id": 1685,
  "vocab": [
-  {
-   "word": "crossover",
-   "thai": "การเปลี่ยนผ่านระหว่างรุ่นผลิตภัณฑ์",
-   "level": "B2",
-   "example": "The company expects crossover between CS-3 and CS-4 to happen in Q1 of 2027.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "disgruntled",
-   "thai": "ไม่พอใจหรือไม่สบอารมณ์",
-   "level": "C2",
-   "example": "A Windows 0-day was dropped by a disgruntled researcher.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "legitimate",
-   "thai": "ถูกต้องตามกฎหรือแบบแผน",
-   "level": "B2",
-   "example": "The exploit calls a legitimate Defender function for processing updates.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "hobbled",
-   "thai": "ถูกขัดขวางจนทำงานไม่สะดวก",
-   "level": "C1",
-   "example": "Justice systems were also hobbled by the disruption.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "blindsided",
-   "thai": "ถูกจู่โจมโดยไม่ทันตั้งตัว",
-   "level": "C1",
-   "example": "Statements make clear that the tech giant was blindsided by the outage.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "derailed",
-   "thai": "ทำให้หยุดชะงักหรือล้มเหลว",
-   "level": "C1",
-   "example": "The Supreme Court saw its legal work derailed.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "attestation",
-   "thai": "การรับรองความถูกต้อง",
-   "level": "C2",
-   "example": "PyPI displays per-file attestations to verify package origins.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "provenance",
-   "thai": "แหล่งที่มาประวัติความเป็นมา",
-   "level": "C1",
-   "example": "Digital attestations confirm the verifiable record of a release file's provenance.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "verifiable",
-   "thai": "ซึ่งสามารถตรวจสอบความถูกต้องได้",
-   "level": "C1",
-   "example": "Attestations provide a verifiable record of where the build file originated.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "prune",
-   "thai": "ตัดส่วนที่ไม่จำเป็นออก",
-   "level": "B2",
-   "example": "The release pruned the deprecated public API to simplify future maintenance.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "graceful",
-   "thai": "ที่ดำเนินไปอย่างราบรื่นหรือไม่ก่อให้เกิดความเสียหายรุนแรง",
-   "level": "B2",
-   "example": "The updated network protocol supports graceful failure on unreachable endpoints.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scarcity",
-   "thai": "ความขาดแคลน",
-   "level": "B2",
-   "example": "The company allegedly engineered scarcity by investing in startups that bought its GPUs.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "artificially",
-   "thai": "อย่างไม่เป็นธรรมชาติหรือโดยการปรุงแต่ง",
-   "level": "B2",
-   "example": "The report claims the supplier artificially inflated demand to clear excess inventory.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "circular",
-   "thai": "เป็นวงกลมหรือหมุนเวียนไปมา",
-   "level": "B2",
-   "example": "Executives pushed to reduce circular financing agreements with partner startups.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "lockstep",
-   "thai": "การเคลื่อนที่พร้อมเพรียงกันอย่างเคร่งครัด",
-   "level": "C1",
-   "example": "A GPU may execute groups of processing lanes in lockstep.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unified",
-   "thai": "รวมเป็นหนึ่งเดียว",
-   "level": "B2",
-   "example": "The legacy debugger forced independent memory models into one unified space.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "replicated",
-   "thai": "ทำซ้ำหรือลอกเลียนแบบผลลัพธ์",
-   "level": "C1",
-   "example": "Aviation officials hope positive trial results can be replicated nationwide.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "optimal",
-   "thai": "เหมาะสมที่สุดหรือดีที่สุด",
-   "level": "C1",
-   "example": "The scheduling algorithm identifies optimal flight routes to reduce fuel burn.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "conscientious",
-   "thai": "มีความรับผิดชอบสูงและรอบคอบ",
-   "level": "C1",
-   "example": "Air traffic controllers are conscientious professionals who must handle heavy workloads.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "stark",
    "thai": "ชัดเจนจนน่าตกใจหรือเข้มงวด",
@@ -18931,6 +18494,196 @@
    "thai": "ปิดทิ้ง หรือเพิกเฉย",
    "level": "B2",
    "example": "You can dismiss alert notifications on the web page.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "advisory",
+   "thai": "คำเตือนหรือประกาศแจ้งเตือนอย่างเป็นทางการ",
+   "level": "B2",
+   "example": "The advisory came after AI labs privately disclosed discoveries affecting current algorithms.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "omission",
+   "thai": "การละเว้น / สิ่งที่ถูกตัดออกไป",
+   "level": "C1",
+   "example": "The advisory points at your curves by omission.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "warranted",
+   "thai": "สมควรแก่เหตุ / มีเหตุผลอันควร",
+   "level": "C1",
+   "example": "He does not think the panic is warranted, but agrees the discovery is real and important.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "inflection point",
+   "thai": "จุดเปลี่ยนสำคัญ",
+   "level": "B2",
+   "example": "Data center power needs are at an inflection point.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "simultaneously",
+   "thai": "ในเวลาเดียวกัน, พร้อมกัน",
+   "level": "B2",
+   "example": "Operators are being asked to juggle all of these power architectures simultaneously.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "escalate",
+   "thai": "เพิ่มสูงขึ้นอย่างรวดเร็ว",
+   "level": "B2",
+   "example": "For operators moving into AI model training, that figure can escalate substantially.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "entropy",
+   "thai": "ความไม่แน่นอนหรือความสุ่มของข้อมูล",
+   "level": "C1",
+   "example": "Most of the entropy powering the random number generator was not being fed into the pool.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "enumerate",
+   "thai": "ระบุหรือแจกแจงทีละรายการ",
+   "level": "C1",
+   "example": "Every possible key was quickly enumerated once the bug became public.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "colloquial",
+   "thai": "เชิงภาษาพูดหรือไม่เป็นทางการ",
+   "level": "C1",
+   "example": "This is a huge difference, but it wouldn't mean that ECC is 'broken' in the colloquial sense.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "computation",
+   "thai": "การคำนวณ",
+   "level": "B2",
+   "example": "An attack would take as much computation as breaking AES with a key x bits long.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "logarithmic",
+   "thai": "เชิงลอการิทึม",
+   "level": "C1",
+   "example": "Attacking a key with x + 1 bits takes twice as much effort, so bits of security is a logarithmic scale.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "enshrined",
+   "thai": "ที่ถูกบรรจุไว้อย่างมั่นคง",
+   "level": "C1",
+   "example": "Hausfather noted that temperatures don't mean the world surpassed the goal enshrined in the Paris Agreement.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "superlatives",
+   "thai": "คำสรรเสริญหรือคำชมขั้นสูงสุด",
+   "level": "C2",
+   "example": "It is quite clear that we are running out of superlatives for this event.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tranche",
+   "thai": "งวดเงินทุน, ส่วนแบ่ง",
+   "level": "C1",
+   "example": "The capital was raised across two tranches, with company valuations at $26bn in the first tranche.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "proprietary",
+   "thai": "ที่มีกรรมสิทธิ์เฉพาะ, ซึ่งเป็นความลับทางการค้า",
+   "level": "C1",
+   "example": "A model trained on proprietary data improves with every loop.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "probe",
+   "thai": "ตรวจสอบ, สืบสวนอย่างละเอียด",
+   "level": "B2",
+   "example": "MPs probe the price of Britain's AI infrastructure ambitions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intruder",
+   "thai": "ผู้บุกรุก",
+   "level": "B2",
+   "example": "The delivery giant turns the same technology against intruders.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sabotage",
+   "thai": "การบ่อนทำลาย / ก่อวินาศกรรม",
+   "level": "B2",
+   "example": "NSA's policy decision to sabotage public cryptographic standards.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "manipulate",
+   "thai": "บงการหรือควบคุมจัดการอย่างไม่โปร่งใส",
+   "level": "B2",
+   "example": "This triggered an internal debate within NSA, culminating in NSA deciding to manipulate public standards.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
