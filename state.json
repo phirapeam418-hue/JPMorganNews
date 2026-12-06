@@ -13676,7 +13676,7 @@
    "thai": "ที่ถูกเสนอหรือวางแผนไว้",
    "level": "B2",
    "example": "The agreement was signed for two proposed data center campuses in India.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16566,7 +16566,7 @@
    "thai": "เริ่มต้น",
    "level": "B2",
    "example": "The agreement would run for 15 years, commencing between July 2028 and January 2029.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16886,7 +16886,7 @@
    "thai": "ที่สามารถตรวจสอบรายละเอียดหรือบัญชีได้",
    "level": "C1",
    "example": "Automated in-rack erasure gives you auditable proof of data destruction.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17146,7 +17146,7 @@
    "thai": "เล็กน้อยมากจนแทบไม่มีนัยสำคัญ",
    "level": "C1",
    "example": "This architectural improvement allows models to achieve the same quality up to three times faster with a negligible increase in parameters.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17476,7 +17476,7 @@
    "thai": "พิธีวางศิลาฤกษ์หรือเริ่มก่อสร้าง",
    "level": "B2",
    "example": "Proud to announce the groundbreaking of CHN-2 – a 24.8 MW facility.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18648,26 +18648,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6068987470140146919": {
-   "word": "fragmented",
-   "correct": 1
-  },
-  "6068987470140146920": {
-   "word": "malformed",
-   "correct": 1
-  },
-  "6068987470140146921": {
-   "word": "consultation",
-   "correct": 1
-  },
-  "6068987470140146922": {
-   "word": "stringent",
-   "correct": 3
-  },
-  "6068987470140146923": {
-   "word": "facility",
-   "correct": 2
-  },
   "6071349530354254673": {
    "word": "exceed",
    "correct": 1
@@ -18847,6 +18827,26 @@
   "6100455218049188630": {
    "word": "electrochemical",
    "correct": 3
+  },
+  "6102707017862873744": {
+   "word": "groundbreaking",
+   "correct": 2
+  },
+  "6102707017862873745": {
+   "word": "negligible",
+   "correct": 0
+  },
+  "6102707017862873746": {
+   "word": "commencing",
+   "correct": 0
+  },
+  "6102707017862873747": {
+   "word": "proposed",
+   "correct": 1
+  },
+  "6102707017862873748": {
+   "word": "auditable",
+   "correct": 2
   }
  },
  "fail": {
