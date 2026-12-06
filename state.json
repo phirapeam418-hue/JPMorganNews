@@ -1,20 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/offbeat/2026/10/12/pigeon-powered-internet-packet-goes-under-the-hammer-at-christies/5302526",
-  "https://blog.cloudflare.com/transformers-on-logpush/",
-  "https://z.ai/blog/glm-legal",
-  "https://jsomers.net/e-coli-chemotaxis/",
-  "https://purplesyringa.moe/blog/who-is-vfmaddrnd231pd/",
-  "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html",
-  "https://prophitt.me/writing/a-modern-web-app-in-c",
-  "https://www.tomshardware.com/tech-industry/cyber-security/unprecedented-cyberattack-cripples-supermarket-fridges-across-europe-as-hackers-activate-automatic-defrosting-delivery-and-store-prices-also-impacted-by-incident",
-  "https://app.getsupers.com/auto-research",
-  "https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html",
-  "https://github.com/prabanta-dev/janas",
-  "https://news.ycombinator.com/item?id=50059096",
-  "https://phreak.ing/",
-  "https://github.com/h0m3us3r/w1700k-sdr",
   "https://www.markround.com/blog/2026/zx-spectrum-intro",
   "https://doi.org/10.1111/acel.70751",
   "https://www.bbc.com/news/articles/c620r33plgppo",
@@ -3000,7 +2986,21 @@
   "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
   "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
   "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-  "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
+  "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "https://www.openbridge.no",
+  "https://dreamstation.systems/personal/dkimdebian.html",
+  "https://toolbox.rss.here.now/",
+  "https://blog.ovalerio.net/archives/3359",
+  "https://www.int08h.com/post/how-cooked-are-your-keys/",
+  "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+  "https://github.com/ActionRetro/nugget-linux",
+  "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+  "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+  "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+  "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+  "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+  "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
  ],
  "stories": [
   {
@@ -13236,7 +13236,8 @@
    "msg_id": 1112,
    "sent_ts": "2026-12-05T07:25:08.797855+07:00",
    "extra_links": [
-    "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "https://www.int08h.com/post/how-cooked-are-your-keys/"
    ]
   },
   {
@@ -13708,11 +13709,13 @@
      "example": "You can dismiss alert notifications on the web page."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 9,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1130,
+   "sent_ts": "2026-12-06T08:20:10.470890+07:00"
   },
   {
    "id": 1679,
@@ -13821,40 +13824,118 @@
    "urgency": 6,
    "scale": 7,
    "credibility": 8
+  },
+  {
+   "id": 1682,
+   "ts": "2026-12-06T08:21:01.702268+07:00",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "link": "https://dreamstation.systems/personal/dkimdebian.html",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Reveals that top domains still publish predictable Debian keys in DKIM DNS records, exposing email infrastructure to spoofing.",
+   "summary": "A security scan found that nearly one hundred top internet domains still use predictable cryptographic keys generated during a 2008 Debian OpenSSL flaw. This persistent misconfiguration allows malicious actors to forge validly signed emails for those organizations.",
+   "vocab": [
+    {
+     "word": "entropy",
+     "thai": "ความไม่แน่นอนหรือความสุ่มของข้อมูล",
+     "level": "C1",
+     "example": "Most of the entropy powering the random number generator was not being fed into the pool."
+    },
+    {
+     "word": "enumerate",
+     "thai": "ระบุหรือแจกแจงทีละรายการ",
+     "level": "C1",
+     "example": "Every possible key was quickly enumerated once the bug became public."
+    },
+    {
+     "word": "forge",
+     "thai": "ปลอมแปลง",
+     "level": "B2",
+     "example": "Attackers can easily forge mail that appears validly signed for the domain."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1683,
+   "ts": "2026-12-06T08:21:17.644821+07:00",
+   "title": "Cryptography rumors are getting more specific",
+   "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Provides specific technical context on recent elliptic curve cryptography concerns affecting infrastructure key security.",
+   "summary": "Recent cryptography rumors suggest a new theoretical attack reduces 256-bit elliptic curve security from 128 bits down to 85 bits. Although mounting such an attack remains prohibitively expensive, it reinforces recommendations to transition to 384-bit curves.",
+   "vocab": [
+    {
+     "word": "colloquial",
+     "thai": "เชิงภาษาพูดหรือไม่เป็นทางการ",
+     "level": "C1",
+     "example": "This is a huge difference, but it wouldn't mean that ECC is 'broken' in the colloquial sense."
+    },
+    {
+     "word": "computation",
+     "thai": "การคำนวณ",
+     "level": "B2",
+     "example": "An attack would take as much computation as breaking AES with a key x bits long."
+    },
+    {
+     "word": "logarithmic",
+     "thai": "เชิงลอการิทึม",
+     "level": "C1",
+     "example": "Attacking a key with x + 1 bits takes twice as much effort, so bits of security is a logarithmic scale."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 9,
+   "credibility": 5
+  },
+  {
+   "id": 1684,
+   "ts": "2026-12-06T08:21:17.644903+07:00",
+   "title": "An unprecedented El Niño is making a bad climate situation worse",
+   "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "General global weather patterns that have macro implications for cooling and grid stress, but lack direct operational specifics.",
+   "summary": "The World Meteorological Organization warned that an unprecedented 'super' El Niño will prolong extreme weather and record global temperatures into 2027. Climatologists reported that recent global temperature anomalies have shattered previous historical records.",
+   "vocab": [
+    {
+     "word": "anomaly",
+     "thai": "ความผิดปกติหรือค่าที่เบี่ยงเบนจากมาตรฐาน",
+     "level": "C1",
+     "example": "Copernicus data shows November beats the previous highest anomaly by more than one-quarter of a degree."
+    },
+    {
+     "word": "enshrined",
+     "thai": "ที่ถูกบรรจุไว้อย่างมั่นคง",
+     "level": "C1",
+     "example": "Hausfather noted that temperatures don't mean the world surpassed the goal enshrined in the Paris Agreement."
+    },
+    {
+     "word": "superlatives",
+     "thai": "คำสรรเสริญหรือคำชมขั้นสูงสุด",
+     "level": "C2",
+     "example": "It is quite clear that we are running out of superlatives for this event."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 9,
+   "credibility": 9
   }
  ],
- "next_id": 1682,
+ "next_id": 1685,
  "vocab": [
-  {
-   "word": "prospective",
-   "thai": "ที่อาจเกิดขึ้นในอนาคต",
-   "level": "B2",
-   "example": "If we successfully turn this pipeline of prospective customers into leases...",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "suitor",
-   "thai": "ผู้ขอซื้อกิจการหรือผู้สนใจร่วมทุน",
-   "level": "C2",
-   "example": "Another suitor could also make a financial bid for the cooling company.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sequentially",
-   "thai": "ตามลำดับเวลาต่อเนื่องกัน",
-   "level": "C1",
-   "example": "Q3 saw revenues of $231 million, up 10 percent sequentially and 70 percent year-on-year.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "crossover",
    "thai": "การเปลี่ยนผ่านระหว่างรุ่นผลิตภัณฑ์",
@@ -18820,6 +18901,36 @@
    "thai": "มาตรการแก้ขัดชั่วคราว",
    "level": "C1",
    "example": "Having an RSA-4096 key is a decent stop-gap at this point until you can upgrade to a quantum-safe key.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commit",
+   "thai": "การบันทึกการเปลี่ยนแปลงรหัสต้นฉบับลงระบบควบคุมเวอร์ชัน",
+   "level": "B2",
+   "example": "Repository navigation shows commit details for the project.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "switch",
+   "thai": "สลับหรือเปลี่ยนไปใช้อีกสิ่งหนึ่ง",
+   "level": "B2",
+   "example": "Switch default key type generated to ECDSA NISTP384.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dismiss",
+   "thai": "ปิดทิ้ง หรือเพิกเฉย",
+   "level": "B2",
+   "example": "You can dismiss alert notifications on the web page.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
