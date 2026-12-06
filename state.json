@@ -1,23 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/news/ntt-to-build-63bn-data-center-for-anthropic-in-japan-report/",
-  "https://www.datacenterdynamics.com/en/news/microsoft-unveils-azure-maia-300-says-chip-will-be-its-primary-inference-system/",
-  "https://www.datacenterdynamics.com/en/news/vivopower-starts-construction-at-42mw-mo-i-rana-data-center-in-norway/",
-  "https://www.datacenterdynamics.com/en/news/oracle-trucks-in-gas-to-support-operations-at-utah-and-texas-data-centers-report/",
-  "https://www.datacenterdynamics.com/en/news/t-mobile-cto-warns-spacex-that-it-takes-more-than-just-spectrum-to-build-a-network/",
-  "https://www.datacenterdynamics.com/en/videos/dcd-talk-critical-power-architectures-for-ai-data-centers-with-mehdi-rajehi-abb/",
-  "https://www.datacenterdynamics.com/en/news/chemical-firm-turns-data-center-operator-proposes-500mw-site-in-maharashtra-india/",
-  "https://www.datacenterdynamics.com/en/news/arvica-cloud-plans-liquid-cooled-modular-data-center-in-queensland-australia/",
-  "https://www.datacenterdynamics.com/en/product-news/veir-raises-110-million-series-c-to-accelerate-commercialization-of-superconducting-power-delivery-technology-for-ai-data-centers/",
-  "https://www.datacenterdynamics.com/en/marketwatch/cutting-through-the-noise-turning-operational-complexity-into-actionable-insight/",
-  "https://www.theregister.com/security/2026/10/13/123456-password-linked-to-denmark-data-breach-affecting-88m-people/5302726",
-  "https://www.theregister.com/on-prem/2026/10/13/european-datacenter-boom-threatens-higher-energy-bills-unless-governments-intervene/5302583",
-  "https://www.theregister.com/cyber-crime/2026/10/13/owner-of-fashion-brands-hobbs-and-whistles-joins-autumn-pwned-collection/5302752",
-  "https://www.theregister.com/public-sector/2026/10/13/uk-cabinet-office-takes-78m-hit-to-kill-off-recruitment-system/5302635",
-  "https://www.theregister.com/networks/2026/10/13/intel-optimizes-ipv6-networking-into-nothingness-say-users/5302622",
-  "https://www.theregister.com/public-sector/2026/10/13/home-office-asylum-ai-flunks-one-in-five-accuracy-checks/5302649",
-  "https://www.theregister.com/virtualization/2026/10/13/vmware-is-pushing-so-many-patches-it-thinks-users-need-new-tools-to-manage-the-flood-1/5302172",
   "https://github.com/rust-lang/rust/issues/164250",
   "https://pdftomp3.com/connect-ai/",
   "https://www.thehistoryblog.com/archives/77107",
@@ -3000,199 +2983,26 @@
   "https://viva.pressbooks.pub/openmusictheory/",
   "https://oleksgorpynich.com/blog/claude-drone",
   "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-  "https://github.com/benkrasnow/Two_photon_mesoscope"
+  "https://github.com/benkrasnow/Two_photon_mesoscope",
+  "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+  "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+  "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "https://www.dogatekin.com/blog/zurich-cryptogram/",
+  "https://ecdlp.live/",
+  "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+  "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+  "https://artie.com/careers",
+  "https://cactuscompute.com/blog/mirage",
+  "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+  "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+  "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+  "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
  ],
  "stories": [
-  {
-   "id": 1398,
-   "ts": "2026-11-23T00:30:47.963975+07:00",
-   "title": "Why the next phase of the data center buildout runs on light",
-   "link": "https://www.datacenterdynamics.com/en/opinions/why-the-next-phase-of-the-data-center-buildout-runs-on-light/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Directly explains the transition from copper to silicon photonics and co-packaged optics driven by AI cluster networking limits, which heavily impacts upcoming data center architectures.",
-   "summary": "AI cluster growth is pushing copper interconnects to physical distance limits at higher bandwidths, forcing data center operators toward optical networking and silicon photonics. This architectural shift addresses rack-scale power constraints and interconnect bottlenecks for future hyperscale deployments.",
-   "vocab": [
-    {
-     "word": "unprecedented",
-     "thai": "ที่ไม่เคยเกิดขึ้นมาก่อน",
-     "level": "B2",
-     "example": "The scale and pace of today’s data center buildout, while exciting, is unprecedented."
-    },
-    {
-     "word": "tradeoff",
-     "thai": "การแลกเปลี่ยนข้อดีข้อเสีย",
-     "level": "B2",
-     "example": "The tradeoff shifts from managing signal loss to managing how much power the optical layer itself draws."
-    },
-    {
-     "word": "waveguides",
-     "thai": "ท่อนำคลื่น (โครงสร้างนำคลื่นแสงหรือสัญญาณ)",
-     "level": "C1",
-     "example": "Silicon photonics removes the reach constraint outright by moving the data as infrared light through waveguides etched into silicon."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 919,
-   "sent_ts": "2026-11-23T15:55:53.240279+07:00"
-  },
-  {
-   "id": 1399,
-   "ts": "2026-11-23T00:30:47.964014+07:00",
-   "title": "Britain is hosting the AI boom, not owning it",
-   "link": "https://www.datacenterdynamics.com/en/opinions/britain-is-hosting-the-ai-boom-not-owning-it/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Covers European and UK data center sovereignty, cloud market concentration, and legal compliance (CLOUD Act), affecting long-term hosting strategy.",
-   "summary": "The UK is expanding data center investments from US tech giants, raising concerns over data sovereignty and legal control under the US CLOUD Act. Meanwhile, the EU proposes strict sovereignty rules requiring public sector cloud contracts to use European-owned infrastructure.",
-   "vocab": [
-    {
-     "word": "sovereignty",
-     "thai": "อธิปไตย หรือการมีอำนาจปกครองตนเอง",
-     "level": "C1",
-     "example": "It sets different sovereignty levels for public sector cloud contracts depending on the risk."
-    },
-    {
-     "word": "liquidation",
-     "thai": "การชำระบัญชีเพื่อปิดกิจการ",
-     "level": "C1",
-     "example": "A British provider built for public sector work had already gone into liquidation in 2022."
-    },
-    {
-     "word": "commitment",
-     "thai": "ข้อผูกพัน หรือพันธสัญญา",
-     "level": "B2",
-     "example": "Microsoft says it'll spend £22bn in the UK, the biggest commitment it has ever made there."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 921,
-   "sent_ts": "2026-11-23T15:55:54.255337+07:00"
-  },
-  {
-   "id": 1400,
-   "ts": "2026-11-23T00:32:00.461314+07:00",
-   "title": "I joined the NTP Pool, but not with my Stratum 1 Pi",
-   "link": "https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Offers practical infrastructure insights on time synchronization, network security, DDoS protection, and public Stratum 2 NTP deployment.",
-   "summary": "Jeff Geerling detailed his process of adding a public Stratum 2 NTP server to the global pool while shielding his local hardware clock. He highlighted operational risks such as persistent DDoS traffic and long-term public IP exposure.",
-   "vocab": [
-    {
-     "word": "caveat",
-     "thai": "ข้อควรระวัง",
-     "level": "C1",
-     "example": "There are two important caveats to keep in mind when joining the NTP pool."
-    },
-    {
-     "word": "decay",
-     "thai": "ค่อยๆ ลดลง",
-     "level": "B2",
-     "example": "NTP traffic directed at your IP address will slowly decay over time."
-    },
-    {
-     "word": "persistently",
-     "thai": "อย่างต่อเนื่องไม่ย่อท้อ",
-     "level": "C1",
-     "example": "A bad actor was persistently trying to overload the server for a month."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 9,
-   "msg_id": 922,
-   "sent_ts": "2026-11-23T15:55:54.735124+07:00"
-  },
-  {
-   "id": 1401,
-   "ts": "2026-11-23T00:32:00.461381+07:00",
-   "title": "Backblaze customers worried of personal data sale/sharing after policy update",
-   "link": "https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update/",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Cloud storage privacy policy updates directly impact enterprise data compliance, risk assessments, and vendor management.",
-   "summary": "Backblaze customers expressed concern over updated privacy terms regarding personal data sharing and usage. System administrators using cloud backup providers should review these policy updates to ensure regulatory compliance.",
-   "vocab": [
-    {
-     "word": "compliance",
-     "thai": "การปฏิบัติตามกฎระเบียบ",
-     "level": "C1",
-     "example": "Recent policy changes raised compliance questions for enterprise users."
-    },
-    {
-     "word": "privacy",
-     "thai": "ความเป็นส่วนตัว",
-     "level": "B2",
-     "example": "Customers expressed concern about potential changes to their data privacy."
-    },
-    {
-     "word": "policy",
-     "thai": "นโยบาย",
-     "level": "B2",
-     "example": "The cloud provider updated its privacy policy regarding user data."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 7,
-   "msg_id": 920,
-   "sent_ts": "2026-11-23T15:55:53.740410+07:00"
-  },
-  {
-   "id": 1402,
-   "ts": "2026-11-23T00:32:00.461401+07:00",
-   "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
-   "link": "https://simonwillison.net/2026/Nov/21/muru/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Introduces a novel Rust-based application server for Python workloads designed specifically for container runtime and Kubernetes scaling.",
-   "summary": "The creator of mod_wsgi released Muru, a new Rust-based application server for hosting Python WSGI and ASGI applications. It features built-in canary deployments, schedule overlays, and native Kubernetes integration.",
-   "vocab": [
-    {
-     "word": "tenant",
-     "thai": "ผู้เช่า / หน่วยใช้งานแยกส่วน",
-     "level": "C1",
-     "example": "The application server operates as a better tenant inside a container."
-    },
-    {
-     "word": "overlay",
-     "thai": "ชั้นซ้อนทับ",
-     "level": "C1",
-     "example": "The software applies configuration overlays on a predefined schedule."
-    },
-    {
-     "word": "polish",
-     "thai": "ขัดเกลา / ปรับปรุง",
-     "level": "B2",
-     "example": "He continues to polish the web server to ensure production reliability."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 9,
-   "msg_id": 923,
-   "sent_ts": "2026-11-23T15:55:55.248793+07:00"
-  },
   {
    "id": 1403,
    "ts": "2026-11-23T05:56:09.907345+07:00",
@@ -13719,9 +13529,117 @@
    "urgency": 3,
    "scale": 4,
    "credibility": 9
+  },
+  {
+   "id": 1688,
+   "ts": "2026-12-07T01:25:30.400251+07:00",
+   "title": "Why every CFO in the data center industry is suddenly worried about energy",
+   "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "Analysis of data center power constraints and grid interconnection queues directly affects long-term infrastructure planning and facility energization.",
+   "summary": "Data center operators are facing severe grid interconnection delays and project roadblocks that threaten investment returns. CFOs must now prioritize power availability as a core financial risk rather than treating it as a secondary facility issue.",
+   "vocab": [
+    {
+     "word": "intrinsic",
+     "thai": "ที่อยู่ภายใน, โดยเนื้อแท้",
+     "level": "C1",
+     "example": "While every CFO understands the intrinsic value of energy, few truly understand the immense challenges it creates."
+    },
+    {
+     "word": "interconnection",
+     "thai": "การเชื่อมต่อโครงข่ายเข้าด้วยกัน",
+     "level": "B2",
+     "example": "Grid interconnection queues are lengthening, often now measured in years rather than months."
+    },
+    {
+     "word": "underwriting",
+     "thai": "การประเมินและยอมรับความเสี่ยงทางการเงิน",
+     "level": "C2",
+     "example": "Queue timing and regulatory approvals carry costs that force more conservative underwriting."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 1689,
+   "ts": "2026-12-07T01:25:30.400351+07:00",
+   "title": "How fast can *you* break an elliptic curve?",
+   "link": "https://ecdlp.live/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Tracks the difficulty of breaking ECC curves relevant to TLS, SSH, and server security amid ongoing cryptographic weakness discussions.",
+   "summary": "A new live canary site tracks the operational work required to break various elliptic curve sizes using Pollard's rho algorithm. This provides visibility into real-world brute-force difficulty as industry conversations regarding curve vulnerabilities intensify.",
+   "vocab": [
+    {
+     "word": "canary",
+     "thai": "ระบบเตือนภัยล่วงหน้า",
+     "level": "B2",
+     "example": "A daily speedrun and live canary tracking how fast elliptic curves can actually be broken."
+    },
+    {
+     "word": "stepping stone",
+     "thai": "สะพานเชื่อมหรือก้าวทดสอบเบื้องต้น",
+     "level": "B2",
+     "example": "Smaller curves act as a legacy stepping stone toward larger cryptographic targets."
+    },
+    {
+     "word": "production",
+     "thai": "สภาพแวดล้อมที่ใช้งานจริง",
+     "level": "B2",
+     "example": "Curves like Ed25519 and P-256 serve as production canaries for enterprise crypto."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 7
+  },
+  {
+   "id": 1690,
+   "ts": "2026-12-07T01:25:30.400403+07:00",
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Relevant to DevOps and platform engineers building AI agent workflows and LLM tool integrations.",
+   "summary": "Google has updated its Gemini Interactions API to support mid-conversation system instructions without invalidating the prompt cache. This allows multi-turn agents to enforce dynamic operational rules and tool access while curbing latency and token expenses.",
+   "vocab": [
+    {
+     "word": "invalidating",
+     "thai": "ทำให้เป็นโมฆะหรือไม่ถูกต้อง",
+     "level": "C1",
+     "example": "Changing tools invalidates the prompt cache and increases cost."
+    },
+    {
+     "word": "precedence",
+     "thai": "สิทธิพิเศษในการได้รับการพิจารณาก่อนหรือความสำคัญเหนือกว่า",
+     "level": "C1",
+     "example": "It carries the same authority as your top-level prompt and takes precedence over user messages."
+    },
+    {
+     "word": "diagnostics",
+     "thai": "การตรวจหาสาเหตุหรือการวินิจฉัยปัญหา",
+     "level": "B2",
+     "example": "Recommend read-only diagnostics and do not allow further rollouts during a freeze."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
   }
  ],
- "next_id": 1688,
+ "next_id": 1691,
  "vocab": [
   {
    "word": "detached",
