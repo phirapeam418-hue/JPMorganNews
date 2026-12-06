@@ -1,15 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.markround.com/blog/2026/zx-spectrum-intro",
-  "https://doi.org/10.1111/acel.70751",
-  "https://www.bbc.com/news/articles/c620r33plgppo",
-  "https://arstechnica.com/health/2026/10/39-year-old-unvaccinated-woman-becomes-6th-measles-death-in-pennsylvania/",
-  "https://arstechnica.com/gaming/2026/10/report-epic-games-goes-all-in-on-ai-for-disney-collaboration/",
-  "https://arstechnica.com/gaming/2026/10/after-a-10-year-redemption-arc-no-mans-sky-is-coming-to-the-iphone-and-ipad/",
-  "https://arstechnica.com/health/2026/10/who-report-on-russian-lab-worker-death-highlights-key-uncertainty/",
-  "https://arstechnica.com/tech-policy/2026/10/anthropics-claude-ai-submitted-false-murder-tip-to-philadelphia-police/",
-  "https://arstechnica.com/gadgets/2026/10/russia-was-not-ready-for-the-data-center-war-it-started-with-ukraine/",
   "https://www.datacenterdynamics.com/en/news/ntt-to-build-63bn-data-center-for-anthropic-in-japan-report/",
   "https://www.datacenterdynamics.com/en/news/microsoft-unveils-azure-maia-300-says-chip-will-be-its-primary-inference-system/",
   "https://www.datacenterdynamics.com/en/news/vivopower-starts-construction-at-42mw-mo-i-rana-data-center-in-norway/",
@@ -3000,85 +2991,18 @@
   "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
   "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
   "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-  "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
+  "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+  "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+  "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+  "https://00f.net/2026/12/04/minisign2/",
+  "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "https://viva.pressbooks.pub/openmusictheory/",
+  "https://oleksgorpynich.com/blog/claude-drone",
+  "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+  "https://github.com/benkrasnow/Two_photon_mesoscope"
  ],
  "stories": [
-  {
-   "id": 1396,
-   "ts": "2026-11-22T16:03:16.694275+07:00",
-   "title": "Come for the science, stay for the big iron: Supercomputer admin on why he loves the job",
-   "link": "https://www.theregister.com/hpc/2026/11/22/come-for-the-science-stay-for-the-big-iron-supercomputer-admin-on-why-he-loves-the-job/5311247",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Covers active zero-day attacks on SharePoint, enterprise Azure Linux updates, and high-performance server hardware developments.",
-   "summary": "This news round-up reports on actively exploited zero-day vulnerabilities in on-premises SharePoint alongside new AI hardware rack releases. It also highlights developments in enterprise Linux operating systems and maintainer burnout in open-source projects.",
-   "vocab": [
-    {
-     "word": "immutable",
-     "thai": "ไม่สามารถเปลี่ยนแปลงได้",
-     "level": "C1",
-     "example": "Canonical aims to make the immutable OS standard in future releases."
-    },
-    {
-     "word": "excessive",
-     "thai": "มากเกินไป",
-     "level": "B2",
-     "example": "You can probably guess what he blames for the excessive workload."
-    },
-    {
-     "word": "mainstream",
-     "thai": "กระแสหลัก / เป็นที่ยอมรับแพร่หลาย",
-     "level": "B2",
-     "example": "Azure Linux is dressing itself up for mainstream enterprise workloads."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 909,
-   "sent_ts": "2026-11-22T16:03:17.199110+07:00"
-  },
-  {
-   "id": 1397,
-   "ts": "2026-11-22T16:03:17.199447+07:00",
-   "title": "Reversing the Next-Page Prefetcher in Skylake-X",
-   "link": "https://devsh0.github.io/microarchitecture,/intel,/computer-architecture/2026/11/17/reversing-the-next-page-prefetcher-in-skylake-x.html",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Provides technical analysis of CPU hardware prefetchers; useful for low-level performance tuning, but low urgency for daily ops.",
-   "summary": "A security researcher reverse engineered the next-page prefetcher logic inside Intel's Skylake-X CPU microarchitecture. The analysis demonstrates how modern processors speculatively load page translation entries to reduce memory access latency.",
-   "vocab": [
-    {
-     "word": "consecutive",
-     "thai": "ที่ต่อเนื่องกัน",
-     "level": "B2",
-     "example": "Stride prefetchers track consecutive memory accesses from the same instruction."
-    },
-    {
-     "word": "sophisticated",
-     "thai": "ซับซ้อน / มีการพัฒนาสูง",
-     "level": "B2",
-     "example": "Recent processors feature a much more sophisticated prefetch algorithm."
-    },
-    {
-     "word": "traverse",
-     "thai": "ข้ามผ่าน / เคลื่อนผ่าน",
-     "level": "C1",
-     "example": "Next-page prefetchers preload entries when software traverses memory pages predictably."
-    }
-   ],
-   "status": "sent",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9,
-   "msg_id": 926,
-   "sent_ts": "2026-11-23T15:55:56.705180+07:00"
-  },
   {
    "id": 1398,
    "ts": "2026-11-23T00:30:47.963975+07:00",
@@ -13685,20 +13609,120 @@
    "credibility": 9,
    "msg_id": 1136,
    "sent_ts": "2026-12-06T15:45:21.925254+07:00"
+  },
+  {
+   "id": 1685,
+   "ts": "2026-12-06T16:39:54.025205+07:00",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "OpenSSH is critical server infrastructure software, and adding post-quantum composite keys prepares systems for upcoming cryptographic standards.",
+   "summary": "OpenSSH has committed support for a composite ML-DSA 87 and ECDSA P-384 key type in ssh-keygen. This helps administrators test and adopt post-quantum hybrid keys for secure server administration.",
+   "vocab": [
+    {
+     "word": "composite",
+     "thai": "ที่ประกอบขึ้นจากหลายส่วน",
+     "level": "B2",
+     "example": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384."
+    },
+    {
+     "word": "fatal",
+     "thai": "ร้ายแรงถึงขั้นทำให้ระบบล้มเหลว",
+     "level": "B2",
+     "example": "The program returned a fatal error when an invalid key type was selected."
+    },
+    {
+     "word": "usage",
+     "thai": "วิธีใช้, คำแนะนำการใช้งาน",
+     "level": "B2",
+     "example": "The utility prints the standard usage command when run with incorrect parameters."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 10
+  },
+  {
+   "id": 1686,
+   "ts": "2026-12-06T16:39:54.025252+07:00",
+   "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+   "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Hardware CPU execution bugs affecting multithreading can cause performance degradation or system stalls in server and workstation fleets.",
+   "summary": "Intel confirmed an unfixable hardware flaw in several CPU generations that causes one logical thread to delay another sharing the same physical core. While Intel will not revise the silicon, motherboard firmware updates may help mitigate the issue.",
+   "vocab": [
+    {
+     "word": "erratum",
+     "thai": "ข้อผิดพลาดที่ระบุไว้ในเอกสารทางเทคนิค",
+     "level": "C2",
+     "example": "Intel marks the erratum as 'No Fix' for silicon."
+    },
+    {
+     "word": "mitigate",
+     "thai": "บรรเทา, ลดความรุนแรง",
+     "level": "B2",
+     "example": "Motherboard firmware updates may mitigate the problem."
+    },
+    {
+     "word": "negligible",
+     "thai": "เล็กน้อยมากจนไม่สำคัญ",
+     "level": "C1",
+     "example": "Some argue the real-world performance impact is negligible for most users."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1140,
+   "sent_ts": "2026-12-06T16:39:54.621634+07:00"
+  },
+  {
+   "id": 1687,
+   "ts": "2026-12-06T16:39:54.621793+07:00",
+   "title": "Minisign 2 Is Here",
+   "link": "https://00f.net/2026/12/04/minisign2/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Release of a file-signing tool version relevant to release engineering and DevOps pipeline verification, but not critical core infrastructure.",
+   "summary": "The creator of Minisign announced Minisign 2 to address future needs for software signing and post-quantum security. The lightweight tool remains widely used in certain open-source release pipelines.",
+   "vocab": [
+    {
+     "word": "viable",
+     "thai": "ที่ใช้การได้จริง",
+     "level": "B2",
+     "example": "PGP was the only viable option at the time."
+    },
+    {
+     "word": "payload",
+     "thai": "ข้อมูลหลักที่ส่งหรือประมวลผล",
+     "level": "B2",
+     "example": "It let you attach signed, human-readable data to the payload."
+    },
+    {
+     "word": "unforgeable",
+     "thai": "ไม่สามารถปลอมแปลงได้",
+     "level": "C1",
+     "example": "An unforgeable timestamp is bound directly to the signature."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 9
   }
  ],
- "next_id": 1685,
+ "next_id": 1688,
  "vocab": [
-  {
-   "word": "stark",
-   "thai": "ชัดเจนจนน่าตกใจหรือเข้มงวด",
-   "level": "C1",
-   "example": "Two new reports offered a stark reminder of how far the world remains from containing global warming.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "detached",
    "thai": "แยกตัวออกไปหรือไม่เชื่อมโยงกับความจริง",
@@ -18684,6 +18708,16 @@
    "thai": "บงการหรือควบคุมจัดการอย่างไม่โปร่งใส",
    "level": "B2",
    "example": "This triggered an internal debate within NSA, culminating in NSA deciding to manipulate public standards.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "erratum",
+   "thai": "ข้อผิดพลาดที่ระบุไว้ในเอกสารทางเทคนิค",
+   "level": "C2",
+   "example": "Intel marks the erratum as 'No Fix' for silicon.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
