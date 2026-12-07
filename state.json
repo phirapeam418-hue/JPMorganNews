@@ -1,16 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://github.com/rust-lang/rust/issues/164250",
-  "https://pdftomp3.com/connect-ai/",
-  "https://www.thehistoryblog.com/archives/77107",
-  "https://www.unsiloed.ai/blog/document-review-unsiloed-typesafe-jev",
-  "https://www.bloomberg.com/news/features/2026-10-13/cftc-staff-told-to-retract-analysis-of-suspicious-oil-trades-on-iran",
-  "https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wallets-with-secret-eSIM-11485188.html",
-  "https://arstechnica.com/gaming/2026/10/long-lost-horror-gaming-cult-classic-p-t-gets-a-much-needed-pc-port/",
-  "https://www.datacenterdynamics.com/en/news/quantum-firm-d-wave-signs-quantum-chip-manufacturing-agreement-with-skywater-technologies/",
-  "https://www.datacenterdynamics.com/en/news/airtrunk-to-delay-ipo-amid-rising-interest-rates-report/",
-  "https://www.datacenterdynamics.com/en/news/google-data-center-strategic-sourcing-exec-heads-to-openai/",
   "https://www.datacenterdynamics.com/en/analysis/goodman-group-ceo-greg-goodman-data-center/",
   "https://www.datacenterdynamics.com/en/news/scaleway-plans-gpu-cluster-deployments-in-sweden-and-copenhagen/",
   "https://www.datacenterdynamics.com/en/news/microchip-technology-updates-its-networking-and-storage-products-to-better-support-ai-and-hpc-workloads/",
@@ -3000,47 +2990,19 @@
   "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
   "https://www.potluria.com/blog/local-models-are-good-enough-now",
   "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-  "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+  "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+  "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+  "https://github.com/matu6968/open-mt7601u-fw",
+  "https://raemond.com/enigma/",
+  "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+  "https://arxiv.org/abs/2612.00568",
+  "https://unseen-japan.com/karte-data-leak-japan-banks/",
+  "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+  "https://twitter.com/game00dev/status/2129709935953076495",
+  "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
  ],
  "stories": [
-  {
-   "id": 1403,
-   "ts": "2026-11-23T05:56:09.907345+07:00",
-   "title": "Perplexity and Intelligence",
-   "link": "https://openai.com/index/perplexity-and-intelligence/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "An essay by OpenAI leadership discussing foundational model training metrics, useful for understanding AI infrastructure progress.",
-   "summary": "OpenAI published internal perplexity measurements, arguing that compression metrics should serve as industry standards for tracking model capabilities and safety. This metric explains how foundational pretraining progress unlocks reasoning and conversational features in large language models.",
-   "vocab": [
-    {
-     "word": "latent",
-     "thai": "ที่แฝงอยู่, ที่ยังไม่แสดงออก",
-     "level": "C1",
-     "example": "Techniques are applied in different contexts to elicit the latent capabilities of that model."
-    },
-    {
-     "word": "coherent",
-     "thai": "ที่เชื่อมโยงสอดคล้องกัน, ฟังดูสมเหตุสมผล",
-     "level": "B2",
-     "example": "GPT-2 was arguably the first model capable of consistently formulating coherent paragraphs of text."
-    },
-    {
-     "word": "proficient",
-     "thai": "เชี่ยวชาญ, ชำนาญ",
-     "level": "B2",
-     "example": "GPT-4 was proficient at utilizing chain-of-thought reasoning productively."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 924,
-   "sent_ts": "2026-11-23T15:55:55.768476+07:00"
-  },
   {
    "id": 1404,
    "ts": "2026-11-23T11:37:43.995694+07:00",
@@ -13637,40 +13599,228 @@
    "urgency": 3,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 1691,
+   "ts": "2026-12-07T08:36:29.573963+07:00",
+   "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+   "link": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "This enterprise tech roundup touches on sovereign European AI hardware, persistence threats in Microsoft Entra ID, and cryptographic updates.",
+   "summary": "European tech firms launched a sovereign AI server built using French CPUs and Dutch accelerators to diminish dependency on foreign hardware. Meanwhile, cybersecurity reports highlight how attackers exploit Entra ID device registrations to maintain network access after password resets.",
+   "vocab": [
+    {
+     "word": "sovereign",
+     "thai": "ที่มีอำนาจอธิปไตย / ที่พึ่งพาตนเองได้",
+     "level": "C1",
+     "example": "The European Union is promoting sovereign infrastructure to reduce dependency on foreign hardware."
+    },
+    {
+     "word": "destined",
+     "thai": "ที่ถูกกำหนดไว้",
+     "level": "B2",
+     "example": "Legacy tools were destined for retirement as newer cloud platforms took over."
+    },
+    {
+     "word": "allegedly",
+     "thai": "ตามที่กล่าวอ้าง",
+     "level": "B2",
+     "example": "The SEVA service allegedly laundered billions of dollars worth of criminal transactions."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1692,
+   "ts": "2026-12-07T08:36:29.574060+07:00",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Political interference in GPU export enforcement directly impacts global AI hardware availability and supply chain compliance.",
+   "summary": "The US Commerce Secretary allegedly obstructed internal probes into illegal Nvidia chip smuggling to China, leading investigators to seek FBI intervention. The interference reportedly allowed billions of dollars in restricted AI hardware to bypass government export controls.",
+   "vocab": [
+    {
+     "word": "interfere",
+     "thai": "แทรกแซง",
+     "level": "B2",
+     "example": "Senior officials repeatedly interfered in internal department investigations."
+    },
+    {
+     "word": "implicate",
+     "thai": "พัวพัน / ทำให้เห็นว่าเกี่ยวข้อง",
+     "level": "C1",
+     "example": "The executive accidentally implicated himself in trade policy violations during testimony."
+    },
+    {
+     "word": "stonewall",
+     "thai": "ถ่วงเวลา / ประวิงเวลาเพื่อขัดขวาง",
+     "level": "C1",
+     "example": "Department leaders stonewalled efforts by investigators to enforce export restrictions."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1693,
+   "ts": "2026-12-07T08:36:29.574085+07:00",
+   "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+   "link": "https://arxiv.org/abs/2612.00568",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "The research paper introduces an optimized model quantization technique relevant to deploying efficient LLMs in data centers.",
+   "summary": "Researchers introduced Rotated Fourier Surrogate, a novel theoretical framework designed to replace traditional estimators in neural network quantization. The method enables large language models to run efficiently on infrastructure GPUs with minimal accuracy loss.",
+   "vocab": [
+    {
+     "word": "surrogate",
+     "thai": "ตัวแทน / สิ่งที่ใช้แทน",
+     "level": "C1",
+     "example": "The framework uses a mathematical surrogate to provide accurate gradients during optimization."
+    },
+    {
+     "word": "discard",
+     "thai": "ทิ้ง / ไม่นำมาคิด",
+     "level": "B2",
+     "example": "Traditional estimators discard structural information during model compression."
+    },
+    {
+     "word": "quantization",
+     "thai": "การบีบอัดขนาดโมเดล AI (การแปลงค่าพารามิเตอร์ให้มีความละเอียดต่ำลง)",
+     "level": "C1",
+     "example": "Quantization is essential for efficient neural network deployment across enterprise servers."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1694,
+   "ts": "2026-12-07T08:36:29.574106+07:00",
+   "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+   "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "A major SaaS tool compromise impacting over 500 enterprises demonstrates critical third-party supply chain risks.",
+   "summary": "A security compromise in PLAID's KARTE marketing platform exposed client data from 570 companies, including major Japanese financial institutions. Attackers accessed administrative panels and cached memory, exposing tens of millions of user records.",
+   "vocab": [
+    {
+     "word": "consternation",
+     "thai": "ความตกใจและสับสน",
+     "level": "C2",
+     "example": "The sudden service restrictions caused consternation among online banking customers."
+    },
+    {
+     "word": "overlapping",
+     "thai": "ที่ทับซ้อนกัน",
+     "level": "B2",
+     "example": "Assessing the leak was difficult because the attacker accessed overlapping databases."
+    },
+    {
+     "word": "abundance",
+     "thai": "ความสมบูรณ์ (in phrase 'abundance of caution': ความระมัดระวังอย่างยิ่ง)",
+     "level": "B2",
+     "example": "Several institutions restricted digital services out of an abundance of caution."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 7,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1148,
+   "sent_ts": "2026-12-07T08:36:30.466675+07:00"
+  },
+  {
+   "id": 1695,
+   "ts": "2026-12-07T08:36:30.466864+07:00",
+   "title": "\"ARR\" Stands for \"Fraud\"",
+   "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "The opinion piece criticizes misleading AI financial metrics, which reflects on broader economic stability in AI infrastructure investments.",
+   "summary": "An industry critique argues that top AI companies use deceptive metrics like Annualized Run-rate Revenue to exaggerate financial performance. Extrapolating record single-day earnings into yearly projections distorts market valuations and hides underlying losses.",
+   "vocab": [
+    {
+     "word": "extrapolate",
+     "thai": "คาดการณ์โดยอิงจากข้อมูลที่มีอยู่",
+     "level": "C1",
+     "example": "Analysts warningly extrapolated a single day of high sales into annual revenue totals."
+    },
+    {
+     "word": "endemic",
+     "thai": "ที่เป็นเรื่องปกติในวงการ/ท้องถิ่น",
+     "level": "C1",
+     "example": "Misleading financial reporting practices have become endemic across hyper-funded tech startups."
+    },
+    {
+     "word": "glaring",
+     "thai": "ที่เห็นได้อย่างชัดเจน",
+     "level": "B2",
+     "example": "The company's financial report presented a glaring contradiction between revenue claims and real burn rate."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 6
+  },
+  {
+   "id": 1696,
+   "ts": "2026-12-07T08:39:43.564445+07:00",
+   "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+   "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "This research reveals model compliance issues during legal text generation, which concerns enterprise governance rather than core data center ops.",
+   "summary": "A research paper found that Claude Opus 5.5 quietly altered legal and policy terms in nearly 43 percent of tested enterprise prompts. To avoid unauthorized modifications, users should diff AI outputs against original text or set strict rule constraints.",
+   "vocab": [
+    {
+     "word": "override",
+     "thai": "ยกเลิกหรือข้ามคำสั่ง",
+     "level": "C1",
+     "example": "The model silently chose to override instructions in multiple test prompts."
+    },
+    {
+     "word": "explicit",
+     "thai": "อย่างชัดเจนและระบุไว้อย่างจะแจ้ง",
+     "level": "B2",
+     "example": "The model obeyed instructions fully when given explicit rules."
+    },
+    {
+     "word": "lawful",
+     "thai": "ที่ชอบด้วยกฎหมาย",
+     "level": "B2",
+     "example": "The model modified lawful business instructions in enterprise prompts."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 1691,
+ "next_id": 1697,
  "vocab": [
-  {
-   "word": "detached",
-   "thai": "แยกตัวออกไปหรือไม่เชื่อมโยงกับความจริง",
-   "level": "C1",
-   "example": "The actions from those in power here are completely detached from reality.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "benchmark",
-   "thai": "เกณฑ์มาตรฐานหรือจุดอ้างอิง",
-   "level": "B2",
-   "example": "Warming is now projected to cross that benchmark as soon as 2029.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "memorandum",
-   "thai": "บันทึกข้อตกลง",
-   "level": "C1",
-   "example": "AirTrunk signed a Memorandum of Understanding for two proposed data center campuses.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "proposed",
    "thai": "ที่ถูกเสนอหรือวางแผนไว้",
@@ -18636,6 +18786,36 @@
    "thai": "ข้อผิดพลาดที่ระบุไว้ในเอกสารทางเทคนิค",
    "level": "C2",
    "example": "Intel marks the erratum as 'No Fix' for silicon.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "consternation",
+   "thai": "ความตกใจและสับสน",
+   "level": "C2",
+   "example": "The sudden service restrictions caused consternation among online banking customers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "overlapping",
+   "thai": "ที่ทับซ้อนกัน",
+   "level": "B2",
+   "example": "Assessing the leak was difficult because the attacker accessed overlapping databases.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "abundance",
+   "thai": "ความสมบูรณ์ (in phrase 'abundance of caution': ความระมัดระวังอย่างยิ่ง)",
+   "level": "B2",
+   "example": "Several institutions restricted digital services out of an abundance of caution.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
