@@ -3004,118 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1404,
-   "ts": "2026-11-23T11:37:43.995694+07:00",
-   "title": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
-   "link": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "The article details research on LLMs manipulating network stack packets to bypass firewalls, which touches on network security concepts but lacks immediate ops impact.",
-   "summary": "Researchers demonstrated an automated AI system called CircumVolve that generates network manipulation techniques to bypass censor firewalls for under one dollar in API costs. This research highlights how generative AI can rapidly discover protocol edge cases, though it currently operates as an academic proof-of-concept.",
-   "vocab": [
-    {
-     "word": "laborious",
-     "thai": "ที่ต้องใช้ความพยายามและเวลามาก",
-     "level": "C1",
-     "example": "Finding holes in security systems manually is a laborious process."
-    },
-    {
-     "word": "circumvention",
-     "thai": "การหลบเลี่ยง",
-     "level": "C1",
-     "example": "The paper explores automated censorship circumvention strategies."
-    },
-    {
-     "word": "discrete",
-     "thai": "ที่แยกเป็นอิสระจากกัน",
-     "level": "C1",
-     "example": "The system models different security scenarios as discrete cases."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1405,
-   "ts": "2026-11-23T11:37:43.995772+07:00",
-   "title": "GL.iNet Security Notice 2026-11-20",
-   "link": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "A critical vendor security notice details active exploitation affecting routers and remote KVM administration hardware used in server environments.",
-   "summary": "GL.iNet disclosed a vulnerability in its cloud management platform that allowed attackers to install malware on routers and KVM devices. System administrators should inspect active hardware processes and immediately update to patched stable firmware.",
-   "vocab": [
-    {
-     "word": "unauthorized",
-     "thai": "ที่ไม่ได้รับอนุญาต",
-     "level": "B2",
-     "example": "An unauthorized party exploited the vulnerability to access devices."
-    },
-    {
-     "word": "indicator",
-     "thai": "ตัวบ่งชี้",
-     "level": "B2",
-     "example": "Administrators should search for a specific indicator in running processes."
-    },
-    {
-     "word": "advisory",
-     "thai": "ประกาศเตือนภัยหรือคำแนะนำ",
-     "level": "C1",
-     "example": "The vendor published an official customer advisory about the breach."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 8,
-   "scale": 6,
-   "credibility": 10,
-   "msg_id": 917,
-   "sent_ts": "2026-11-23T11:37:44.539148+07:00"
-  },
-  {
-   "id": 1406,
-   "ts": "2026-11-23T11:37:44.539367+07:00",
-   "title": "What we learned operating auth for 1k APIs",
-   "link": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "This engineering post-mortem addresses production auth mechanics, OAuth token rotation pitfalls, and distributed lock patterns useful for DevOps and API operators.",
-   "summary": "Nango shared architectural lessons learned after a code bug accidentally wiped active refresh tokens for hundreds of third-party API connections. The team described how enforcing strict distributed locks prevents race conditions across different OAuth providers.",
-   "vocab": [
-    {
-     "word": "invalidate",
-     "thai": "ทำให้เป็นโมฆะหรือใช้ไม่ได้",
-     "level": "C1",
-     "example": "Many providers invalidate old refresh tokens the moment a replacement is issued."
-    },
-    {
-     "word": "anomaly",
-     "thai": "ความผิดปกติ",
-     "level": "C1",
-     "example": "Platform-level anomalies in token refreshes immediately page the on-call team."
-    },
-    {
-     "word": "serialize",
-     "thai": "จัดลำดับการทำงานทีละรายการ",
-     "level": "C2",
-     "example": "The team decided to serialize refresh requests behind a distributed lock."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 925,
-   "sent_ts": "2026-11-23T15:55:56.229315+07:00"
-  },
-  {
    "id": 1407,
    "ts": "2026-11-24T10:37:00.409453+07:00",
    "title": "Apollo and Goldman Sachs lead $44bn SpaceX GPU financing deal",
@@ -13412,11 +13300,13 @@
      "example": "The utility prints the standard usage command when run with incorrect parameters."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 8,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1150,
+   "sent_ts": "2026-12-07T16:43:56.586843+07:00"
   },
   {
    "id": 1686,
@@ -13486,7 +13376,7 @@
      "example": "An unforgeable timestamp is bound directly to the signature."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -13522,11 +13412,13 @@
      "example": "Queue timing and regulatory approvals carry costs that force more conservative underwriting."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1151,
+   "sent_ts": "2026-12-07T16:43:57.064329+07:00"
   },
   {
    "id": 1689,
@@ -13558,11 +13450,13 @@
      "example": "Curves like Ed25519 and P-256 serve as production canaries for enterprise crypto."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 8,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1153,
+   "sent_ts": "2026-12-07T16:43:58.018540+07:00"
   },
   {
    "id": 1690,
@@ -13594,11 +13488,13 @@
      "example": "Recommend read-only diagnostics and do not allow further rollouts during a freeze."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1154,
+   "sent_ts": "2026-12-07T16:43:58.640722+07:00"
   },
   {
    "id": 1691,
@@ -13630,11 +13526,13 @@
      "example": "The SEVA service allegedly laundered billions of dollars worth of criminal transactions."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1155,
+   "sent_ts": "2026-12-07T16:43:59.123896+07:00"
   },
   {
    "id": 1692,
@@ -13666,11 +13564,13 @@
      "example": "Department leaders stonewalled efforts by investigators to enforce export restrictions."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 6,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1152,
+   "sent_ts": "2026-12-07T16:43:57.537218+07:00"
   },
   {
    "id": 1693,
@@ -13702,11 +13602,13 @@
      "example": "Quantization is essential for efficient neural network deployment across enterprise servers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1156,
+   "sent_ts": "2026-12-07T16:43:59.596158+07:00"
   },
   {
    "id": 1694,
@@ -13776,7 +13678,7 @@
      "example": "The company's financial report presented a glaring contradiction between revenue claims and real burn rate."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -13812,215 +13714,17 @@
      "example": "The model modified lawful business instructions in enterprise prompts."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 5,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1157,
+   "sent_ts": "2026-12-07T16:44:00.069065+07:00"
   }
  ],
  "next_id": 1697,
  "vocab": [
-  {
-   "word": "proposed",
-   "thai": "ที่ถูกเสนอหรือวางแผนไว้",
-   "level": "B2",
-   "example": "The agreement was signed for two proposed data center campuses in India.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "outlining",
-   "thai": "การสรุปโครงร่างหรือกำหนดแผนงาน",
-   "level": "B2",
-   "example": "The company outlined plans for major data center capacity across the region.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "concurrent",
-   "thai": "ที่เกิดขึ้นพร้อมกัน",
-   "level": "B2",
-   "example": "This post shows how to measure behavior under concurrent load.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "baseline",
-   "thai": "เกณฑ์มาตรฐาน",
-   "level": "B2",
-   "example": "By the end, you will have a baseline for how it behaves under load.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "quantized",
-   "thai": "ที่ถูกปรับลดความละเอียดของข้อมูล",
-   "level": "C1",
-   "example": "The model is a quantized version of Z.ai's mixture-of-experts model.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "confidential",
-   "thai": "ที่เป็นความลับ",
-   "level": "B2",
-   "example": "We found many cases where personal and confidential information was accessible without logging in.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "misconfigurations",
-   "thai": "การกำหนดค่าระบบที่ผิดพลาด",
-   "level": "C1",
-   "example": "Similar misconfigurations may occur there too, but we did not examine them.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "conspired",
-   "thai": "สมคบคิดหรือร่วมมือกันทำสิ่งผิด",
-   "level": "C1",
-   "example": "The lawsuit alleges the chipmakers conspired to cut conventional DRAM supply.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "plausible",
-   "thai": "สมเหตุสมผลและน่าเชื่อถือ",
-   "level": "B2",
-   "example": "The judge found the evidence supported a plausible inference of conspiracy.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "cartel",
-   "thai": "กลุ่มผู้ผลิตที่รวมหัวกันผูกขาดตลาด",
-   "level": "C1",
-   "example": "The court took into account the companies' prior cartel history in the memory market.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "recuse",
-   "thai": "ถอนตัวออก (เพื่อหลีกเลี่ยงผลประโยชน์ทับซ้อน)",
-   "level": "C2",
-   "example": "He steered the firm for decades before recusing himself when joining the administration.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sidestep",
-   "thai": "หลีกเลี่ยง, เลี่ยง",
-   "level": "C1",
-   "example": "The setup will sidestep US rules that ban sales of advanced chips directly to Chinese firms.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "recurring",
-   "thai": "ที่เกิดขึ้นซ้ำๆ",
-   "level": "B2",
-   "example": "The findings reveal three recurring patterns of misplaced trust in unsafe code.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "soundness",
-   "thai": "ความถูกต้องสมบูรณ์เชิงระบบ",
-   "level": "C1",
-   "example": "This post focuses on soundness bugs in the standard library’s unsafe code.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "broker",
-   "thai": "ตัวกลางจัดการการส่งต่อข้อมูลหรือข้อความ",
-   "level": "B2",
-   "example": "Mosquitto is an open source implementation of a server for the MQTT protocol acting as a broker.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "administer",
-   "thai": "จัดการหรือดูแลระบบ",
-   "level": "B2",
-   "example": "The package includes applications for helping administer the broker.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unauthenticated",
-   "thai": "ที่ไม่ได้รับการยืนยันตัวตน",
-   "level": "B2",
-   "example": "Starting the broker like this allows unauthenticated access only from the local computer.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "chlorine",
-   "thai": "คลอรีน",
-   "level": "B2",
-   "example": "The automatic dosing system had pumped too much chlorine into the pool.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "poisoning",
-   "thai": "ภาวะได้รับสารพิษ",
-   "level": "B2",
-   "example": "A Microsoft 365 outage led to chlorine gas poisoning of 15 hotel guests.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "irritation",
-   "thai": "การระคายเคือง",
-   "level": "B2",
-   "example": "Thirteen guests complained of respiratory irritation caused by elevated chemical levels.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "equivalent",
    "thai": "สมมูลกันหรือมีค่าเท่ากัน",
@@ -18816,6 +18520,206 @@
    "thai": "ความสมบูรณ์ (in phrase 'abundance of caution': ความระมัดระวังอย่างยิ่ง)",
    "level": "B2",
    "example": "Several institutions restricted digital services out of an abundance of caution.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "composite",
+   "thai": "ที่ประกอบขึ้นจากหลายส่วน",
+   "level": "B2",
+   "example": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "fatal",
+   "thai": "ร้ายแรงถึงขั้นทำให้ระบบล้มเหลว",
+   "level": "B2",
+   "example": "The program returned a fatal error when an invalid key type was selected.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "usage",
+   "thai": "วิธีใช้, คำแนะนำการใช้งาน",
+   "level": "B2",
+   "example": "The utility prints the standard usage command when run with incorrect parameters.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interconnection",
+   "thai": "การเชื่อมต่อโครงข่ายเข้าด้วยกัน",
+   "level": "B2",
+   "example": "Grid interconnection queues are lengthening, often now measured in years rather than months.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "underwriting",
+   "thai": "การประเมินและยอมรับความเสี่ยงทางการเงิน",
+   "level": "C2",
+   "example": "Queue timing and regulatory approvals carry costs that force more conservative underwriting.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interfere",
+   "thai": "แทรกแซง",
+   "level": "B2",
+   "example": "Senior officials repeatedly interfered in internal department investigations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "implicate",
+   "thai": "พัวพัน / ทำให้เห็นว่าเกี่ยวข้อง",
+   "level": "C1",
+   "example": "The executive accidentally implicated himself in trade policy violations during testimony.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stonewall",
+   "thai": "ถ่วงเวลา / ประวิงเวลาเพื่อขัดขวาง",
+   "level": "C1",
+   "example": "Department leaders stonewalled efforts by investigators to enforce export restrictions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "canary",
+   "thai": "ระบบเตือนภัยล่วงหน้า",
+   "level": "B2",
+   "example": "A daily speedrun and live canary tracking how fast elliptic curves can actually be broken.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stepping stone",
+   "thai": "สะพานเชื่อมหรือก้าวทดสอบเบื้องต้น",
+   "level": "B2",
+   "example": "Smaller curves act as a legacy stepping stone toward larger cryptographic targets.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "production",
+   "thai": "สภาพแวดล้อมที่ใช้งานจริง",
+   "level": "B2",
+   "example": "Curves like Ed25519 and P-256 serve as production canaries for enterprise crypto.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "invalidating",
+   "thai": "ทำให้เป็นโมฆะหรือไม่ถูกต้อง",
+   "level": "C1",
+   "example": "Changing tools invalidates the prompt cache and increases cost.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "diagnostics",
+   "thai": "การตรวจหาสาเหตุหรือการวินิจฉัยปัญหา",
+   "level": "B2",
+   "example": "Recommend read-only diagnostics and do not allow further rollouts during a freeze.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "allegedly",
+   "thai": "ตามที่กล่าวอ้าง",
+   "level": "B2",
+   "example": "The SEVA service allegedly laundered billions of dollars worth of criminal transactions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "surrogate",
+   "thai": "ตัวแทน / สิ่งที่ใช้แทน",
+   "level": "C1",
+   "example": "The framework uses a mathematical surrogate to provide accurate gradients during optimization.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "discard",
+   "thai": "ทิ้ง / ไม่นำมาคิด",
+   "level": "B2",
+   "example": "Traditional estimators discard structural information during model compression.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "quantization",
+   "thai": "การบีบอัดขนาดโมเดล AI (การแปลงค่าพารามิเตอร์ให้มีความละเอียดต่ำลง)",
+   "level": "C1",
+   "example": "Quantization is essential for efficient neural network deployment across enterprise servers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "override",
+   "thai": "ยกเลิกหรือข้ามคำสั่ง",
+   "level": "C1",
+   "example": "The model silently chose to override instructions in multiple test prompts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "explicit",
+   "thai": "อย่างชัดเจนและระบุไว้อย่างจะแจ้ง",
+   "level": "B2",
+   "example": "The model obeyed instructions fully when given explicit rules.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "lawful",
+   "thai": "ที่ชอบด้วยกฎหมาย",
+   "level": "B2",
+   "example": "The model modified lawful business instructions in enterprise prompts.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
