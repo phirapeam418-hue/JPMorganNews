@@ -14712,7 +14712,7 @@
    "thai": "การหยุดพักชั่วคราว, การผ่อนคลายความตึงเครียด",
    "level": "C2",
    "example": "Admins had a brief weekend respite before fielding questions about downed systems.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15962,7 +15962,7 @@
    "thai": "การแลกเปลี่ยนข้อดีข้อเสีย",
    "level": "B2",
    "example": "The tradeoff shifts from managing signal loss to managing how much power the optical layer itself draws.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17312,7 +17312,7 @@
    "thai": "เกี่ยวกับสิ่งแวดล้อม",
    "level": "B2",
    "example": "Ministers point to project-level environmental checks.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17512,7 +17512,7 @@
    "thai": "ดัชนีชี้วัดหรือสัญญาณบ่งชี้ (เช่น ภัยคุกคามทางไซเบอร์)",
    "level": "B2",
    "example": "Indicators, YARA rules and a MITRE mapping close the post.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19202,7 +19202,7 @@
    "thai": "พัวพัน / ทำให้เห็นว่าเกี่ยวข้อง",
    "level": "C1",
    "example": "The executive accidentally implicated himself in trade policy violations during testimony.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19384,26 +19384,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6071349530354254673": {
-   "word": "exceed",
-   "correct": 1
-  },
-  "6071349530354254674": {
-   "word": "corruption",
-   "correct": 1
-  },
-  "6071349530354254675": {
-   "word": "exploratory",
-   "correct": 3
-  },
-  "6071349530354254676": {
-   "word": "struggle",
-   "correct": 0
-  },
-  "6071349530354254677": {
-   "word": "chlorine",
-   "correct": 2
-  },
   "6075700581333205844": {
    "word": "giant",
    "correct": 2
@@ -19582,6 +19562,26 @@
   },
   "6102707017862873748": {
    "word": "auditable",
+   "correct": 2
+  },
+  "6104808115864078244": {
+   "word": "implicate",
+   "correct": 1
+  },
+  "6104808115864078245": {
+   "word": "environmental",
+   "correct": 0
+  },
+  "6104808115864078246": {
+   "word": "indicators",
+   "correct": 3
+  },
+  "6104808115864078247": {
+   "word": "tradeoff",
+   "correct": 2
+  },
+  "6104808115864078248": {
+   "word": "respite",
    "correct": 2
   }
  },
