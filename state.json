@@ -14902,7 +14902,7 @@
    "thai": "ความยืดหยุ่นทนทานต่อความล้มเหลว",
    "level": "C1",
    "example": "Co-packaged optical networking improves system resiliency and lowers overall power consumption.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17202,7 +17202,7 @@
    "thai": "คาบสมุทร",
    "level": "B2",
    "example": "The operator plans to build a facility on a peninsula on the country's southeast coast.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17432,7 +17432,7 @@
    "thai": "ยื่นซองประมูล",
    "level": "C1",
    "example": "No other companies tendered for the work.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18062,7 +18062,7 @@
    "thai": "อย่างรวดเร็วและมีประสิทธิภาพ",
    "level": "C1",
    "example": "Industry and government need to expeditiously upgrade digital infrastructure.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18702,7 +18702,7 @@
    "thai": "ตัวแทน / สิ่งที่ใช้แทน",
    "level": "C1",
    "example": "The framework uses a mathematical surrogate to provide accurate gradients during optimization.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19054,26 +19054,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6075700581333205844": {
-   "word": "giant",
-   "correct": 2
-  },
-  "6075700581333205845": {
-   "word": "gantry",
-   "correct": 3
-  },
-  "6075700581333205846": {
-   "word": "investigate",
-   "correct": 1
-  },
-  "6075700581333205847": {
-   "word": "equity",
-   "correct": 1
-  },
-  "6075700581333205848": {
-   "word": "inauguration",
-   "correct": 2
-  },
   "6077952381146891233": {
    "word": "convergence",
    "correct": 2
@@ -19253,6 +19233,26 @@
   "6104808115864078248": {
    "word": "respite",
    "correct": 2
+  },
+  "6107044629889156638": {
+   "word": "expeditiously",
+   "correct": 2
+  },
+  "6107044629889156639": {
+   "word": "resiliency",
+   "correct": 3
+  },
+  "6107044629889156640": {
+   "word": "peninsula",
+   "correct": 0
+  },
+  "6107044629889156641": {
+   "word": "tendered",
+   "correct": 3
+  },
+  "6107044629889156642": {
+   "word": "surrogate",
+   "correct": 1
   }
  },
  "fail": {
