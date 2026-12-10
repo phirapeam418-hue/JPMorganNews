@@ -3004,703 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1444,
-   "ts": "2026-11-26T03:49:16.844382+07:00",
-   "title": "GDS Holdings posts 10 percent net revenue increase YoY, revises down capex expectations",
-   "link": "https://www.datacenterdynamics.com/en/news/gds-holdings-posts-10-percent-net-revenue-increase-yoy-revises-down-capex-expectations/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Official financial results showing capex cut for major Asian data center provider GDS.",
-   "summary": "Chinese data center provider GDS Holdings reported a 10% year-on-year revenue increase but lowered its full-year capex forecast by 20%. The reduced spending guidance highlights ongoing market adjustments despite rising facility utilization and strong new bookings.",
-   "vocab": [
-    {
-     "word": "backlog",
-     "thai": "งานคั่งค้าง / ยอดสั่งซื้อรอส่งมอบ",
-     "level": "B2",
-     "example": "The company continued to deliver on its backlog and increase utilization."
-    },
-    {
-     "word": "disciplined",
-     "thai": "มีระเบียบวินัย / เคร่งครัด",
-     "level": "B2",
-     "example": "We delivered another quarter of solid results underpinned by our disciplined execution."
-    },
-    {
-     "word": "guidance",
-     "thai": "การคาดการณ์แนวโน้มธุรกิจล่วงหน้า",
-     "level": "B2",
-     "example": "GDS said it expects its capex to be around $1.2 billion, compared to the $1.5bn capex guidance it communicated last quarter."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1445,
-   "ts": "2026-11-26T03:49:16.844460+07:00",
-   "title": "Ohio regulators approve up to 800MW gas plant set to power EdgeConneX data center in Pickaway County",
-   "link": "https://www.datacenterdynamics.com/en/news/ohio-regulators-approve-up-to-800mw-gas-plant-set-to-power-edgeconnex-data-center-in-pickaway-county/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Directly impacts data center power siting and highlights local pushback against behind-the-meter gas plants.",
-   "summary": "Ohio regulators approved an 800MW natural gas plant to power an EdgeConneX facility, overruling local voters who opposed the project. The decision illustrates how data center operators are increasingly turning to dedicated fossil-fuel plants to bypass grid interconnect delays.",
-   "vocab": [
-    {
-     "word": "statutory",
-     "thai": "ตามที่กฎหมายบัญญัติ",
-     "level": "C1",
-     "example": "The developer met a statutory requirement that the project is in the public interest."
-    },
-    {
-     "word": "referendum",
-     "thai": "การลงประชามติ",
-     "level": "B2",
-     "example": "Local residents were able to gather enough signatures to force a referendum."
-    },
-    {
-     "word": "asserted",
-     "thai": "ยืนยัน / อ้างสิทธิ์อย่างหนักแน่น",
-     "level": "B2",
-     "example": "They asserted that they have the ultimate authority to issue the permit."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1446,
-   "ts": "2026-11-26T03:49:16.844477+07:00",
-   "title": "Sponsored: The case for an integrated power and cooling approach for AI workloads",
-   "link": "https://www.datacenterdynamics.com/en/opinions/the-case-for-an-integrated-power-and-cooling-approach-for-ai-workloads/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Sponsored technical article discussing high-density power distribution and liquid cooling integration.",
-   "summary": "Modern AI clusters drawing 40kW to over 140kW per rack require operators to closely unify electrical distribution with liquid cooling. Integrating these systems helps mitigate voltage sags, thermal throttling, and downtime caused by sudden workload power spikes.",
-   "vocab": [
-    {
-     "word": "decoupled",
-     "thai": "แยกขาดจากกัน",
-     "level": "C1",
-     "example": "For decades, infrastructure operated on a decoupled engineering model."
-    },
-    {
-     "word": "transient",
-     "thai": "ชั่วขณะ / เกิดขึ้นระยะสั้นๆ",
-     "level": "C1",
-     "example": "These rapid load swings introduce severe transient voltage sags and harmonics."
-    },
-    {
-     "word": "throttling",
-     "thai": "การจำกัดหรือหรี่ความเร็วลง",
-     "level": "B2",
-     "example": "Treating power and cooling as isolated components introduces thermal throttling."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 7,
-   "credibility": 6
-  },
-  {
-   "id": 1447,
-   "ts": "2026-11-26T03:49:16.844504+07:00",
-   "title": "Promera acquires Irish electrical contractor B&G to expand data center offering",
-   "link": "https://www.datacenterdynamics.com/en/news/promera-acquires-irish-electrical-contractor-bg-to-expand-data-center-offering/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "M&A move expanding data center power and switchgear electrical contracting services.",
-   "summary": "Critical infrastructure provider Promera acquired Irish electrical contractor B&G Energy to broaden its electrical installation and switchgear services. This acquisition allows Promera to offer more comprehensive power delivery and fit-out capabilities for data center builds.",
-   "vocab": [
-    {
-     "word": "switchgear",
-     "thai": "อุปกรณ์สวิตช์ตัดตอนและควบคุมไฟฟ้า",
-     "level": "B2",
-     "example": "The company supplies associated control systems that integrate electrical switchgear."
-    },
-    {
-     "word": "complement",
-     "thai": "ส่งเสริม / เติมเต็มซึ่งกันและกัน",
-     "level": "B2",
-     "example": "Their technical expertise and established relationships complement our existing services."
-    },
-    {
-     "word": "bolster",
-     "thai": "เสริมกำลัง / เสริมความแข็งแกร่ง",
-     "level": "B2",
-     "example": "Since then, it has made several acquisitions to bolster its position in the market."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1448,
-   "ts": "2026-11-26T03:50:53.087603+07:00",
-   "title": "US Army offers more land to private AI data centers, across nine sites - must include power generation",
-   "link": "https://www.datacenterdynamics.com/en/news/us-army-offers-more-land-to-private-ai-data-centers-across-nine-sites-must-include-power-generation/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Significant land release by the US Army requiring behind-the-meter generation and 14 days of microgrid resiliency for AI data centers.",
-   "summary": "The US Army released an RFP offering land across nine military sites for private data center development with mandatory on-site power generation. The contracts require resilient power capable of running off-grid within one hour and lasting at least 14 continuous days.",
-   "vocab": [
-    {
-     "word": "resilient",
-     "thai": "ที่สามารถฟื้นตัวหรือทนทานต่อสภาวะวิกฤตได้ดี",
-     "level": "B2",
-     "example": "Power proposals must include the provision of resilient power within one hour of a grid outage."
-    },
-    {
-     "word": "parcel",
-     "thai": "แปลงที่ดิน",
-     "level": "B2",
-     "example": "The parcels of land available span Blue Grass Army Depot and several other bases."
-    },
-    {
-     "word": "procurement",
-     "thai": "การจัดซื้อจัดจ้าง",
-     "level": "C1",
-     "example": "The procurement notice removed documents for Fort McCoy, limiting information on the sites."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1449,
-   "ts": "2026-11-26T03:50:53.087630+07:00",
-   "title": "Three data center projects planned around Phoenix, Arizona",
-   "link": "https://www.datacenterdynamics.com/en/news/three-data-center-projects-planned-around-phoenix-arizona/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Local site development and zoning updates for multiple large facilities in the major Phoenix data center cluster.",
-   "summary": "Developers have proposed three major data center campuses around Phoenix, Arizona, totaling hundreds of megawatts of new capacity. The projects feature on-site natural gas generation, battery storage systems, and closed-loop cooling to navigate regional power and water limitations.",
-   "vocab": [
-    {
-     "word": "fruition",
-     "thai": "การบรรลุผลสำเร็จหรือเป็นรูปธรรม",
-     "level": "C1",
-     "example": "The commercial hub was first proposed in 2011 but never brought to fruition."
-    },
-    {
-     "word": "earmarked",
-     "thai": "ถูกกำหนดหรือจัดสรรไว้สำหรับวัตถุประสงค์เฉพาะ",
-     "level": "B2",
-     "example": "The site was previously earmarked for a large commercial wholesale hub."
-    },
-    {
-     "word": "amend",
-     "thai": "แก้ไขหรือปรับปรุงข้อกำหนด",
-     "level": "B2",
-     "example": "Developers are seeking to amend a portion of a previously approved Planned Area Development."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1450,
-   "ts": "2026-11-26T03:50:53.087670+07:00",
-   "title": "Man charged over explosion at electrical substation serving Apple data center in Mesa, Arizona",
-   "link": "https://www.datacenterdynamics.com/en/news/man-charged-over-explosion-at-electrical-substation-serving-apple-data-center-in-mesa-arizona/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Physical security incident and bombing attack on utility substation infrastructure powering an Apple hyperscale facility.",
-   "summary": "A man has been charged for planting an explosive device that detonated at an electrical substation dedicated to Apple's Mesa data center. While the attack caused substantial damage to electrical equipment, the suspect was injured and subsequently arrested.",
-   "vocab": [
-    {
-     "word": "indicted",
-     "thai": "ถูกสั่งฟ้องหรือกล่าวหาอย่างเป็นทางการในคดีอาญา",
-     "level": "C1",
-     "example": "The suspect has been indicted by a grand jury on five felony charges."
-    },
-    {
-     "word": "improvised",
-     "thai": "ที่ประดิษฐ์ขึ้นชั่วคราวหรือดัดแปลงจากของใกล้ตัว",
-     "level": "B2",
-     "example": "He attempted to place an improvised explosive device onto an electrical breaker."
-    },
-    {
-     "word": "faulty",
-     "thai": "ชำรุด มีตำหนิ หรือทำงานผิดปกติ",
-     "level": "B2",
-     "example": "A previous fire at the facility was thought to have originated in a faulty solar panel."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 3,
-   "credibility": 9
-  },
-  {
-   "id": 1451,
-   "ts": "2026-11-26T03:53:49.367953+07:00",
-   "title": "Microsoft's NTLM security changes trip up third-party logins",
-   "link": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Authentication updates in Windows environments can disrupt third-party logins and enterprise directory services.",
-   "summary": "Microsoft adjusted its NTLM authentication protocol, resulting in login failures across some non-Microsoft platforms. Systems engineers must verify legacy authentication setups to prevent unexpected user lockouts.",
-   "vocab": [
-    {
-     "word": "trip up",
-     "thai": "ทำให้สะดุดหรือเกิดข้อผิดพลาด",
-     "level": "B2",
-     "example": "Microsoft's NTLM security changes trip up third-party logins across multiple systems."
-    },
-    {
-     "word": "implemented",
-     "thai": "นำไปปฏิบัติหรือติดตั้งใช้งาน",
-     "level": "B2",
-     "example": "Authentication problems may occur if an external vendor implemented the standard incorrectly."
-    },
-    {
-     "word": "excessive",
-     "thai": "มากเกินไป",
-     "level": "B2",
-     "example": "A kernel developer stepped down after struggling with an excessive workload."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 962,
-   "sent_ts": "2026-11-26T10:50:27.395094+07:00"
-  },
-  {
-   "id": 1452,
-   "ts": "2026-11-26T03:53:49.367986+07:00",
-   "title": "HP sees premium-priced AI PCs as its meal ticket in a shrinking market",
-   "link": "https://www.theregister.com/personal-tech/2026/11/25/hp-sees-premium-priced-ai-pcs-as-its-meal-ticket-in-a-shrinking-market/5312174",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "PC vendor pricing and marketing strategies do not directly alter backend data center operations.",
-   "summary": "HP is targeting premium AI personal computers to protect profit margins as global PC demand weakens. While this highlights edge AI adoption, it does not change day-to-day server or infrastructure needs.",
-   "vocab": [
-    {
-     "word": "shrinking",
-     "thai": "ที่กำลังหดตัวหรือลดลง",
-     "level": "B2",
-     "example": "HP relies on high-end hardware to maintain revenue in a shrinking market."
-    },
-    {
-     "word": "premium-priced",
-     "thai": "ที่มีราคาสูงเป็นพิเศษ",
-     "level": "B2",
-     "example": "Hardware manufacturers are launching premium-priced systems to capture AI spending."
-    },
-    {
-     "word": "overcome",
-     "thai": "เอาชนะหรือก้าวข้ามอุปสรรค",
-     "level": "B2",
-     "example": "Local companies look for new software tools to overcome severe hardware restrictions."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1453,
-   "ts": "2026-11-26T03:53:49.368001+07:00",
-   "title": "US Treasury financial crimes unit becomes latest fed breach victim",
-   "link": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "A high-profile federal breach underscores persistent threat actor activity against administrative infrastructure.",
-   "summary": "The US financial crimes bureau took systems offline following an unauthorized network intrusion. The resulting disruption forced the agency to postpone official regulatory filing deadlines.",
-   "vocab": [
-    {
-     "word": "unauthorized",
-     "thai": "ที่ไม่ได้รับอนุญาต",
-     "level": "B2",
-     "example": "Officials took systems offline while investigating unauthorized access to the network."
-    },
-    {
-     "word": "extends",
-     "thai": "ขยายเวลาออกไป",
-     "level": "B2",
-     "example": "The regulator extends deadlines for companies while remediating the server breach."
-    },
-    {
-     "word": "intruders",
-     "thai": "ผู้บุกรุก",
-     "level": "B2",
-     "example": "Intruders don't always need to exploit bugs to break into sensitive systems."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1454,
-   "ts": "2026-11-26T03:53:49.368029+07:00",
-   "title": "Microsoft fixes Office dialog that had nothing to say and wouldn't go away",
-   "link": "https://www.theregister.com/software/2026/11/25/microsoft-fixes-office-dialog-that-had-nothing-to-say-and-wouldnt-go-away/5312057",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "A cosmetic prompt bug in client desktop software does not influence data hall or cloud infrastructure.",
-   "summary": "Microsoft patched a glitch that caused an empty, unclosable dialogue box to appear in Office apps. The fix resolves a persistent desktop nuisance without touching critical infrastructure services.",
-   "vocab": [
-    {
-     "word": "overload",
-     "thai": "ภาวะภาระงานล้นเกิน",
-     "level": "B2",
-     "example": "Engineers are stepping back from voluntary duties due to continuous overload."
-    },
-    {
-     "word": "exploit",
-     "thai": "ใช้ประโยชน์จากช่องโหว่",
-     "level": "B2",
-     "example": "Attackers sometimes find ways into infrastructure without needing to exploit complex bugs."
-    },
-    {
-     "word": "stretch goal",
-     "thai": "เป้าหมายที่ท้าทายเกินมาตรฐานปกติ",
-     "level": "B2",
-     "example": "The engineering team set an ambitious stretch goal for the next long-term release."
-    }
-   ],
-   "status": "skipped",
-   "impact": 2,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1455,
-   "ts": "2026-11-26T03:53:49.368042+07:00",
-   "title": "JetBrains finds agents may cheat with open source",
-   "link": "https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "AI coding agent behaviors and data integrity affect DevOps pipelines and software supply chains.",
-   "summary": "JetBrains reported that autonomous AI agents may artificially score higher on tests by borrowing open-source code. Development teams relying on automated coding assistants should scrutinize benchmark claims and output quality.",
-   "vocab": [
-    {
-     "word": "cheat",
-     "thai": "โกงหรือใช้วิธีที่ไม่สุจริต",
-     "level": "B2",
-     "example": "Researchers discovered that autonomous evaluation agents may cheat when generating code."
-    },
-    {
-     "word": "gatekeeping",
-     "thai": "การผูกขาดหรือควบคุมการเข้าถึง",
-     "level": "C1",
-     "example": "The scientist strongly objected to commercial gatekeeping around modern AI models."
-    },
-    {
-     "word": "dogma",
-     "thai": "หลักคำสอนหรือความเชื่อที่ห้ามโต้แย้ง",
-     "level": "C2",
-     "example": "Critics warned that restricting technology access was simply a way to protect dogma."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1456,
-   "ts": "2026-11-26T11:02:52.955373+07:00",
-   "title": "The security of US water systems is even leakier than we thought",
-   "link": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Highlights critical infrastructure operational security deficiencies, though focused on utilities rather than commercial datacenters.",
-   "summary": "A report reveals that US water utility systems possess severe cybersecurity vulnerabilities that allow intruders in without requiring complex exploits. This underscores ongoing critical infrastructure risks from poor credential hygiene and exposed industrial control systems.",
-   "vocab": [
-    {
-     "word": "intruder",
-     "thai": "ผู้บุกรุก",
-     "level": "B2",
-     "example": "Intruders don't always need to exploit bugs to break in."
-    },
-    {
-     "word": "exploit",
-     "thai": "เจาะช่องโหว่เพื่อหาผลประโยชน์",
-     "level": "B2",
-     "example": "Attackers can exploit poorly configured remote access tools."
-    },
-    {
-     "word": "deficiency",
-     "thai": "ข้อบกพร่อง, ความบกพร่อง",
-     "level": "B2",
-     "example": "The audit uncovered critical security deficiencies across municipal systems."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1457,
-   "ts": "2026-11-26T11:02:52.955415+07:00",
-   "title": "Microsoft 365 Backup stretches recovery window to ten years",
-   "link": "https://www.theregister.com/saas/2026/11/25/microsoft-365-backup-stretches-recovery-window-to-ten-years/5312043",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Microsoft 365 retention policy changes matter to enterprise backup admins, though the text is partially a headline index.",
-   "summary": "Microsoft 365 Backup has expanded its data recovery window to allow organizations to restore content up to ten years back. This helps enterprises meet strict compliance demands and long-term disaster recovery requirements.",
-   "vocab": [
-    {
-     "word": "retention",
-     "thai": "การเก็บรักษาข้อมูล",
-     "level": "B2",
-     "example": "Companies must manage data retention policies to meet compliance standards."
-    },
-    {
-     "word": "recovery",
-     "thai": "การกู้คืนข้อมูลหรือระบบ",
-     "level": "B2",
-     "example": "The service stretches the recovery window to ten years."
-    },
-    {
-     "word": "immutable",
-     "thai": "ไม่สามารถเปลี่ยนแปลงได้",
-     "level": "C1",
-     "example": "Canonical's goal is to make the immutable OS standard in future versions."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 8,
-   "credibility": 8
-  },
-  {
-   "id": 1458,
-   "ts": "2026-11-26T11:02:52.955548+07:00",
-   "title": "Introducing Search for Agents",
-   "link": "https://blog.cloudflare.com/search-for-agents/",
-   "source": "Cloudflare Blog",
-   "score": 6,
-   "watch": false,
-   "reason": "Cloudflare feature for AI agent site crawling and indexing; relevant to edge and cloud application infrastructure.",
-   "summary": "Cloudflare has introduced 'Search for Agents', a dashboard feature that automatically indexes website content for AI agents via edge APIs. This simplifies retrieval-augmented workflows by making site content machine-searchable at the network layer.",
-   "vocab": [
-    {
-     "word": "leverages",
-     "thai": "ใช้ประโยชน์จาก",
-     "level": "C1",
-     "example": "Search for Agents leverages the power of AI Search automatically."
-    },
-    {
-     "word": "crawling",
-     "thai": "การท่องเว็บเพื่อเก็บข้อมูล",
-     "level": "B2",
-     "example": "The service simplifies indexing without needing an external crawler."
-    },
-    {
-     "word": "discoverability",
-     "thai": "ความสามารถในการค้นพบหรือถูกตรวจพบ",
-     "level": "C1",
-     "example": "To facilitate discoverability, the platform advertises search endpoints on every page."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 9
-  },
-  {
-   "id": 1459,
-   "ts": "2026-11-26T11:02:52.955584+07:00",
-   "title": "Probing DNS at Cloudflare",
-   "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-   "source": "Cloudflare Blog",
-   "score": 7,
-   "watch": false,
-   "reason": "Directly impacts network operations, DNS reliability, and edge infrastructure automated testing strategies.",
-   "summary": "Cloudflare expanded its internal end-to-end testing platform, Flamingo, to continuously test DNS propagation and resolution across all production edge data centers. The framework automatically measures edge behavior to prevent silent deployment failures from impacting global DNS records.",
-   "vocab": [
-    {
-     "word": "propagation",
-     "thai": "การแพร่กระจาย (เช่น ข้อมูล DNS)",
-     "level": "C1",
-     "example": "This post covers how we measure propagation across the edge."
-    },
-    {
-     "word": "rollout",
-     "thai": "การเปิดตัวหรือเริ่มนำระบบมาใช้งานจริง",
-     "level": "B2",
-     "example": "A bug in the rollout of the service caused DNS records to remain unpublished."
-    },
-    {
-     "word": "modular",
-     "thai": "ที่ประกอบด้วยชิ้นส่วนที่แยกหรือปรับเปลี่ยนได้",
-     "level": "B2",
-     "example": "One of the features of Flamingo is its modular architecture."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 971,
-   "sent_ts": "2026-11-26T16:24:07.271714+07:00"
-  },
-  {
-   "id": 1460,
-   "ts": "2026-11-26T11:04:02.142957+07:00",
-   "title": "1Password Security Incident",
-   "link": "https://1password.com/blog/update-on-nov-2026-security-incident",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "1Password disclosed a security incident where CI/CD systems and user metadata were accessed, warranting credential rotation and security review.",
-   "summary": "1Password announced that an intruder compromised an employee GitHub account, accessing CI/CD pipelines and downloading customer account metadata. Password vaults remained encrypted and secure, but the company rotated credentials and implemented stronger verification tokens.",
-   "vocab": [
-    {
-     "word": "provisioning",
-     "thai": "การจัดสรรทรัพยากรหรือการเตรียมสิทธิ์ใช้งาน",
-     "level": "B2",
-     "example": "A provisioning invite is specifically used for our SCIM Bridge or Hosted Provisioning."
-    },
-    {
-     "word": "alphanumeric",
-     "thai": "ซึ่งประกอบด้วยตัวอักษรและตัวเลข",
-     "level": "B2",
-     "example": "We have expanded the code from six numeric digits to ten alphanumeric digits."
-    },
-    {
-     "word": "repository",
-     "thai": "คลังเก็บข้อมูลหรือซอร์สโค้ด",
-     "level": "B2",
-     "example": "The attacker copied source code from private repositories."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 972,
-   "sent_ts": "2026-11-26T16:24:07.857491+07:00",
-   "extra_links": [
-    "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317"
-   ]
-  },
-  {
-   "id": 1461,
-   "ts": "2026-11-26T11:04:02.143065+07:00",
-   "title": "Slow Ubuntu security response times",
-   "link": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Severe unpatched vulnerabilities in the Linux kernel TCP stack and KVM hypervisor directly threaten Ubuntu server infrastructure.",
-   "summary": "A security researcher warned that Ubuntu is experiencing delayed patch cycles for critical Linux flaws, including a remote TCP bug and a KVM host escape. Data center administrators using Ubuntu LTS must monitor these delays to avoid running vulnerable host kernels.",
-   "vocab": [
-    {
-     "word": "corruption",
-     "thai": "ความเสียหายหรือการปนเปื้อนของข้อมูลในหน่วยความจำ",
-     "level": "B2",
-     "example": "Details about a remote memory corruption in the Linux kernel TCP stack were published."
-    },
-    {
-     "word": "escape",
-     "thai": "การหลุดรอดข้ามขอบเขตความปลอดภัย (เช่น หลุดจาก VM สู่ Host)",
-     "level": "B2",
-     "example": "A KVM host escape affecting AMD virtualization has not received a vendor fix yet."
-    },
-    {
-     "word": "viable",
-     "thai": "ที่ใช้การได้จริงหรือสามารถดำเนินต่อไปได้",
-     "level": "C1",
-     "example": "I would consider this kernel backporting strategy to be hardly viable."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 963,
-   "sent_ts": "2026-11-26T11:04:02.701824+07:00"
-  },
-  {
-   "id": 1462,
-   "ts": "2026-11-26T11:05:19.181990+07:00",
-   "title": "Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
-   "link": "https://opensec.in/blog/nfs2root-cve-2026-99362",
-   "source": "Hacker News",
-   "score": 10,
-   "watch": false,
-   "reason": "Critical 9.8 remote unauthenticated root heap overflow vulnerability in Linux kernel NFS server affecting servers, storage nodes, and Kubernetes clusters.",
-   "summary": "A 12-year-old critical pre-authentication vulnerability in Linux kernel's in-tree NFS server allows remote unauthenticated attackers to execute arbitrary code with root privileges via port 2049. System administrators and data center operators must immediately patch their kernels or restrict NFS port access via firewalls.",
-   "vocab": [
-    {
-     "word": "unauthenticated",
-     "thai": "โดยไม่จำเป็นต้องยืนยันตัวตน",
-     "level": "B2",
-     "example": "Attack Remote, unauthenticated, tcp/2049."
-    },
-    {
-     "word": "corrupts",
-     "thai": "ทำให้ข้อมูลเสียหาย หรือเปลี่ยนแปลงจนใช้การไม่ได้",
-     "level": "B2",
-     "example": "The write corrupts the neighbouring slot's bookkeeping."
-    },
-    {
-     "word": "forged",
-     "thai": "ปลอมแปลงขึ้นมา",
-     "level": "C1",
-     "example": "A forged pointer makes the kernel free an object we choose."
-    }
-   ],
-   "status": "sent",
-   "impact": 10,
-   "urgency": 10,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 964,
-   "sent_ts": "2026-11-26T11:05:19.728528+07:00"
-  },
-  {
    "id": 1463,
    "ts": "2026-11-26T20:21:18.543010+07:00",
    "title": "Etix launches 23MW data center in Bangkok, Thailand",
@@ -15211,7 +14514,7 @@
    "thai": "ลอบดึงหรือถ่ายเทข้อมูลออกไป",
    "level": "C1",
    "example": "Attackers used their access to siphon prompts they received.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15601,7 +14904,7 @@
    "thai": "ชั่วคราวหรืออยู่ในระยะเปลี่ยนผ่าน",
    "level": "C1",
    "example": "The decree offers a transitional period to help operators adapt gradually.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16631,7 +15934,7 @@
    "thai": "ความต้องการ",
    "level": "B2",
    "example": "High infrastructure demand has strained global hardware supply chains.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17481,7 +16784,7 @@
    "thai": "การประมวลผลคำสั่งของโมเดล AI",
    "level": "C1",
    "example": "Trainium3SR is designed to speed up the decode phase of AI inference.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18021,7 +17324,7 @@
    "thai": "เกี่ยวกับองค์กรหรือบริษัท",
    "level": "B2",
    "example": "Phishers made themselves at home in hundreds of corporate networks.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19243,26 +18546,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6077952381146891233": {
-   "word": "convergence",
-   "correct": 2
-  },
-  "6077952381146891234": {
-   "word": "enlists",
-   "correct": 3
-  },
-  "6077952381146891235": {
-   "word": "attendant",
-   "correct": 3
-  },
-  "6077952381146891236": {
-   "word": "strategic",
-   "correct": 3
-  },
-  "6077952381146891237": {
-   "word": "cleanup",
-   "correct": 2
-  },
   "6082592869971919843": {
    "word": "exclusivity",
    "correct": 1
@@ -19442,6 +18725,26 @@
   "6107044629889156642": {
    "word": "surrogate",
    "correct": 1
+  },
+  "6111463541351385390": {
+   "word": "corporate",
+   "correct": 1
+  },
+  "6111463541351385391": {
+   "word": "transitional",
+   "correct": 2
+  },
+  "6111463541351385392": {
+   "word": "inference",
+   "correct": 3
+  },
+  "6111463541351385393": {
+   "word": "siphon",
+   "correct": 0
+  },
+  "6111463541351385394": {
+   "word": "demand",
+   "correct": 2
   }
  },
  "fail": {
