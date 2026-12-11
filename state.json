@@ -3004,591 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1486,
-   "ts": "2026-11-27T12:49:03.446862+07:00",
-   "title": "Nvidia backs startup developing chiller-free data center cooling system",
-   "link": "https://www.datacenterdynamics.com/en/news/nvidia-backs-startup-developing-chiller-free-data-center-cooling-system/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Directly targets data center cooling efficiency and power redirection for AI workloads, backed by Nvidia.",
-   "summary": "Startup Madrone raised $500,000 with backing from Nvidia to build a novel chiller-free cooling system using thermodynamic processes. The approach aims to drastically cut cooling energy use even in warm climates like Texas.",
-   "vocab": [
-    {
-     "word": "thesis",
-     "thai": "สมมติฐานหรือข้อเสนอหลัก",
-     "level": "B2",
-     "example": "Madrone's thesis is that power could be redirected to serve the data center's hardware."
-    },
-    {
-     "word": "eschew",
-     "thai": "หลีกเลี่ยงหรือละเว้น",
-     "level": "C1",
-     "example": "Many data centers already choose to eschew mechanical chillers in favor of free cooling."
-    },
-    {
-     "word": "ambient",
-     "thai": "โดยรอบหรือแวดล้อม",
-     "level": "B2",
-     "example": "They use the ambient air to reduce the temperature of cooling fluid."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1487,
-   "ts": "2026-11-27T12:49:03.446905+07:00",
-   "title": "500MW data center project planned outside San Diego, California",
-   "link": "https://www.datacenterdynamics.com/en/news/500mw-data-center-project-planned-outside-san-diego-california/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Large 500MW capacity proposed near the California-Mexico border, but still in very early consultation phases.",
-   "summary": "Spanish renewable firm Ignis is planning a 500MW data center project with battery storage near San Diego, California. The developer is currently assessing local permitting requirements before submitting a formal application.",
-   "vocab": [
-    {
-     "word": "consultation",
-     "thai": "การปรึกษาหารือ",
-     "level": "B2",
-     "example": "This project right now is nothing more than a consultation to the county."
-    },
-    {
-     "word": "assess",
-     "thai": "ประเมิน",
-     "level": "B2",
-     "example": "The firm is consulting officials to assess what the permitting path will be."
-    },
-    {
-     "word": "substation",
-     "thai": "สถานีไฟฟ้าย่อย",
-     "level": "B2",
-     "example": "The proposed site is located close to an existing substation and solar farm."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 7
-  },
-  {
-   "id": 1488,
-   "ts": "2026-11-27T12:49:03.446979+07:00",
-   "title": "Sponsored: From pipeline to power: what will determine which data centre projects get built?",
-   "link": "https://www.datacenterdynamics.com/en/opinions/from-pipeline-to-power-what-will-determine-which-data-centre-projects-get-built/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Sponsored market analysis by Wood Mackenzie regarding the massive gap between data center demand and grid capacity.",
-   "summary": "A Wood Mackenzie analysis shows that 434GW of US data center capacity is planned while grid constraints risk blocking delivery. Developers are increasingly turning to behind-the-meter and on-site generation to overcome grid delays.",
-   "vocab": [
-    {
-     "word": "materialise",
-     "thai": "เกิดขึ้นจริงหรือปรากฏเป็นรูปธรรม",
-     "level": "B2",
-     "example": "The gap highlights the question of which projects are most likely to materialise."
-    },
-    {
-     "word": "hurdle",
-     "thai": "อุปสรรคหรือขวากหนาม",
-     "level": "B2",
-     "example": "Even commercially credible projects face another hurdle regarding timeline."
-    },
-    {
-     "word": "reconcile",
-     "thai": "ประสานหรือทำให้สอดคล้องกัน",
-     "level": "C1",
-     "example": "Developers seek to reconcile rapid development schedules with slower-moving energy infrastructure."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 2,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1489,
-   "ts": "2026-11-27T12:49:03.447007+07:00",
-   "title": "KT Cloud signs 60MW lease at data center in Ansan, South Korea",
-   "link": "https://www.datacenterdynamics.com/en/news/kt-cloud-signs-60mw-lease-at-data-center-in-ansan-south-korea/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Relevant colocation lease for AI infrastructure in South Korea, demonstrating continued regional expansion.",
-   "summary": "KT Cloud has committed to a 60MW anchor lease at Keppel's upcoming liquid-cooled data center in Ansan, South Korea. The facility will be integrated with an adjacent site to support expanding AI compute demand by 2030.",
-   "vocab": [
-    {
-     "word": "anchor",
-     "thai": "หลักหรือตัวหลัก (เช่น ผู้เช่าหลัก)",
-     "level": "B2",
-     "example": "KT Corp's cloud unit will serve as the anchor tenant at the facility."
-    },
-    {
-     "word": "greenfield",
-     "thai": "โครงการที่สร้างขึ้นใหม่ตั้งแต่ต้นบนพื้นที่ว่าง",
-     "level": "B2",
-     "example": "The company secured a contract at the greenfield data center project."
-    },
-    {
-     "word": "incorporate",
-     "thai": "ผนวกรวมหรือนำมารวมเข้าด้วยกัน",
-     "level": "B2",
-     "example": "According to Keppel, the building will incorporate liquid cooling infrastructure."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1490,
-   "ts": "2026-11-27T12:49:03.447080+07:00",
-   "title": "Pennsylvania police arrest suspects over threats to Olyphant council after controversial data center vote",
-   "link": "https://www.datacenterdynamics.com/en/news/pennsylvania-police-arrest-suspects-over-threats-to-olyphant-council-after-controversial-data-center-vote/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Highlights escalating local political resistance and physical security risks surrounding large gigawatt-scale data center developments.",
-   "summary": "Police in Pennsylvania arrested suspects who threatened local council members following the approval of a 1GW data center campus. The project had faced community backlash over zoning bypasses despite the developer offering $101 million in community benefits.",
-   "vocab": [
-    {
-     "word": "consternation",
-     "thai": "ความตกตะลึงหรือความตื่นตระหนก",
-     "level": "C1",
-     "example": "The approval had sparked consternation among local community leaders."
-    },
-    {
-     "word": "mitigate",
-     "thai": "บรรเทาหรือลดทอนความรุนแรง",
-     "level": "B2",
-     "example": "The developer has sought to mitigate community concerns by dampening noise."
-    },
-    {
-     "word": "dampen",
-     "thai": "ลดทอนหรือระงับ",
-     "level": "B2",
-     "example": "Backup generators will be enclosed within buildings to dampen sound."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1491,
-   "ts": "2026-11-27T12:53:46.848395+07:00",
-   "title": "Prologis sells industrial facility to Fluidstack for data center in Pennsylvania",
-   "link": "https://www.datacenterdynamics.com/en/news/prologis-sells-industrial-facility-to-fluidstack-for-data-center-in-pennsylvania/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Prologis sold a massive industrial facility to neocloud provider Fluidstack to construct a 300MW data center.",
-   "summary": "Prologis sold a 1-million-square-foot industrial facility in Pennsylvania to neocloud provider Fluidstack for $162.9 million. The site will be converted into a data center featuring liquid cooling and up to 300MW of power capacity.",
-   "vocab": [
-    {
-     "word": "dubbed",
-     "thai": "ถูกตั้งฉายาหรือถูกเรียกว่า",
-     "level": "B2",
-     "example": "The property dubbed Lehigh Valley East 16 was sold for $162.9 million."
-    },
-    {
-     "word": "scalable",
-     "thai": "ซึ่งสามารถขยายขนาดได้",
-     "level": "C1",
-     "example": "Fluidstack launched a modular data center offering which it says is scalable up to 400MW."
-    },
-    {
-     "word": "closed-loop",
-     "thai": "ระบบหมุนเวียนแบบปิด",
-     "level": "C1",
-     "example": "The data center was planned to use a closed-loop cooling system."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1492,
-   "ts": "2026-11-27T12:53:46.848440+07:00",
-   "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia in wake of new Dep’t of Commerce export rule - report",
-   "link": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Export restrictions directly halt hardware supply chains for AI server deployments across Southeast Asian data centers.",
-   "summary": "Nvidia ordered hardware vendors to suspend AI server shipments to Malaysia, Singapore, Thailand, and Indonesia following updated US export rules. The regulations restrict both hardware shipping and remote computing access to prevent unauthorized access to high-end chips.",
-   "vocab": [
-    {
-     "word": "interim",
-     "thai": "ชั่วคราว / ระยะสั้น",
-     "level": "B2",
-     "example": "Nvidia stopped server shipments in light of the interim final rule issued by the US Department of Commerce."
-    },
-    {
-     "word": "circumvent",
-     "thai": "หลบเลี่ยง (กฎเกณฑ์หรือข้อจำกัด)",
-     "level": "C1",
-     "example": "The rule ensures existing restrictions cannot be circumvented through remote computing arrangements."
-    },
-    {
-     "word": "fallout",
-     "thai": "ผลกระทบที่ตามมา (ในทางลบ)",
-     "level": "C1",
-     "example": "The rule was issued as a result of the fallout from recent high-profile security investigations."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 985,
-   "sent_ts": "2026-11-27T12:53:47.611132+07:00"
-  },
-  {
-   "id": 1493,
-   "ts": "2026-11-27T12:53:47.611277+07:00",
-   "title": "The token factory never sleeps",
-   "link": "https://www.theregister.com/ai-and-ml/2026/11/27/sponsored-the-token-factory-never-sleeps/5311612",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Focuses on the practical enterprise data center challenges of running continuous AI inference, including power and liquid cooling constraints.",
-   "summary": "Enterprise adoption of AI agents is driving a massive increase in token consumption and inference workloads. Unlike hyperscalers, standard enterprise data centers must retrofit existing infrastructure to handle intense heat, power limits, and liquid cooling demands.",
-   "vocab": [
-    {
-     "word": "throughput",
-     "thai": "ปริมาณผลผลิตที่ประมวลผลได้ต่อหน่วยเวลา",
-     "level": "C1",
-     "example": "What counts is throughput, meaning how many tokens the same power can serve."
-    },
-    {
-     "word": "iteratively",
-     "thai": "อย่างเป็นลำดับขั้นตอนแบบทำซ้ำ",
-     "level": "C1",
-     "example": "This is how the agent breaks a goal into steps and works through them iteratively."
-    },
-    {
-     "word": "greenfield",
-     "thai": "พื้นที่ใหม่ที่ยังไม่มีการพัฒนาโครงสร้างพื้นฐานมาก่อน",
-     "level": "C2",
-     "example": "Model builders often get to design greenfield campuses around their GPUs."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1494,
-   "ts": "2026-11-27T12:53:47.611311+07:00",
-   "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-   "link": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Reports on threat actors actively employing automated AI attack frameworks to breach infrastructure and cloud targets rapidly.",
-   "summary": "Microsoft warned that state-sponsored hackers in China and North Korea are using an AI-based framework named ARTEX to breach global tech systems. The automated tool enables rapid exploitation of weak target defenses within minutes.",
-   "vocab": [
-    {
-     "word": "offensive",
-     "thai": "เกี่ยวกับการโจมตีทางไซเบอร์",
-     "level": "B2",
-     "example": "An agentic offensive framework automates familiar attack techniques."
-    },
-    {
-     "word": "gatekeeping",
-     "thai": "การผูกขาดหรือการกีดกันการเข้าถึงข้อมูลหรือเทคโนโลยี",
-     "level": "C1",
-     "example": "Yann LeCun criticized Anthropic over AI gatekeeping."
-    },
-    {
-     "word": "spate",
-     "thai": "จำนวนมากที่เกิดขึ้นติดต่อกันในเวลาอันสั้น",
-     "level": "C1",
-     "example": "The latest attack is part of a spate of similar incidents targeting booking systems globally."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 986,
-   "sent_ts": "2026-11-27T12:53:48.264446+07:00"
-  },
-  {
-   "id": 1495,
-   "ts": "2026-11-27T12:53:48.264577+07:00",
-   "title": "Tech's outage problem needs maintenance, not conspiracy theories",
-   "link": "https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": true,
-   "reason": "Discusses systemic causes of IT outages and emphasizes foundational engineering maintenance for system stability.",
-   "summary": "An industry analysis highlights that recent high-profile cloud outages stem from maintenance oversights rather than complex malicious attacks. It urges infrastructure operators to prioritize foundational routine maintenance to maintain reliability.",
-   "vocab": [
-    {
-     "word": "conspiracy",
-     "thai": "ทฤษฎีสมคบคิด",
-     "level": "B2",
-     "example": "Tech's outage problem needs proper maintenance, not conspiracy theories."
-    },
-    {
-     "word": "attendant",
-     "thai": "ที่ติดตามมาหรือเกิดขึ้นควบคู่กัน",
-     "level": "C1",
-     "example": "Hardware companies are offering AI solutions with attendant risks and opportunities."
-    },
-    {
-     "word": "sovereign",
-     "thai": "ที่เป็นของตนเองโดยสมบูรณ์หรือมีอธิปไตยทางเทคโนโลยี",
-     "level": "C1",
-     "example": "Britain wants sovereign capability to test military AI before deployment."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8,
-   "msg_id": 987,
-   "sent_ts": "2026-11-27T12:53:48.968341+07:00"
-  },
-  {
-   "id": 1496,
-   "ts": "2026-11-27T12:53:48.968481+07:00",
-   "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-   "link": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Covers a customer data breach at a travel agency, presenting low direct operational impact for server admins.",
-   "summary": "Flight Centre Travel Group suffered a security breach that compromised a significant volume of customer records. The incident is part of a broader trend of cyberattacks targeting global travel reservation systems.",
-   "vocab": [
-    {
-     "word": "breach",
-     "thai": "การละเมิดความปลอดภัยของข้อมูล",
-     "level": "B2",
-     "example": "A significant number of customer records were exposed in the recent breach."
-    },
-    {
-     "word": "spate",
-     "thai": "ระลอกการเกิดเหตุการณ์จำนวนมาก",
-     "level": "C1",
-     "example": "This is the latest attack in a spate of incidents targeting booking systems."
-    },
-    {
-     "word": "assembly",
-     "thai": "การประกอบชิ้นส่วนหรือโหนดเข้าด้วยกัน",
-     "level": "B2",
-     "example": "Chip design software leans heavily into multi-node assemblies."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1497,
-   "ts": "2026-11-27T12:55:10.211110+07:00",
-   "title": "Rackspace pulls plug on Spot cloud service after security breach",
-   "link": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Rackspace shuttering a cloud service following a security incident directly impacts cloud reliability and infrastructure planning.",
-   "summary": "Rackspace has shut down its Spot cloud service following a security breach that compromised infrastructure. Cloud operations teams using secondary cloud services should review their provider security posture and dependency risks.",
-   "vocab": [
-    {
-     "word": "immutable",
-     "thai": "ไม่สามารถเปลี่ยนแปลงได้",
-     "level": "C1",
-     "example": "Canonical aims to make the immutable desktop OS standard in future releases."
-    },
-    {
-     "word": "overhaul",
-     "thai": "การปรับปรุงแก้ไขใหม่ทั้งหมด",
-     "level": "B2",
-     "example": "The provider was forced to overhaul its security controls after the breach."
-    },
-    {
-     "word": "vulnerability",
-     "thai": "ช่องโหว่ความปลอดภัย",
-     "level": "B2",
-     "example": "The platform contained a critical vulnerability that permitted unauthorized access."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 6,
-   "credibility": 9,
-   "extra_links": [
-    "https://www.datacenterdynamics.com/en/news/rackspace-winds-down-spot-cloud-service-after-security-incident/"
-   ]
-  },
-  {
-   "id": 1498,
-   "ts": "2026-11-27T12:55:10.211149+07:00",
-   "title": "Wyoming uranium operation shuts down after cyberattack",
-   "link": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Cyberattacks shutting down industrial control systems highlight operational safety risks for critical infrastructure.",
-   "summary": "Peninsula Energy suspended operations at a Wyoming uranium processing facility after a cyberattack impacted plant control systems. Operational infrastructure remains offline while security teams work to investigate and safely restore systems.",
-   "vocab": [
-    {
-     "word": "compromise",
-     "thai": "ส่งผลกระทบต่อความปลอดภัย",
-     "level": "B2",
-     "example": "Control systems were compromised during the unexpected cyber incident."
-    },
-    {
-     "word": "disruption",
-     "thai": "การหยุดชะงัก",
-     "level": "B2",
-     "example": "The facility suffered severe operational disruption following the cyberattack."
-    },
-    {
-     "word": "critical",
-     "thai": "ที่สำคัญอย่างยิ่ง",
-     "level": "B2",
-     "example": "Industrial control systems play a critical role in plant safety."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 6,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1499,
-   "ts": "2026-11-27T12:55:10.211176+07:00",
-   "title": "Company was religious about backups but sinned by leaving them exposed",
-   "link": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Exposed backup repositories expose organizations to data loss and breach risks despite disciplined backup routines.",
-   "summary": "A company with strict backup policies suffered a security failure by leaving its backup stores publicly exposed. Data center operators must ensure backup targets maintain strict access controls and encryption.",
-   "vocab": [
-    {
-     "word": "exposed",
-     "thai": "ซึ่งถูกเปิดเผยโดยไม่มีสิ่งป้องกัน",
-     "level": "B2",
-     "example": "Sensitive data was left exposed on an unauthenticated cloud storage instance."
-    },
-    {
-     "word": "misconfiguration",
-     "thai": "การตั้งค่าระบบผิดพลาด",
-     "level": "C1",
-     "example": "A simple storage misconfiguration led to severe privacy exposure."
-    },
-    {
-     "word": "negligence",
-     "thai": "ความประมาทเลินเล่อ",
-     "level": "C1",
-     "example": "Leaving storage buckets unsecured was cited as security negligence."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1500,
-   "ts": "2026-11-27T12:55:10.211195+07:00",
-   "title": "Hard Drive pricing has gotten bad",
-   "link": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Surging hard drive prices directly affect server hardware procurement and storage capacity planning.",
-   "summary": "Hard drive prices have jumped up to 58% over recent years, dramatically increasing per-terabyte costs for server storage. Infrastructure administrators are adapting by altering RAID/ZFS layouts and consolidating drive counts to handle high hardware expenses.",
-   "vocab": [
-    {
-     "word": "sharp",
-     "thai": "ที่เพิ่มขึ้นอย่างรวดเร็ว",
-     "level": "B2",
-     "example": "Disk prices saw a sharp increase over the past two years."
-    },
-    {
-     "word": "capacity",
-     "thai": "ความจุ",
-     "level": "B2",
-     "example": "High-capacity drives have become significantly more expensive for operators."
-    },
-    {
-     "word": "recertified",
-     "thai": "ซึ่งผ่านการรับรองคุณภาพใหม่",
-     "level": "C1",
-     "example": "Buying recertified enterprise drives was previously a cost-effective option."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1501,
-   "ts": "2026-11-27T12:55:10.211229+07:00",
-   "title": "AI made self-hosting fun again",
-   "link": "https://janlukas.blog/posts/ai-self-hosting",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Using AI agents to streamline GitOps, NixOS configurations, and infrastructure automation relates directly to DevOps.",
-   "summary": "A self-hoster outlines how AI coding assistants significantly reduced friction when managing NixOS and Docker Compose configurations. The workflow empowers sysadmins to experiment with complex declarative infrastructure tools much faster.",
-   "vocab": [
-    {
-     "word": "friction",
-     "thai": "อุปสรรคหรือความยุ่งยาก",
-     "level": "B2",
-     "example": "AI coding tools significantly reduced friction when setting up new services."
-    },
-    {
-     "word": "declarative",
-     "thai": "ที่กำหนดรูปแบบลัพธ์ไว้ล่วงหน้า",
-     "level": "C1",
-     "example": "NixOS allows declaratively configuring an entire operating system in code."
-    },
-    {
-     "word": "spontaneous",
-     "thai": "ที่เกิดขึ้นโดยไม่ได้วางแผนล่วงหน้า",
-     "level": "B2",
-     "example": "Spontaneous infrastructure ideas can now be implemented with minimal effort."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
    "id": 1502,
    "ts": "2026-11-27T22:50:25.083427+07:00",
    "title": "The silicone advantage: why next-gen data centers need a breathable skin",
@@ -13642,7 +13057,7 @@
    "thai": "น่าเบื่อหน่าย",
    "level": "B2",
    "example": "Xfce waiting if the tiling gets tiresome.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14232,7 +13647,7 @@
    "thai": "ขอบเขตหรือเส้นแบ่ง",
    "level": "B2",
    "example": "We found a Type 1 font-loader path out of Ghostscript's sandbox boundary.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14992,7 +14407,7 @@
    "thai": "นำไปปฏิบัติหรือติดตั้งใช้งาน",
    "level": "B2",
    "example": "Authentication problems may occur if an external vendor implemented the standard incorrectly.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18022,7 +17437,7 @@
    "thai": "ข้อมูลหรือสิ่งของจำนวนมากที่ถูกขโมยมาได้",
    "level": "C1",
    "example": "The database haul contained millions of exposed account credentials.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18382,7 +17797,7 @@
    "thai": "ตารางเวลา",
    "level": "B2",
    "example": "Crawlers often miss local details like this week's timetable at a community pool.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18504,26 +17919,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6082592869971919843": {
-   "word": "exclusivity",
-   "correct": 1
-  },
-  "6082592869971919844": {
-   "word": "probe",
-   "correct": 1
-  },
-  "6082592869971919845": {
-   "word": "propaganda",
-   "correct": 2
-  },
-  "6082592869971919846": {
-   "word": "reliance",
-   "correct": 3
-  },
-  "6082592869971919847": {
-   "word": "compensating",
-   "correct": 1
-  },
   "6084712109914981242": {
    "word": "stable",
    "correct": 0
@@ -18702,6 +18097,26 @@
   },
   "6111463541351385394": {
    "word": "demand",
+   "correct": 2
+  },
+  "6115967140978754723": {
+   "word": "tiresome",
+   "correct": 0
+  },
+  "6115967140978754725": {
+   "word": "timetable",
+   "correct": 2
+  },
+  "6115967140978754726": {
+   "word": "haul",
+   "correct": 3
+  },
+  "6115967140978754727": {
+   "word": "boundary",
+   "correct": 0
+  },
+  "6115967140978754728": {
+   "word": "implemented",
    "correct": 2
   }
  },
