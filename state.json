@@ -14164,7 +14164,7 @@
    "thai": "ชั้นซ้อนทับ",
    "level": "C1",
    "example": "The software applies configuration overlays on a predefined schedule.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14664,7 +14664,7 @@
    "thai": "ทำให้ข้อมูลเสียหาย หรือเปลี่ยนแปลงจนใช้การไม่ได้",
    "level": "B2",
    "example": "The write corrupts the neighbouring slot's bookkeeping.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15514,7 +15514,7 @@
    "thai": "ผืนดิน / พื้นที่ขนาดใหญ่",
    "level": "C1",
    "example": "The project is slated for construction on a 444-acre tract of land.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15864,7 +15864,7 @@
    "thai": "เก่า, ค้าง, หมดอายุหรือไม่สามารถใช้การได้แล้ว",
    "level": "B2",
    "example": "Those database connections could become stale without your application realizing it.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16234,7 +16234,7 @@
    "thai": "พิมพ์เขียว / แผนผังต้นแบบ",
    "level": "B2",
    "example": "The companies created a 100MW integrated modular data center blueprint for developers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18426,26 +18426,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6084712109914981242": {
-   "word": "stable",
-   "correct": 0
-  },
-  "6084712109914981243": {
-   "word": "anomaly",
-   "correct": 3
-  },
-  "6084712109914981244": {
-   "word": "intensify",
-   "correct": 0
-  },
-  "6084712109914981245": {
-   "word": "ransomware",
-   "correct": 0
-  },
-  "6084712109914981246": {
-   "word": "recurring",
-   "correct": 1
-  },
   "6089081908426179468": {
    "word": "coercing",
    "correct": 0
@@ -18625,6 +18605,26 @@
   "6115967140978754728": {
    "word": "implemented",
    "correct": 2
+  },
+  "6115924784011280959": {
+   "word": "overlay",
+   "correct": 0
+  },
+  "6115924784011280960": {
+   "word": "tract",
+   "correct": 1
+  },
+  "6115924784011280961": {
+   "word": "blueprint",
+   "correct": 2
+  },
+  "6115924784011280962": {
+   "word": "stale",
+   "correct": 2
+  },
+  "6115924784011280963": {
+   "word": "corrupts",
+   "correct": 3
   }
  },
  "fail": {
