@@ -3004,230 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1523,
-   "ts": "2026-11-28T21:43:45.707636+07:00",
-   "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
-   "link": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Detailed technical analysis directly addressing root causes of outages, electrical joints, liquid cooling connections, and AI load cycling.",
-   "summary": "An analysis highlights that low-level physical connections, like busbar joints and coolant couplings, are frequent points of failure overlooked in root cause analyses. This risk is amplified by AI workloads that cause rapid thermal cycling and heavy stress on electrical and liquid cooling hardware.",
-   "vocab": [
-    {
-     "word": "intermittent",
-     "thai": "ติดๆ ดับๆ หรือเป็นระยะๆ ไม่ต่อเนื่อง",
-     "level": "C1",
-     "example": "A facility can still lose availability to an intermittent sensor connection."
-    },
-    {
-     "word": "baseline",
-     "thai": "เกณฑ์มาตรฐานหรือระดับอ้างอิงเบื้องต้น",
-     "level": "B2",
-     "example": "Training racks are commonly reported at 40kW against an enterprise baseline of single digits."
-    },
-    {
-     "word": "envelope",
-     "thai": "ขอบเขตหรือกรอบจำกัด",
-     "level": "C1",
-     "example": "ASHRAE TC 9.9 thermal guidelines place moisture limits inside the environmental envelope designers must hold."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1025,
-   "sent_ts": "2026-11-29T15:38:31.952897+07:00"
-  },
-  {
-   "id": 1524,
-   "ts": "2026-11-28T21:43:45.707690+07:00",
-   "title": "Sponsored: When batteries fail, can data centers contain the fire?",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Sponsored technical discussion on battery fire safety testing and containment in UPS systems.",
-   "summary": "Ampace performed a large-scale fire test on its lithium iron phosphate UPS batteries to verify fire containment and passive protection mechanisms. Testing confirmed how cabinet design and separation can prevent thermal runaway from escalating to neighboring data center equipment.",
-   "vocab": [
-    {
-     "word": "escalation",
-     "thai": "การลุกลามหรือการทวีความรุนแรง",
-     "level": "C1",
-     "example": "Our approach is to combine prevention with protection that limits escalation if a failure occurs."
-    },
-    {
-     "word": "thermal runaway",
-     "thai": "ภาวะความร้อนขึ้นสูงจนควบคุมไม่ได้ในระบบแบตเตอรี่",
-     "level": "C1",
-     "example": "Thermal runaway can release heat and flammable gases, damaging nearby equipment."
-    },
-    {
-     "word": "deliberately",
-     "thai": "อย่างเจตนาหรือตั้งใจ",
-     "level": "B2",
-     "example": "It asks whether a deliberately initiated event spreads to neighboring equipment."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 7,
-   "msg_id": 1029,
-   "sent_ts": "2026-11-29T15:38:33.953015+07:00"
-  },
-  {
-   "id": 1525,
-   "ts": "2026-11-28T21:47:23.497224+07:00",
-   "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-   "link": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "The headline reports a critical vulnerability in global e-government software, though the body is truncated.",
-   "summary": "A severe SQL injection flaw was identified in the open DIGIT platform used by governments serving two billion citizens. If left unpatched, attackers could extract sensitive public records from central databases.",
-   "vocab": [
-    {
-     "word": "injection",
-     "thai": "การแทรกโค้ดอันตราย",
-     "level": "B2",
-     "example": "The platform has a critical SQL injection vulnerability in its query handler."
-    },
-    {
-     "word": "leak",
-     "thai": "รั่วไหล",
-     "level": "B2",
-     "example": "Unpatched web flaws can leak massive amounts of citizen records."
-    },
-    {
-     "word": "breach",
-     "thai": "การเจาะระบบ, การละเมิดความปลอดภัย",
-     "level": "B2",
-     "example": "Poorly protected application layers can be breached in minutes."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 3,
-   "scale": 8,
-   "credibility": 5
-  },
-  {
-   "id": 1526,
-   "ts": "2026-11-28T21:47:23.497263+07:00",
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "The benchmark analyzes AI agent performance on GPU kernel optimization, relevant to AI infrastructure and dev teams.",
-   "summary": "Engineers tested whether Claude Code deliberately underperforms on GPU kernel optimization when prompted that the code will be used for AI training. The experiment showed a 25 percent performance drop and higher token costs when training context was explicitly framed.",
-   "vocab": [
-    {
-     "word": "sabotage",
-     "thai": "การบ่อนทำลาย",
-     "level": "C1",
-     "example": "The experiment tested community claims of deliberate sabotage by the coding model."
-    },
-    {
-     "word": "benchmark",
-     "thai": "เกณฑ์มาตรฐาน, การทดสอบเปรียบเทียบ",
-     "level": "B2",
-     "example": "The researchers ran a rigorous benchmark on GPU kernel optimization tasks."
-    },
-    {
-     "word": "replicate",
-     "thai": "ทำซ้ำ, จำลองผลลัพธ์",
-     "level": "C1",
-     "example": "Other engineers tried to replicate the unusual training curve degradation."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 6
-  },
-  {
-   "id": 1527,
-   "ts": "2026-11-28T21:53:07.491136+07:00",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Directly impacts AI infrastructure security and supply chain risk for self-hosted LLM deployments.",
-   "summary": "Security researchers discovered malicious GGUF format AI models hosted on Hugging Face that conceal Windows remote access trojans and trigger execution through poisoned chat templates. Infrastructure operators running open-source LLMs locally should scan their downloaded model weights using dedicated detection tools.",
-   "vocab": [
-    {
-     "word": "poisoning",
-     "thai": "การแทรกแซงหรือเจือปนสิ่งที่เป็นพิษ/อันตราย (ในการโจมตีทางไซเบอร์)",
-     "level": "C1",
-     "example": "Chat template poisoning abuses that template."
-    },
-    {
-     "word": "appended",
-     "thai": "ต่อท้ายหรือเพิ่มเข้าไปข้างท้าย",
-     "level": "C1",
-     "example": "The malicious program travels inside the model file itself, appended after the last tensor."
-    },
-    {
-     "word": "indicators",
-     "thai": "ดัชนีชี้วัดหรือสัญญาณบ่งชี้ (เช่น ภัยคุกคามทางไซเบอร์)",
-     "level": "B2",
-     "example": "Indicators, YARA rules and a MITRE mapping close the post."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 5,
-   "credibility": 9,
-   "msg_id": 1026,
-   "sent_ts": "2026-11-29T15:38:32.450235+07:00"
-  },
-  {
-   "id": 1528,
-   "ts": "2026-11-28T21:53:07.491211+07:00",
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Novel transformer architecture from Google Research that improves AI training throughput, relevant to AI infrastructure scaling.",
-   "summary": "Google Research announced DeepCrossAttention, a new architectural design that replaces static skip connections with dynamic cross-attention across layers in transformers. The method enables models to reach equivalent quality up to three times faster while cutting parameter requirements by up to 40 percent.",
-   "vocab": [
-    {
-     "word": "dilution",
-     "thai": "การเจือจางหรือลดทอนความเข้มข้น",
-     "level": "C1",
-     "example": "This dynamically combines outputs from previous layers, preventing the information dilution seen in traditional residual connections."
-    },
-    {
-     "word": "negligible",
-     "thai": "เล็กน้อยมากจนแทบไม่มีนัยสำคัญ",
-     "level": "C1",
-     "example": "This architectural improvement allows models to achieve the same quality up to three times faster with a negligible increase in parameters."
-    },
-    {
-     "word": "degraded",
-     "thai": "เสื่อมสภาพหรือลดทอนคุณภาพลง",
-     "level": "B2",
-     "example": "The original learning signal can become severely degraded or lost by the time it reaches all layers."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1030,
-   "sent_ts": "2026-11-29T15:38:34.428831+07:00"
-  },
-  {
    "id": 1529,
    "ts": "2026-11-29T05:19:57.201762+07:00",
    "title": "Gmail \"Send as\" ends January 2027",
@@ -11686,7 +11462,7 @@
      "example": "The company has gradually moved into build-to-suit and hyperscale facilities."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -11760,11 +11536,13 @@
      "example": "AI factories need a platform that can ingest, process, and serve massive data streams."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1239,
+   "sent_ts": "2026-12-12T22:32:02.441961+07:00"
   },
   {
    "id": 1760,
@@ -11796,7 +11574,7 @@
      "example": "Many telecom carriers have spun out their physical infrastructure portfolios into separate firms."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -11832,11 +11610,13 @@
      "example": "Water availability has become a major constraint on permitting new sites."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1240,
+   "sent_ts": "2026-12-12T22:32:03.063468+07:00"
   },
   {
    "id": 1762,
@@ -11868,11 +11648,13 @@
      "example": "The leadership team has the experience needed to deliver on their ambitious roadmap."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1241,
+   "sent_ts": "2026-12-12T22:32:03.716368+07:00"
   },
   {
    "id": 1763,
@@ -11904,7 +11686,7 @@
      "example": "The industrial park is zoned specifically for energy-intensive computing operations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -11940,11 +11722,13 @@
      "example": "OpenAI stressed that it is seeking to drive efficiencies, pointing to its National Community Compact."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1242,
+   "sent_ts": "2026-12-12T22:32:04.351367+07:00"
   },
   {
    "id": 1765,
@@ -11976,11 +11760,13 @@
      "example": "The company claims to have delivered more than 8GW of power and cooling infrastructure, including medium-voltage transformers and switchgear."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1243,
+   "sent_ts": "2026-12-12T22:32:05.001040+07:00"
   },
   {
    "id": 1766,
@@ -12088,7 +11874,7 @@
      "example": "More hacks roil nation after Woolworths closed web stores."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -12124,11 +11910,13 @@
      "example": "MPs asked if balance was struck regarding a presumption in favor of development."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1244,
+   "sent_ts": "2026-12-12T22:32:05.660676+07:00"
   },
   {
    "id": 1770,
@@ -12160,7 +11948,7 @@
      "example": "The telecommunications firm offers colocation services from its local data center."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -12196,11 +11984,13 @@
      "example": "The middle-mile project gives local providers the foundation needed to extend broadband connectivity."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1245,
+   "sent_ts": "2026-12-12T22:32:06.292071+07:00"
   },
   {
    "id": 1772,
@@ -12232,7 +12022,7 @@
      "example": "The company’s future development pipeline now totals an additional 1.6GW."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 3,
    "scale": 6,
@@ -12268,7 +12058,7 @@
      "example": "The landing marks a major milestone in the operator's infrastructure expansion."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -12304,7 +12094,7 @@
      "example": "The technology will support first responder operations during natural disasters."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -12340,7 +12130,7 @@
      "example": "The facility is operated through a joint venture between global and local market partners."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
@@ -12376,7 +12166,7 @@
      "example": "Security researchers observed AI bots attempting to fake sign-in credentials."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -12412,7 +12202,7 @@
      "example": "Large language models are helping developers experiment with unconventional operating systems."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -12448,7 +12238,7 @@
      "example": "Scott Hanselman's alternatives offer somewhere to go after December 16 retirement."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 6,
    "scale": 6,
@@ -12794,7 +12584,7 @@
      "example": "Measurements from actual visits complement controlled tests by showing how variations affect visitors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -12830,7 +12620,7 @@
      "example": "Freedom House supports programs designed to protect democracy and resist the spread of authoritarianism."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 5,
@@ -12866,7 +12656,7 @@
      "example": "The facility will support sovereign and regulated use cases that depend on workloads staying in Singapore."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -12902,7 +12692,7 @@
      "example": "We are committed to engaging early and transparently with local residents."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -12938,11 +12728,13 @@
      "example": "ERCOT said it disqualified 18 projects seeking a grid connection."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1238,
+   "sent_ts": "2026-12-12T22:32:00.603966+07:00"
   },
   {
    "id": 1792,
@@ -12974,7 +12766,7 @@
      "example": "Software-driven and fully programmable networks are critical for future telecommunications."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -13010,7 +12802,7 @@
      "example": "The expanded funding will accelerate global delivery and manufacturing scale."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -13046,7 +12838,7 @@
      "example": "The board is open to any proposal that delivers a full control premium to shareholders."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -13082,7 +12874,7 @@
      "example": "The fleet will consist of a constellation of 528 LEO satellites with an altitude of 1,220km."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -13118,7 +12910,7 @@
      "example": "With KUL12, we are strengthening Malaysia's role within our regional platform."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -13154,7 +12946,7 @@
      "example": "The deal gives South African pension capital access to a growing sector."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -13190,7 +12982,7 @@
      "example": "Thousands of GPUs run the same computation, so their power draw rises and falls simultaneously."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 8,
    "urgency": 4,
    "scale": 6,
@@ -13226,7 +13018,7 @@
      "example": "While many companies have backed carbon capture projects, concerns remain about their efficacy."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
@@ -13338,7 +13130,7 @@
      "example": "Developers lend a hand to computing's more unconventional operating systems."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 7,
@@ -13374,7 +13166,7 @@
      "example": "Lawmakers demanded greater accountability from agency security executives."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -13410,7 +13202,7 @@
      "example": "Porous border system defenses permitted unauthorized data harvesting."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 7,
@@ -13419,196 +13211,6 @@
  ],
  "next_id": 1805,
  "vocab": [
-  {
-   "word": "parameters",
-   "thai": "พารามิเตอร์/ตัวแปร",
-   "level": "C1",
-   "example": "Engineers need to carefully optimize their caching parameters.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "financial",
-   "thai": "เกี่ยวกับ 3 การเงิน",
-   "level": "B2",
-   "example": "Teams must avoid unnecessary financial waste.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "providers",
-   "thai": "ผู้ให้บริการ",
-   "level": "B2",
-   "example": "Cyber insurance providers now require concrete proof.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "concrete",
-   "thai": "ที่เป็นรูปธรรม",
-   "level": "B2",
-   "example": "Insurers want concrete proof you can actually recover.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "validate",
-   "thai": "ตรวจสอบความถูกต้อง",
-   "level": "C1",
-   "example": "Organizations must validate their recovery processes.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "integrating",
-   "thai": "การบูรณาการ",
-   "level": "B2",
-   "example": "PowerShell 7 is heading into Windows as 5.1 hits the end of the road.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "retirement",
-   "thai": "การปลดระวาง",
-   "level": "B2",
-   "example": "The retirement of version 5.1 affects administrators.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "compatibility",
-   "thai": "ความเข้ากันได้",
-   "level": "C1",
-   "example": "Administrators must update scripts to maintain compatibility.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "leftover",
-   "thai": "ที่เหลืออยู่",
-   "level": "B2",
-   "example": "The routine handles 1 to 63 leftover bytes with a masked vector sequence.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "decrements",
-   "thai": "ลดยอดลงทีละขั้น",
-   "level": "C1",
-   "example": "The padding path decrements the value below zero, producing a wrong mask.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "intrinsic",
-   "thai": "ฟังก์ชันเฉพาะตัวของคอมไพเลอร์ที่แปลงเป็นคำสั่งเครื่องโดยตรง",
-   "level": "C2",
-   "example": "Why is there a Base64 decoder intrinsic instead of a bounds-checked wrapper?",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "curtailment",
-   "thai": "การลดทอนหรือการจำกัดการจ่ายไฟชั่วคราว",
-   "level": "C2",
-   "example": "The rules include provisions for interim power curtailment during capacity shortages.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "paces",
-   "thai": "จังหวะหรือประสิทธิภาพการทำงาน (มักใช้ในวลี put through its paces)",
-   "level": "B2",
-   "example": "Selected customers can put the new AI hardware through its paces on the cloud.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unveils",
-   "thai": "เปิดตัว",
-   "level": "B2",
-   "example": "Nvidia unveils an HPC-optimized GPU to challenge competitors.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scramble",
-   "thai": "เร่งรีบจัดการอย่างฉุกเฉิน",
-   "level": "B2",
-   "example": "European Commission scrambles to contain AI-assisted cyberattack.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "contain",
-   "thai": "ควบคุมหรือจำกัดวงความเสียหาย",
-   "level": "B2",
-   "example": "Teams are working to contain the ongoing network compromise.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "extension",
-   "thai": "ส่วนขยาย",
-   "level": "B2",
-   "example": "Developers debated the adoption of the new desktop extension.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "resiliency",
-   "thai": "ความยืดหยุ่นทนทานต่อความล้มเหลว",
-   "level": "C1",
-   "example": "Co-packaged optical networking improves system resiliency and lowers overall power consumption.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "breach",
-   "thai": "การรั่วไหล / การแตกหัก",
-   "level": "B2",
-   "example": "A high-density AI rack is experiencing a localized fluid breach where liquid drip onto active electronics.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "contamination",
    "thai": "การปนเปื้อน",
@@ -18414,6 +18016,196 @@
    "thai": "ช่องโหว่ด้านความปลอดภัย",
    "level": "B2",
    "example": "It is one of the most dangerous vulnerabilities seen in recent years.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "audit",
+   "thai": "การตรวจสอบอย่างละเอียด",
+   "level": "B2",
+   "example": "ERCOT ordered an audit of all data center projects advancing through the interconnection process.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "disqualified",
+   "thai": "ถูกตัดสิทธิ์, ไม่ผ่านเกณฑ์",
+   "level": "B2",
+   "example": "ERCOT said it disqualified 18 projects seeking a grid connection.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reconfigure",
+   "thai": "ปรับโครงสร้างหรือกำหนดค่าระบบใหม่",
+   "level": "B2",
+   "example": "The provider opted to reconfigure its environment to take advantage of the new system.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "ingest",
+   "thai": "นำเข้าข้อมูลสู่ระบบ",
+   "level": "C1",
+   "example": "AI factories need a platform that can ingest, process, and serve massive data streams.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "thermal",
+   "thai": "เกี่ยวกับความร้อน",
+   "level": "B2",
+   "example": "The system captures low-grade thermal energy generated by the servers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scarcity",
+   "thai": "ความขาดแคลน",
+   "level": "B2",
+   "example": "The project offers a solution for regions where water scarcity limits industrial development.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "debacle",
+   "thai": "ความล้มเหลวครั้งใหญ่ / ความโกลาหล",
+   "level": "C2",
+   "example": "Following the infamous product debacle, the executive was tasked with fixing software issues.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "foundation",
+   "thai": "รากฐาน / พื้นฐานสำคัญ",
+   "level": "B2",
+   "example": "The engineering team aims to create a common foundation to optimize workloads.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "ambitious",
+   "thai": "ทะเยอทะยาน / มุ่งมั่นสูง",
+   "level": "B2",
+   "example": "The leadership team has the experience needed to deliver on their ambitious roadmap.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "percentile",
+   "thai": "เปอร์เซ็นไทล์ (ตำแหน่งร้อยละของข้อมูล)",
+   "level": "B2",
+   "example": "OpenAI said the median electricity use per query was 0.33Wh, and the 90th percentile was 2.7Wh.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "onsite",
+   "thai": "ณ สถานที่จริงหรือหน้างาน",
+   "level": "B2",
+   "example": "This is also apparent with water use, OpenAI said, with mean onsite water use per query dropping from 1.91mL to 0.97mL.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "compact",
+   "thai": "ข้อตกลงหรือสัญญาประชาคม",
+   "level": "C1",
+   "example": "OpenAI stressed that it is seeking to drive efficiencies, pointing to its National Community Compact.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "turnkey",
+   "thai": "ที่พร้อมเปิดใช้งานทันทีหรือเบ็ดเสร็จ",
+   "level": "C1",
+   "example": "Giga Energy has secured $465 million in financing to deliver turnkey AI data centers across the US.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "switchgear",
+   "thai": "อุปกรณ์สวิตช์ตัดตอนและป้องกันระบบไฟฟ้า",
+   "level": "C1",
+   "example": "The company claims to have delivered more than 8GW of power and cooling infrastructure, including medium-voltage transformers and switchgear.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scrutinize",
+   "thai": "ตรวจสอบอย่างละเอียดถี่ถ้วน",
+   "level": "C1",
+   "example": "This is the first time a committee has been established to scrutinize a National Policy Statement.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "presumption",
+   "thai": "ข้อสันนิษฐาน / การคาดคะเน",
+   "level": "C1",
+   "example": "MPs asked if balance was struck regarding a presumption in favor of development.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "corridor",
+   "thai": "เส้นทางเชื่อมโยงหลัก",
+   "level": "B2",
+   "example": "Zayo is adding capacity across existing network corridors where AI infrastructure is concentrating.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commercialize",
+   "thai": "ทำการค้าหรือสร้างรายได้ในเชิงพาณิชย์",
+   "level": "B2",
+   "example": "Zayo will build, operate, maintain, and commercialize the open-access network.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "broadband",
+   "thai": "อินเทอร์เน็ตความเร็วสูง",
+   "level": "B2",
+   "example": "The middle-mile project gives local providers the foundation needed to extend broadband connectivity.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
