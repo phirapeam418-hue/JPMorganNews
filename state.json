@@ -3004,268 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1529,
-   "ts": "2026-11-29T05:19:57.201762+07:00",
-   "title": "Gmail \"Send as\" ends January 2027",
-   "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Relevant to system administrators and engineers using Gmail with custom domain routing (such as Cloudflare Email Routing).",
-   "summary": "Google will discontinue Gmail's 'Send as' capability for third-party unhosted addresses and POP mail fetching in January 2027. This change breaks setups relying on Cloudflare Email Routing into personal Gmail accounts unless users migrate to dedicated mailboxes or alternate SMTP sending methods.",
-   "vocab": [
-    {
-     "word": "catch-all",
-     "thai": "ครอบคลุมทั้งหมด (ในระบบอีเมลคือการรับอีเมลทุกชื่อที่ส่งมายังโดเมน)",
-     "level": "C1",
-     "example": "My setup was catch-all forwarding into Gmail."
-    },
-    {
-     "word": "plainly",
-     "thai": "อย่างชัดเจนและตรงไปตรงมา",
-     "level": "B2",
-     "example": "Google says plainly that you can keep auto-forwarding another provider’s mail."
-    },
-    {
-     "word": "alias",
-     "thai": "ชื่อแทนหรือนามแฝง (เช่น ที่อยู่อีเมลสำรอง)",
-     "level": "B2",
-     "example": "Send as will still work for aliases on a Google Workspace account."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1031,
-   "sent_ts": "2026-11-29T15:38:34.907805+07:00"
-  },
-  {
-   "id": 1530,
-   "ts": "2026-11-29T05:21:45.553787+07:00",
-   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-   "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Database performance benchmarks directly affect database administration and infrastructure capacity planning.",
-   "summary": "Benchmarks comparing PostgreSQL versions highlight significant speedups for foreign-key bulk inserts and negative subqueries. These internal database improvements help DBAs evaluate query execution speed and plan upcoming version upgrades.",
-   "vocab": [
-    {
-     "word": "overhead",
-     "thai": "ภาระค่าใช้จ่ายในการประมวลผล",
-     "level": "C1",
-     "example": "The extra overhead of the foreign-key check itself fell roughly in half."
-    },
-    {
-     "word": "constraint",
-     "thai": "ข้อจำกัด",
-     "level": "C1",
-     "example": "That is an estimate of the added constraint cost rather than a direct timer."
-    },
-    {
-     "word": "partitioned",
-     "thai": "ที่ถูกแบ่งส่วน",
-     "level": "B2",
-     "example": "That shortcut does not apply to partitioned parents or range-based foreign keys."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1027,
-   "sent_ts": "2026-11-29T15:38:32.970871+07:00"
-  },
-  {
-   "id": 1531,
-   "ts": "2026-11-29T05:24:26.591260+07:00",
-   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-   "source": "Ars Technica",
-   "score": 6,
-   "watch": false,
-   "reason": "Government intervention in major chipmakers like Intel and Nvidia affects the broader semiconductor supply chain for data centers.",
-   "summary": "Court documents reveal that the Trump administration pressured Intel into surrendering a 10 percent equity stake under threat of unspecified consequences. This aggressive intervention highlights growing political risks facing key semiconductor and hardware suppliers.",
-   "vocab": [
-    {
-     "word": "coercion",
-     "thai": "การบีบบังคับ",
-     "level": "C1",
-     "example": "Critics described the government's aggressive demands on the company as pure coercion."
-    },
-    {
-     "word": "extortion",
-     "thai": "การกรรโชกทรัพย์หรือข่มขู่เอาผลประโยชน์",
-     "level": "C1",
-     "example": "The lawsuit alleges that the board gave in to government extortion."
-    },
-    {
-     "word": "overriding",
-     "thai": "ที่สำคัญเหนือสิ่งอื่นใด",
-     "level": "C1",
-     "example": "A single overriding concern was whether private firms would provide direct cash returns to the state."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1032,
-   "sent_ts": "2026-11-29T15:38:35.381067+07:00"
-  },
-  {
-   "id": 1532,
-   "ts": "2026-11-29T05:24:26.591385+07:00",
-   "title": "Backblaze explains why it's sharing customer information with advertisers",
-   "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-   "source": "Ars Technica",
-   "score": 6,
-   "watch": false,
-   "reason": "Backblaze is widely used for offsite server and cloud backup; changes to its privacy policy directly concern infrastructure and ops administrators.",
-   "summary": "Backblaze faced criticism after updating its privacy policy to indicate that certain customer metadata could be shared with advertisers. The cloud storage company clarified that internal user surveillance and call records are not shared for advertising.",
-   "vocab": [
-    {
-     "word": "surveillance",
-     "thai": "การเฝ้าระวังหรือการสอดแนม",
-     "level": "B2",
-     "example": "Customers expressed concern about broad clauses mentioning surveillance data in the contract."
-    },
-    {
-     "word": "identifier",
-     "thai": "ข้อมูลระบุตัวตน",
-     "level": "B2",
-     "example": "The policy lists online identifiers like IP addresses as shareable marketing information."
-    },
-    {
-     "word": "disclose",
-     "thai": "เปิดเผย",
-     "level": "B2",
-     "example": "The firm insisted that it does not disclose sensitive customer recordings to advertising partners."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1533,
-   "ts": "2026-11-29T11:28:40.319509+07:00",
-   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-   "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Highlighting unpatched EOL PHP software hosting over half of WordPress sites represents a significant server vulnerability and operational security risk.",
-   "summary": "Over half of all WordPress websites are running unsupported or soon-to-be unsupported versions of PHP. Running end-of-life software leaves server infrastructure vulnerable to critical unpatched remote code execution flaws.",
-   "vocab": [
-    {
-     "word": "precaution",
-     "thai": "การป้องกันไว้ก่อน",
-     "level": "B2",
-     "example": "Government websites were taken offline as a security precaution."
-    },
-    {
-     "word": "snapshot",
-     "thai": "ภาพรวมข้อมูล ณ จุดเวลาหนึ่ง",
-     "level": "B2",
-     "example": "Between the snapshot date and today, the share of outdated sites fell slightly."
-    },
-    {
-     "word": "register",
-     "thai": "ปรากฏให้เห็นหรือแสดงผล",
-     "level": "B2",
-     "example": "The newest PHP version was released recently and is barely registering in usage statistics."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1023,
-   "sent_ts": "2026-11-29T11:28:41.227975+07:00"
-  },
-  {
-   "id": 1534,
-   "ts": "2026-11-29T11:28:41.228188+07:00",
-   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-   "link": "https://github.com/Zabaca/peat",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "An open-source serverless Postgres system updated for Postgres 18/19 with a Kubernetes operator directly aids DevOps and cloud database operations.",
-   "summary": "Developers introduced Peat, an open-source fork of Neon serverless Postgres updated for modern PostgreSQL versions. It provides a Kubernetes operator to manage scale-to-zero databases, instant branching, and point-in-time recovery.",
-   "vocab": [
-    {
-     "word": "throwaway",
-     "thai": "ซึ่งใช้ครั้งเดียวแล้วทิ้ง",
-     "level": "B2",
-     "example": "The test script creates a throwaway Kubernetes cluster for demonstration."
-    },
-    {
-     "word": "gateway",
-     "thai": "ทางผ่านหรือตัวเชื่อมต่อระบบ",
-     "level": "B2",
-     "example": "The platform uses a custom gateway to manage database sleep and wake cycles."
-    },
-    {
-     "word": "declare",
-     "thai": "ระบุหรือกำหนดค่า",
-     "level": "B2",
-     "example": "You declare a single platform object and the operator provisions the service."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1535,
-   "ts": "2026-11-29T11:29:00.355923+07:00",
-   "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-   "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-   "source": "Ars Technica",
-   "score": 7,
-   "watch": false,
-   "reason": "Analyzes physical security risks and drone strikes targeting cloud data centers, directly impacting cloud resilience strategy.",
-   "summary": "A panel of defense analysts warned that military attacks on public cloud data centers are likely to persist. Because defense forces rely on cloud compute, adversaries use low-cost drones to cause massive economic and operational disruption.",
-   "vocab": [
-    {
-     "word": "dual-use",
-     "thai": "ที่ใช้งานได้สองประเภท (ทั้งทางทหารและพลเรือน)",
-     "level": "C1",
-     "example": "Public cloud infrastructure faces targeting risks due to its dual-use nature by military and civilian entities."
-    },
-    {
-     "word": "disproportionate",
-     "thai": "ที่ไม่ได้สัดส่วนกัน",
-     "level": "C1",
-     "example": "Relatively cheap kamikaze drones can inflict disproportionate economic costs on hyperscale facilities."
-    },
-    {
-     "word": "munition",
-     "thai": "ยุทธภัณฑ์/อาวุธ",
-     "level": "C2",
-     "example": "The cost of the munition is extremely low compared to the massive disruption caused to cloud operations."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1028,
-   "sent_ts": "2026-11-29T15:38:33.464910+07:00"
-  },
-  {
    "id": 1536,
    "ts": "2026-11-30T05:23:11.821965+07:00",
    "title": "AI data center developer Lian plans $500m IPO in London, UK",
@@ -14429,7 +14167,7 @@
    "thai": "การหลุดรอดข้ามขอบเขตความปลอดภัย (เช่น หลุดจาก VM สู่ Host)",
    "level": "B2",
    "example": "A KVM host escape affecting AMD virtualization has not received a vendor fix yet.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14999,7 +14737,7 @@
    "thai": "หน่วยงานกำกับดูแล",
    "level": "B2",
    "example": "It is the first time in US history the regulator has approved a constellation of data centers in space.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15399,7 +15137,7 @@
    "thai": "ต่อท้ายหรือเพิ่มเข้าไปข้างท้าย",
    "level": "C1",
    "example": "The malicious program travels inside the model file itself, appended after the last tensor.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17839,7 +17577,7 @@
    "thai": "ผู้เสียค่าธรรมเนียมสาธารณูปโภค (เช่น ค่าไฟหรือค่าน้ำ)",
    "level": "C1",
    "example": "Operators will fund the grid infrastructure rather than passing costs on to residential ratepayers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18039,7 +17777,7 @@
    "thai": "คุณสมบัติที่ไม่เปลี่ยนแปลง",
    "level": "C2",
    "example": "So what you want to fix is the invariant, not just the bug.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18401,26 +18139,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6089081908426179468": {
-   "word": "coercing",
-   "correct": 0
-  },
-  "6089081908426179469": {
-   "word": "consecutive",
-   "correct": 3
-  },
-  "6089081908426179470": {
-   "word": "evolving",
-   "correct": 2
-  },
-  "6089081908426179471": {
-   "word": "offensive",
-   "correct": 0
-  },
-  "6089081908426179472": {
-   "word": "discovery",
-   "correct": 2
-  },
   "6091333708239864605": {
    "word": "hyperscaler",
    "correct": 1
@@ -18600,6 +18318,26 @@
   "6115924784011280963": {
    "word": "corrupts",
    "correct": 3
+  },
+  "6120708930902426869": {
+   "word": "appended",
+   "correct": 1
+  },
+  "6120708930902426870": {
+   "word": "escape",
+   "correct": 3
+  },
+  "6120708930902426871": {
+   "word": "ratepayer",
+   "correct": 1
+  },
+  "6120708930902426872": {
+   "word": "regulator",
+   "correct": 2
+  },
+  "6120708930902426873": {
+   "word": "invariant",
+   "correct": 0
   }
  },
  "fail": {
