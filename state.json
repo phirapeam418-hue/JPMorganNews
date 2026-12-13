@@ -12979,11 +12979,13 @@
      "example": "Year-round or near-year-round economization comes within reach."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1255,
+   "sent_ts": "2026-12-13T21:21:44.526331+07:00"
   },
   {
    "id": 1806,
@@ -13053,11 +13055,13 @@
      "example": "We had to distribute the weights and computation across multiple GPUs."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1256,
+   "sent_ts": "2026-12-13T21:21:45.219957+07:00"
   },
   {
    "id": 1808,
@@ -13089,11 +13093,13 @@
      "example": "The algorithm generated random keys from consecutive output bytes that were easily guessed."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 5,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1257,
+   "sent_ts": "2026-12-13T21:21:45.886427+07:00"
   },
   {
    "id": 1809,
@@ -13125,11 +13131,13 @@
      "example": "The flaw can allow arbitrary code execution when serializing untrusted data."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 3,
    "urgency": 6,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1258,
+   "sent_ts": "2026-12-13T21:21:46.601426+07:00"
   },
   {
    "id": 1810,
@@ -13161,11 +13169,13 @@
      "example": "At run time there are only the bounds checks the compiler can't prove away."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1259,
+   "sent_ts": "2026-12-13T21:21:47.280130+07:00"
   },
   {
    "id": 1811,
@@ -13197,11 +13207,13 @@
      "example": "A uprobe can be attached to any instruction of a user-space binary."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1260,
+   "sent_ts": "2026-12-13T21:21:47.940097+07:00"
   },
   {
    "id": 1812,
@@ -13233,11 +13245,13 @@
      "example": "Engineering teams must manage the inherent instability of experimental platforms."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 2,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1261,
+   "sent_ts": "2026-12-13T21:21:48.594166+07:00"
   },
   {
    "id": 1813,
@@ -13280,166 +13294,6 @@
  ],
  "next_id": 1814,
  "vocab": [
-  {
-   "word": "heterogeneous",
-   "thai": "ที่มาจากหลากหลายแหล่งหรือต่างชนิดกัน",
-   "level": "C1",
-   "example": "Intel offers customers the flexibility of heterogeneous integration with high manufacturing scale.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "custom",
-   "thai": "ที่สั่งทำพิเศษ / ที่ออกแบบเฉพาะ",
-   "level": "B2",
-   "example": "The chipmaker agreed to produce Microsoft-designed custom chips for Azure infrastructure.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "forge",
-   "thai": "สร้างขึ้นด้วยความพยายาม",
-   "level": "B2",
-   "example": "Nvidia aims to forge a single CPU design to serve diverse workloads.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "distro",
-   "thai": "รุ่นของระบบปฏิบัติการลินุกซ์",
-   "level": "B2",
-   "example": "Developers swapped the Wayland display server for a different Linux distro configuration.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "workaround",
-   "thai": "วิธีแก้ไขปัญหาชั่วคราว",
-   "level": "B2",
-   "example": "Administrators can use a registry workaround to bypass hotpatching issues.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "patch",
-   "thai": "โปรแกรมแก้ไขจุดบกพร่อง",
-   "level": "B2",
-   "example": "The security patch failed to completely resolve the vulnerability on local servers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "designated",
-   "thai": "ได้รับการระบุหรือแต่งตั้ง",
-   "level": "B2",
-   "example": "Microsoft is under review to see if it should be designated with strategic market status.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "parcel",
-   "thai": "แปลงที่ดิน",
-   "level": "B2",
-   "example": "The data center campus would sit on three parcels totaling over three hundred acres.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "conveyance",
-   "thai": "การระบายหรือขนส่ง (น้ำ/สิ่งของ)",
-   "level": "C1",
-   "example": "The developer will build stormwater conveyance systems throughout the project area.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "longstanding",
-   "thai": "ที่มีมาอย่างยาวนาน",
-   "level": "B2",
-   "example": "The tech firm also operates a longstanding data center campus in the region.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "lexicon",
-   "thai": "คลังคำศัพท์เฉพาะวงการ",
-   "level": "C1",
-   "example": "The rapid growth of artificial intelligence has introduced a whole new lexicon to technology.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "proportional",
-   "thai": "เป็นสัดส่วนกัน",
-   "level": "B2",
-   "example": "Under a token pricing model, the cost incurred is proportional to actual hardware usage.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sheer",
-   "thai": "มากอย่างแท้จริง (ใช้เน้นขนาดหรือปริมาณ)",
-   "level": "B2",
-   "example": "The sheer quantity of tokens processed by cloud providers every year is astonishing.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "overhaul",
-   "thai": "การปรับปรุงยกเครื่องใหม่ทั้งหมด",
-   "level": "C1",
-   "example": "This legislation marks a significant overhaul of the country's grid permitting process.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exempts",
-   "thai": "ยกเว้น",
-   "level": "C1",
-   "example": "The bill exempts a wide array of government infrastructure actions from environmental reviews.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exploit",
-   "thai": "เจาะระบบหรือเอาเปรียบช่องโหว่",
-   "level": "B2",
-   "example": "Attackers used an automated tool to exploit a zero-day vulnerability in the server.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "credential",
    "thai": "ข้อมูลประจำตัวหรือรหัสผ่าน",
@@ -18275,6 +18129,166 @@
    "thai": "สิทธิ์ในการเข้าถึงหรือใช้งานตามข้อตกลง",
    "level": "C1",
    "example": "Broadcom now requires authenticated, entitlement-verified logins for Knowledge Base articles.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commonplace",
+   "thai": "แพร่หลาย, พบเห็นได้ทั่วไป",
+   "level": "B2",
+   "example": "Rack densities of 80 to 120 kW are now commonplace in AI deployments.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "pragmatic",
+   "thai": "เน้นการปฏิบัติจริง, ที่อิงกับความเป็นจริง",
+   "level": "C1",
+   "example": "This is a pragmatic outcome rather than a compromise.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "economization",
+   "thai": "การประหยัดพลังงานโดยใช้สภาพแวดล้อมธรรมชาติ",
+   "level": "C2",
+   "example": "Year-round or near-year-round economization comes within reach.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "throughput",
+   "thai": "ปริมาณงานที่ประมวลผลได้ต่อหน่วยเวลา",
+   "level": "C1",
+   "example": "Higher throughput per GPU could let us serve the same workload with fewer GPUs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sacrificing",
+   "thai": "การเสียสละ, การยอมสูญเสีย",
+   "level": "B2",
+   "example": "We aimed to boost efficiency without sacrificing latency.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "distribute",
+   "thai": "กระจาย, แบ่งสรร",
+   "level": "B2",
+   "example": "We had to distribute the weights and computation across multiple GPUs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bypass",
+   "thai": "การข้ามผ่าน หรือหลีกเลี่ยง",
+   "level": "B2",
+   "example": "The flaw allows an authentication bypass on both modern wireless standards.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "footguns",
+   "thai": "ฟีเจอร์หรือคำสั่งที่เสี่ยงสร้างความเสียหายให้โค้ดของตนเองโดยไม่ตั้งใจ",
+   "level": "C2",
+   "example": "The footguns are gone: raw new and delete, pointer math, unchecked casts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "annotations",
+   "thai": "คำอธิบายประกอบหรือสัญกรณ์ระบุคุณลักษณะในโค้ด",
+   "level": "B2",
+   "example": "safecc checks C with ownership annotations like _Owned and __counted_by.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bounds",
+   "thai": "ขอบเขตหรือขีดจำกัดของอาร์เรย์หรือหน่วยความจำ",
+   "level": "B2",
+   "example": "At run time there are only the bounds checks the compiler can't prove away.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "internals",
+   "thai": "โครงสร้างหรือกลไกการทำงานภายในระบบ",
+   "level": "B2",
+   "example": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "breakpoint",
+   "thai": "จุดหยุดชั่วคราวในการประมวลผลโค้ดเพื่อตรวจสอบการทำงาน",
+   "level": "B2",
+   "example": "Uprobes and uretprobes use a breakpoint instruction to trigger the eBPF program.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "instruction",
+   "thai": "คำสั่งระดับภาษาเครื่องหรือโปรเซสเซอร์",
+   "level": "B2",
+   "example": "A uprobe can be attached to any instruction of a user-space binary.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "parity",
+   "thai": "ความทัดเทียมหรือความเสมอภาคกัน",
+   "level": "C1",
+   "example": "The company promises that Phoenix will offer improved parity across different operating systems.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bleeding edge",
+   "thai": "เทคโนโลยีที่ล้ำสมัยที่สุดแต่ยังมีความเสี่ยงสูง",
+   "level": "C1",
+   "example": "We do not mind dealing with the inherent difficulties and instability of the bleeding edge.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "inherent",
+   "thai": "ที่มีอยู่โดยธรรมชาติหรือฝังอยู่ในตัว",
+   "level": "C1",
+   "example": "Engineering teams must manage the inherent instability of experimental platforms.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
