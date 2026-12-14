@@ -13903,7 +13903,7 @@
    "thai": "ความหลากหลายของเส้นทางเชื่อมต่อ",
    "level": "B2",
    "example": "The whitepaper advises evaluating route diversity before upgrading fiber pathways.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -14663,7 +14663,7 @@
    "thai": "ผู้ให้บริการ, ผู้ควบคุม",
    "level": "B2",
    "example": "AI boom leaves network operators waiting up to 18 months for kit.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17093,7 +17093,7 @@
    "thai": "ที่ให้ผลลัพธ์แน่นอนและสามารถคาดเดาได้อย่างแม่นยำ",
    "level": "C1",
    "example": "A deterministic proof of concept of the attack is available below.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17253,7 +17253,7 @@
    "thai": "เกี่ยวกับอาชญากรรมหรือผิดกฎหมาย",
    "level": "B2",
    "example": "The supermarket detected criminal activity across additional systems.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17983,7 +17983,7 @@
    "thai": "เกี่ยวกับวงรี (ในทางคณิตศาสตร์)",
    "level": "C1",
    "example": "Chrome will reject any certificate authority key that uses the P-256 elliptic curve.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18185,26 +18185,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6091333708239864605": {
-   "word": "hyperscaler",
-   "correct": 1
-  },
-  "6091333708239864606": {
-   "word": "patch",
-   "correct": 3
-  },
-  "6091333708239864607": {
-   "word": "designated",
-   "correct": 3
-  },
-  "6091333708239864608": {
-   "word": "deflation",
-   "correct": 1
-  },
-  "6091333708239864609": {
-   "word": "bandwidth",
-   "correct": 2
-  },
   "6095746314690102601": {
    "word": "entrusted",
    "correct": 1
@@ -18384,6 +18364,26 @@
   "6120708930902426873": {
    "word": "invariant",
    "correct": 0
+  },
+  "6122960730716111944": {
+   "word": "operator",
+   "correct": 2
+  },
+  "6122960730716111945": {
+   "word": "deterministic",
+   "correct": 1
+  },
+  "6122960730716111946": {
+   "word": "elliptic",
+   "correct": 0
+  },
+  "6122960730716111947": {
+   "word": "diversity",
+   "correct": 1
+  },
+  "6122960730716111948": {
+   "word": "criminal",
+   "correct": 1
   }
  },
  "fail": {
