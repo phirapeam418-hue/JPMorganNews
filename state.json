@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/software/2026/10/16/open-source-sovereignty-gets-down-to-the-boring-business-of-making-it-work/5303206",
-  "https://www.theregister.com/security/2026/10/16/user-refused-to-change-her-password-because-everyone-already-knew-it/5301864",
-  "https://www.youtube.com/watch?v=sjNpfz4UzqU",
-  "https://www.cnn.com/2026/10/13/us/nyc-horse-carriage-ban",
-  "https://lwn.net/Articles/1097760/",
-  "https://danieltemkin.com/esolangs/folders",
-  "https://www.polygon.com/order-of-the-sinking-star-impressions/",
-  "https://www.bipm.org/en/cgpm-2026/resolution-5",
-  "https://www.datacenterdynamics.com/en/news/nscales-glomfjord-data-center-delayed-site-suffers-leaks-in-cooling-system-and-a-fire/",
-  "https://www.datacenterdynamics.com/en/news/vietnams-cmc-and-koreas-lotte-partner-to-develop-data-centers/",
-  "https://www.datacenterdynamics.com/en/opinions/silicon-is-the-easy-part/",
-  "https://www.datacenterdynamics.com/en/news/carrier-connect-leases-4mw-data-center-in-alpharetta-georgia/",
-  "https://www.datacenterdynamics.com/en/news/digital-realty-eyes-gigawatt-scale-data-center-site-outside-indianapolis-indiana/",
-  "https://www.datacenterdynamics.com/en/news/wolfspeed-signs-agreement-with-infineon-for-supply-off-200mm-silicon-carbide-substrates/",
-  "https://www.datacenterdynamics.com/en/news/rostelecom-russia-needs-doomsday-data-center-to-combat-ukrainian-strikes/",
-  "https://www.datacenterdynamics.com/en/news/two-masked-men-set-fire-to-11-starlink-antennas-in-bulgaria/",
-  "https://www.datacenterdynamics.com/en/opinions/jake-humphrey-and-a-very-british-attitude-to-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/iraqs-iq-networks-and-the-connectivity-arm-of-qatars-ooredoo-group-sign-fiber-deal/",
-  "https://www.datacenterdynamics.com/en/news/mitsubishi-hi-and-ingeteam-partner-on-energy-infrastructure-solutions-for-us-data-center-market/",
-  "https://www.datacenterdynamics.com/en/news/ai-cloud-modal-raises-750m-in-series-d-funding-round/",
-  "https://www.datacenterdynamics.com/en/news/axe-compute-selects-penguin-solutions-for-ai-platform/",
-  "https://www.datacenterdynamics.com/en/whitepapers/improving-data-center-resilience-with-intelligent-safety-solutions/",
-  "https://www.datacenterdynamics.com/en/news/pure-dc-completes-installation-of-final-transformer-at-90mw-brent-cross-data-center/",
-  "https://www.theregister.com/security/2026/10/16/attack-on-bae-managed-system-disrupts-us-bankruptcy-courts/5303487",
   "https://www.datacenterdynamics.com/en/analysis/dcn-warsaw-2026-poland-deserves-a-greater-share-of-global-data-center-capacity/",
   "https://www.datacenterdynamics.com/en/news/googles-deepmind-hiring-for-nuclear-expert/",
   "https://www.datacenterdynamics.com/en/news/elisa-to-switch-off-estonian-2g-network-in-2028/",
@@ -3000,7 +2976,31 @@
   "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
   "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
   "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-  "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/"
+  "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+  "https://www.datacenterdynamics.com/en/opinions/thermal-boundaries-in-ai-infrastructure/",
+  "https://www.datacenterdynamics.com/en/news/norwegian-regulator-could-halt-proposed-telia-and-lyse-network-sharing-agreement/",
+  "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+  "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/",
+  "https://www.datacenterdynamics.com/en/news/millicom-exits-costa-rica-and-strengthens-its-fiber-network-in-central-america/",
+  "https://www.datacenterdynamics.com/en/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/",
+  "https://www.datacenterdynamics.com/en/news/greenoak-acquires-goldacres-data-center-development-site-in-london-report/",
+  "https://www.datacenterdynamics.com/en/news/fcc-draws-up-plans-to-auction-off-7ghz-spectrum-band-for-6g-services/",
+  "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+  "https://www.datacenterdynamics.com/en/news/etisalat-to-snap-up-25-stake-in-iraqi-telco-iq-group/",
+  "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+  "https://www.datacenterdynamics.com/en/news/medusa-subsea-cable-lands-in-libya/",
+  "https://www.datacenterdynamics.com/en/news/equinix-breaks-ground-on-latest-data-center-in-turkey/",
+  "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+  "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+  "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+  "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+  "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+  "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+  "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+  "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+  "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+  "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+  "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010"
  ],
  "stories": [
   {
@@ -13176,9 +13176,621 @@
    "credibility": 7,
    "msg_id": 1271,
    "sent_ts": "2026-12-14T22:30:59.258015+07:00"
+  },
+  {
+   "id": 1816,
+   "ts": "2026-12-14T23:38:49.813831+07:00",
+   "title": "Sponsored: Thermal boundaries in AI infrastructure",
+   "link": "https://www.datacenterdynamics.com/en/opinions/thermal-boundaries-in-ai-infrastructure/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Sponsored OCP white paper analysis on AI data center cooling boundaries; relevant context for DC operators but not urgent operational news.",
+   "summary": "An Open Compute Project white paper highlights that AI hardware power demands are pushing cooling past traditional limits, forcing data centers to adopt a mix of liquid and air cooling solutions. Operators will need to balance technical efficiency, physics, and cost boundaries as processor power heads into multi-kilowatt ranges.",
+   "vocab": [
+    {
+     "word": "inflection",
+     "thai": "จุดเปลี่ยนหรือการเปลี่ยนแปลงทิศทาง",
+     "level": "C2",
+     "example": "Matching cooling technologies to compute through the power inflection provides a valuable framework."
+    },
+    {
+     "word": "coexistence",
+     "thai": "การอยู่ร่วมกัน",
+     "level": "B2",
+     "example": "Rather than one technology replacing the other, the future of AI infrastructure may depend on their coexistence."
+    },
+    {
+     "word": "unfavorable",
+     "thai": "ไม่เป็นผลดีหรือไม่เอื้ออำนวย",
+     "level": "B2",
+     "example": "The economic boundary marks the point at which the total cost of ownership becomes unfavorable."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 7
+  },
+  {
+   "id": 1817,
+   "ts": "2026-12-14T23:38:49.813886+07:00",
+   "title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+   "link": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Major 1.2GW nuclear behind-the-meter power deal approved for AWS data centers, directly relevant to hyperscale power and site ops.",
+   "summary": "Texas regulators approved a deal allowing AWS to take up to 1.2GW of behind-the-meter nuclear power from Vistra's Comanche Peak plant for an 18-building data center project. In exchange, AWS must follow strict grid reliability rules, including shedding power within 30 minutes during grid emergencies.",
+   "vocab": [
+    {
+     "word": "procure",
+     "thai": "จัดหาหรือจัดซื้อ",
+     "level": "C1",
+     "example": "AWS will procure electricity directly from Vistra's Comanche Peak nuclear power plant."
+    },
+    {
+     "word": "adjacent",
+     "thai": "ติดกันหรืออยู่ใกล้เคียง",
+     "level": "B2",
+     "example": "The energy will power a data center AWS is developing on land adjacent to the nuclear plant."
+    },
+    {
+     "word": "curtail",
+     "thai": "ลดทอนหรือจำกัด",
+     "level": "C1",
+     "example": "Amazon must be able to fully curtail its electricity demand within 30 minutes of an ERCOT instruction."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1818,
+   "ts": "2026-12-14T23:38:49.813905+07:00",
+   "title": "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount",
+   "link": "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers optical interconnect hardware supply chain shortages that affect data center network scaling.",
+   "summary": "Ciena reported a 33% revenue increase driven by massive AI data center demand for optical interconnects, but accumulated a $10.9 billion backlog. The vendor warns that supply and demand imbalances for optical equipment are unlikely to resolve before 2028.",
+   "vocab": [
+    {
+     "word": "obsolete",
+     "thai": "ล้าสมัยหรือเลิกใช้แล้ว",
+     "level": "B2",
+     "example": "Ciena took a larger-than-expected write-down for excess and obsolete inventory."
+    },
+    {
+     "word": "operationalize",
+     "thai": "ทำให้พร้อมใช้งานหรือปฏิบัติการได้จริง",
+     "level": "C1",
+     "example": "Customers turn to Ciena for optical connectivity required to operationalize their AI investments."
+    },
+    {
+     "word": "backlog",
+     "thai": "งานคั่งค้างหรือยอดคำสั่งซื้อรอส่งมอบ",
+     "level": "B2",
+     "example": "Ciena's backlog remains sizable, standing at 10.9 billion dollars."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1819,
+   "ts": "2026-12-14T23:38:49.813935+07:00",
+   "title": "Broadcom posts record Q4 revenue driven by booming AI chip and software demand",
+   "link": "https://www.datacenterdynamics.com/en/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Reports on next-gen Tomahawk 7 switch silicon and hyperscale custom AI chips, directly affecting future DC network architectures.",
+   "summary": "Broadcom posted record Q4 revenues driven by surging hyperscaler demand for custom AI chips and infrastructure networking silicon. The company also announced its upcoming Tomahawk 7 switch silicon, which will reach 200 terabits to handle massive inference scaling.",
+   "vocab": [
+    {
+     "word": "tailwind",
+     "thai": "ปัจจัยหนุนที่เอื้อต่อการเติบโต",
+     "level": "C1",
+     "example": "Broadcom expects its AI chip tailwind to continue going into fiscal 2027."
+    },
+    {
+     "word": "exponentially",
+     "thai": "อย่างทวีคูณหรือก้าวกระโดด",
+     "level": "B2",
+     "example": "Demand for inference silicon was just going up fairly exponentially."
+    },
+    {
+     "word": "debut",
+     "thai": "เปิดตัวเป็นครั้งแรก",
+     "level": "B2",
+     "example": "Tan confirmed Tomahawk 7 will debut in 2027."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 2,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1820,
+   "ts": "2026-12-14T23:40:57.749351+07:00",
+   "title": "Malaysia introduces new data center regulations including higher grid connection charges",
+   "link": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "New regulations in Malaysia directly affect regional data center development and power allocation planning.",
+   "summary": "Malaysia has announced stricter rules for data centers, including higher grid fees and mandatory customer verification to eliminate speculative power reservations. Operators must also source at least 30 percent of their electricity from renewable energy.",
+   "vocab": [
+    {
+     "word": "speculative",
+     "thai": "เชิงเก็งกำไร",
+     "level": "B2",
+     "example": "The government introduced measures to prevent speculative projects from reserving power capacity."
+    },
+    {
+     "word": "allocation",
+     "thai": "การจัดสรร",
+     "level": "B2",
+     "example": "Developers must show they have secured customers or risk losing their power allocations."
+    },
+    {
+     "word": "unabated",
+     "thai": "อย่างไม่ลดละหรือไม่ชะลอลง",
+     "level": "C1",
+     "example": "If growth continued unabated, utilities could face financial risks."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1821,
+   "ts": "2026-12-14T23:40:57.749398+07:00",
+   "title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+   "link": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Details a major 95MW liquid-cooled AI data center project serving Anthropic.",
+   "summary": "EverWind has partnered with Hypertec to build the first 95MW phase of a green AI data center campus in Nova Scotia. The facility will utilize closed-loop liquid cooling and is planned to support workloads for Anthropic.",
+   "vocab": [
+    {
+     "word": "workforce",
+     "thai": "กำลังแรงงาน",
+     "level": "B2",
+     "example": "The workforce will grow over the winter and is expected to peak by spring 2027."
+    },
+    {
+     "word": "trades",
+     "thai": "งานช่างฝีมือเฉพาะทาง",
+     "level": "B2",
+     "example": "Construction will generate over one million hours of work for electricians and other trades."
+    },
+    {
+     "word": "campus",
+     "thai": "พื้นที่ศูนย์รวมอาคารหรือศูนย์ข้อมูล",
+     "level": "B2",
+     "example": "Hypertec has been contracted to develop the first phase of the data center campus."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1822,
+   "ts": "2026-12-14T23:40:57.749412+07:00",
+   "title": "Medusa subsea cable lands in Libya",
+   "link": "https://www.datacenterdynamics.com/en/news/medusa-subsea-cable-lands-in-libya/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Covers Mediterranean subsea cable deployment relevant to wide-area network routing.",
+   "summary": "The Medusa subsea cable has made its first landing in Libya at the city of Misrata. The wider system will eventually span 8,700 kilometers to link 19 landing sites across Southern Europe and North Africa.",
+   "vocab": [
+    {
+     "word": "resilient",
+     "thai": "ยืดหยุ่นและฟื้นตัวได้เร็ว",
+     "level": "B2",
+     "example": "This achievement brings us closer to building a more resilient Mediterranean network."
+    },
+    {
+     "word": "segment",
+     "thai": "ส่วนหรือท่อน",
+     "level": "B2",
+     "example": "The first segment of the Medusa subsea cable went live connecting France and Tunisia."
+    },
+    {
+     "word": "deployed",
+     "thai": "ถูกติดตั้งหรือนำมาใช้งาน",
+     "level": "B2",
+     "example": "Once fully deployed, the cable system will connect multiple international stations."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1823,
+   "ts": "2026-12-14T23:40:57.749426+07:00",
+   "title": "Equinix breaks ground on latest data center in Turkey",
+   "link": "https://www.datacenterdynamics.com/en/news/equinix-breaks-ground-on-latest-data-center-in-turkey/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Announces new colocation capacity from a major global data center provider.",
+   "summary": "Equinix has started construction on its new IL5 data center in Istanbul, which will add 24MW of IT capacity. The site serves as a strategic networking interconnection hub between Europe, Central Asia, and the Middle East.",
+   "vocab": [
+    {
+     "word": "milestone",
+     "thai": "หลักชัยหรือหมุดหมายสำคัญ",
+     "level": "B2",
+     "example": "This is a significant milestone for the regional digital infrastructure."
+    },
+    {
+     "word": "groundbreaking",
+     "thai": "พิธีเริ่มลงมือก่อสร้าง",
+     "level": "B2",
+     "example": "The team marked the groundbreaking ceremony for the next-generation facility."
+    },
+    {
+     "word": "colocation",
+     "thai": "การฝากวางเครื่องเซิร์ฟเวอร์",
+     "level": "B2",
+     "example": "At the time of the deal, the site had 1,500 square meters of colocation space available."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1824,
+   "ts": "2026-12-14T23:40:57.749441+07:00",
+   "title": "Nscale denies reports of plans to sell Monarch Compute Campus in West Virginia",
+   "link": "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Highlights financing pauses and construction delays for a massive multi-gigawatt AI infrastructure project.",
+   "summary": "Nscale refuted reports that it plans to sell its massive Monarch Compute Campus in West Virginia, though it confirmed temporary work slowdowns due to pending project financing. The site has an initial 460MW contracted to Anthropic and aims to reach multi-gigawatt scale using natural gas generators.",
+   "vocab": [
+    {
+     "word": "contiguous",
+     "thai": "ที่ติดต่อชิดกันเป็นผืนเดียว",
+     "level": "C1",
+     "example": "The scarcity of large-scale contiguous compute clusters reinforces the value of this site."
+    },
+    {
+     "word": "requisite",
+     "thai": "ที่จำเป็นหรือต้องมี",
+     "level": "C1",
+     "example": "We have tested market depth with participants for the requisite financings."
+    },
+    {
+     "word": "tranche",
+     "thai": "งวดหรือส่วนแบ่ง",
+     "level": "C1",
+     "example": "Anthropic may be entitled to terminate that tranche without liability."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1825,
+   "ts": "2026-12-14T23:40:57.749463+07:00",
+   "title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+   "link": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Reports on large-scale hyperscale data center real estate and financing structures for AWS.",
+   "summary": "Blackstone is acquiring four newly built data center facilities on Amazon's campus in Mississippi for 1.42 billion dollars through a sale-leaseback transaction. The four buildings provide nearly 200MW of total IT capacity and are leased to AWS under long-term agreements.",
+   "vocab": [
+    {
+     "word": "collateral",
+     "thai": "หลักทรัพย์ค้ำประกัน",
+     "level": "C1",
+     "example": "The commercial mortgage loan uses the four campus buildings as collateral."
+    },
+    {
+     "word": "leaseback",
+     "thai": "การขายแล้วเช่ากลับคืน",
+     "level": "C1",
+     "example": "The transaction was arranged as a sale-leaseback acquisition funded partly by debt."
+    },
+    {
+     "word": "redundancy",
+     "thai": "การมีระบบสำรองเพื่อความพร้อมใช้งาน",
+     "level": "B2",
+     "example": "The buildings feature an N+2 UPS redundancy configuration to ensure reliability."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1826,
+   "ts": "2026-12-14T23:40:57.749481+07:00",
+   "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Addresses enterprise security and governance risks from shadow and autonomous AI agents.",
+   "summary": "DigiCert warned that organizations face severe security and visibility issues due to the rapid sprawl of unmanaged AI agents. Many autonomous agents hold inherited credentials and operate across corporate networks without adequate tracking or oversight.",
+   "vocab": [
+    {
+     "word": "sprawl",
+     "thai": "การขยายตัวอย่างไร้ระเบียบ",
+     "level": "C1",
+     "example": "Organizations are facing an unprecedented sprawl of digital agents across teams."
+    },
+    {
+     "word": "autonomous",
+     "thai": "ที่ทำงานอย่างอิสระอัตโนมัติ",
+     "level": "B2",
+     "example": "Small autonomous agents are spreading across infrastructure environments with little oversight."
+    },
+    {
+     "word": "rogue",
+     "thai": "ที่ควบคุมไม่ได้หรือออกนอกลู่นอกทาง",
+     "level": "C1",
+     "example": "Agents that anyone can spin up can go rogue or be hijacked by malicious actors."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 7
+  },
+  {
+   "id": 1827,
+   "ts": "2026-12-14T23:42:54.688146+07:00",
+   "title": "Users report December Windows 11 update falling at the final hurdle",
+   "link": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Windows 11 desktop update failures affect end-user workstations rather than data center infrastructure.",
+   "summary": "Users are encountering installation errors with the latest December update for Windows 11. While disruptive for endpoint IT support teams, data center servers and cloud workloads remain unaffected.",
+   "vocab": [
+    {
+     "word": "hurdle",
+     "thai": "อุปสรรค",
+     "level": "B2",
+     "example": "Users report the December Windows 11 update is falling at the final hurdle."
+    },
+    {
+     "word": "capricious",
+     "thai": "เปลี่ยนแปลงง่ายหรือไม่แน่นอน",
+     "level": "C2",
+     "example": "Companies struggle when navigating capricious tech policies and tariff threats."
+    },
+    {
+     "word": "unconventional",
+     "thai": "แหวกแนวหรือไม่ตามแบบแผน",
+     "level": "B2",
+     "example": "Developers are using AI tools to assist unconventional operating system projects."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1828,
+   "ts": "2026-12-14T23:42:54.688182+07:00",
+   "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+   "source": "www.theregister.com - Articles",
+   "score": 8,
+   "watch": true,
+   "reason": "An actively exploited critical vulnerability in IIS and .NET directly threatens enterprise Windows server environments.",
+   "summary": "Ransomware groups and advanced threat actors are actively targeting a critical flaw in Microsoft IIS and .NET components. Infrastructure administrators should audit affected Windows server fleets immediately to verify patch status.",
+   "vocab": [
+    {
+     "word": "compromise",
+     "thai": "การถูกเจาะระบบ",
+     "level": "B2",
+     "example": "Researchers uncovered evidence of government compromises caused by the flaw."
+    },
+    {
+     "word": "intruder",
+     "thai": "ผู้บุกรุก",
+     "level": "B2",
+     "example": "An automated AI agent assisted an intruder during a rapid enterprise breach."
+    },
+    {
+     "word": "egregious",
+     "thai": "ร้ายแรงอย่างยิ่ง",
+     "level": "C1",
+     "example": "The spyware strain has enabled egregious digital privacy violations worldwide."
+    }
+   ],
+   "status": "night",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1829,
+   "ts": "2026-12-14T23:42:54.688205+07:00",
+   "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
+   "link": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Telecom M&A activity influences regional fiber network providers but does not disrupt current data center operations.",
+   "summary": "The UK competition regulator has blocked a proposed two-billion-pound takeover involving fiber broadband provider Netomnia. The intervention slows UK broadband consolidation without altering existing data center connectivity services.",
+   "vocab": [
+    {
+     "word": "watchdog",
+     "thai": "หน่วยงานกำกับดูแล",
+     "level": "B2",
+     "example": "The UK watchdog decided to halt the multi-billion-pound telecom takeover."
+    },
+    {
+     "word": "takeover",
+     "thai": "การเข้าซื้อกิจการ",
+     "level": "B2",
+     "example": "Regulators stepped in to block the high-profile fiber network takeover."
+    },
+    {
+     "word": "prevalence",
+     "thai": "ความแพร่หลาย",
+     "level": "C1",
+     "example": "Researchers noted the prevalence of restrictive testing clauses has surged."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1830,
+   "ts": "2026-12-14T23:42:54.688221+07:00",
+   "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Disconnecting enterprise cloud services during an intrusion illustrates critical incident containment strategies.",
+   "summary": "Britain's national nuclear fusion agency disconnected its Microsoft cloud environments following a cyberattack. Officials confirmed the incident is contained while technicians investigate whether sensitive research data was exposed.",
+   "vocab": [
+    {
+     "word": "contained",
+     "thai": "ถูกควบคุมไว้ได้",
+     "level": "B2",
+     "example": "The laboratory reported that the security incident was successfully contained."
+    },
+    {
+     "word": "extent",
+     "thai": "ขอบเขตหรือระดับ",
+     "level": "B2",
+     "example": "The full extent of the intrusion remains unclear while forensics continue."
+    },
+    {
+     "word": "disgruntled",
+     "thai": "ขุ่นเคืองหรือไม่พอใจ",
+     "level": "C1",
+     "example": "A disgruntled customer designed new benchmarks to evaluate model degradation."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 4,
+   "credibility": 8
+  },
+  {
+   "id": 1831,
+   "ts": "2026-12-14T23:42:54.688237+07:00",
+   "title": "Remember Gumtree? Time to change that password",
+   "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+   "source": "www.theregister.com - Articles",
+   "score": 4,
+   "watch": true,
+   "reason": "A consumer classifieds website credential breach has no impact on data center or infrastructure operations.",
+   "summary": "Classified advertising platform Gumtree is urging users to reset passwords after a ransomware attack compromised user data. The incident highlights consumer credential stuffing risks but does not affect enterprise infrastructure.",
+   "vocab": [
+    {
+     "word": "raid",
+     "thai": "การบุกโจมตี",
+     "level": "B2",
+     "example": "Cybercriminals coordinated an automated raid against logistics systems."
+    },
+    {
+     "word": "strain",
+     "thai": "สายพันธุ์หรือชนิด",
+     "level": "B2",
+     "example": "Analysts traced the new spyware strain back to a specialized commercial vendor."
+    },
+    {
+     "word": "scrapheap",
+     "thai": "กองขยะหรือสิ่งที่ถูกทิ้ง",
+     "level": "C1",
+     "example": "Several deprecated utility applications were destined for the software scrapheap."
+    }
+   ],
+   "status": "night",
+   "impact": 2,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1832,
+   "ts": "2026-12-14T23:42:54.688267+07:00",
+   "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+   "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "The shift toward hyperscaler custom AI silicon directly influences data center hardware procurement and networking roadmaps.",
+   "summary": "Major cloud providers are accelerating custom AI chip development to reduce their dependence on established component suppliers like Broadcom. This trend could reshape AI server cluster economics and long-term hardware architectures in data centers.",
+   "vocab": [
+    {
+     "word": "titan",
+     "thai": "ยักษ์ใหญ่ในวงการ",
+     "level": "C1",
+     "example": "Technology titans are investing heavily in proprietary AI accelerator designs."
+    },
+    {
+     "word": "unconventional",
+     "thai": "ไม่เป็นไปตามแบบเดิม",
+     "level": "B2",
+     "example": "Teams are pursuing unconventional architectures to lower cluster operational costs."
+    },
+    {
+     "word": "capricious",
+     "thai": "คาดเดาไม่ได้",
+     "level": "C2",
+     "example": "Tech firms prefer internal silicon development over capricious supply agreements."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 8
   }
  ],
- "next_id": 1816,
+ "next_id": 1833,
  "vocab": [
   {
    "word": "interrupted",
