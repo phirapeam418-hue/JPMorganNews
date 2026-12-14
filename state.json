@@ -13169,45 +13169,17 @@
      "example": "Timing differences in cryptographic calculations revealed the secret key."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 7,
    "scale": 6,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1271,
+   "sent_ts": "2026-12-14T22:30:59.258015+07:00"
   }
  ],
  "next_id": 1816,
  "vocab": [
-  {
-   "word": "compensating",
-   "thai": "ที่ชดเชยหรือเสริมมาตรการหลัก",
-   "level": "C1",
-   "example": "The WAF is a compensating control, not a replacement for patching.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "metadata",
-   "thai": "ข้อมูลอภิพันธุ์ (ข้อมูลที่ใช้อธิบายข้อมูลอื่น)",
-   "level": "C1",
-   "example": "A memory exploit can corrupt an adjacent object or allocator metadata.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "smuggling",
-   "thai": "การลักลอบส่ง (ในทางเทคนิค: การซ่อนคำขอซ้อนในโพรโทคอล)",
-   "level": "C1",
-   "example": "We added three new rules, including one for a request smuggling flaw in PHP-FPM.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "interrupted",
    "thai": "ถูกขัดจังหวะ, ถูกระงับชั่วคราว",
@@ -18173,6 +18145,36 @@
    "thai": "คำสั่งห้ามพูดหรือห้ามเปิดเผยข้อมูล",
    "level": "C1",
    "example": "Researchers say the prevalence of benchmark gag clauses has surged.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "leak",
+   "thai": "การรั่วไหล",
+   "level": "B2",
+   "example": "A timing leak allows extraction of ECDSA private keys.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "extraction",
+   "thai": "การสกัดหรือดึงเอาออกมา",
+   "level": "B2",
+   "example": "The vulnerability allows key extraction under specific conditions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "timing",
+   "thai": "การจับเวลาหรือจังหวะเวลา",
+   "level": "B2",
+   "example": "Timing differences in cryptographic calculations revealed the secret key.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
