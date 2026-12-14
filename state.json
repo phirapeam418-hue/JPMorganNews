@@ -1,25 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://arstechnica.com/gadgets/2026/10/plex-now-helps-sell-movie-theater-tickets/",
-  "https://arstechnica.com/health/2026/10/hegseths-dubious-low-t-screening-may-flag-up-to-25-percent-of-the-army/",
-  "https://arstechnica.com/security/2026/10/targeted-ads-delivered-0-click-exploits-to-install-mercenary-malware/",
-  "https://arstechnica.com/cars/2026/10/porsche-previews-its-future-with-mission-s-supercar-concept/",
-  "https://arstechnica.com/science/2026/10/what-did-the-liberty-bell-sound-like-science-is-on-the-case/",
-  "https://ipinfo.io/blog/rpki-protects-70-internet-routes",
-  "https://www.tesla.com/roadster",
-  "https://www.niemanlab.org/2026/10/metas-new-commercial-terms-will-allow-the-scraping-of-news-sites-legal-experts-say/",
-  "https://www.pcmag.com/news/apple-routed-a-graphite-pipe-through-the-iphone-duos-hinge",
-  "https://github.com/johnrash/bebox",
-  "https://arstechnica.com/gadgets/2026/10/kde-turns-30-with-plasma-6-8-remote-upgrades-and-an-x11-farewell/",
-  "https://arstechnica.com/gadgets/2026/10/black-sea-drone-attacks-enter-nato-countrys-territorial-waters-for-first-time/",
-  "https://arstechnica.com/science/2026/10/microplastics-in-water-arent-inert-and-make-damaging-chemicals-on-their-own/",
-  "https://arstechnica.com/tech-policy/2026/10/trump-cancels-pentagon-plans-to-livestream-firing-squad-execution/",
-  "https://arstechnica.com/space/2026/10/rocket-lab-announces-another-delay-for-its-medium-lift-neutron-rocket/",
-  "https://arstechnica.com/tech-policy/2026/10/ftc-probes-if-openai-anthropic-security-incidents-harmed-americans-report-says/",
-  "https://arstechnica.com/ai/2026/10/youtube-music-begins-labeling-ai-songs/",
-  "https://arstechnica.com/science/2026/10/seabirds-forests-and-coral-could-help-save-sinking-islands/",
-  "https://www.datacenterdynamics.com/en/marketwatch/the-future-of-data-center-efficiency-starts-with-pipes/",
   "https://www.theregister.com/software/2026/10/16/open-source-sovereignty-gets-down-to-the-boring-business-of-making-it-work/5303206",
   "https://www.theregister.com/security/2026/10/16/user-refused-to-change-her-password-because-everyone-already-knew-it/5301864",
   "https://www.youtube.com/watch?v=sjNpfz4UzqU",
@@ -3000,199 +2981,28 @@
   "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
   "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
   "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-  "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/"
+  "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+  "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+  "https://vurt.org/articles/leaving-canonical/",
+  "https://gravitylinux.org/blog/m4-release/",
+  "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+  "https://news.ycombinator.com/item?id=50880426",
+  "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+  "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+  "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+  "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+  "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+  "https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading",
+  "https://free.law/justice-initiatives/litigant-portal/",
+  "https://stass.github.io/webcadr/",
+  "https://colo.to/vtv.html",
+  "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+  "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+  "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+  "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/"
  ],
  "stories": [
-  {
-   "id": 1536,
-   "ts": "2026-11-30T05:23:11.821965+07:00",
-   "title": "AI data center developer Lian plans $500m IPO in London, UK",
-   "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Significant financing news for AI data center capacity, directly affecting European and Middle Eastern capacity builds.",
-   "summary": "AI infrastructure developer Lian Group plans to raise $500 million through an upcoming IPO on the London Stock Exchange. The capital will support large-scale AI data center developments across Norway, Israel, and broader Europe.",
-   "vocab": [
-    {
-     "word": "ambition",
-     "thai": "ความทะเยอทะยานหรือเป้าหมายอันยิ่งใหญ่",
-     "level": "B2",
-     "example": "London was chosen to support the firm's long-term ambition of building a global platform."
-    },
-    {
-     "word": "peninsula",
-     "thai": "คาบสมุทร",
-     "level": "B2",
-     "example": "The operator plans to build a facility on a peninsula on the country's southeast coast."
-    },
-    {
-     "word": "sparse",
-     "thai": "เบาบางหรือมีน้อยมาก",
-     "level": "C1",
-     "example": "Details regarding contracted power across those European sites remain sparse."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8,
-   "msg_id": 1044,
-   "sent_ts": "2026-11-30T16:45:38.005928+07:00"
-  },
-  {
-   "id": 1537,
-   "ts": "2026-11-30T05:25:50.210570+07:00",
-   "title": "If you want failover to work well, use it often",
-   "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Offers practical architectural and operational advice for infrastructure failovers, high availability, and disaster recovery.",
-   "summary": "The author argues that failover systems must be exercised regularly during routine deployments to prevent undetected configuration drift and stale connections. Relying on idle warm standby or assuming active-active setups can absorb sudden failover spikes often leads to real outages.",
-   "vocab": [
-    {
-     "word": "failover",
-     "thai": "การสลับการทำงานไปยังระบบสำรองเมื่อระบบหลักมีปัญหา",
-     "level": "B2",
-     "example": "If you want failover to work well, you should use it often."
-    },
-    {
-     "word": "stale",
-     "thai": "เก่า, ค้าง, หมดอายุหรือไม่สามารถใช้การได้แล้ว",
-     "level": "B2",
-     "example": "Those database connections could become stale without your application realizing it."
-    },
-    {
-     "word": "incorporate",
-     "thai": "รวมเข้าด้วยกันหรือนำมารวมในกระบวนการ",
-     "level": "B2",
-     "example": "These challenges become easier to address when you incorporate failover into normal operations."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1043,
-   "sent_ts": "2026-11-30T16:45:37.436628+07:00"
-  },
-  {
-   "id": 1538,
-   "ts": "2026-11-30T05:25:50.210602+07:00",
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "link": "https://arxiv.org/abs/2611.27425",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Presents security research on backdooring vision-language models without retraining, relevant to AI infrastructure and model supply chain security.",
-   "summary": "Researchers introduced TrojanMaxxing, an attack technique using LLM agents to inject backdoors directly into vision-language model weights without retraining. This method achieved high attack success rates across content moderation and OCR tasks while remaining undetectable on normal benchmarks.",
-   "vocab": [
-    {
-     "word": "backdoor",
-     "thai": "ประตูลับหรือช่องทางลับที่จงใจเปิดไว้เพื่อเข้าถึงระบบ",
-     "level": "B2",
-     "example": "The agents co-design an imperceptible visual trigger that activates the backdoor."
-    },
-    {
-     "word": "imperceptible",
-     "thai": "แทบสังเกตไม่เห็นหรือไม่สามารถรับรู้ได้ง่าย",
-     "level": "C2",
-     "example": "The attack embeds an imperceptible trigger that standard audits might miss."
-    },
-    {
-     "word": "consequentially",
-     "thai": "อย่างมีนัยสำคัญหรือส่งผลกระทบอย่างมาก",
-     "level": "C1",
-     "example": "Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 7,
-   "msg_id": 1045,
-   "sent_ts": "2026-11-30T16:45:38.549157+07:00"
-  },
-  {
-   "id": 1539,
-   "ts": "2026-11-30T05:25:50.210622+07:00",
-   "title": "Nearly 2B credentials exposed in a publicly accessible database",
-   "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Massive credential exposure includes active session tokens and credentials that can compromise enterprise and server environments.",
-   "summary": "A security researcher uncovered an unauthenticated database exposing roughly 2 billion credentials collected by malware, including plain-text passwords and session cookies. The data poses severe risks because valid session tokens and device fingerprints allow attackers to bypass standard authentication controls.",
-   "vocab": [
-    {
-     "word": "unencrypted",
-     "thai": "ที่ไม่ได้เข้ารหัส",
-     "level": "B2",
-     "example": "The researcher discovered a database that was completely unencrypted."
-    },
-    {
-     "word": "artifacts",
-     "thai": "ร่องรอยหรือข้อมูลตกค้างทางดิจิทัล",
-     "level": "C1",
-     "example": "The leaked logs contained authentication artifacts and session tokens."
-    },
-    {
-     "word": "whistleblower",
-     "thai": "ผู้แจ้งเบาะแสการกระทำผิด",
-     "level": "C1",
-     "example": "Legitimate whistleblower platforms use onion services to protect sensitive communications."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 9,
-   "credibility": 7,
-   "msg_id": 1041,
-   "sent_ts": "2026-11-30T16:45:36.333188+07:00"
-  },
-  {
-   "id": 1540,
-   "ts": "2026-11-30T05:27:34.577104+07:00",
-   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Federal prosecutors have exposed major smuggling rings routing nearly $1B in restricted Nvidia AI hardware and servers to China.",
-   "summary": "Federal prosecutors have charged multiple individuals in four cases for illicitly exporting nearly $1 billion worth of restricted Nvidia AI chips to China. The operations bypassed US export controls by using shell companies and falsified shipping paperwork routed through Southeast Asia.",
-   "vocab": [
-    {
-     "word": "diverted",
-     "thai": "ที่ถูกเบี่ยงเบนเส้นทาง/ที่ถูกยักยอก",
-     "level": "B2",
-     "example": "Prosecutors have charged eleven people, naming roughly $974 million in diverted chips and servers."
-    },
-    {
-     "word": "smuggling",
-     "thai": "การลักลอบนำเข้าหรือส่งออกสินค้าผิดกฎหมาย",
-     "level": "B2",
-     "example": "A violation carries up to 20 years in prison, plus separate smuggling and money laundering counts."
-    },
-    {
-     "word": "scheme",
-     "thai": "แผนการฉ้อฉล/อุบาย",
-     "level": "B2",
-     "example": "The scheme moved $160 million in chips before agents caught it."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1042,
-   "sent_ts": "2026-11-30T16:45:36.870350+07:00"
-  },
   {
    "id": 1541,
    "ts": "2026-12-01T00:43:44.640844+07:00",
@@ -13290,30 +13100,84 @@
    "credibility": 10,
    "msg_id": 1253,
    "sent_ts": "2026-12-13T16:24:29.293276+07:00"
+  },
+  {
+   "id": 1814,
+   "ts": "2026-12-14T08:28:09.508124+07:00",
+   "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+   "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+   "source": "www.theregister.com - Articles",
+   "score": 8,
+   "watch": false,
+   "reason": "Microsoft Azure storage outage directly disrupts downstream cloud services and enterprise infrastructure operations.",
+   "summary": "Microsoft suffered a significant cloud outage impacting Azure storage and dozens of dependent services. This disruption directly threatens availability for systems and workloads hosted on Azure.",
+   "vocab": [
+    {
+     "word": "downstream",
+     "thai": "ปลายน้ำ หรือระบบที่รับผลกระทบต่อเนื่อง",
+     "level": "B2",
+     "example": "Azure storage failure affected a dozen downstream services."
+    },
+    {
+     "word": "disgruntled",
+     "thai": "ไม่พอใจ ขุ่นเคือง",
+     "level": "C1",
+     "example": "A disgruntled Claude user gins up a benchmark to test AI performance."
+    },
+    {
+     "word": "gag",
+     "thai": "คำสั่งห้ามพูดหรือห้ามเปิดเผยข้อมูล",
+     "level": "C1",
+     "example": "Researchers say the prevalence of benchmark gag clauses has surged."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 9,
+   "credibility": 8,
+   "msg_id": 1263,
+   "sent_ts": "2026-12-14T08:28:10.360821+07:00"
+  },
+  {
+   "id": 1815,
+   "ts": "2026-12-14T08:28:10.361020+07:00",
+   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Timing leak vulnerability in Dropbear SSH can lead to private key theft on embedded and lightweight servers.",
+   "summary": "A timing leak vulnerability designated CVE-2026-146431 in Dropbear SSH allows attackers to extract ECDSA private keys. Infrastructure engineers running lightweight SSH daemons should monitor for patches and assess exposure.",
+   "vocab": [
+    {
+     "word": "leak",
+     "thai": "การรั่วไหล",
+     "level": "B2",
+     "example": "A timing leak allows extraction of ECDSA private keys."
+    },
+    {
+     "word": "extraction",
+     "thai": "การสกัดหรือดึงเอาออกมา",
+     "level": "B2",
+     "example": "The vulnerability allows key extraction under specific conditions."
+    },
+    {
+     "word": "timing",
+     "thai": "การจับเวลาหรือจังหวะเวลา",
+     "level": "B2",
+     "example": "Timing differences in cryptographic calculations revealed the secret key."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 7,
+   "scale": 6,
+   "credibility": 7
   }
  ],
- "next_id": 1814,
+ "next_id": 1816,
  "vocab": [
-  {
-   "word": "credential",
-   "thai": "ข้อมูลประจำตัวหรือรหัสผ่าน",
-   "level": "C1",
-   "example": "Stolen credentials allowed unauthorized access to sensitive user data.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "crunch",
-   "thai": "ภาวะขาดแคลนหรือวิกฤต",
-   "level": "B2",
-   "example": "The rapid growth in demand could cause a supply crunch for printed circuit boards.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "compensating",
    "thai": "ที่ชดเชยหรือเสริมมาตรการหลัก",
@@ -18289,6 +18153,26 @@
    "thai": "ที่มีอยู่โดยธรรมชาติหรือฝังอยู่ในตัว",
    "level": "C1",
    "example": "Engineering teams must manage the inherent instability of experimental platforms.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "downstream",
+   "thai": "ปลายน้ำ หรือระบบที่รับผลกระทบต่อเนื่อง",
+   "level": "B2",
+   "example": "Azure storage failure affected a dozen downstream services.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "gag",
+   "thai": "คำสั่งห้ามพูดหรือห้ามเปิดเผยข้อมูล",
+   "level": "C1",
+   "example": "Researchers say the prevalence of benchmark gag clauses has surged.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
