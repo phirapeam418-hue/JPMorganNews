@@ -11955,11 +11955,13 @@
      "example": "Amazon must be able to fully curtail its electricity demand within 30 minutes of an ERCOT instruction."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1288,
+   "sent_ts": "2026-12-16T03:14:08.217426+07:00"
   },
   {
    "id": 1818,
@@ -11991,11 +11993,13 @@
      "example": "Ciena's backlog remains sizable, standing at 10.9 billion dollars."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1289,
+   "sent_ts": "2026-12-16T03:14:08.921482+07:00"
   },
   {
    "id": 1819,
@@ -12027,11 +12031,13 @@
      "example": "Tan confirmed Tomahawk 7 will debut in 2027."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 2,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1290,
+   "sent_ts": "2026-12-16T03:14:09.644230+07:00"
   },
   {
    "id": 1820,
@@ -12686,11 +12692,13 @@
      "example": "The platform delivers some of the densest high-performance compute available."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1286,
+   "sent_ts": "2026-12-16T03:14:06.776279+07:00"
   },
   {
    "id": 1838,
@@ -12904,11 +12912,13 @@
      "example": "Engineers are reviewing their deployment pipelines before pushing the latest patch."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 7,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1284,
+   "sent_ts": "2026-12-16T03:14:05.322690+07:00"
   },
   {
    "id": 1844,
@@ -13048,11 +13058,13 @@
      "example": "Migrating production workloads requires thorough testing before final cutover."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 6,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1285,
+   "sent_ts": "2026-12-16T03:14:06.042674+07:00"
   },
   {
    "id": 1848,
@@ -13084,11 +13096,13 @@
      "example": "The world lacks enough server CPU capacity to power continuous AI agents."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1287,
+   "sent_ts": "2026-12-16T03:14:07.496530+07:00"
   },
   {
    "id": 1849,
@@ -13129,186 +13143,6 @@
  ],
  "next_id": 1850,
  "vocab": [
-  {
-   "word": "intensity",
-   "thai": "ระดับความเข้มข้น",
-   "level": "B2",
-   "example": "The company is adjusting its near-term intensity targets.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "breakneck",
-   "thai": "รวดเร็วอย่างยิ่งจนอาจเกิดอันตราย",
-   "level": "C1",
-   "example": "Companies struggle against the breakneck buildout of hyperscale data centers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unobtrusive",
-   "thai": "ที่ไม่สะดุดตาหรือไม่เด่นชัด",
-   "level": "C2",
-   "example": "An unobtrusive gap above the hot contained aisle has been leaking conditioned air.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "detriment",
-   "thai": "ความเสียหายหรือผลเสีย",
-   "level": "C1",
-   "example": "No one has been measuring its detriment to cooling performance.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "impede",
-   "thai": "ขัดขวางหรือหน่วงเหนี่ยว",
-   "level": "C1",
-   "example": "A fully sealed ceiling impedes sprinkler coverage during a fire.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "retransmission",
-   "thai": "การส่งข้อมูลซ้ำ",
-   "level": "B2",
-   "example": "The tool detects TCP issues like firewall blocks, retransmissions, and duplicate ACKs.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "truncated",
-   "thai": "ถูกตัดทอนให้สั้นลง",
-   "level": "C1",
-   "example": "It warns when captures are limited by truncated packets or mirror port duplicates.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "spoofing",
-   "thai": "การปลอมแปลงตัวตนหรือข้อมูล",
-   "level": "B2",
-   "example": "Security features detect port scans, cleartext logins, and ARP spoofing.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "indicator",
-   "thai": "ตัวบ่งชี้",
-   "level": "B2",
-   "example": "Administrators should search for a specific indicator in running processes.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unprecedented",
-   "thai": "ที่ไม่เคยเกิดขึ้นมาก่อน",
-   "level": "B2",
-   "example": "The scale and pace of today’s data center buildout, while exciting, is unprecedented.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "tradeoff",
-   "thai": "การแลกเปลี่ยนข้อดีข้อเสีย",
-   "level": "B2",
-   "example": "The tradeoff shifts from managing signal loss to managing how much power the optical layer itself draws.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "waveguides",
-   "thai": "ท่อนำคลื่น (โครงสร้างนำคลื่นแสงหรือสัญญาณ)",
-   "level": "C1",
-   "example": "Silicon photonics removes the reach constraint outright by moving the data as infrared light through waveguides etched into silicon.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "privacy",
-   "thai": "ความเป็นส่วนตัว",
-   "level": "B2",
-   "example": "Customers expressed concern about potential changes to their data privacy.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "policy",
-   "thai": "นโยบาย",
-   "level": "B2",
-   "example": "The cloud provider updated its privacy policy regarding user data.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "liquidation",
-   "thai": "การชำระบัญชีเพื่อปิดกิจการ",
-   "level": "C1",
-   "example": "A British provider built for public sector work had already gone into liquidation in 2022.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "caveat",
-   "thai": "ข้อควรระวัง",
-   "level": "C1",
-   "example": "There are two important caveats to keep in mind when joining the NTP pool.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "decay",
-   "thai": "ค่อยๆ ลดลง",
-   "level": "B2",
-   "example": "NTP traffic directed at your IP address will slowly decay over time.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "persistently",
-   "thai": "อย่างต่อเนื่องไม่ย่อท้อ",
-   "level": "C1",
-   "example": "A bad actor was persistently trying to overload the server for a month.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "tenant",
    "thai": "ผู้เช่า / หน่วยใช้งานแยกส่วน",
@@ -18124,6 +17958,186 @@
    "thai": "การวัดและส่งข้อมูลระยะไกล",
    "level": "C2",
    "example": "Memory waste shows up when page-access telemetry is correlated against allocations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mechanism",
+   "thai": "กลไก",
+   "level": "B2",
+   "example": "The update mechanism allows hotpatching without requiring a full server reboot.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "flaw",
+   "thai": "ข้อบกพร่อง",
+   "level": "B2",
+   "example": "Security researchers identified a critical flaw in the newly issued software update.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "deployment",
+   "thai": "การติดตั้งใช้งานระบบ",
+   "level": "B2",
+   "example": "Engineers are reviewing their deployment pipelines before pushing the latest patch.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hypervisor",
+   "thai": "ระบบจัดการเครื่องเสมือน",
+   "level": "C1",
+   "example": "Red Hat's latest VM migration kit targets Microsoft's Hyper-V hypervisor.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "workload",
+   "thai": "ภาระงานของระบบ",
+   "level": "B2",
+   "example": "Migrating production workloads requires thorough testing before final cutover.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "outnumber",
+   "thai": "มีจำนวนมากกว่า",
+   "level": "B2",
+   "example": "AI agents are estimated to outnumber humans online within five years.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dense",
+   "thai": "หนาแน่น",
+   "level": "B2",
+   "example": "The platform delivers some of the densest high-performance compute available.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bottleneck",
+   "thai": "ข้อจำกัดหรือปัญหาคอขวด",
+   "level": "B2",
+   "example": "Processing capacity became a primary bottleneck for hosting AI workloads.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "offset",
+   "thai": "ชดเชย",
+   "level": "B2",
+   "example": "Distributed edge compute can offset heavy server load in central data centers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "capacity",
+   "thai": "ความจุหรือความสามารถในการรองรับ",
+   "level": "B2",
+   "example": "The world lacks enough server CPU capacity to power continuous AI agents.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "procure",
+   "thai": "จัดหาหรือจัดซื้อ",
+   "level": "C1",
+   "example": "AWS will procure electricity directly from Vistra's Comanche Peak nuclear power plant.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "adjacent",
+   "thai": "ติดกันหรืออยู่ใกล้เคียง",
+   "level": "B2",
+   "example": "The energy will power a data center AWS is developing on land adjacent to the nuclear plant.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "curtail",
+   "thai": "ลดทอนหรือจำกัด",
+   "level": "C1",
+   "example": "Amazon must be able to fully curtail its electricity demand within 30 minutes of an ERCOT instruction.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "operationalize",
+   "thai": "ทำให้พร้อมใช้งานหรือปฏิบัติการได้จริง",
+   "level": "C1",
+   "example": "Customers turn to Ciena for optical connectivity required to operationalize their AI investments.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "backlog",
+   "thai": "งานคั่งค้างหรือยอดคำสั่งซื้อรอส่งมอบ",
+   "level": "B2",
+   "example": "Ciena's backlog remains sizable, standing at 10.9 billion dollars.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tailwind",
+   "thai": "ปัจจัยหนุนที่เอื้อต่อการเติบโต",
+   "level": "C1",
+   "example": "Broadcom expects its AI chip tailwind to continue going into fiscal 2027.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "exponentially",
+   "thai": "อย่างทวีคูณหรือก้าวกระโดด",
+   "level": "B2",
+   "example": "Demand for inference silicon was just going up fairly exponentially.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "debut",
+   "thai": "เปิดตัวเป็นครั้งแรก",
+   "level": "B2",
+   "example": "Tan confirmed Tomahawk 7 will debut in 2027.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
