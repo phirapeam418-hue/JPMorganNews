@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/os-platforms/2026/10/16/ubuntu-stonking-stingray-swims-into-spotlight-with-pre-release-kernel/5303580",
-  "https://www.theregister.com/ai-and-ml/2026/10/16/new-online-tool-will-check-lawyers-sloppy-ai-written-briefs-since-they-cant-seem-to-be-bothered/5303589",
-  "https://www.anthropic.com/research/ecdsa-curve-origins",
-  "https://bfl.ai/blog/flux-3-image-klein",
-  "https://waymo.com/blog/2026/10/waymo-in-toronto/",
-  "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
-  "https://www.sandordargo.com/blog/2026/09/30/cpp26-debugging",
-  "https://hub.jhu.edu/2026/10/12/magnetic-millirobots-cardiac-treatment/",
-  "https://jakearchibald.com/2026/jpeg-xl-vs-avif/",
-  "https://claude.dev/blog/solving-code-review-at-anthropic/",
-  "https://github.com/home-assistant/home-assistant.io/issues/49314",
-  "https://alexwang.ai/posts/associative-memory/",
-  "https://arstechnica.com/tech-policy/2026/10/thegentlemanpervert-producing-ai-csam-is-a-nj-prosecutor-say-cops/",
-  "https://arstechnica.com/gaming/2026/10/us-rep-proposes-bill-to-give-video-game-buyers-ownership-not-a-license/",
-  "https://arstechnica.com/gadgets/2026/10/ray-ban-meta-smart-glasses-found-recording-audio-without-wearers-consent/",
-  "https://arstechnica.com/health/2026/10/rfk-jr-proposes-fda-look-the-other-way-on-unproven-peptides-report-says/",
-  "https://arstechnica.com/tech-policy/2026/10/meta-may-use-sweeping-new-commercial-tos-to-avoid-millions-in-ai-licensing-fees/",
-  "https://arstechnica.com/tech-policy/2026/10/polymarket-saw-600-million-in-election-trades-after-the-elections-were-over/",
-  "https://arstechnica.com/cars/2026/10/tesla-turns-to-50-year-old-stunt-technology-as-it-tries-to-roadster-again/",
-  "https://arstechnica.com/tech-policy/2026/10/romance-scam-doc-super-scam-me-takes-viewers-deep-into-love-bombing-terrain/",
-  "https://arstechnica.com/reviews/2026/10/the-surface-laptop-ultra-delivers-on-most-of-microsofts-promises/",
-  "https://arstechnica.com/space/2026/10/rocket-report-faa-eyes-more-starbase-traffic-indias-skyroot-snares-us-customer/",
-  "https://arstechnica.com/space/2026/10/blue-origin-is-going-all-in-on-the-new-glenn-rocket/",
-  "https://arstechnica.com/reviews/2026/10/googlebook-review-android-on-a-laptop-is-still-android/",
   "https://www.theregister.com/ai-and-ml/2026/10/17/open-weight-models-win-hearts-minds-and-wallets/5303704",
   "https://www.theregister.com/personal-tech/2026/10/16/benchmarked-nvidias-rtx-spark-notebook-delivers-serious-local-ai-compute-at-a-price/5303621",
   "https://www.theregister.com/devops/2026/10/16/nodejs-creator-ditches-deno-to-work-on-open-source-cloudflare-workers/5303662",
@@ -3000,7 +2976,31 @@
   "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
   "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
   "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-  "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"
+  "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+  "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+  "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+  "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+  "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
+  "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+  "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/",
+  "https://www.datacenterdynamics.com/en/opinions/grid-or-on-site-the-ai-infrastructure-decision/",
+  "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+  "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+  "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/",
+  "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/",
+  "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+  "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+  "https://www.datacenterdynamics.com/en/news/ee-to-pilot-2g-switch-off-trials-next-year-ahead-of-phased-retirement-from-2029/",
+  "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+  "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+  "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+  "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+  "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+  "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+  "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+  "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+  "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+  "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678"
  ],
  "stories": [
   {
@@ -12363,7 +12363,10 @@
    "scale": 7,
    "credibility": 9,
    "msg_id": 1278,
-   "sent_ts": "2026-12-15T20:33:15.717371+07:00"
+   "sent_ts": "2026-12-15T20:33:15.717371+07:00",
+   "extra_links": [
+    "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920"
+   ]
   },
   {
    "id": 1829,
@@ -13139,50 +13142,734 @@
    "urgency": 5,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 1850,
+   "ts": "2026-12-16T13:53:19.269262+07:00",
+   "title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+   "link": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Brightspeed's Chapter 11 filing highlights telco financial distress, but has limited immediate operational impact on core data centers.",
+   "summary": "US broadband provider Brightspeed has filed for Chapter 11 bankruptcy while securing 2.5 billion dollars in restructuring loans. The company plans to use these funds to manage its debt load and continue expanding its fiber network.",
+   "vocab": [
+    {
+     "word": "headwinds",
+     "thai": "อุปสรรคหรือปัจจัยต้าน",
+     "level": "C1",
+     "example": "Brightspeed noted that it has faced significant industry headwinds stemming from heightened competition."
+    },
+    {
+     "word": "viability",
+     "thai": "ความสามารถในการอยู่รอดหรือดำเนินต่อไปได้",
+     "level": "C1",
+     "example": "The filing was seen as the best path to position their businesses for long-term viability."
+    },
+    {
+     "word": "endorsement",
+     "thai": "การรับรองหรือการให้การสนับสนุน",
+     "level": "B2",
+     "example": "Our lenders’ commitment of $2.5 billion in new financing is a strong endorsement of our network."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1851,
+   "ts": "2026-12-16T13:53:19.269320+07:00",
+   "title": "AWS Chile cloud region now generally available",
+   "link": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+   "source": "DCD",
+   "score": 7,
+   "watch": false,
+   "reason": "A newly launched AWS cloud region expands enterprise cloud footprint and low-latency availability in Latin America.",
+   "summary": "Amazon Web Services has launched its Chile cloud region featuring three availability zones under the API name sa-west-1. The data centers use air cooling rather than ongoing water cooling to improve environmental efficiency.",
+   "vocab": [
+    {
+     "word": "resilience",
+     "thai": "ความยืดหยุ่นและฟื้นตัวได้เร็ว",
+     "level": "B2",
+     "example": "Three Regions in Latin America give customers more choice, more resilience and more room to grow."
+    },
+    {
+     "word": "regulatory",
+     "thai": "เกี่ยวกับกฎระเบียบหรือข้อบังคับ",
+     "level": "B2",
+     "example": "That includes banks meeting local regulatory requirements and retailers serving millions of shoppers."
+    },
+    {
+     "word": "presence",
+     "thai": "การตั้งฐานหรือมีบทบาทในพื้นที่",
+     "level": "B2",
+     "example": "AWS has had a presence in Chile since 2019 when it launched a CloudFront Edge location."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 10
+  },
+  {
+   "id": 1852,
+   "ts": "2026-12-16T13:53:19.269339+07:00",
+   "title": "Visa to establish data center in France",
+   "link": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Visa's Paris data center plans underline data sovereignty and regional resiliency, but the facility will not open until 2028.",
+   "summary": "Visa has announced plans to establish a data center in the Greater Paris region to process European transactions within the EU. Scheduled to open in 2028, the site is part of a broader 500-million-euro technology investment across Europe.",
+   "vocab": [
+    {
+     "word": "multinational",
+     "thai": "ข้ามชาติหรือหลายประเทศ",
+     "level": "B2",
+     "example": "American multinational card payment services company Visa has selected France for its upcoming facility."
+    },
+    {
+     "word": "slated",
+     "thai": "ถูกกำหนดการหรือวางตารางเวลาไว้",
+     "level": "B2",
+     "example": "It is slated to be operational in the summer of 2028."
+    },
+    {
+     "word": "prosperity",
+     "thai": "ความเจริญรุ่งเรืองทางเศรษฐกิจ",
+     "level": "C1",
+     "example": "Today’s announcement reflects our long-term commitment to Europe and its future resilience and prosperity."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1853,
+   "ts": "2026-12-16T13:53:19.269356+07:00",
+   "title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+   "link": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Converting thousands of central offices into distributed AI edge hubs is a major infrastructural shift for telecom and low-latency workloads.",
+   "summary": "South Korean telecom provider KT plans to repurpose roughly 3,500 legacy telephone exchanges into distributed AI edge facilities. These converted sites will leverage existing power and fiber connectivity to support low-latency 6G and AI applications.",
+   "vocab": [
+    {
+     "word": "modular",
+     "thai": "ซึ่งประกอบขึ้นจากหน่วยย่อยมาตรฐาน",
+     "level": "B2",
+     "example": "KT will reportedly install power, cooling systems and equipment in modular units."
+    },
+    {
+     "word": "repurpose",
+     "thai": "ดัดแปลงเพื่อนำกลับมาใช้ในวัตถุประสงค์ใหม่",
+     "level": "C1",
+     "example": "Others are looking to upgrade and repurpose them for Edge colocation purposes."
+    },
+    {
+     "word": "swathes",
+     "thai": "พื้นที่กว้างขวางหรือจำนวนชิ้นส่วนปริมาณมาก",
+     "level": "C1",
+     "example": "The firm is retiring swathes of its legacy copper network amid a shift to fiber."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1854,
+   "ts": "2026-12-16T13:53:19.269373+07:00",
+   "title": "Digital Realty closes out $1.4bn for North America strategy with $600m APG investment",
+   "link": "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Digital Realty's $1.4B capital close demonstrates strong institutional financing backing hyperscale data center infrastructure.",
+   "summary": "Digital Realty has finalized an initial 1.4-billion-dollar private capital raise backed by a 600-million-dollar investment from APG. The venture will hold ten stabilized North American data centers totaling over 350 megawatts of capacity.",
+   "vocab": [
+    {
+     "word": "perpetual",
+     "thai": "ถาวรหรือต่อเนื่องตลอดไปโดยไม่มีกำหนดสิ้นสุด",
+     "level": "C1",
+     "example": "APG Asset Management will invest in Digital Realty’s new perpetual private capital strategy."
+    },
+    {
+     "word": "cornerstone",
+     "thai": "เสาหลักหรือรากฐานสำคัญ",
+     "level": "C1",
+     "example": "APG's cornerstone commitment is a strong endorsement of the quality of the portfolio."
+    },
+    {
+     "word": "disciplined",
+     "thai": "มีระเบียบวินัยและรอบคอบ",
+     "level": "B2",
+     "example": "We have seen firsthand the strength of its global platform and its disciplined approach."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1855,
+   "ts": "2026-12-16T13:53:19.269406+07:00",
+   "title": "IBM targets $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030",
+   "link": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "IBM's quantum projections highlight future compute commercialization, but operational data center effects are still several years away.",
+   "summary": "IBM has projected reaching 5 billion dollars in quantum computing orders by 2030 and up to 30 billion dollars annually within a decade. The firm intends to build fault-tolerant quantum machines and establish specialized foundries to manufacture quantum processors at scale.",
+   "vocab": [
+    {
+     "word": "extrapolate",
+     "thai": "คาดการณ์หรืออนุมานจากแนวโน้มข้อมูลเดิม",
+     "level": "C1",
+     "example": "IBM said the figure was extrapolated from its own roadmap and a consulting report."
+    },
+    {
+     "word": "conservative",
+     "thai": "ประเมินต่ำกว่าความเป็นจริงหรือระมัดระวังตัว",
+     "level": "B2",
+     "example": "Krishna noted that the target was likely a conservative number for the coming decade."
+    },
+    {
+     "word": "fault-tolerant",
+     "thai": "ทนทานต่อความผิดพลาดและทำงานต่อได้โดยไม่ล่ม",
+     "level": "C1",
+     "example": "IBM is on target to develop a fault-tolerant quantum computer by 2029."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1856,
+   "ts": "2026-12-16T13:55:23.064395+07:00",
+   "title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+   "link": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Announces a major $1.5B 150MW AI data center project in Oman with Brookfield, relevant for global infrastructure tracking.",
+   "summary": "Omantel and Brookfield's Radiant are investing over $1.5 billion to build a 150MW AI data center in Salalah, Oman. The facility will support advanced AI training and inference workloads, with the first phase planned for 2028.",
+   "vocab": [
+    {
+     "word": "consortium",
+     "thai": "กลุ่มกิจการร่วมค้า หรือกลุ่มพันธมิตร",
+     "level": "C1",
+     "example": "Omantel is leading the consortium, which includes an Omani sovereign fund."
+    },
+    {
+     "word": "inference",
+     "thai": "การประมวลผลอนุมาน (ของ AI)",
+     "level": "C1",
+     "example": "The planned deployment will support AI training, inference, and sovereign workloads."
+    },
+    {
+     "word": "accelerated",
+     "thai": "ที่ถูกเร่งความเร็ว / ที่ประมวลผลด้วยฮาร์ดแวร์เร่งความเร็ว",
+     "level": "B2",
+     "example": "The site will accommodate accelerated computing workloads."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1857,
+   "ts": "2026-12-16T13:55:23.064427+07:00",
+   "title": "Glesys brings first 4MW live at Oulu data center, Finland",
+   "link": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Regional colocation data center launch in Finland with district heat reuse.",
+   "summary": "Glesys has launched a 4MW data center on a former Nokia site in Oulu, Finland, with long-term potential for 300MW. The operator is also investigating ways to route excess server heat into local district heating networks.",
+   "vocab": [
+    {
+     "word": "recover",
+     "thai": "กู้คืน นำกลับมาใช้ใหม่",
+     "level": "B2",
+     "example": "Glesys is exploring opportunities to recover excess heat from the data center."
+    },
+    {
+     "word": "premises",
+     "thai": "สถานที่ อาคารสถานที่",
+     "level": "B2",
+     "example": "The campus is located at the former Nokia premises in Oulu."
+    },
+    {
+     "word": "footprint",
+     "thai": "ขอบเขตพื้นที่ให้บริการหรือการดำเนินงาน",
+     "level": "C1",
+     "example": "The company has an existing data center and cloud infrastructure footprint across Finland."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1858,
+   "ts": "2026-12-16T13:55:23.064443+07:00",
+   "title": "Tokyo Tatemono joins CapitaLand on Osaka data center development",
+   "link": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Real estate joint venture for a 50MW data center development in Japan.",
+   "summary": "Tokyo Tatemono has partnered with CapitaLand to develop the Osaka 01 data center in Japan with 36MW of IT capacity. The site is scheduled for completion in 2029 and will offer high-density power per rack for AI workloads.",
+   "vocab": [
+    {
+     "word": "cultivated",
+     "thai": "บ่มเพาะหรือสั่งสม (ทักษะ/ความเชี่ยวชาญ)",
+     "level": "C1",
+     "example": "The firm will leverage the expertise it cultivated in real estate development."
+    },
+    {
+     "word": "commenced",
+     "thai": "เริ่มต้น เริ่มดำเนินการ",
+     "level": "C1",
+     "example": "In 2025, the company commenced construction of its first data center project."
+    },
+    {
+     "word": "expertise",
+     "thai": "ความเชี่ยวชาญ ความรู้ความชำนาญ",
+     "level": "B2",
+     "example": "The project combines local expertise with global operational know-how."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1859,
+   "ts": "2026-12-16T13:55:23.064459+07:00",
+   "title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+   "link": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Substantial financing deal for nearly 60,000 top-tier GPUs, reflecting heavy AI infrastructure spending.",
+   "summary": "CoreWeave obtained a $4.3 billion debt facility to purchase nearly 60,000 Nvidia GB300 GPUs for a Georgia facility serving Meta. This structured deal demonstrates continuing institutional investment in large-scale AI compute infrastructure.",
+   "vocab": [
+    {
+     "word": "implied",
+     "thai": "โดยนัย ที่บ่งชี้",
+     "level": "B2",
+     "example": "CoreWeave said the financing carries an implied yield of 7.4 percent."
+    },
+    {
+     "word": "underpinned",
+     "thai": "ได้รับการสนับสนุนหรือค้ำจุน",
+     "level": "C1",
+     "example": "Our financing model is underpinned by the strength of our customer commitments."
+    },
+    {
+     "word": "recourse",
+     "thai": "การฟ้องร้องเรียกค่าเสียหายหรือการไล่เบี้ยสิทธิ",
+     "level": "C2",
+     "example": "The financing is CoreWeave's second non-recourse investment-grade facility."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1860,
+   "ts": "2026-12-16T13:55:23.064474+07:00",
+   "title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+   "link": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Interesting use of industrial plant cogeneration power for an 80MW data center in Taiwan.",
+   "summary": "Taiwan's Formosa Plastics is teaming up with Fubon to build an 80MW AI data center backed by an investment of $900 million. The facility will utilize surplus power and cogeneration infrastructure from an existing chemical manufacturing site.",
+   "vocab": [
+    {
+     "word": "revitalization",
+     "thai": "การฟื้นฟูสภาพ การทำให้กลับมามีชีวิตชีวา",
+     "level": "C1",
+     "example": "The company is actively promoting the revitalization of idle assets."
+    },
+    {
+     "word": "idle",
+     "thai": "ว่าง ไม่ได้ใช้งาน พักการทำงาน",
+     "level": "B2",
+     "example": "The initiative revitalizes idle assets to supply energy for the computing center."
+    },
+    {
+     "word": "cogeneration",
+     "thai": "ระบบการผลิตพลังงานร่วม (ผลิตไฟฟ้าและความร้อนพร้อมกัน)",
+     "level": "C1",
+     "example": "They will use surplus power from an existing cogeneration system at the plant."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1861,
+   "ts": "2026-12-16T13:55:23.064492+07:00",
+   "title": "EE to pilot 2G switch-off trials next year ahead of phased retirement from 2029",
+   "link": "https://www.datacenterdynamics.com/en/news/ee-to-pilot-2g-switch-off-trials-next-year-ahead-of-phased-retirement-from-2029/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Affects legacy cellular telemetry and IoT equipment connecting to enterprise infrastructure.",
+   "summary": "EE will begin trial shutdowns of its 2G network across selected UK areas next year ahead of a complete phase-out by 2029. The decommissioning will reallocate radio spectrum to 4G and 5G but will affect legacy IoT and smart metering devices.",
+   "vocab": [
+    {
+     "word": "spectrum",
+     "thai": "คลื่นความถี่วิทยุ",
+     "level": "B2",
+     "example": "The purpose of retiring 2G is to free up spectrum for modern mobile networks."
+    },
+    {
+     "word": "reallocate",
+     "thai": "จัดสรรใหม่",
+     "level": "C1",
+     "example": "Carriers reallocate older cellular bands to improve high-speed wireless capacity."
+    },
+    {
+     "word": "legacy",
+     "thai": "ระบบเก่าหรือเทคโนโลยีรุ่นก่อน",
+     "level": "B2",
+     "example": "Mobile carriers in the UK aim to phase out their legacy networks by 2033."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1862,
+   "ts": "2026-12-16T13:57:50.613034+07:00",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "source": "www.theregister.com - Articles",
+   "score": 9,
+   "watch": false,
+   "reason": "VMware vCenter is widely used in data centers, and active exploitation of auth-bypass requires immediate patching.",
+   "summary": "A critical authentication bypass flaw in VMware vCenter is being actively exploited to take over single sign-on directories and extract sensitive secrets. Infrastructure engineers must patch their virtualization management servers immediately to avoid severe network compromise.",
+   "vocab": [
+    {
+     "word": "hijack",
+     "thai": "แย่งชิงการควบคุม / ขโมยสิทธิ์",
+     "level": "B2",
+     "example": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets."
+    },
+    {
+     "word": "unauthorized",
+     "thai": "ซึ่งไม่ได้รับอนุญาต",
+     "level": "B2",
+     "example": "The vulnerability allows unauthorized users to gain administrative control over the cluster."
+    },
+    {
+     "word": "directory",
+     "thai": "สารบบผู้ใช้งานหรือระบบ",
+     "level": "B2",
+     "example": "Attackers can manipulate the directory to maintain persistence across the enterprise."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 8,
+   "credibility": 10,
+   "msg_id": 1298,
+   "sent_ts": "2026-12-16T13:57:51.490416+07:00"
+  },
+  {
+   "id": 1863,
+   "ts": "2026-12-16T13:57:51.490597+07:00",
+   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "This is an iOS client sandbox escape, which has little relevance to backend data center and server operations.",
+   "summary": "A security researcher publicly disclosed an iOS sandbox escape zero-day vulnerability after Apple took months to respond. While the flaw exposes mobile users to exploitation, it does not directly threaten enterprise server infrastructure.",
+   "vocab": [
+    {
+     "word": "forfeit",
+     "thai": "สละสิทธิ์ / ยอมสูญเสีย",
+     "level": "B2",
+     "example": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day."
+    },
+    {
+     "word": "bounty",
+     "thai": "เงินรางวัลตอบแทน",
+     "level": "B2",
+     "example": "Security companies often pay a large bounty for responsibly reported vulnerabilities."
+    },
+    {
+     "word": "sandbox",
+     "thai": "สภาพแวดล้อมที่ถูกแยกออกเพื่อความปลอดภัย",
+     "level": "C1",
+     "example": "The exploit allows code to break out of the protective mobile sandbox."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1864,
+   "ts": "2026-12-16T13:57:51.490618+07:00",
+   "title": "I spy with my little AI",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "This is a weekly multi-topic digest summarizing several disparate hardware, AI, and infosec news items.",
+   "summary": "A technology digest highlights current trends across enterprise AI hardware, open-source projects, and cybersecurity incidents. It touches on hard disk supply limits for AI hyperscalers as well as recent server intrusions.",
+   "vocab": [
+    {
+     "word": "disgruntled",
+     "thai": "ไม่พอใจ / ขุ่นเคืองใจ",
+     "level": "C1",
+     "example": "Disgruntled Claude user gins up benchmark to nab nerfing AIs."
+    },
+    {
+     "word": "succumb",
+     "thai": "ยอมจำนน / พ่ายแพ้ต่อ",
+     "level": "C1",
+     "example": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack."
+    },
+    {
+     "word": "capricious",
+     "thai": "เอาแน่เอานอนไม่ได้ / เปลี่ยนแปลงเร็ว",
+     "level": "C2",
+     "example": "Downloads surge as users grow weary of capricious policies from proprietary vendors."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1865,
+   "ts": "2026-12-16T13:57:51.490635+07:00",
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "link": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "source": "www.theregister.com - Articles",
+   "score": 9,
+   "watch": false,
+   "reason": "An automated worm actively attacking internet-facing Microsoft IIS web servers poses an imminent risk to infrastructure.",
+   "summary": "Attackers have deployed an automated worm that continuously scans the internet to infect unpatched Microsoft IIS web servers. Infrastructure teams managing Windows web servers should verify their patch levels and isolate vulnerable systems immediately.",
+   "vocab": [
+    {
+     "word": "autopilot",
+     "thai": "การทำงานอัตโนมัติ",
+     "level": "B2",
+     "example": "Crims put victim discovery on autopilot to accelerate the attack."
+    },
+    {
+     "word": "unpatched",
+     "thai": "ที่ยังไม่ได้รับการลงแพตช์แก้ไข",
+     "level": "B2",
+     "example": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers."
+    },
+    {
+     "word": "propagate",
+     "thai": "แพร่กระจาย",
+     "level": "C1",
+     "example": "The malware can propagate across corporate subnets without requiring manual human effort."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1299,
+   "sent_ts": "2026-12-16T13:57:52.200259+07:00"
+  },
+  {
+   "id": 1866,
+   "ts": "2026-12-16T13:57:52.200422+07:00",
+   "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Shifts in AI cloud contracts and export restrictions affect cloud capacity planning and hyperscaler economics.",
+   "summary": "Oracle reported a twenty-six billion dollar drop in its AI cloud contracted revenue backlog following United States hardware export curbs. The company claimed it has already secured replacement deals with other enterprise customers to maintain growth.",
+   "vocab": [
+    {
+     "word": "restriction",
+     "thai": "ข้อจำกัด / การควบคุม",
+     "level": "B2",
+     "example": "Oracle AI cloud takes a hit from US chip restrictions."
+    },
+    {
+     "word": "contracted",
+     "thai": "ที่มีข้อตกลงตามสัญญา",
+     "level": "B2",
+     "example": "Contracted revenue fell significantly after overseas deliveries were paused."
+    },
+    {
+     "word": "curb",
+     "thai": "มาตรการควบคุม / การสกัดกั้น",
+     "level": "C1",
+     "example": "Export curbs on specialized processors forced the company to revise its sales strategy."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1867,
+   "ts": "2026-12-16T13:57:52.200447+07:00",
+   "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+   "link": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "A novel client-side side-channel attack on laptops does not impact data center or server operations.",
+   "summary": "Researchers demonstrated that built-in motion sensors on MacBooks can pick up physical typing vibrations to reconstruct passwords and messages. While interesting from a hardware security standpoint, this client-side threat does not affect backend infrastructure.",
+   "vocab": [
+    {
+     "word": "snoop",
+     "thai": "แอบดู / สอดแนม",
+     "level": "B2",
+     "example": "Wanna snoop on someone's typing using motion hardware?"
+    },
+    {
+     "word": "sensor",
+     "thai": "ตัวตรวจจับ / เซนเซอร์",
+     "level": "B2",
+     "example": "MacBook jiggles caught on sensors let researchers log keystrokes."
+    },
+    {
+     "word": "subtle",
+     "thai": "ละเอียดอ่อน / เล็กน้อยจนสังเกตยาก",
+     "level": "B2",
+     "example": "The eavesdropping program measures subtle shifts in the laptop case."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 1868,
+   "ts": "2026-12-16T13:57:52.200467+07:00",
+   "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+   "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "A supply chain breach in email client installers warrants attention if administrators or staff run this software on management PCs.",
+   "summary": "Email client provider Mailbird discovered that its official Windows download package had been compromised with malicious software. The company advises all affected users to reinstall Windows completely because it cannot guarantee the system is clean.",
+   "vocab": [
+    {
+     "word": "compromise",
+     "thai": "การถูกเจาะระบบ / การตกอยู่ในอันตราย",
+     "level": "B2",
+     "example": "Email client maker patches supply chain compromise but can't rule out data theft."
+    },
+    {
+     "word": "malicious",
+     "thai": "ที่เป็นอันตราย / มุ่งร้าย",
+     "level": "B2",
+     "example": "A malicious script was bundled inside the official installer."
+    },
+    {
+     "word": "reinstall",
+     "thai": "ติดตั้งใหม่อีกครั้ง",
+     "level": "B2",
+     "example": "Mailbird tells Windows users to reinstall OS after malware found in official downloads."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 7,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1869,
+   "ts": "2026-12-16T13:57:52.200486+07:00",
+   "title": "Windows 11 throws a TPM tantrum after November update",
+   "link": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Virtual machine CPU spikes and performance issues caused by Windows TPM checks affect virtualization and VDI fleets.",
+   "summary": "A Windows 11 update is causing high CPU usage and system freezes in virtualized setups lacking proper TPM configuration. System administrators managing virtual desktop fleets should monitor host performance and test updates carefully before deployment.",
+   "vocab": [
+    {
+     "word": "tantrum",
+     "thai": "อาการอาละวาด / การแสดงอารมณ์ฉุนเฉียว",
+     "level": "C2",
+     "example": "Windows 11 throws a TPM tantrum after November update."
+    },
+    {
+     "word": "spike",
+     "thai": "การพุ่งสูงขึ้นอย่างรวดเร็ว",
+     "level": "B2",
+     "example": "Missing security modules are linked to sudden CPU spikes and freezes."
+    },
+    {
+     "word": "degradation",
+     "thai": "การลดลงของประสิทธิภาพหรือคุณภาพ",
+     "level": "C1",
+     "example": "Users experienced severe performance degradation during daily sign-ins."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 8
   }
  ],
- "next_id": 1850,
+ "next_id": 1870,
  "vocab": [
-  {
-   "word": "tenant",
-   "thai": "ผู้เช่า / หน่วยใช้งานแยกส่วน",
-   "level": "C1",
-   "example": "The application server operates as a better tenant inside a container.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "overlay",
-   "thai": "ชั้นซ้อนทับ",
-   "level": "C1",
-   "example": "The software applies configuration overlays on a predefined schedule.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "polish",
-   "thai": "ขัดเกลา / ปรับปรุง",
-   "level": "B2",
-   "example": "He continues to polish the web server to ensure production reliability.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "latent",
-   "thai": "ที่แฝงอยู่, ที่ยังไม่แสดงออก",
-   "level": "C1",
-   "example": "Techniques are applied in different contexts to elicit the latent capabilities of that model.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "coherent",
    "thai": "ที่เชื่อมโยงสอดคล้องกัน, ฟังดูสมเหตุสมผล",
@@ -18138,6 +18825,46 @@
    "thai": "เปิดตัวเป็นครั้งแรก",
    "level": "B2",
    "example": "Tan confirmed Tomahawk 7 will debut in 2027.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unauthorized",
+   "thai": "ซึ่งไม่ได้รับอนุญาต",
+   "level": "B2",
+   "example": "The vulnerability allows unauthorized users to gain administrative control over the cluster.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "directory",
+   "thai": "สารบบผู้ใช้งานหรือระบบ",
+   "level": "B2",
+   "example": "Attackers can manipulate the directory to maintain persistence across the enterprise.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "autopilot",
+   "thai": "การทำงานอัตโนมัติ",
+   "level": "B2",
+   "example": "Crims put victim discovery on autopilot to accelerate the attack.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "propagate",
+   "thai": "แพร่กระจาย",
+   "level": "C1",
+   "example": "The malware can propagate across corporate subnets without requiring manual human effort.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
