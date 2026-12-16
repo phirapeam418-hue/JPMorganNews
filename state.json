@@ -13719,7 +13719,7 @@
    "thai": "การริเริ่มสร้างข้อตกลงทางการเงิน",
    "level": "C2",
    "example": "The firm handled the origination and structuring of the major GPU financing deal.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15119,7 +15119,7 @@
    "thai": "ผู้แจ้งเบาะแสการกระทำผิด",
    "level": "C1",
    "example": "Legitimate whistleblower platforms use onion services to protect sensitive communications.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16709,7 +16709,7 @@
    "thai": "การบีบอัดขนาดโมเดล AI (การแปลงค่าพารามิเตอร์ให้มีความละเอียดต่ำลง)",
    "level": "C1",
    "example": "Quantization is essential for efficient neural network deployment across enterprise servers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17039,7 +17039,7 @@
    "thai": "ครอบคลุมทั้งหมดอย่างทั่วถึง",
    "level": "B2",
    "example": "The vendor faced questions after issuing a blanket revocation of software licenses.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18359,7 +18359,7 @@
    "thai": "ความจุหรือความสามารถในการรองรับ",
    "level": "B2",
    "example": "The world lacks enough server CPU capacity to power continuous AI agents.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18651,26 +18651,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6102707017862873744": {
-   "word": "groundbreaking",
-   "correct": 2
-  },
-  "6102707017862873745": {
-   "word": "negligible",
-   "correct": 0
-  },
-  "6102707017862873746": {
-   "word": "commencing",
-   "correct": 0
-  },
-  "6102707017862873747": {
-   "word": "proposed",
-   "correct": 1
-  },
-  "6102707017862873748": {
-   "word": "auditable",
-   "correct": 2
-  },
   "6104808115864078244": {
    "word": "implicate",
    "correct": 1
@@ -18850,6 +18830,26 @@
   "6129702936017634132": {
    "word": "monorepo",
    "correct": 2
+  },
+  "6131954735831319410": {
+   "word": "blanket",
+   "correct": 2
+  },
+  "6131954735831319411": {
+   "word": "whistleblower",
+   "correct": 2
+  },
+  "6131954735831319412": {
+   "word": "origination",
+   "correct": 0
+  },
+  "6131954735831319413": {
+   "word": "quantization",
+   "correct": 0
+  },
+  "6131954735831319414": {
+   "word": "capacity",
+   "correct": 1
   }
  },
  "fail": {
