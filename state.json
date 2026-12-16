@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/ai-and-ml/2026/10/17/open-weight-models-win-hearts-minds-and-wallets/5303704",
-  "https://www.theregister.com/personal-tech/2026/10/16/benchmarked-nvidias-rtx-spark-notebook-delivers-serious-local-ai-compute-at-a-price/5303621",
-  "https://www.theregister.com/devops/2026/10/16/nodejs-creator-ditches-deno-to-work-on-open-source-cloudflare-workers/5303662",
-  "https://www.theregister.com/ai-and-ml/2026/10/16/meta-grants-itself-right-to-scrape-content-from-business-customers-for-model-training/5303658",
-  "https://www.flexport.com/company/careers/",
-  "https://www.theatlantic.com/science/2026/10/giant-african-snails-florida-invasion/688850/",
-  "https://eli.thegreenplace.net/2026/monte-carlo-simulations/",
-  "https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/",
-  "https://www.paperinstruments.com/ultramarine",
-  "https://www.sfchronicle.com/california/article/yosemite-national-park-highway-140-22463847.php",
-  "https://llmspeed.dev/",
-  "https://jedrzej.maczan.pl/2025_11_21_dp_knapsack_sliding_hirschberg",
-  "https://dune.fandom.com/wiki/Butlerian_Jihad",
-  "https://adepts.of0x.cc/eufy-homestation2-firmware/",
-  "https://www.datacenterdynamics.com/en/news/googles-emea-energy-team-hiring-for-range-of-new-positions/",
-  "https://www.datacenterdynamics.com/en/opinions/why-data-sovereignty-is-about-control-not-geography/",
-  "https://www.datacenterdynamics.com/en/news/plans-for-data-center-in-moncalieri-italy-put-on-hold-by-town-mayor/",
-  "https://www.datacenterdynamics.com/en/news/everton-football-club-launches-mvno-service/",
-  "https://www.theregister.com/security/2026/10/17/cybercrims-go-beyond-stealing-data-to-attack-physical-building-systems/5303677",
-  "https://www.theregister.com/personal-tech/2026/10/17/amazon-wants-you-to-bee-lieve-wearable-ai-can-recall-it-all-for-you/5303569",
-  "https://www.theregister.com/science/2026/10/17/get-in-the-bin-uk-space-agency-wants-public-to-name-its-debris-removal-mission/5303555",
-  "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-  "https://humanpro.co/articles/we-still-use-paper/",
-  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
   "https://news.ycombinator.com/item?id=50089577",
   "https://www.lf-lang.org/",
   "https://docs.openrewrite.org/reference/latest-versions-of-every-openrewrite-module",
@@ -3000,7 +2976,31 @@
   "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
   "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
   "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-  "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678"
+  "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+  "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+  "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+  "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+  "https://www.datacenterdynamics.com/en/news/inwits-top-shareholders-launch-18bn-buyout-of-italian-towerco/",
+  "https://www.datacenterdynamics.com/en/news/azure-boost-hardware-now-available-on-every-new-microsoft-vm-series/",
+  "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+  "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+  "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site/",
+  "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+  "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+  "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers/",
+  "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion/",
+  "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+  "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+  "https://www.datacenterdynamics.com/en/opinions/from-fragmented-to-federated-a-new-blueprint-for-scaling-ai-infrastructure/",
+  "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+  "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+  "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
+  "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+  "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
+  "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
+  "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+  "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
+  "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656"
  ],
  "stories": [
   {
@@ -13100,9 +13100,549 @@
    "urgency": 5,
    "scale": 7,
    "credibility": 8
+  },
+  {
+   "id": 1870,
+   "ts": "2026-12-17T01:31:06.172503+07:00",
+   "title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+   "link": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Anthropic signing an anchor lease for an entire 55MW campus underscores the rapid international expansion of AI hyperscale infrastructure.",
+   "summary": "Anthropic has committed to a 15-year lease as the sole tenant of Macquarie's 55MW IC3 SuperWest data center in Sydney. The multi-billion-dollar deal will secure critical AI capacity in the Asia-Pacific region as construction finishes in stages through 2028.",
+   "vocab": [
+    {
+     "word": "tenant",
+     "thai": "ผู้เช่า",
+     "level": "B2",
+     "example": "The company will be the sole tenant of the 55MW IC3 SuperWest data center under the deal."
+    },
+    {
+     "word": "operational",
+     "thai": "พร้อมใช้งานหรือเปิดดำเนินการ",
+     "level": "B2",
+     "example": "The facility is currently expected to be fully operational by the end of the 2028 financial year."
+    },
+    {
+     "word": "pushback",
+     "thai": "การต่อต้านหรือคัดค้าน",
+     "level": "C1",
+     "example": "The state delayed an assessment for the project after significant community pushback."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 10
+  },
+  {
+   "id": 1871,
+   "ts": "2026-12-17T01:31:06.172540+07:00",
+   "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+   "link": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Securing a semiconductor plant helps long-term chip availability for power components, but production will not begin until 2027.",
+   "summary": "Japanese chipmaker Renesas is acquiring an industrial plant from Sharp for $525 million to manufacture power semiconductors. The upgraded site will produce specialized analog chips needed by automotive systems and AI data centers starting in 2027.",
+   "vocab": [
+    {
+     "word": "renovate",
+     "thai": "ปรับปรุงซ่อมแซม",
+     "level": "B2",
+     "example": "Renesas plans to renovate the cleanrooms and install new manufacturing equipment."
+    },
+    {
+     "word": "accommodate",
+     "thai": "รองรับ",
+     "level": "B2",
+     "example": "The site's large floor space will allow it to accommodate 300mm wafers."
+    },
+    {
+     "word": "leverage",
+     "thai": "ใช้ประโยชน์จากสิ่งที่มีอยู่",
+     "level": "C1",
+     "example": "We intend to leverage this facility as a key manufacturing site to capture growing demand."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1872,
+   "ts": "2026-12-17T01:31:06.172597+07:00",
+   "title": "Azure Boost hardware now available on every new Microsoft VM series",
+   "link": "https://www.datacenterdynamics.com/en/news/azure-boost-hardware-now-available-on-every-new-microsoft-vm-series/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Hardware offload systems like Azure Boost directly improve network throughput, storage IOPS, and hypervisor maintenance for cloud operations teams.",
+   "summary": "Microsoft confirmed that its Azure Boost offload architecture is now deployed across every new virtual machine series. The specialized hardware handles networking and storage virtualization tasks to free up CPU cores for customer workloads and minimize maintenance disruptions.",
+   "vocab": [
+    {
+     "word": "offload",
+     "thai": "ถ่ายโอนภาระงาน",
+     "level": "C1",
+     "example": "Azure Boost improves infrastructure efficiency by offloading management operations from the host CPU."
+    },
+    {
+     "word": "resiliency",
+     "thai": "ความยืดหยุ่นและการฟื้นตัวจากปัญหาได้อย่างรวดเร็ว",
+     "level": "C1",
+     "example": "Active-active connectivity provides network resiliency so VMs stay connected if a link fails."
+    },
+    {
+     "word": "concurrency",
+     "thai": "การประมวลผลพร้อมกันหลายรายการ",
+     "level": "C1",
+     "example": "Evaluate cost per request at target latency and concurrency rather than isolated benchmarks."
+    }
+   ],
+   "status": "night",
+   "impact": 8,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 10
+  },
+  {
+   "id": 1873,
+   "ts": "2026-12-17T01:31:06.172633+07:00",
+   "title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+   "link": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "This major regulatory clearance shapes satellite communications and direct-to-cell services, but has minimal impact on terrestrial data centers.",
+   "summary": "The FCC has approved Rocket Lab's eight-billion-dollar acquisition of satellite communications operator Iridium. The transaction unites Rocket Lab's launch platforms with Iridium's constellation of 66 operational satellites to build a vertically integrated space provider.",
+   "vocab": [
+    {
+     "word": "constellation",
+     "thai": "กลุ่มดาวเทียมที่ทำงานร่วมกันเป็นเครือข่าย",
+     "level": "C1",
+     "example": "Rocket Lab acquires Iridium's operational constellation of 66 communications satellites."
+    },
+    {
+     "word": "spectrum",
+     "thai": "ย่านความถี่คลื่นวิทยุ",
+     "level": "B2",
+     "example": "The company committed to putting its wireless spectrum to a higher and more productive use."
+    },
+    {
+     "word": "abundance",
+     "thai": "ความอุดมสมบูรณ์หรือมีอยู่อย่างล้นเหลือ",
+     "level": "B2",
+     "example": "The regulator focused on bringing speed, simplicity, and spectrum abundance to the space economy."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 10
+  },
+  {
+   "id": 1874,
+   "ts": "2026-12-17T01:31:24.314821+07:00",
+   "title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+   "link": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Major long-term chip manufacturing expansion in Texas, but it has no immediate impact on daily operations.",
+   "summary": "TSMC plans to build a $22.6 billion semiconductor manufacturing campus in Brazos County, Texas. This massive long-term investment expands domestic US chip manufacturing capacity for future compute hardware.",
+   "vocab": [
+    {
+     "word": "transformational",
+     "thai": "ที่สร้างความเปลี่ยนแปลงอย่างยิ่งใหญ่",
+     "level": "C1",
+     "example": "This transformational $22.6 billion investment by TSMC will create a generational impact."
+    },
+    {
+     "word": "sublease",
+     "thai": "ให้เช่าช่วง / เช่าต่อ",
+     "level": "C1",
+     "example": "Elon Musk suggested TSMC could sublease part of the facility if needed."
+    },
+    {
+     "word": "steadfast",
+     "thai": "แน่วแน่ มั่นคง",
+     "level": "C2",
+     "example": "Our commitment to leading in environmental sustainability remains steadfast."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1875,
+   "ts": "2026-12-17T01:31:24.314858+07:00",
+   "title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+   "link": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Relevant supply chain development for hyperscale data center optical interconnects powering AI infrastructure.",
+   "summary": "STMicroelectronics acquired laser tech from Almae Technologies to support a multibillion-dollar optical interconnect deal with AWS. The technology targets bottlenecks in high-speed data transmission for next-generation AI data center networking.",
+   "vocab": [
+    {
+     "word": "undisclosed",
+     "thai": "ที่ไม่เปิดเผย",
+     "level": "B2",
+     "example": "ST acquired the laser technology for an undisclosed amount."
+    },
+    {
+     "word": "underpin",
+     "thai": "สนับสนุนหรือเป็นรากฐาน",
+     "level": "C1",
+     "example": "The technology will be underpinned by ST Lumiere, the industry's most comprehensive platform."
+    },
+    {
+     "word": "tranches",
+     "thai": "งวดหรือส่วนแบ่ง (ทางการเงิน)",
+     "level": "C1",
+     "example": "The warrants will vest in tranches over the term of the agreement."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1876,
+   "ts": "2026-12-17T01:31:24.314902+07:00",
+   "title": "Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion",
+   "link": "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Covers high-bandwidth connectivity and fiber infrastructure for an emerging AI cloud provider.",
+   "summary": "Nebius selected Neos Networks to deploy multi-terabit optical connectivity at its Vantage data center deployment in Newport, Wales. The multi-wavelength routes will interconnect AI facilities across Slough and London Docklands.",
+   "vocab": [
+    {
+     "word": "resilient",
+     "thai": "ยืดหยุ่นและคืนสภาพได้เร็ว",
+     "level": "B2",
+     "example": "This is a great example of how high-capacity, resilient connectivity supports critical infrastructure."
+    },
+    {
+     "word": "wavelength",
+     "thai": "ความยาวคลื่น (ในระบบเครือข่ายหมายถึงช่องสัญญาณแสง)",
+     "level": "C1",
+     "example": "Neos is deploying multiple 400Gbps Optical Wavelength services across diverse routes."
+    },
+    {
+     "word": "colocation",
+     "thai": "บริการรับฝากวางเครื่องเซิร์ฟเวอร์",
+     "level": "B2",
+     "example": "The company appointed a VP of global site acquisition and colocation."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1877,
+   "ts": "2026-12-17T01:31:24.314923+07:00",
+   "title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+   "link": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Research funding for alternative behind-the-meter data center power generation.",
+   "summary": "The US Department of Energy announced $30 million in funding to develop solid carbon fuel cell power generation. While still experimental, fuel cell systems are increasingly viewed as behind-the-meter primary power options for data centers.",
+   "vocab": [
+    {
+     "word": "feedstocks",
+     "thai": "วัตถุดิบป้อนเข้ากระบวนการผลิต",
+     "level": "C1",
+     "example": "The initiative will explore using solid carbon from feedstocks including biomass and coal."
+    },
+    {
+     "word": "combustion",
+     "thai": "การเผาไหม้",
+     "level": "B2",
+     "example": "Unlike conventional power generation that relies on combustion, this uses an electrochemical process."
+    },
+    {
+     "word": "stationary",
+     "thai": "ที่ติดตั้งอยู่กับที่",
+     "level": "B2",
+     "example": "The systems could be used for stationary, distributed, and mobile power generation applications."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1878,
+   "ts": "2026-12-17T01:31:24.314941+07:00",
+   "title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+   "link": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Directly tackles the electrical grid interconnection delays currently hindering data center expansions.",
+   "summary": "The US Department of Energy awarded $19.1 million to projects utilizing AI to accelerate electrical grid interconnection reviews. The tools aim to drastically cut waiting times for utilities bringing new data center power online.",
+   "vocab": [
+    {
+     "word": "expedite",
+     "thai": "เร่งรัดให้เร็วขึ้น",
+     "level": "C1",
+     "example": "The initiative aims to expedite interconnection applications for large electricity users."
+    },
+    {
+     "word": "streamline",
+     "thai": "ปรับกระบวนการให้คล่องตัวและมีประสิทธิภาพ",
+     "level": "B2",
+     "example": "The initiative aims to streamline interconnection reviews and reduce costly delays."
+    },
+    {
+     "word": "temporal",
+     "thai": "เกี่ยวกับช่วงเวลา",
+     "level": "C2",
+     "example": "The analysis detects pockets with geographic and temporal capacity on the existing grid."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1879,
+   "ts": "2026-12-17T01:31:24.314975+07:00",
+   "title": "Democrats want AI datacenters to pay for their power habit",
+   "link": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "Aggregated news digest containing high-urgency operational issues, notably the active Fortinet authentication bypass exploit.",
+   "summary": "A security alert reports that an authentication bypass flaw in Fortinet products is already being exploited in the wild. Meanwhile, cargo thieves stole over $200 million in Nvidia AI chips, and storage providers face AI-driven disk shortages.",
+   "vocab": [
+    {
+     "word": "syndicate",
+     "thai": "กลุ่มองค์กรอาชญากรรมหรือสมาคมธุรกิจ",
+     "level": "C1",
+     "example": "A sophisticated criminal syndicate is believed to be behind the plot to steal AI hardware."
+    },
+    {
+     "word": "capricious",
+     "thai": "เอาแน่เอานอนไม่ได้ เปลี่ยนแปลงง่าย",
+     "level": "C2",
+     "example": "Downloads surge as users grow wary of threats, tariffs, and capricious policies."
+    },
+    {
+     "word": "obscurity",
+     "thai": "ความคลุมเครือหรือไม่เป็นที่รู้จัก",
+     "level": "C1",
+     "example": "Security through obscurity is failing to protect modern systems."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1880,
+   "ts": "2026-12-17T01:32:28.056585+07:00",
+   "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+   "link": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "It introduces a novel hybrid AI inference architecture combining Cerebras wafer-scale processors with Nvidia GPUs.",
+   "summary": "Gimlet Labs has developed a hybrid setup pairing Nvidia GPUs with Cerebras wafer-scale chips to boost AI inference speeds. This architecture demonstrates how combining different hardware accelerators can significantly improve token generation rates for large models.",
+   "vocab": [
+    {
+     "word": "inference",
+     "thai": "การอนุมานผลหรือประมวลผลโมเดล AI",
+     "level": "C1",
+     "example": "The platform delivers ultra-fast inference speeds for complex machine learning models."
+    },
+    {
+     "word": "syndicate",
+     "thai": "องค์กรหรือกลุ่มบุคคลที่ร่วมมือกันทำกิจกรรม",
+     "level": "C1",
+     "example": "Police broke up a sophisticated syndicate stealing valuable computer hardware."
+    },
+    {
+     "word": "appetite",
+     "thai": "ความต้องการอย่างมาก",
+     "level": "B2",
+     "example": "The industry has an insatiable appetite for faster computational resources."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 8
+  },
+  {
+   "id": 1881,
+   "ts": "2026-12-17T01:32:28.056640+07:00",
+   "title": "Microsoft extends classic Outlook's life support to at least 2035",
+   "link": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "While widespread in enterprise environments, desktop client support policies do not significantly alter backend data center operations.",
+   "summary": "Microsoft announced that it will continue supporting the classic Outlook desktop application until at least 2035. This gives enterprise IT administrators much more time before being forced to migrate users to the new web-based client.",
+   "vocab": [
+    {
+     "word": "retirement",
+     "thai": "การปลดระวางหรือการหยุดให้บริการ",
+     "level": "B2",
+     "example": "The scheduled retirement of legacy software has been postponed by a decade."
+    },
+    {
+     "word": "capricious",
+     "thai": "แปรปรวนหรือคาดเดาได้ยาก",
+     "level": "C2",
+     "example": "Organizations struggle when software vendors enforce capricious policy changes."
+    },
+    {
+     "word": "transparency",
+     "thai": "ความโปร่งใส",
+     "level": "C1",
+     "example": "Customers demanded more transparency regarding future software roadmaps."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1882,
+   "ts": "2026-12-17T01:32:28.056667+07:00",
+   "title": "NHS board's 5-character password minimum earns it a £103k telling off",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "A penalty for lax credential rules highlights basic security hygiene but affects only a single public healthcare organization.",
+   "summary": "A Scottish NHS board was fined £103,000 for enforcing a weak minimum password policy of only five characters. Watchdogs penalized the organization to underscore the necessity of robust authentication standards in protecting sensitive records.",
+   "vocab": [
+    {
+     "word": "lax",
+     "thai": "หละหลวมหรือไม่เข้มงวด",
+     "level": "C1",
+     "example": "Auditors found that lax security practices had persisted for several years."
+    },
+    {
+     "word": "penalize",
+     "thai": "ลงโทษหรือสั่งปรับ",
+     "level": "B2",
+     "example": "Officials decided to penalize the organization for failing to enforce basic standards."
+    },
+    {
+     "word": "enforce",
+     "thai": "บังคับใช้",
+     "level": "B2",
+     "example": "Administrators must strictly enforce multi-factor authentication across all accounts."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 3,
+   "credibility": 9
+  },
+  {
+   "id": 1883,
+   "ts": "2026-12-17T01:32:28.056688+07:00",
+   "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
+   "link": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Telecom consolidation in the UK influences domestic network competition but has limited immediate bearing on core data center infrastructure.",
+   "summary": "The UK government approved BT's acquisition of TalkTalk assets despite warnings about reduced market competition. The deal consolidates major national telecommunications infrastructure under a single dominant provider.",
+   "vocab": [
+    {
+     "word": "consolidation",
+     "thai": "การรวมธุรกิจหรือการควบรวมกิจการ",
+     "level": "C1",
+     "example": "Industry consolidation often reduces competition while giving major players more pricing power."
+    },
+    {
+     "word": "acquisition",
+     "thai": "การเข้าซื้อกิจการ",
+     "level": "B2",
+     "example": "The government carefully reviewed the telecom acquisition before granting formal approval."
+    },
+    {
+     "word": "objection",
+     "thai": "ข้อคัดค้าน",
+     "level": "B2",
+     "example": "Authorities moved forward despite strong objections from competing operators."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1884,
+   "ts": "2026-12-17T01:32:28.056709+07:00",
+   "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+   "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Customer data breaches at retail chains represent significant privacy incidents but do not involve server infrastructure or platform vulnerabilities.",
+   "summary": "Cybercriminals compromised customer data from major UK retailers including The Range, Homebase, and Wilko. The breach exposed personal order details and prompted the companies to advise immediate password resets.",
+   "vocab": [
+    {
+     "word": "compromise",
+     "thai": "บุกรุกหรือทำให้ระบบความปลอดภัยเสียหาย",
+     "level": "B2",
+     "example": "Intruders managed to compromise the database and extract customer records."
+    },
+    {
+     "word": "breach",
+     "thai": "การละเมิดหรือการเจาะระบบข้อมูล",
+     "level": "B2",
+     "example": "The retail group suffered a serious security breach affecting millions of shoppers."
+    },
+    {
+     "word": "prompt",
+     "thai": "กระตุ้นหรือผลักดันให้ดำเนินการ",
+     "level": "B2",
+     "example": "The incident prompted authorities to issue urgent password recommendations."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
   }
  ],
- "next_id": 1870,
+ "next_id": 1885,
  "vocab": [
   {
    "word": "utilization",
