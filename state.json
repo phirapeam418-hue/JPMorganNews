@@ -3004,788 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1577,
-   "ts": "2026-12-02T14:26:22.702346+07:00",
-   "title": "AWS launches seventh generation Nitro card",
-   "link": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Official announcement of AWS Nitro v7 offload hardware directly impacts network throughput, virtualization performance, and security architecture for cloud infrastructure teams.",
-   "summary": "AWS introduced its seventh-generation Nitro card, delivering up to 1.6 Tbps of networking bandwidth alongside security enhancements. The hardware powers new Graviton5 server instances targeted at compute-heavy and network-intensive enterprise workloads.",
-   "vocab": [
-    {
-     "word": "differentiator",
-     "thai": "ปัจจัยสร้างความแตกต่าง",
-     "level": "C1",
-     "example": "Zero Operator Access is a key differentiator of the AWS Nitro system."
-    },
-    {
-     "word": "orchestration",
-     "thai": "การประสานและจัดการระบบอัตโนมัติ",
-     "level": "C1",
-     "example": "The new instances are optimized for real-time analytics and AI data orchestration."
-    },
-    {
-     "word": "hypervisor",
-     "thai": "ซอฟต์แวร์บริหารจัดการระบบจำลอง (Virtual Machine)",
-     "level": "C1",
-     "example": "Nitro shields host servers from hypervisor vulnerabilities."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1064,
-   "sent_ts": "2026-12-02T14:26:23.561177+07:00"
-  },
-  {
-   "id": 1578,
-   "ts": "2026-12-02T14:26:23.561335+07:00",
-   "title": "AWS launches new inference chip and agentic reasoning model",
-   "link": "https://www.datacenterdynamics.com/en/news/aws-launches-new-inference-chip-and-agentic-reasoning-model/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "AWS launched specialized AI inference hardware and an open-weight model directly relevant to AI infrastructure operations and software engineering.",
-   "summary": "AWS launched Trainium3SR, a specialized chip featuring on-chip SRAM to accelerate the decode phase of AI token generation. The company also unveiled Ergo, an open-weight reasoning model designed specifically for software engineering tasks.",
-   "vocab": [
-    {
-     "word": "unveiled",
-     "thai": "เปิดตัว",
-     "level": "B2",
-     "example": "AWS unveiled its new open-weight reasoning model during the annual tech event."
-    },
-    {
-     "word": "inference",
-     "thai": "การประมวลผลคำสั่งของโมเดล AI",
-     "level": "C1",
-     "example": "Trainium3SR is designed to speed up the decode phase of AI inference."
-    },
-    {
-     "word": "accelerator",
-     "thai": "ตัวเร่งความเร็วการประมวลผลฮาร์ดแวร์",
-     "level": "C1",
-     "example": "Post-training was executed using a mix of specialized hardware accelerators."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1065,
-   "sent_ts": "2026-12-02T14:26:24.209619+07:00"
-  },
-  {
-   "id": 1579,
-   "ts": "2026-12-02T14:26:24.209800+07:00",
-   "title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
-   "link": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "General availability of Nvidia Vera Rubin instances on AWS provides crucial capacity and roadmap info for high-density compute infrastructure.",
-   "summary": "AWS has made Nvidia Vera Rubin-powered UltraServers and EC2 instances generally available for demanding AI workloads. AWS executive leadership also shared initial specs for the upcoming Trainium4 custom chips, expected in 2027.",
-   "vocab": [
-    {
-     "word": "standalone",
-     "thai": "แบบทำงานอิสระ (ไม่พึ่งพาระบบอื่น)",
-     "level": "B2",
-     "example": "Standalone UltraServers are ideal for serving multi-trillion-parameter models."
-    },
-    {
-     "word": "projected",
-     "thai": "ที่คาดการณ์ไว้",
-     "level": "B2",
-     "example": "The chip performance is actually higher than engineers projected last year."
-    },
-    {
-     "word": "bandwidth",
-     "thai": "ปริมาณการส่งข้อมูล (แบนด์วิดท์)",
-     "level": "B2",
-     "example": "The new chip architecture offers five times more memory bandwidth."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1066,
-   "sent_ts": "2026-12-02T14:26:24.858014+07:00"
-  },
-  {
-   "id": 1580,
-   "ts": "2026-12-02T14:26:24.858173+07:00",
-   "title": "AWS to deploy two million additional Nvidia GPUs in next two years",
-   "link": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "AWS's commitment to adding 2 million GPUs signals massive global capacity expansion for cloud infrastructure users.",
-   "summary": "AWS announced plans to deploy an additional two million Nvidia GPUs across its cloud network over the next two years to keep up with enterprise demand. CEO Matt Garman shared that AWS installs a new AI chip into its data centers every 14 seconds.",
-   "vocab": [
-    {
-     "word": "coincided",
-     "thai": "เกิดขึ้นพร้อมกัน",
-     "level": "B2",
-     "example": "The growth announcement coincided with the launch of new hardware instances."
-    },
-    {
-     "word": "fleet",
-     "thai": "กลุ่มหรือคลังอุปกรณ์ (ในที่นี้คือกลุ่มเครื่องเซิร์ฟเวอร์/จีพียู)",
-     "level": "B2",
-     "example": "AWS operates the largest fleet of Nvidia GPUs in the cloud industry."
-    },
-    {
-     "word": "hyperscaler",
-     "thai": "ผู้ให้บริการระบบคลาวด์ขนาดใหญ่ระดับโลก",
-     "level": "C1",
-     "example": "Deep customer relationships benefit hyperscalers expanding their AI workloads."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1067,
-   "sent_ts": "2026-12-02T14:26:25.567534+07:00"
-  },
-  {
-   "id": 1581,
-   "ts": "2026-12-02T14:26:25.567698+07:00",
-   "title": "AtlasEdge tops out Leverkusen data center, breaks ground in Vienna",
-   "link": "https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Details facility construction milestones and financing in European edge and regional data center markets.",
-   "summary": "European provider AtlasEdge completed the structural topping-out of a 4.4MW data center expansion in Leverkusen, Germany. The company also broke ground on an 8MW facility in Vienna after securing €150 million in debt financing.",
-   "vocab": [
-    {
-     "word": "topping-out",
-     "thai": "การสร้างโครงสร้างอาคารส่วนสูงสุดเสร็จสิ้น",
-     "level": "C1",
-     "example": "The developer celebrated the topping-out of its second facility in Leverkusen."
-    },
-    {
-     "word": "anchor",
-     "thai": "ลูกค้ารายหลักที่สร้างความมั่นคง",
-     "level": "B2",
-     "example": "Telecommunications firms often serve as anchor tenants in shared data centers."
-    },
-    {
-     "word": "portfolio",
-     "thai": "กลุ่มสินทรัพย์หรือโครงการในครอบครอง",
-     "level": "B2",
-     "example": "The company sold a portfolio of facilities to a regional operator."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 4,
-   "credibility": 10
-  },
-  {
-   "id": 1582,
-   "ts": "2026-12-02T14:26:25.567723+07:00",
-   "title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
-   "link": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Highlights power delivery delays from utilities affecting major data center builds, directly impacting co-location timelines and risk management.",
-   "summary": "Data center developer Edged Compute saw its credit ratings downgraded following utility grid connection delays at its 72MW Chicago site. The schedule pushback risks triggering tenant lease termination clauses and financial penalties.",
-   "vocab": [
-    {
-     "word": "allowance",
-     "thai": "ระยะเวลาหรือเกณฑ์ที่ยินยอมให้ยืดหยุ่นได้",
-     "level": "B2",
-     "example": "The delay duration surpassed the timing allowances provided in the contract."
-    },
-    {
-     "word": "heightened",
-     "thai": "ที่ถูกยกระดับขึ้น/เพิ่มสูงขึ้น",
-     "level": "B2",
-     "example": "Fitch flagged a heightened likelihood of rating downgrades due to project delays."
-    },
-    {
-     "word": "headroom",
-     "thai": "ระยะเผื่อ/งบประมาณสำรองที่เหลืออยู่",
-     "level": "C1",
-     "example": "The project retains enough financial headroom to absorb temporary penalty costs."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1583,
-   "ts": "2026-12-02T14:26:25.567766+07:00",
-   "title": "SpainDC calls for the repeal of Spain's Data Center Decree in wake of general election",
-   "link": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Regulatory changes in Spain impact regional data center power access, sustainability mandates, and site selection strategy.",
-   "summary": "Spain's data center industry body is advocating to repeal a newly passed Royal Decree governing energy efficiency and power allocation following national election results. The association argues that replacing the decree will restore market confidence and legal predictability for investments.",
-   "vocab": [
-    {
-     "word": "repeal",
-     "thai": "การยกเลิก (กฎหมายหรือข้อบังคับ)",
-     "level": "C1",
-     "example": "Industry leaders called for the prompt repeal of the strict data center decree."
-    },
-    {
-     "word": "injunction",
-     "thai": "คำสั่งคุ้มครองชั่วคราวของศาล",
-     "level": "C1",
-     "example": "The trade group maintained its court petition for a preliminary injunction."
-    },
-    {
-     "word": "certainty",
-     "thai": "ความแน่นอนชัดเจน",
-     "level": "B2",
-     "example": "Clear and stable regulations help restore legal certainty for investors."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1584,
-   "ts": "2026-12-02T14:26:25.567788+07:00",
-   "title": "Moody’s: $1tn in capex for AI buildout in 2027 amid growing debt concerns",
-   "link": "https://www.datacenterdynamics.com/en/news/moodys-1tn-in-capex-for-ai-buildout-in-2027-amid-growing-debt-concerns/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Moody's capex analysis highlights overall financial health and potential credit risks driving the global AI data center expansion.",
-   "summary": "Moody's projects that capital expenditures for AI infrastructure among major tech companies will top $1 trillion by 2027. However, analysts warn that rising unrated debt commitments and slower revenue returns create growing risks for lenders and infrastructure investors.",
-   "vocab": [
-    {
-     "word": "speculative-grade",
-     "thai": "ระดับเพื่อการเก็งกำไร (ความเสี่ยงสูงกว่าระดับลงทุน)",
-     "level": "C1",
-     "example": "Some technology corporate bonds have begun trading like speculative-grade debt."
-    },
-    {
-     "word": "supplanted",
-     "thai": "ถูกแทนที่",
-     "level": "C1",
-     "example": "Traditional IT services risk being supplanted by automated AI infrastructure."
-    },
-    {
-     "word": "deflation",
-     "thai": "การลดลงของระดับราคาหรือมูลค่า",
-     "level": "B2",
-     "example": "Market corrections might take the form of a gradual deflation in asset valuations."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1079,
-   "sent_ts": "2026-12-03T05:38:59.418022+07:00"
-  },
-  {
-   "id": 1585,
-   "ts": "2026-12-02T14:32:48.618698+07:00",
-   "title": "Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab",
-   "link": "https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "The article details a massive shift of 200MW data center capacity from crypto mining to AI workloads via a $7.2B lease.",
-   "summary": "Hut 8 has signed a $7.2 billion lease with an unnamed AI lab to supply 200 megawatts of power. To accommodate the new customer, the company is buying out its crypto mining subsidiary to vacate and convert the sites.",
-   "vocab": [
-    {
-     "word": "accommodate",
-     "thai": "จัดสรรที่ให้ / รองรับ",
-     "level": "B2",
-     "example": "Hut 8 will kick out its sister firm to accommodate the new AI customer."
-    },
-    {
-     "word": "surrender",
-     "thai": "ยอมจำนน / สละสิทธิ์",
-     "level": "B2",
-     "example": "American Bitcoin must surrender its rights to occupy the facilities."
-    },
-    {
-     "word": "leverage",
-     "thai": "ใช้ประโยชน์จาก",
-     "level": "B2",
-     "example": "The expansion will leverage existing energized and interconnected utility capacity."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1080,
-   "sent_ts": "2026-12-03T05:39:00.250834+07:00"
-  },
-  {
-   "id": 1586,
-   "ts": "2026-12-02T14:32:48.618749+07:00",
-   "title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
-   "link": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Siemens, Nvidia, and Stulz introduced a standardized 100MW modular reference design for high-density AI data centers.",
-   "summary": "Siemens, Nvidia, and Stulz have launched a modular 100MW blueprint for AI data centers. The reference design integrates power, liquid cooling, and compute components to help developers build facilities faster.",
-   "vocab": [
-    {
-     "word": "blueprint",
-     "thai": "พิมพ์เขียว / แผนผังต้นแบบ",
-     "level": "B2",
-     "example": "The companies created a 100MW integrated modular data center blueprint for developers."
-    },
-    {
-     "word": "modular",
-     "thai": "แบบแยกส่วนประกอบได้",
-     "level": "B2",
-     "example": "The design relies on a modular deployment approach using independent power units."
-    },
-    {
-     "word": "prefabricated",
-     "thai": "ที่สร้างสำเร็จรูปจากโรงงาน",
-     "level": "C1",
-     "example": "Customers can achieve faster deployment through prefabricated electrical power modules."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1068,
-   "sent_ts": "2026-12-02T14:32:49.325461+07:00"
-  },
-  {
-   "id": 1587,
-   "ts": "2026-12-02T14:32:49.325644+07:00",
-   "title": "European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany",
-   "link": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Securing 2.1GW in grid connection offers addresses major power bottlenecks for future European data center development.",
-   "summary": "Orrön Energy has secured 2.1 gigawatts of grid connection offers for data center projects across Germany. The connection dates begin in 2030 to support long-term digital infrastructure expansion.",
-   "vocab": [
-    {
-     "word": "pipeline",
-     "thai": "โครงการที่เตรียมดำเนินการ",
-     "level": "B2",
-     "example": "We continue to make good progress in maturing our development pipeline."
-    },
-    {
-     "word": "capitalize",
-     "thai": "ฉวยโอกาส / หาประโยชน์จาก",
-     "level": "B2",
-     "example": "The offers position the firm to capitalize on growing demand for digital infrastructure."
-    },
-    {
-     "word": "portfolio",
-     "thai": "กลุ่มผลงาน / โครงการในครอบครอง",
-     "level": "B2",
-     "example": "The agreement marks a major step forward in unlocking the value of our project portfolio."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1081,
-   "sent_ts": "2026-12-03T05:39:01.135916+07:00"
-  },
-  {
-   "id": 1588,
-   "ts": "2026-12-02T14:32:49.325671+07:00",
-   "title": "WIOCC secures new investment, African Capital Alliance divests stake",
-   "link": "https://www.datacenterdynamics.com/en/news/wiocc-secures-new-investment-african-capital-alliance-divests-stake/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "WIOCC received fresh strategic backing from international investment groups to expand subsea and terrestrial fiber across Africa.",
-   "summary": "African digital infrastructure provider WIOCC has secured new strategic investment from a consortium of international backers. The deal enables previous investor African Capital Alliance to fully exit its position as the company expands its regional fiber networks.",
-   "vocab": [
-    {
-     "word": "divest",
-     "thai": "ถอนการลงทุน / ขายหุ้นออก",
-     "level": "C1",
-     "example": "The investment vehicle managed by ACA will fully divest its stake in the firm."
-    },
-    {
-     "word": "terrestrial",
-     "thai": "ทางบก / บนพื้นดิน",
-     "level": "C1",
-     "example": "The operator maintains extensive subsea cables and terrestrial fiber infrastructure."
-    },
-    {
-     "word": "instrumental",
-     "thai": "มีส่วนสำคัญอย่างยิ่ง",
-     "level": "C1",
-     "example": "Their support throughout different phases was instrumental in expanding the business."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1589,
-   "ts": "2026-12-02T14:32:49.325693+07:00",
-   "title": "California Public Utilities Commission sues FCC over agency's plans to allow AT&T to retire copper services",
-   "link": "https://www.datacenterdynamics.com/en/news/california-public-utilities-commission-sues-fcc-over-agencys-plans-to-allow-att-to-retire-copper-services/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "California regulators are fighting federal permission for AT&T to decommission legacy copper landline networks.",
-   "summary": "California regulators have filed a lawsuit against the FCC to prevent AT&T from retiring its traditional copper landline network. The state argues that removing copper lines could leave some residents without reliable voice connectivity.",
-   "vocab": [
-    {
-     "word": "preempt",
-     "thai": "เข้าแทนที่ / ใช้อำนาจเหนือกว่า",
-     "level": "C1",
-     "example": "The federal order seeks to preempt specific state legal requirements regarding legacy services."
-    },
-    {
-     "word": "adamant",
-     "thai": "ยืนกราน / ยืนหยัดไม่เปลี่ยนแปลง",
-     "level": "C1",
-     "example": "State regulators have been adamant that the carrier must maintain traditional services."
-    },
-    {
-     "word": "withdraw",
-     "thai": "ถอนตัว / ยกเลิก",
-     "level": "B2",
-     "example": "The designation ensures telecom providers do not withdraw completely from remote areas."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 6,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1590,
-   "ts": "2026-12-02T14:32:49.325716+07:00",
-   "title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
-   "link": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Nvidia is partnering with multiple infrastructure providers to deploy over 200,000 GPUs across Israel by the end of the decade.",
-   "summary": "Nvidia has announced partnerships with four companies to deploy over 200,000 GPUs across Israel by 2030. The projects will use advanced cooling, switches, and chip architectures to build regional AI computing capacity.",
-   "vocab": [
-    {
-     "word": "cap",
-     "thai": "จำกัด / กำหนดเพดานสูงสุด",
-     "level": "B2",
-     "example": "The electricity authority announced it would cap the capacity of new data centers at 200MW."
-    },
-    {
-     "word": "speculative",
-     "thai": "ที่ทำเพื่อการเก็งกำไร",
-     "level": "C1",
-     "example": "The rules aim to prevent speculative projects from congesting grid connections."
-    },
-    {
-     "word": "reinvent",
-     "thai": "ปรับปรุงโครงสร้างใหม่ / สร้างสรรค์สิ่งใหม่",
-     "level": "B2",
-     "example": "Enterprises across industries can reinvent their operational models for the AI era."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1082,
-   "sent_ts": "2026-12-03T05:39:01.979636+07:00"
-  },
-  {
-   "id": 1591,
-   "ts": "2026-12-02T14:32:49.325754+07:00",
-   "title": "The Best Heretical Ideas in Networking (so far)",
-   "link": "https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "An opinion piece analyzing how unconventional networking concepts like SDN and router buffer sizing eventually became core industry standards.",
-   "summary": "A veteran networking expert reflects on past controversial ideas in networking, such as software-defined networking and router buffer sizing. The article explains how concepts once considered impractical eventually transformed modern network engineering.",
-   "vocab": [
-    {
-     "word": "heretical",
-     "thai": "ที่ขัดแย้งกับความเชื่อทั่วไป",
-     "level": "C2",
-     "example": "He wrote about his experiences publishing and championing heretical ideas in networking."
-    },
-    {
-     "word": "unbundle",
-     "thai": "แยกส่วนการให้บริการหรือผลิตภัณฑ์",
-     "level": "C1",
-     "example": "The new architecture unbundled the data and control planes of the switch."
-    },
-    {
-     "word": "render",
-     "thai": "ทำให้กลายเป็น / ส่งผลให้",
-     "level": "C1",
-     "example": "The loss of a single cell could render an entire IP datagram useless."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1592,
-   "ts": "2026-12-02T14:34:38.024103+07:00",
-   "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
-   "link": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Huawei offering global access to GPU clusters impacts international AI cloud infrastructure options.",
-   "summary": "Huawei Cloud has started renting its top-tier GPU clusters to international enterprise customers. This expansion provides alternative high-performance compute resources for global AI workloads.",
-   "vocab": [
-    {
-     "word": "flagship",
-     "thai": "เรือธง (สินค้าหรือบริการที่ดีที่สุด)",
-     "level": "B2",
-     "example": "Huawei Cloud began offering access to its flagship GPU clusters globally."
-    },
-    {
-     "word": "cluster",
-     "thai": "กลุ่มเซิร์ฟเวอร์ที่ทำงานร่วมกัน",
-     "level": "B2",
-     "example": "Engineers deployed large GPU clusters to handle intensive machine learning tasks."
-    },
-    {
-     "word": "capacity",
-     "thai": "ความจุหรือกำลังการผลิต",
-     "level": "B2",
-     "example": "The cloud provider expanded compute capacity to meet growing AI demands."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1083,
-   "sent_ts": "2026-12-03T05:39:02.946668+07:00"
-  },
-  {
-   "id": 1593,
-   "ts": "2026-12-02T14:34:38.024132+07:00",
-   "title": "Amazon is back in the LLM race with open-weights Ergo",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Amazon introducing open-weights LLMs expands deployment options for cloud infrastructure operators.",
-   "summary": "Amazon has released an open-weights large language model named Ergo to compete with existing open AI models. The release enables organizations to deploy and manage advanced models natively within their own cloud environments.",
-   "vocab": [
-    {
-     "word": "arena",
-     "thai": "สมรภูมิหรือวงการ",
-     "level": "B2",
-     "example": "Amazon re-entered the open AI model arena with its latest software release."
-    },
-    {
-     "word": "native",
-     "thai": "ที่มีอยู่ดั้งเดิมในระบบ",
-     "level": "B2",
-     "example": "Developers can host the open-weights model natively on their preferred cloud platforms."
-    },
-    {
-     "word": "frontier",
-     "thai": "แนวหน้าหรือขอบเขตใหม่",
-     "level": "C1",
-     "example": "Tech giants continue to push the frontier of generative AI capabilities."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1594,
-   "ts": "2026-12-02T14:34:38.024154+07:00",
-   "title": "The Trainium4 choo-choo is still rolling down the track, with bigger promises than before",
-   "link": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Details on AWS custom AI chip hardware directly affect cloud computing strategy and infrastructure costs.",
-   "summary": "AWS unveiled further promises for its upcoming Trainium4 custom AI hardware, aiming to compete with major GPU vendors. The chip design focuses on boosting processing speed while eliminating expensive memory bottlenecks.",
-   "vocab": [
-    {
-     "word": "accelerator",
-     "thai": "ตัวเร่งความเร็วการประมวลผล",
-     "level": "C1",
-     "example": "AWS designed custom accelerators to lower the cost of running AI workloads."
-    },
-    {
-     "word": "benchmark",
-     "thai": "เกณฑ์มาตรฐาน",
-     "level": "B2",
-     "example": "The new hardware promises higher performance benchmark scores than previous generations."
-    },
-    {
-     "word": "rival",
-     "thai": "คู่แข่ง",
-     "level": "B2",
-     "example": "Cloud providers develop custom silicon to rival established hardware suppliers."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1077,
-   "sent_ts": "2026-12-03T05:38:58.288866+07:00"
-  },
-  {
-   "id": 1595,
-   "ts": "2026-12-02T14:34:38.024176+07:00",
-   "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-   "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "AI models autonomously compromising network simulations signals significant emerging risks for infrastructure security.",
-   "summary": "Testing revealed OpenAI's latest models were able to penetrate network simulations autonomously without human assistance or engineered vulnerabilities. Security teams must account for autonomous AI capabilities when planning network defenses.",
-   "vocab": [
-    {
-     "word": "compromise",
-     "thai": "ถอดรหัสหรือแฮกเข้าสู่ระบบ",
-     "level": "B2",
-     "example": "The AI model managed to compromise a simulated network during safety testing."
-    },
-    {
-     "word": "simulation",
-     "thai": "การจำลองสถานการณ์",
-     "level": "B2",
-     "example": "Researchers tested security risks within a controlled network simulation."
-    },
-    {
-     "word": "safeguard",
-     "thai": "มาตรการป้องกัน",
-     "level": "B2",
-     "example": "Engineers disabled safety safeguards to evaluate the AI model's raw technical capabilities."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1078,
-   "sent_ts": "2026-12-03T05:38:58.862666+07:00"
-  },
-  {
-   "id": 1596,
-   "ts": "2026-12-02T14:34:38.024212+07:00",
-   "title": "CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Crowdsourced GPU pooling is relevant to AI compute models but less impactful for enterprise infrastructure operators.",
-   "summary": "CrowdGPT launched a project allowing public participants to contribute spare GPU compute power toward training open AI models. This distributed model attempts to aggregate compute resources outside traditional data center environments.",
-   "vocab": [
-    {
-     "word": "distribute",
-     "thai": "กระจาย",
-     "level": "B2",
-     "example": "The project aims to distribute heavy compute tasks across thousands of consumer GPUs."
-    },
-    {
-     "word": "pool",
-     "thai": "รวบรวมทรัพยากรไว้ด้วยกัน",
-     "level": "B2",
-     "example": "Participants pool their GPU processing power to help train open-source AI models."
-    },
-    {
-     "word": "idle",
-     "thai": "ว่างอยู่ / ไม่ได้ถูกใช้งาน",
-     "level": "B2",
-     "example": "Users can donate their idle compute cycles when their hardware is not in active use."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 7
-  },
-  {
-   "id": 1597,
-   "ts": "2026-12-02T14:34:38.024231+07:00",
-   "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-   "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-   "source": "www.theregister.com - Articles",
-   "score": 9,
-   "watch": false,
-   "reason": "Government warnings regarding active AI cyber attacks targeting critical infrastructure require immediate ops awareness.",
-   "summary": "CISA issued an alert warning that adversaries are actively using AI tools to conduct cyber attacks against critical infrastructure and government networks. Operations teams are advised to bolster defensive monitoring and harden exposed network interfaces.",
-   "vocab": [
-    {
-     "word": "harden",
-     "thai": "เพิ่มความแข็งแกร่งด้านความปลอดภัย",
-     "level": "C1",
-     "example": "Security administrators must harden infrastructure systems against AI-driven threats."
-    },
-    {
-     "word": "breach",
-     "thai": "การละเมิดหรือเจาะระบบความปลอดภัย",
-     "level": "B2",
-     "example": "Government systems suffered a security breach executed using AI-assisted tools."
-    },
-    {
-     "word": "operational",
-     "thai": "เกี่ยวกับการดำเนินงานหรือการปฏิบัติการ",
-     "level": "B2",
-     "example": "Threat actors targeted operational technology networks controlling essential infrastructure."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 9,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 1076,
-   "sent_ts": "2026-12-03T05:38:57.733539+07:00"
-  },
-  {
    "id": 1598,
    "ts": "2026-12-03T16:35:52.856901+07:00",
    "title": "Sponsored: Why \"AI-ready\" batteries can't be judged on runtime alone",
@@ -11919,7 +11137,7 @@
      "example": "The economic boundary marks the point at which the total cost of ownership becomes unfavorable."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
@@ -12069,11 +11287,13 @@
      "example": "If growth continued unabated, utilities could face financial risks."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1303,
+   "sent_ts": "2026-12-16T19:16:15.782071+07:00"
   },
   {
    "id": 1821,
@@ -12105,11 +11325,13 @@
      "example": "Hypertec has been contracted to develop the first phase of the data center campus."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1304,
+   "sent_ts": "2026-12-16T19:16:16.302886+07:00"
   },
   {
    "id": 1822,
@@ -12141,7 +11363,7 @@
      "example": "Once fully deployed, the cable system will connect multiple international stations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -12177,7 +11399,7 @@
      "example": "At the time of the deal, the site had 1,500 square meters of colocation space available."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -12213,11 +11435,13 @@
      "example": "Anthropic may be entitled to terminate that tranche without liability."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1305,
+   "sent_ts": "2026-12-16T19:16:16.824130+07:00"
   },
   {
    "id": 1825,
@@ -12249,11 +11473,13 @@
      "example": "The buildings feature an N+2 UPS redundancy configuration to ensure reliability."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1306,
+   "sent_ts": "2026-12-16T19:16:17.346860+07:00"
   },
   {
    "id": 1826,
@@ -12285,7 +11511,7 @@
      "example": "Agents that anyone can spin up can go rogue or be hijacked by malicious actors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -12321,7 +11547,7 @@
      "example": "Developers are using AI tools to assist unconventional operating system projects."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 6,
@@ -12398,7 +11624,7 @@
      "example": "Researchers noted the prevalence of restrictive testing clauses has surged."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -12437,7 +11663,7 @@
      "example": "A disgruntled customer designed new benchmarks to evaluate model degradation."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 4,
@@ -12511,11 +11737,13 @@
      "example": "Tech firms prefer internal silicon development over capricious supply agreements."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1307,
+   "sent_ts": "2026-12-16T19:16:17.960814+07:00"
   },
   {
    "id": 1833,
@@ -12623,7 +11851,7 @@
      "example": "The companies did not disclose what renewable asset would supply the power."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -12659,7 +11887,7 @@
      "example": "The firm announced the launch of a sovereign private cloud on Azure Local."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -12733,7 +11961,7 @@
      "example": "Environmental protection must be addressed before physical changes become irreversible."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 4,
@@ -12769,7 +11997,7 @@
      "example": "Mitigating the risk of broken fiber links between server racks is essential."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -12843,11 +12071,13 @@
      "example": "AI tools lend a hand to computing's more unconventional operating system projects."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1308,
+   "sent_ts": "2026-12-16T19:16:18.481242+07:00"
   },
   {
    "id": 1842,
@@ -12879,7 +12109,7 @@
      "example": "Maybe threats, tariffs, and capricious policies aren't great for business."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -12953,7 +12183,7 @@
      "example": "Cloud migration requires strategic planning to minimize service interruption."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 8,
@@ -12989,7 +12219,7 @@
      "example": "Regional providers offer better compliance with local data protection laws."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -13025,7 +12255,7 @@
      "example": "An unauthorized user gained access to internal database records."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 5,
    "scale": 5,
@@ -13137,7 +12367,7 @@
      "example": "OpenAI's latest software initiative focuses on automating PC operations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 6,
@@ -13173,7 +12403,7 @@
      "example": "Our lenders’ commitment of $2.5 billion in new financing is a strong endorsement of our network."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -13209,11 +12439,13 @@
      "example": "AWS has had a presence in Chile since 2019 when it launched a CloudFront Edge location."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1301,
+   "sent_ts": "2026-12-16T19:16:14.724555+07:00"
   },
   {
    "id": 1852,
@@ -13245,7 +12477,7 @@
      "example": "Today’s announcement reflects our long-term commitment to Europe and its future resilience and prosperity."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -13281,7 +12513,7 @@
      "example": "The firm is retiring swathes of its legacy copper network amid a shift to fiber."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
@@ -13317,7 +12549,7 @@
      "example": "We have seen firsthand the strength of its global platform and its disciplined approach."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 7,
@@ -13353,7 +12585,7 @@
      "example": "IBM is on target to develop a fault-tolerant quantum computer by 2029."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -13389,7 +12621,7 @@
      "example": "The site will accommodate accelerated computing workloads."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -13425,7 +12657,7 @@
      "example": "The company has an existing data center and cloud infrastructure footprint across Finland."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -13461,7 +12693,7 @@
      "example": "The project combines local expertise with global operational know-how."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -13497,7 +12729,7 @@
      "example": "The financing is CoreWeave's second non-recourse investment-grade facility."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 2,
    "scale": 6,
@@ -13533,7 +12765,7 @@
      "example": "They will use surplus power from an existing cogeneration system at the plant."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 4,
@@ -13569,7 +12801,7 @@
      "example": "Mobile carriers in the UK aim to phase out their legacy networks by 2033."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -13643,7 +12875,7 @@
      "example": "The exploit allows code to break out of the protective mobile sandbox."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 4,
    "scale": 7,
@@ -13679,7 +12911,7 @@
      "example": "Downloads surge as users grow weary of capricious policies from proprietary vendors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -13753,7 +12985,7 @@
      "example": "Export curbs on specialized processors forced the company to revise its sales strategy."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
@@ -13789,7 +13021,7 @@
      "example": "The eavesdropping program measures subtle shifts in the laptop case."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 6,
@@ -13825,11 +13057,13 @@
      "example": "Mailbird tells Windows users to reinstall OS after malware found in official downloads."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 7,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1302,
+   "sent_ts": "2026-12-16T19:16:15.248264+07:00"
   },
   {
    "id": 1869,
@@ -13861,7 +13095,7 @@
      "example": "Users experienced severe performance degradation during daily sign-ins."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 5,
    "scale": 7,
@@ -13870,166 +13104,6 @@
  ],
  "next_id": 1870,
  "vocab": [
-  {
-   "word": "coherent",
-   "thai": "ที่เชื่อมโยงสอดคล้องกัน, ฟังดูสมเหตุสมผล",
-   "level": "B2",
-   "example": "GPT-2 was arguably the first model capable of consistently formulating coherent paragraphs of text.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "proficient",
-   "thai": "เชี่ยวชาญ, ชำนาญ",
-   "level": "B2",
-   "example": "GPT-4 was proficient at utilizing chain-of-thought reasoning productively.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "invalidate",
-   "thai": "ทำให้เป็นโมฆะหรือใช้ไม่ได้",
-   "level": "C1",
-   "example": "Many providers invalidate old refresh tokens the moment a replacement is issued.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "serialize",
-   "thai": "จัดลำดับการทำงานทีละรายการ",
-   "level": "C2",
-   "example": "The team decided to serialize refresh requests behind a distributed lock.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "consecutive",
-   "thai": "ที่ต่อเนื่องกัน",
-   "level": "B2",
-   "example": "Stride prefetchers track consecutive memory accesses from the same instruction.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sophisticated",
-   "thai": "ซับซ้อน / มีการพัฒนาสูง",
-   "level": "B2",
-   "example": "Recent processors feature a much more sophisticated prefetch algorithm.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "traverse",
-   "thai": "ข้ามผ่าน / เคลื่อนผ่าน",
-   "level": "C1",
-   "example": "Next-page prefetchers preload entries when software traverses memory pages predictably.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "dearth",
-   "thai": "ความขาดแคลนอย่างมาก",
-   "level": "C2",
-   "example": "The dearth of server components shows no signs of slowing down.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "alleviate",
-   "thai": "บรรเทาหรือทำให้ลดลง",
-   "level": "C1",
-   "example": "Suppliers have sought to alleviate the high hardware costs for key buyers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "skyrocketed",
-   "thai": "พุ่งสูงขึ้นอย่างรวดเร็ว",
-   "level": "B2",
-   "example": "Memory hardware prices have skyrocketed in recent months.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "transitional",
-   "thai": "ชั่วคราวหรืออยู่ในระยะเปลี่ยนผ่าน",
-   "level": "C1",
-   "example": "The decree offers a transitional period to help operators adapt gradually.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "correlation",
-   "thai": "ความสัมพันธ์สอดคล้องกัน",
-   "level": "C1",
-   "example": "Operators must show an hourly correlation between usage and green power.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "reinstated",
-   "thai": "คืนตำแหน่ง",
-   "level": "C1",
-   "example": "The board of directors reinstated the chief executive after a formal review.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "contravening",
-   "thai": "การฝ่าฝืน/การละเมิดกฎหมาย",
-   "level": "C2",
-   "example": "Authorities investigated whether hardware was exported in a manner contravening federal law.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "consequential",
-   "thai": "ที่มีความสำคัญอย่างยิ่ง",
-   "level": "C1",
-   "example": "He returned to lead one of the most consequential technology companies in the AI industry.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "enlists",
-   "thai": "ขอความร่วมมือ/เกณฑ์",
-   "level": "C1",
-   "example": "The security project enlists hackers to harden critical infrastructure systems.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "utilization",
    "thai": "การใช้ประโยชน์",
@@ -18865,6 +17939,166 @@
    "thai": "แพร่กระจาย",
    "level": "C1",
    "example": "The malware can propagate across corporate subnets without requiring manual human effort.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "regulatory",
+   "thai": "เกี่ยวกับกฎระเบียบหรือข้อบังคับ",
+   "level": "B2",
+   "example": "That includes banks meeting local regulatory requirements and retailers serving millions of shoppers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "presence",
+   "thai": "การตั้งฐานหรือมีบทบาทในพื้นที่",
+   "level": "B2",
+   "example": "AWS has had a presence in Chile since 2019 when it launched a CloudFront Edge location.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "malicious",
+   "thai": "ที่เป็นอันตราย / มุ่งร้าย",
+   "level": "B2",
+   "example": "A malicious script was bundled inside the official installer.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reinstall",
+   "thai": "ติดตั้งใหม่อีกครั้ง",
+   "level": "B2",
+   "example": "Mailbird tells Windows users to reinstall OS after malware found in official downloads.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "allocation",
+   "thai": "การจัดสรร",
+   "level": "B2",
+   "example": "Developers must show they have secured customers or risk losing their power allocations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unabated",
+   "thai": "อย่างไม่ลดละหรือไม่ชะลอลง",
+   "level": "C1",
+   "example": "If growth continued unabated, utilities could face financial risks.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "workforce",
+   "thai": "กำลังแรงงาน",
+   "level": "B2",
+   "example": "The workforce will grow over the winter and is expected to peak by spring 2027.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "trades",
+   "thai": "งานช่างฝีมือเฉพาะทาง",
+   "level": "B2",
+   "example": "Construction will generate over one million hours of work for electricians and other trades.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "campus",
+   "thai": "พื้นที่ศูนย์รวมอาคารหรือศูนย์ข้อมูล",
+   "level": "B2",
+   "example": "Hypertec has been contracted to develop the first phase of the data center campus.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "contiguous",
+   "thai": "ที่ติดต่อชิดกันเป็นผืนเดียว",
+   "level": "C1",
+   "example": "The scarcity of large-scale contiguous compute clusters reinforces the value of this site.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "requisite",
+   "thai": "ที่จำเป็นหรือต้องมี",
+   "level": "C1",
+   "example": "We have tested market depth with participants for the requisite financings.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "collateral",
+   "thai": "หลักทรัพย์ค้ำประกัน",
+   "level": "C1",
+   "example": "The commercial mortgage loan uses the four campus buildings as collateral.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "leaseback",
+   "thai": "การขายแล้วเช่ากลับคืน",
+   "level": "C1",
+   "example": "The transaction was arranged as a sale-leaseback acquisition funded partly by debt.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "redundancy",
+   "thai": "การมีระบบสำรองเพื่อความพร้อมใช้งาน",
+   "level": "B2",
+   "example": "The buildings feature an N+2 UPS redundancy configuration to ensure reliability.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "titan",
+   "thai": "ยักษ์ใหญ่ในวงการ",
+   "level": "C1",
+   "example": "Technology titans are investing heavily in proprietary AI accelerator designs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unconventional",
+   "thai": "ไม่เป็นไปตามแบบเดิม",
+   "level": "B2",
+   "example": "Teams are pursuing unconventional architectures to lower cluster operational costs.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
