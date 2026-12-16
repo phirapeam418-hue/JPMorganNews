@@ -13708,7 +13708,7 @@
    "thai": "โดยสมัครใจ",
    "level": "B2",
    "example": "Vantage voluntarily initiated a review of alternative sites following local community concerns.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16548,7 +16548,7 @@
    "thai": "การเกิดขึ้นพร้อมกันจำนวนมากในเวลาสั้นๆ",
    "level": "B2",
    "example": "The deal comes amid a flurry of acquisitions in the data center cooling space.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17008,7 +17008,7 @@
    "thai": "เอาแน่เอานอนไม่ได้ / เปลี่ยนแปลงง่าย",
    "level": "C2",
    "example": "European users grew wary of unpredictable and capricious platform policies.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17208,7 +17208,7 @@
    "thai": "ย้อนหลัง",
    "level": "C1",
    "example": "Most cloud security tools detect misconfigurations after deployment, leaving issues for security teams to fix retroactively.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17318,7 +17318,7 @@
    "thai": "ที่เก็บโค้ดรวมเป็นชุดเดียว",
    "level": "C1",
    "example": "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18150,26 +18150,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6100455218049188626": {
-   "word": "hinge",
-   "correct": 0
-  },
-  "6100455218049188627": {
-   "word": "underestimate",
-   "correct": 3
-  },
-  "6100455218049188628": {
-   "word": "detrimental",
-   "correct": 0
-  },
-  "6100455218049188629": {
-   "word": "sanitization",
-   "correct": 1
-  },
-  "6100455218049188630": {
-   "word": "electrochemical",
-   "correct": 3
-  },
   "6102707017862873744": {
    "word": "groundbreaking",
    "correct": 2
@@ -18349,6 +18329,26 @@
   "6129749557887632037": {
    "word": "provision",
    "correct": 1
+  },
+  "6129702936017634128": {
+   "word": "voluntarily",
+   "correct": 2
+  },
+  "6129702936017634129": {
+   "word": "flurry",
+   "correct": 3
+  },
+  "6129702936017634130": {
+   "word": "retroactively",
+   "correct": 0
+  },
+  "6129702936017634131": {
+   "word": "capricious",
+   "correct": 1
+  },
+  "6129702936017634132": {
+   "word": "monorepo",
+   "correct": 2
   }
  },
  "fail": {
