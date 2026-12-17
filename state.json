@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://news.ycombinator.com/item?id=50089577",
-  "https://www.lf-lang.org/",
-  "https://docs.openrewrite.org/reference/latest-versions-of-every-openrewrite-module",
-  "https://www.pv-magazine.com/2026/09/29/solar-surpasses-nuclear-power-globally-for-first-time/",
-  "https://chillphysicsenjoyer.substack.com/p/making-chicken-transparent-using",
-  "https://frozenfractal.com/blog/2026/10/12/around-the-world-34-a-pretty-sky/",
-  "https://www.newyorker.com/magazine/2026/10/19/the-first-candid",
-  "https://en.wikipedia.org/wiki/Orbital_angular_momentum_of_light",
-  "https://arstechnica.com/science/2026/10/science-says-your-boss-should-talk-less-in-meetings/",
-  "https://arstechnica.com/gaming/2026/10/why-biowares-neverwinter-nights-still-has-thousands-of-active-players/",
-  "https://www.datacenterdynamics.com/en/opinions/the-hidden-costs-why-data-center-sustainability-fails-without-operational-discipline/",
-  "https://lwn.net/Articles/1088776/",
-  "https://furifont.antfu.me/",
-  "https://github.com/antirez/c64-hw-simulator",
-  "https://www.artie.com/careers",
-  "https://www.universityofcalifornia.edu/news/new-study-shows-popular-glp-1-weight-loss-drug-may-slow-biological-aging",
-  "https://fortune.com/2026/10/16/openai-discloses-four-more-rogue-incidents-involving-financial-medical-and-government-data/",
-  "https://www.historytoday.com/archive/history-matters/tudor-life-time-plague",
-  "https://www.nature.com/articles/d41586-026-03266-x",
-  "https://doctor-seo.net/en/blog/news/chrome-edge-removing-xslt/",
-  "https://www.smithsonianmag.com/science-nature/dam-removals-are-bringing-fish-back-across-the-northeastern-united-states-striking-down-one-tiny-barrier-at-a-time-180989679/",
-  "https://www.cs.cmu.edu/news/2026/microsoft-cmu-praise",
-  "https://pele.run/",
-  "https://github.com/valimised/ivxv",
   "https://blog.scottstevenson.net/p/pattern-matching-beats-narrative",
   "https://www.numismaticnews.net/gold-now-top-u-s-export",
   "https://courk.cc/rp2350-challenge-laser",
@@ -3000,7 +2976,31 @@
   "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
   "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
   "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
-  "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656"
+  "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+  "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+  "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+  "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+  "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+  "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+  "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+  "https://blog.cloudflare.com/radar-2026-year-in-review/",
+  "https://blog.cloudflare.com/oidc-workers-bindings/",
+  "https://blog.cloudflare.com/crawler-waste-freshness/",
+  "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+  "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+  "https://annas-archive.gl/",
+  "https://news.ycombinator.com/item?id=50927814",
+  "https://www.ownyourphone.org/",
+  "https://news.ycombinator.com/item?id=50927980",
+  "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "https://www.php.net/archive/2026.php",
+  "https://seclists.org/oss-sec/2026/q4/1214",
+  "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "https://wisdomtable.ai/",
+  "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+  "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
  ],
  "stories": [
   {
@@ -13203,11 +13203,13 @@
      "example": "Evaluate cost per request at target latency and concurrency rather than isolated benchmarks."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 8,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1315,
+   "sent_ts": "2026-12-17T08:12:36.803509+07:00"
   },
   {
    "id": 1873,
@@ -13640,120 +13642,628 @@
    "urgency": 4,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 1885,
+   "ts": "2026-12-17T08:16:24.740574+07:00",
+   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "State attorneys general filing a lawsuit over AI safety practices has limited immediate operational impact for data center engineers.",
+   "summary": "Four state attorneys general have filed a lawsuit against major AI labs, alleging that their safety practices are insufficient. The outcome could lead to stricter regulatory oversight and compliance requirements for AI technology developers.",
+   "vocab": [
+    {
+     "word": "capricious",
+     "thai": "เปลี่ยนแปลงตามอารมณ์ / ไม่แน่นอน",
+     "level": "C1",
+     "example": "Threats, tariffs, and capricious policies are not great for international business."
+    },
+    {
+     "word": "syndicate",
+     "thai": "องค์กรอาชญากรรม / กลุ่มธุรกิจ",
+     "example": "A sophisticated criminal syndicate is believed to be behind the hardware theft."
+    },
+    {
+     "word": "swamp",
+     "thai": "ท่วมท้น / ถั่งโถม",
+     "example": "AI-generated bug reports can swamp a small software development team."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1886,
+   "ts": "2026-12-17T08:16:24.740626+07:00",
+   "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Semiconductor investments boost long-term server component supply chains but do not demand immediate operational action.",
+   "summary": "Major semiconductor manufacturers including TSMC, Samsung, and Micron are finalizing large-scale investments in US chip production facilities. These investments aim to strengthen domestic supply chains for high-performance enterprise and AI computing hardware.",
+   "vocab": [
+    {
+     "word": "banner",
+     "thai": "ที่ประสบความสำเร็จอย่างยิ่ง",
+     "level": "C1",
+     "example": "Major chipmakers capped off a banner year with massive US investments."
+    },
+    {
+     "word": "cap off",
+     "thai": "ปิดท้าย / สรุปความสำเร็จ",
+     "level": "B2",
+     "example": "Semiconductor manufacturers cap off the year with significant funding announcements."
+    },
+    {
+     "word": "overdrive",
+     "thai": "ภาวะเร่งส่งสูงสุด / การทำงานหนักอย่างต่อเนื่อง",
+     "level": "B2",
+     "example": "Hardware manufacturing went into overdrive to meet growing AI demands."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1887,
+   "ts": "2026-12-17T08:16:24.740679+07:00",
+   "title": "Critical Fortinet authentication bypass flaw under attack",
+   "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+   "source": "www.theregister.com - Articles",
+   "score": 9,
+   "watch": false,
+   "reason": "Active exploitation of a critical Fortinet authentication bypass vulnerability requires immediate patching to prevent unauthorized network access.",
+   "summary": "Attackers are actively exploiting a critical authentication bypass vulnerability in Fortinet networking devices six days after its disclosure. System administrators must patch affected firewalls and appliances immediately to prevent network breaches.",
+   "vocab": [
+    {
+     "word": "disclose",
+     "thai": "เปิดเผยข้อมูล",
+     "level": "B2",
+     "example": "The vendor disclosed the authentication bypass flaw last week."
+    },
+    {
+     "word": "exploit",
+     "thai": "เอาเปรียบ / ใช้ประโยชน์จากช่องโหว่",
+     "level": "B2",
+     "example": "Security researchers spotted active exploit attempts in the wild."
+    },
+    {
+     "word": "remedy",
+     "thai": "การแก้ไข / สิ่งที่ช่วยบรรเทา",
+     "level": "B2",
+     "example": "Security teams must apply the software update to remedy the severe bug."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 8,
+   "credibility": 10,
+   "msg_id": 1316,
+   "sent_ts": "2026-12-17T08:16:25.922513+07:00"
+  },
+  {
+   "id": 1888,
+   "ts": "2026-12-17T08:16:25.922704+07:00",
+   "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+   "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Recovering stolen Nvidia AI hardware highlights physical supply chain risks for high-demand enterprise components.",
+   "summary": "California law enforcement recovered over $200 million worth of stolen Nvidia AI chips following an investigation into a cargo theft syndicate. The raid targets organized physical theft operations intercepting high-value AI accelerator hardware in transit.",
+   "vocab": [
+    {
+     "word": "heist",
+     "thai": "การปล้นทรัพย์สินมูลค่าสูง",
+     "level": "C1",
+     "example": "Police disrupted a high-tech heist targeting valuable enterprise hardware."
+    },
+    {
+     "word": "intercept",
+     "thai": "สกัดกั้น / ดักจับ",
+     "level": "B2",
+     "example": "Criminals attempted to intercept tractor-trailers carrying AI chips."
+    },
+    {
+     "word": "recover",
+     "thai": "กู้คืน / ยึดคืน",
+     "level": "B2",
+     "example": "Law enforcement managed to recover millions of dollars in stolen processors."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1889,
+   "ts": "2026-12-17T08:16:25.922744+07:00",
+   "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Airbus using AI tools to uncover severe software flaws demonstrates automated bug hunting, but lacks direct operational urgency for IT infra.",
+   "summary": "Airbus reported a sharp rise in critical software vulnerability alerts after implementing AI-driven bug-hunting tools across its codebase. The company warns that automated AI exploits could soon allow attackers to weaponize flaws within hours of discovery.",
+   "vocab": [
+    {
+     "word": "weaponize",
+     "thai": "นำมาใช้เป็นอาวุธ / ใช้เป็นเครื่องมือโจมตี",
+     "level": "C1",
+     "example": "Attackers will soon need only an hour to weaponize a newly discovered flaw."
+    },
+    {
+     "word": "overdrive",
+     "thai": "การทำงานอย่างเต็มกำลัง",
+     "level": "B2",
+     "example": "Flaw finding went into overdrive as automated AI scanners were introduced."
+    },
+    {
+     "word": "panic",
+     "thai": "การแจ้งเตือนข้อผิดพลาดร้ายแรงของระบบ",
+     "level": "B2",
+     "example": "The planemaker logged ten high-severity system panics during testing."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1890,
+   "ts": "2026-12-17T08:16:25.922782+07:00",
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "source": "Cloudflare Blog",
+   "score": 8,
+   "watch": false,
+   "reason": "Cloudflare's annual report highlights major trends in global Internet traffic, routing security adoption, and Starlink expansion relevant to network ops.",
+   "summary": "Cloudflare published its 2026 Radar Year in Review, detailing global Internet traffic patterns, outages, and security adoption. Key technical highlights include automated bot traffic exceeding human traffic, rapid growth in post-quantum encryption, and massive gains in BGP routing security.",
+   "vocab": [
+    {
+     "word": "methodology",
+     "thai": "ระเบียบวิธีวิจัย / หลักการดำเนินการ",
+     "level": "B2",
+     "example": "Cloudflare published the full methodology behind each Internet traffic stat."
+    },
+    {
+     "word": "adoption",
+     "thai": "การรับมาใช้ / การยอมรับปฏิบัติตาม",
+     "level": "B2",
+     "example": "The report highlights the rapid adoption of post-quantum cryptographic standards."
+    },
+    {
+     "word": "surge",
+     "thai": "การเพิ่มขึ้นอย่างรวดเร็ว",
+     "level": "B2",
+     "example": "News websites saw a traffic surge during major international events."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 3,
+   "scale": 10,
+   "credibility": 10,
+   "msg_id": 1317,
+   "sent_ts": "2026-12-17T08:16:26.559847+07:00"
+  },
+  {
+   "id": 1891,
+   "ts": "2026-12-17T08:16:26.560040+07:00",
+   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+   "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "source": "Cloudflare Blog",
+   "score": 7,
+   "watch": false,
+   "reason": "Cloudflare Workers introduced federated OIDC bindings, preventing credential leaks by injecting tokens at the runtime boundary.",
+   "summary": "Cloudflare introduced federated credential and OIDC token bindings for Workers to eliminate static API keys and prevent credential leaks. The feature manages authentication tokens directly in the runtime environment, keeping sensitive secrets hidden from application code.",
+   "vocab": [
+    {
+     "word": "liability",
+     "thai": "ภาระความรับผิดชอบ / ปัจจัยเสี่ยง",
+     "level": "B2",
+     "example": "Static API tokens are a liability if they are accidentally leaked."
+    },
+    {
+     "word": "runtime",
+     "thai": "สภาพแวดล้อมขณะโปรแกรมทำงาน",
+     "level": "B2",
+     "example": "The feature enforces security boundaries directly in the Workers runtime."
+    },
+    {
+     "word": "revoke",
+     "thai": "ยกเลิก / เพิกถอน",
+     "level": "B2",
+     "example": "If a static token leaks, it stays valid until you notice and revoke it."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 10
+  },
+  {
+   "id": 1892,
+   "ts": "2026-12-17T08:18:18.923919+07:00",
+   "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+   "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "source": "Cloudflare Blog",
+   "score": 6,
+   "watch": false,
+   "reason": "Analyzes web crawler efficiency and network bandwidth waste, which is moderately relevant for web infrastructure operators.",
+   "summary": "Cloudflare research revealed that one in three web crawler requests is redundant, wasting significant server resources and bandwidth. The findings highlight how search crawlers repeatedly fetch unchanged web pages, placing unnecessary processing loads on web infrastructure.",
+   "vocab": [
+    {
+     "word": "redundant",
+     "thai": "ซ้ำซ้อน / เกินความจำเป็น",
+     "level": "B2",
+     "example": "One in three requests from named crawlers is redundant."
+    },
+    {
+     "word": "identical",
+     "thai": "เหมือนกันทุกประการ",
+     "level": "B2",
+     "example": "The crawler receives a copy identical to the one it already had."
+    },
+    {
+     "word": "index",
+     "thai": "จัดทำดัชนีข้อมูล",
+     "level": "C1",
+     "example": "Insights from participating sites helped discover and index hundreds of millions of new pages."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1893,
+   "ts": "2026-12-17T08:18:18.923970+07:00",
+   "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+   "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+   "source": "Cloudflare Blog",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers legal and privacy policy updates for Cloudflare enterprise services driven by AI-accelerated security threats.",
+   "summary": "Cloudflare updated its Privacy Policy and Subscription Agreements to account for AI-accelerated cyber threats and clarify enterprise data handling. The policy updates take effect in January 2027 while keeping fundamental privacy commitments and data processing standards intact.",
+   "vocab": [
+    {
+     "word": "thwart",
+     "thai": "ยับยั้ง / ขัดขวาง",
+     "level": "C1",
+     "example": "Solutions to detect, thwart, and respond to threats must evolve quickly."
+    },
+    {
+     "word": "mitigation",
+     "thai": "การบรรเทา / การลดความรุนแรง",
+     "level": "C1",
+     "example": "Cloudflare provides critical threat detection and easily accessible mitigation tools."
+    },
+    {
+     "word": "steadfast",
+     "thai": "มั่นคง / ไม่เปลี่ยนแปลง",
+     "level": "C1",
+     "example": "Our warrant canaries remain steadfast despite the updated terms."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1894,
+   "ts": "2026-12-17T08:18:18.924007+07:00",
+   "title": "Programmable Flow Protection is now generally available",
+   "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+   "source": "Cloudflare Blog",
+   "score": 7,
+   "watch": false,
+   "reason": "Directly affects network operations by providing custom eBPF packet filtering against UDP DDoS attacks at the network edge.",
+   "summary": "Cloudflare has announced general availability for Programmable Flow Protection, allowing Magic Transit customers to deploy custom C programs via eBPF to filter UDP DDoS traffic. This gives network operations teams fine-grained control to drop malicious traffic at the edge without disrupting legitimate custom protocol traffic.",
+   "vocab": [
+    {
+     "word": "spurious",
+     "thai": "ปลอม / ไม่แท้จริง",
+     "level": "C1",
+     "example": "DDoS protection can fingerprint a surge in spurious traffic and block it."
+    },
+    {
+     "word": "anomaly",
+     "thai": "ความผิดปกติ",
+     "level": "C1",
+     "example": "Protection systems can rely on network-layer signals such as anomalies in packet headers."
+    },
+    {
+     "word": "verdict",
+     "thai": "คำตัดสิน / ผลการประเมิน",
+     "level": "B2",
+     "example": "Otherwise the custom program runs and its verdict applies."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 10
+  },
+  {
+   "id": 1895,
+   "ts": "2026-12-17T08:18:18.924075+07:00",
+   "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+   "link": "https://news.ycombinator.com/item?id=50927980",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Covers privacy legislation that affects data jurisdiction and hosting decisions for digital services in Canada.",
+   "summary": "Canada passed Bill C-22, granting government agencies powers to mandate secret surveillance backdoors in digital services without court approval. In response, several technology providers including VPN company Windscribe announced plans to stop Canadian operations.",
+   "vocab": [
+    {
+     "word": "surveillance",
+     "thai": "การสอดส่อง / การเฝ้าระวัง",
+     "level": "B2",
+     "example": "The bill lets the government order digital services to build surveillance tools."
+    },
+    {
+     "word": "infiltrate",
+     "thai": "แทรกซึม",
+     "level": "C1",
+     "example": "Officials warned citizens about cyberattacks that could infiltrate critical infrastructure."
+    },
+    {
+     "word": "coerce",
+     "thai": "บีบบังคับ",
+     "level": "C1",
+     "example": "Without local employees in Canada, there is no staff member who could be coerced."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 7
+  },
+  {
+   "id": 1896,
+   "ts": "2026-12-17T08:18:18.924095+07:00",
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Explains a technical client-side iOS camera vulnerability that has already been patched by Apple.",
+   "summary": "Security researchers published details on an iOS bug that allowed unauthorized apps to bypass camera permission prompts by reusing token lookups from system apps. Apple resolved the vulnerability across iOS and macOS by enforcing proper process ownership checks in the capture daemon.",
+   "vocab": [
+    {
+     "word": "daemon",
+     "thai": "เดมอน (โพรเซสทำงานเบื้องหลัง)",
+     "level": "C1",
+     "example": "The camera daemon used Measure's permission instead of checking the calling app."
+    },
+    {
+     "word": "sandbox",
+     "thai": "ถูกจำกัดในระบบปิด",
+     "level": "C1",
+     "example": "The proof-of-concept app is sandboxed and has no special entitlements."
+    },
+    {
+     "word": "decode",
+     "thai": "ถอดรหัส",
+     "level": "B2",
+     "example": "The function decodes the source token field and passes it to the lookup code."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1897,
+   "ts": "2026-12-17T08:19:40.628124+07:00",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "This announcement focuses on consumer-facing real-time AI voice models rather than data center infrastructure or operations.",
+   "summary": "Google has introduced Gemini Live 1 and Gemini Live Duplex 1, offering enhanced real-time audio and video conversation capabilities. The models feature natural turn-taking and lower input costs through implicit context caching.",
+   "vocab": [
+    {
+     "word": "frontier",
+     "thai": "ขอบเขตความรู้หรือเทคโนโลยีใหม่",
+     "level": "C1",
+     "example": "Pushing the frontier of natural conversations with Gemini Live 1."
+    },
+    {
+     "word": "abruptly",
+     "thai": "อย่างกระทันหัน",
+     "level": "B2",
+     "example": "If you drop in a quick word while the model is talking, it abruptly cuts off."
+    },
+    {
+     "word": "adversarial",
+     "thai": "เกี่ยวกับการเผชิญหน้าหรือสภาวะที่ท้าทาย",
+     "level": "C1",
+     "example": "The benchmark measures conversation quality under challenging and adversarial conditions."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 10
+  },
+  {
+   "id": 1898,
+   "ts": "2026-12-17T08:19:40.628185+07:00",
+   "title": "Upcoming Critical PHP Security Release",
+   "link": "https://www.php.net/archive/2026.php",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Systems administrators managing web infrastructure need to prepare for critical PHP security patches scheduled for release.",
+   "summary": "The PHP security team announced upcoming critical security releases scheduled for December 17 to fix vulnerabilities across all supported versions. Administrators are advised to prepare to upgrade their environments as soon as the patches become available.",
+   "vocab": [
+    {
+     "word": "promptly",
+     "thai": "อย่างทันท่วงที",
+     "level": "B2",
+     "example": "Users are strongly encouraged to prepare to upgrade promptly once the releases become available."
+    },
+    {
+     "word": "legacy",
+     "thai": "ระบบเก่าที่ยังใช้งานอยู่",
+     "level": "B2",
+     "example": "Talks cover modernizing legacy codebases and exploring emerging technologies."
+    },
+    {
+     "word": "emerging",
+     "thai": "ที่กำลังพัฒนาหรืออุบัติใหม่",
+     "level": "B2",
+     "example": "The conference includes topics on emerging technologies in web development."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 10
+  },
+  {
+   "id": 1899,
+   "ts": "2026-12-17T08:19:40.628215+07:00",
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "link": "https://seclists.org/oss-sec/2026/q4/1214",
+   "source": "Hacker News",
+   "score": 9,
+   "watch": false,
+   "reason": "This critical Linux kernel privilege escalation vulnerability allows container escape to host root across major distributions, requiring immediate patching or mitigation.",
+   "summary": "A severe Linux kernel vulnerability named Dirty Wrap allows unprivileged users and containers to escalate privileges to host root across major distributions. Fixed kernel releases are available, and administrators can temporarily mitigate the risk by disabling the affected kTLS module.",
+   "vocab": [
+    {
+     "word": "escalate",
+     "thai": "ยกระดับสิทธิ์",
+     "level": "B2",
+     "example": "The bug allows any unprivileged user to escalate privileges to root."
+    },
+    {
+     "word": "lateral",
+     "thai": "ในทิศทางด้านข้างหรือระหว่างระบบ",
+     "level": "C1",
+     "example": "The exploit enables lateral movement between containers on cloud servers."
+    },
+    {
+     "word": "bookkeeping",
+     "thai": "การบันทึกข้อมูลติดตามระบบ",
+     "level": "C1",
+     "example": "The cursor was designed for bookkeeping, but nothing checks its boundaries."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 9,
+   "credibility": 10,
+   "msg_id": 1318,
+   "sent_ts": "2026-12-17T08:19:41.270510+07:00"
+  },
+  {
+   "id": 1900,
+   "ts": "2026-12-17T08:19:41.270681+07:00",
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Redis suffered a security breach via compromised GitHub tokens, requiring sysadmins to update package signing keys before performing software updates.",
+   "summary": "Redis revealed that an attacker compromised internal GitHub workflows, leading to the theft of small backup files and exposing repository credentials. While package tampering was not detected, Redis replaced its official package signing keys, requiring users to reconfigure their package repositories.",
+   "vocab": [
+    {
+     "word": "compromised",
+     "thai": "ถูกบุกรุกหรือทำให้สูญเสียความปลอดภัย",
+     "level": "B2",
+     "example": "An attacker used compromised GitHub tokens to add malicious workflows."
+    },
+    {
+     "word": "posture",
+     "thai": "สถานะหรือแนวทางด้านความปลอดภัย",
+     "level": "C1",
+     "example": "We are improving our security posture further by generating signatures in AWS KMS."
+    },
+    {
+     "word": "tampering",
+     "thai": "การแอบแก้ไขหรือปลอมแปลง",
+     "level": "C1",
+     "example": "We have no confirmed tampering of Redis packages in the distribution logs."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 8,
+   "credibility": 10,
+   "msg_id": 1319,
+   "sent_ts": "2026-12-17T08:19:41.910164+07:00"
+  },
+  {
+   "id": 1901,
+   "ts": "2026-12-17T08:19:41.910403+07:00",
+   "title": "Xorg-Server 26.1.0",
+   "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "The X.Org project released xorg-server 26.1.0 for non-Xwayland display servers, which may affect legacy Linux desktop and server display environments.",
+   "summary": "The X.Org project has released xorg-server version 26.1.0, marking the first major release for non-Xwayland servers in five years. The update includes bug fixes and code updates across Xorg, Xephyr, Xvfb, Xwin, and Xquartz.",
+   "vocab": [
+    {
+     "word": "deferred",
+     "thai": "ชะลอหรือเลื่อนออกไป",
+     "level": "C1",
+     "example": "The update includes a deferred frame resize feature for rootless windows."
+    },
+    {
+     "word": "guard",
+     "thai": "ป้องกันหรือระมัดระวัง",
+     "level": "B2",
+     "example": "Added code to guard against a NULL window when a native window moves."
+    },
+    {
+     "word": "rejecting",
+     "thai": "ปฏิเสธ",
+     "level": "B2",
+     "example": "Avoid resetting the server after rejecting the first client connection."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 10
   }
  ],
- "next_id": 1885,
+ "next_id": 1902,
  "vocab": [
-  {
-   "word": "utilization",
-   "thai": "การใช้ประโยชน์",
-   "level": "C1",
-   "example": "Data center operators aim for high server utilization.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "accelerator",
-   "thai": "ตัวเร่งความเร็ว (ฮาร์ดแวร์)",
-   "level": "B2",
-   "example": "Hardware accelerators help process AI workloads much faster.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "idle",
-   "thai": "ไม่ได้ใช้งาน / อยู่เฉยๆ",
-   "level": "B2",
-   "example": "Idle servers consume energy without performing useful work.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "execution",
-   "thai": "การประมวลผล / การรันโปรแกรม",
-   "level": "B2",
-   "example": "Remote code execution allows attackers to run code on target devices.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "deficiency",
-   "thai": "ข้อบกพร่อง / ความขาดแคลน",
-   "level": "C1",
-   "example": "Testing deficiencies allowed invalid updates to enter production.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "outage",
-   "thai": "การหยุดทำงานของระบบ",
-   "level": "B2",
-   "example": "The global cloud outage disrupted thousands of enterprise customers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "syndication",
-   "thai": "การรวมกลุ่มทำธุรกรรมทางการเงิน",
-   "level": "C1",
-   "example": "The transaction involved complex syndication among major financial institutions.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "origination",
-   "thai": "การริเริ่มสร้างข้อตกลงทางการเงิน",
-   "level": "C2",
-   "example": "The firm handled the origination and structuring of the major GPU financing deal.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "verifiability",
-   "thai": "ความสามารถในการตรวจสอบได้",
-   "level": "C1",
-   "example": "An operator will have to comply with the metric without anyone questioning its verifiability.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "projected",
-   "thai": "ที่คาดการณ์ไว้",
-   "level": "B2",
-   "example": "Water usage is projected to rise over the next four years.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "diverge",
-   "thai": "แตกต่างกัน/แยกออกจากกัน",
-   "level": "C1",
-   "example": "The calculation methods diverge because one measures on-site water while the other counts power plant water.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "definitive",
    "thai": "ขั้นเด็ดขาดหรือสมบูรณ์",
@@ -18639,6 +19149,116 @@
    "thai": "ไม่เป็นไปตามแบบเดิม",
    "level": "B2",
    "example": "Teams are pursuing unconventional architectures to lower cluster operational costs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "resiliency",
+   "thai": "ความยืดหยุ่นและการฟื้นตัวจากปัญหาได้อย่างรวดเร็ว",
+   "level": "C1",
+   "example": "Active-active connectivity provides network resiliency so VMs stay connected if a link fails.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "concurrency",
+   "thai": "การประมวลผลพร้อมกันหลายรายการ",
+   "level": "C1",
+   "example": "Evaluate cost per request at target latency and concurrency rather than isolated benchmarks.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "disclose",
+   "thai": "เปิดเผยข้อมูล",
+   "level": "B2",
+   "example": "The vendor disclosed the authentication bypass flaw last week.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "exploit",
+   "thai": "เอาเปรียบ / ใช้ประโยชน์จากช่องโหว่",
+   "level": "B2",
+   "example": "Security researchers spotted active exploit attempts in the wild.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "remedy",
+   "thai": "การแก้ไข / สิ่งที่ช่วยบรรเทา",
+   "level": "B2",
+   "example": "Security teams must apply the software update to remedy the severe bug.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "methodology",
+   "thai": "ระเบียบวิธีวิจัย / หลักการดำเนินการ",
+   "level": "B2",
+   "example": "Cloudflare published the full methodology behind each Internet traffic stat.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "adoption",
+   "thai": "การรับมาใช้ / การยอมรับปฏิบัติตาม",
+   "level": "B2",
+   "example": "The report highlights the rapid adoption of post-quantum cryptographic standards.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "lateral",
+   "thai": "ในทิศทางด้านข้างหรือระหว่างระบบ",
+   "level": "C1",
+   "example": "The exploit enables lateral movement between containers on cloud servers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bookkeeping",
+   "thai": "การบันทึกข้อมูลติดตามระบบ",
+   "level": "C1",
+   "example": "The cursor was designed for bookkeeping, but nothing checks its boundaries.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "posture",
+   "thai": "สถานะหรือแนวทางด้านความปลอดภัย",
+   "level": "C1",
+   "example": "We are improving our security posture further by generating signatures in AWS KMS.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tampering",
+   "thai": "การแอบแก้ไขหรือปลอมแปลง",
+   "level": "C1",
+   "example": "We have no confirmed tampering of Redis packages in the distribution logs.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
