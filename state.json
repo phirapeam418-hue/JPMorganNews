@@ -1,28 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://blog.scottstevenson.net/p/pattern-matching-beats-narrative",
-  "https://www.numismaticnews.net/gold-now-top-u-s-export",
-  "https://courk.cc/rp2350-challenge-laser",
-  "https://www.cjr.org/the-interview/nicole-noren-espn-producer-quit-protest-sports-betting-gambling-addiction-draftkings-im-not-going-to-have-blood-on-my-hands.php",
-  "https://openjdk.org/projects/jdk/28/",
-  "https://thunk.blog/posts/types-of-types-haskell-kind-system/",
-  "https://celphase.github.io/duck-pond/",
-  "https://github.com/openai/codex/issues/25921",
-  "https://meidasnews.com/news/zuckerbergs-meta-takes-down-no-kings-instagram-during-massive-protest-day",
-  "https://github.com/vacuula/vacuula",
-  "https://www.tomshardware.com/video-games/new-york-rep-announces-game-ownership-bill-that-would-require-consumer-ownership-rather-than-sale-of-licenses-would-also-require-publishers-to-keep-the-game-functional-after-support-ends",
-  "https://www.datacenterdynamics.com/en/opinions/cloud-first-served-its-purpose-now-its-time-for-workload-first/",
-  "https://sphinx-six-theta.vercel.app/",
-  "https://webmasters.stackexchange.com/questions/88659/how-can-cloudflare-offer-a-free-cdn-with-unlimited-bandwidth/88685#88685",
-  "https://www.readtheprofile.com/p/elizabeth-holmes-documentary-you-can-see-everything",
-  "https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/",
-  "https://tkgally.github.io/500-clocks/",
-  "https://www.davidpriver.com/Fun-Extending-the-C-Preprocessor.html",
-  "https://knowledge.edge-online.com/p/the-game-industry-is-broken-can-we-fix-it-tim-sweeney-edge-crash",
-  "https://www.propublica.org/article/ap3-oath-keepers-militia-mole",
-  "https://nltimes.nl/2026/10/15/world-first-southern-ground-hornbill-gets-3d-printed-beak-prostheses-artis-zoo",
-  "https://lpviz.net/",
   "https://www.theregister.com/offbeat/2026/10/18/oh-no-what-happened-to-my-oohpod-windows-command-prompt-puts-in-a-surprise-appearance/5303109",
   "https://api-docs.deepseek.com/guides/search/",
   "https://t3.at/blog/2026-10-17-parser-combinators/",
@@ -3000,7 +2978,29 @@
   "https://wisdomtable.ai/",
   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
   "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-  "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
+  "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+  "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+  "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+  "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+  "https://www.freebsd.org/releases/15.2R/relnotes/",
+  "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+  "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+  "https://community.wolfram.com/t/2027-is-prime-year/28811",
+  "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+  "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+  "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+  "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+  "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+  "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+  "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+  "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+  "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+  "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+  "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+  "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/"
  ],
  "stories": [
   {
@@ -14053,7 +14053,10 @@
    "impact": 5,
    "urgency": 4,
    "scale": 5,
-   "credibility": 7
+   "credibility": 7,
+   "extra_links": [
+    "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+   ]
   },
   {
    "id": 1896,
@@ -14239,7 +14242,10 @@
    "scale": 8,
    "credibility": 10,
    "msg_id": 1319,
-   "sent_ts": "2026-12-17T08:19:41.910164+07:00"
+   "sent_ts": "2026-12-17T08:19:41.910164+07:00",
+   "extra_links": [
+    "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+   ]
   },
   {
    "id": 1901,
@@ -14276,40 +14282,264 @@
    "urgency": 3,
    "scale": 5,
    "credibility": 10
+  },
+  {
+   "id": 1902,
+   "ts": "2026-12-17T14:55:05.561520+07:00",
+   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "link": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Enterprise cloud hypervisor migrations away from VMware are relevant to data center ops, though this specific case is localized to one Japanese provider.",
+   "summary": "Japanese cloud service provider iNet has migrated off VMware infrastructure in favor of HPE solutions. This highlights the ongoing enterprise shift away from Broadcom-owned VMware due to licensing cost concerns.",
+   "vocab": [
+    {
+     "word": "displaces",
+     "thai": "เข้าแทนที่",
+     "level": "B2",
+     "example": "HPE displaces VMware at Japanese managed cloud provider iNet."
+    },
+    {
+     "word": "managed",
+     "thai": "ที่มีการบริหารจัดการดูแล",
+     "level": "B2",
+     "example": "The deployment was completed at a Japanese managed cloud provider."
+    },
+    {
+     "word": "appetite",
+     "thai": "ความต้องการอย่างมาก",
+     "level": "C1",
+     "example": "Hyperscaler appetite for smaller models pushes storage firms toward higher capacities."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 8
+  },
+  {
+   "id": 1903,
+   "ts": "2026-12-17T14:55:05.561574+07:00",
+   "title": "FreeBSD 15.2",
+   "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Official OS release for FreeBSD, which runs many appliances, firewalls, and server infrastructures, detailing numerous kernel security patches.",
+   "summary": "The FreeBSD project has released version 15.2, bringing updates across the 15-STABLE branch. It bundles numerous important security advisories addressing kernel use-after-free, privilege escalation, and network stack bugs.",
+   "vocab": [
+    {
+     "word": "advisories",
+     "thai": "ประกาศแจ้งเตือนอย่างเป็นทางการ",
+     "level": "C1",
+     "example": "This section lists the Security Advisories and Errata Notices since the last release."
+    },
+    {
+     "word": "consult",
+     "thai": "เปิดอ่านดูข้อมูล/ปรึกษา",
+     "level": "B2",
+     "example": "All readers are encouraged to consult the errata before installation."
+    },
+    {
+     "word": "arbitrary",
+     "thai": "ตามอำเภอใจ/โดยพลการ",
+     "level": "B2",
+     "example": "The vulnerability allows arbitrary file overwrite via the network path."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 10
+  },
+  {
+   "id": 1904,
+   "ts": "2026-12-17T14:55:05.561599+07:00",
+   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+   "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "source": "Hacker News",
+   "score": 9,
+   "watch": false,
+   "reason": "Extremely critical authentication bypass and cross-tenant execution flaws in a ubiquitous database connection pooler requiring immediate patching.",
+   "summary": "PgBouncer has issued version 1.26.2 to resolve ten security vulnerabilities, including an auth bypass where users without passwords could log in with 'md5'. Other vulnerabilities permitted cross-user query execution and credential confusion across connection pools.",
+   "vocab": [
+    {
+     "word": "unauthenticated",
+     "thai": "ซึ่งไม่ผ่านการยืนยันตัวตน",
+     "level": "C1",
+     "example": "An unauthenticated attacker could log in using a default password."
+    },
+    {
+     "word": "defeats",
+     "thai": "ลบล้าง/ทำให้ไร้ผล",
+     "level": "B2",
+     "example": "This behavior defeats the fix implemented for a previous security issue."
+    },
+    {
+     "word": "unlinking",
+     "thai": "การยกเลิกการเชื่อมโยง",
+     "level": "C1",
+     "example": "It resumed the login of a client before unlinking it from the server connection."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 8,
+   "credibility": 10,
+   "msg_id": 1329,
+   "sent_ts": "2026-12-17T14:55:06.177642+07:00"
+  },
+  {
+   "id": 1905,
+   "ts": "2026-12-17T14:57:01.558800+07:00",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "This story focuses on consumer privacy regulations and legal settlements rather than cloud or data center operations.",
+   "summary": "Google agreed to pay a one-billion-dollar FTC fine for improperly collecting data from children through its AI features. The settlement forces Google to let schools and parents turn off AI search modes for kids under 13.",
+   "vocab": [
+    {
+     "word": "settlement",
+     "thai": "การประนีประนอมยอมความ",
+     "level": "B2",
+     "example": "Google agreed to pay $1 billion to resolve Federal Trade Commission claims in a settlement."
+    },
+    {
+     "word": "moratorium",
+     "thai": "การสั่งระงับชั่วคราว",
+     "level": "C2",
+     "example": "There were calls for AI moratoriums in public schools in major cities."
+    },
+    {
+     "word": "reversal",
+     "thai": "การกลับคำ/การพลิกผัน",
+     "level": "C1",
+     "example": "Amid public pressure, the FTC deal forced a complete reversal from Google."
+    }
+   ],
+   "status": "queued",
+   "impact": 2,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1906,
+   "ts": "2026-12-17T14:57:01.558840+07:00",
+   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+   "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "While chip trade policy affects semiconductor supply, this geopolitical update lacks technical infrastructure details for operators.",
+   "summary": "Leaders from the US and China reportedly discussed potential cooperation on semiconductor exports during a G20 dinner. However, US lawmakers continue to scrutinize chip sales and alleged smuggling to Chinese companies.",
+   "vocab": [
+    {
+     "word": "scrutiny",
+     "thai": "การตรวจสอบอย่างละเอียด",
+     "level": "C1",
+     "example": "Congress has stepped up scrutiny of China's efforts to gain illegal access to chips."
+    },
+    {
+     "word": "allegedly",
+     "thai": "ตามที่ถูกกล่าวหา",
+     "level": "B2",
+     "example": "The executive worked at a company that allegedly acquired chips for customers in China."
+    },
+    {
+     "word": "sovereignty",
+     "thai": "อำนาจอธิปไตย",
+     "level": "C1",
+     "example": "China claims sovereignty over Taiwan and opposes local independence ideas."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 7
+  },
+  {
+   "id": 1907,
+   "ts": "2026-12-17T14:57:01.558954+07:00",
+   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "source": "Ars Technica",
+   "score": 7,
+   "watch": false,
+   "reason": "Hardware cost spikes and web scraping loads directly impact hardware procurement, capacity planning, and server operations.",
+   "summary": "The Wikimedia Foundation reported that its server hardware purchasing costs tripled due to intense competition for chips from AI data centers. At the same time, aggressive automated scraping by AI companies is putting significant strain on its infrastructure.",
+   "vocab": [
+    {
+     "word": "grappling",
+     "thai": "การพยายามแก้ไขปัญหายากๆ",
+     "level": "C1",
+     "example": "Wikipedia's publisher is grappling with significantly higher hardware costs."
+    },
+    {
+     "word": "soaring",
+     "thai": "พุ่งสูงขึ้นอย่างรวดเร็ว",
+     "level": "B2",
+     "example": "The organization reported its annual hardware purchases soaring from $5 million to $13 million."
+    },
+    {
+     "word": "strain",
+     "thai": "สร้างความเครียดหรือภาระหนัก",
+     "level": "B2",
+     "example": "Aggressive web scraping by automated tools continues to strain Wikipedia's server infrastructure."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1908,
+   "ts": "2026-12-17T14:58:37.503387+07:00",
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+   "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "Global climate report on Arctic environmental changes without direct implications for data center management.",
+   "summary": "The 2026 Arctic Report Card highlights record tundra greening and severe ocean acidification caused by greenhouse gas emissions. While environmentally significant, the report does not directly affect data center power or cooling systems.",
+   "vocab": [
+    {
+     "word": "acidification",
+     "thai": "การเปลี่ยนเป็นกรด",
+     "level": "C1",
+     "example": "The Arctic faces worsening ocean acidification due to carbon emissions."
+    },
+    {
+     "word": "tundra",
+     "thai": "เขตทุนดรา",
+     "level": "C1",
+     "example": "Tundra plants are now colonizing what was bare rock only a few decades ago."
+    },
+    {
+     "word": "corrosive",
+     "thai": "กัดกร่อน",
+     "level": "C1",
+     "example": "Crabs struggle to survive in the most corrosive waters."
+    }
+   ],
+   "status": "queued",
+   "impact": 1,
+   "urgency": 1,
+   "scale": 8,
+   "credibility": 10
   }
  ],
- "next_id": 1902,
+ "next_id": 1909,
  "vocab": [
-  {
-   "word": "viable",
-   "thai": "ที่ใช้การได้จริงหรือสามารถดำเนินต่อไปได้",
-   "level": "C1",
-   "example": "I would consider this kernel backporting strategy to be hardly viable.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "corrupts",
-   "thai": "ทำให้ข้อมูลเสียหาย หรือเปลี่ยนแปลงจนใช้การไม่ได้",
-   "level": "B2",
-   "example": "The write corrupts the neighbouring slot's bookkeeping.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "forged",
-   "thai": "ปลอมแปลงขึ้นมา",
-   "level": "C1",
-   "example": "A forged pointer makes the kernel free an object we choose.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "validation",
    "thai": "การพิสูจน์ความถูกต้อง / การตรวจสอบ",
@@ -19275,6 +19505,36 @@
    "thai": "กระตุ้นหรือผลักดันให้ดำเนินการ",
    "level": "B2",
    "example": "The incident prompted authorities to issue urgent password recommendations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unauthenticated",
+   "thai": "ซึ่งไม่ผ่านการยืนยันตัวตน",
+   "level": "C1",
+   "example": "An unauthenticated attacker could log in using a default password.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "defeats",
+   "thai": "ลบล้าง/ทำให้ไร้ผล",
+   "level": "B2",
+   "example": "This behavior defeats the fix implemented for a previous security issue.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unlinking",
+   "thai": "การยกเลิกการเชื่อมโยง",
+   "level": "C1",
+   "example": "It resumed the login of a client before unlinking it from the server connection.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
