@@ -13131,11 +13131,13 @@
      "example": "The state delayed an assessment for the project after significant community pushback."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1325,
+   "sent_ts": "2026-12-17T14:07:27.830113+07:00"
   },
   {
    "id": 1871,
@@ -13167,7 +13169,7 @@
      "example": "We intend to leverage this facility as a key manufacturing site to capture growing demand."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -13241,7 +13243,7 @@
      "example": "The regulator focused on bringing speed, simplicity, and spectrum abundance to the space economy."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -13277,7 +13279,7 @@
      "example": "Our commitment to leading in environmental sustainability remains steadfast."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -13313,11 +13315,13 @@
      "example": "The warrants will vest in tranches over the term of the agreement."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1326,
+   "sent_ts": "2026-12-17T14:07:28.415381+07:00"
   },
   {
    "id": 1876,
@@ -13349,7 +13353,7 @@
      "example": "The company appointed a VP of global site acquisition and colocation."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -13385,7 +13389,7 @@
      "example": "The systems could be used for stationary, distributed, and mobile power generation applications."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -13421,11 +13425,13 @@
      "example": "The analysis detects pockets with geographic and temporal capacity on the existing grid."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1327,
+   "sent_ts": "2026-12-17T14:07:28.971527+07:00"
   },
   {
    "id": 1879,
@@ -13457,11 +13463,13 @@
      "example": "Security through obscurity is failing to protect modern systems."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1321,
+   "sent_ts": "2026-12-17T14:07:25.396203+07:00"
   },
   {
    "id": 1880,
@@ -13493,7 +13501,7 @@
      "example": "The industry has an insatiable appetite for faster computational resources."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 4,
@@ -13529,7 +13537,7 @@
      "example": "Customers demanded more transparency regarding future software roadmaps."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 7,
@@ -13565,7 +13573,7 @@
      "example": "Administrators must strictly enforce multi-factor authentication across all accounts."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 3,
@@ -13601,7 +13609,7 @@
      "example": "Authorities moved forward despite strong objections from competing operators."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
@@ -13637,11 +13645,13 @@
      "example": "The incident prompted authorities to issue urgent password recommendations."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 3,
    "urgency": 4,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1328,
+   "sent_ts": "2026-12-17T14:07:29.554860+07:00"
   },
   {
    "id": 1885,
@@ -13671,7 +13681,7 @@
      "example": "AI-generated bug reports can swamp a small software development team."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -13707,7 +13717,7 @@
      "example": "Hardware manufacturing went into overdrive to meet growing AI demands."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
@@ -13781,7 +13791,7 @@
      "example": "Law enforcement managed to recover millions of dollars in stolen processors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -13817,7 +13827,7 @@
      "example": "The planemaker logged ten high-severity system panics during testing."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -13891,11 +13901,13 @@
      "example": "If a static token leaks, it stays valid until you notice and revoke it."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1322,
+   "sent_ts": "2026-12-17T14:07:25.975707+07:00"
   },
   {
    "id": 1892,
@@ -13927,7 +13939,7 @@
      "example": "Insights from participating sites helped discover and index hundreds of millions of new pages."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -13963,7 +13975,7 @@
      "example": "Our warrant canaries remain steadfast despite the updated terms."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 4,
    "scale": 6,
@@ -13999,11 +14011,13 @@
      "example": "Otherwise the custom program runs and its verdict applies."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 6,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1323,
+   "sent_ts": "2026-12-17T14:07:26.535726+07:00"
   },
   {
    "id": 1895,
@@ -14035,7 +14049,7 @@
      "example": "Without local employees in Canada, there is no staff member who could be coerced."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -14071,7 +14085,7 @@
      "example": "The function decodes the source token field and passes it to the lookup code."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -14107,7 +14121,7 @@
      "example": "The benchmark measures conversation quality under challenging and adversarial conditions."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -14143,11 +14157,13 @@
      "example": "The conference includes topics on emerging technologies in web development."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 6,
    "scale": 7,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1324,
+   "sent_ts": "2026-12-17T14:07:27.219625+07:00"
   },
   {
    "id": 1899,
@@ -14255,7 +14271,7 @@
      "example": "Avoid resetting the server after rejecting the first client connection."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14264,196 +14280,6 @@
  ],
  "next_id": 1902,
  "vocab": [
-  {
-   "word": "definitive",
-   "thai": "ขั้นเด็ดขาดหรือสมบูรณ์",
-   "level": "B2",
-   "example": "The company entered into a definitive agreement to sell three data center facilities.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "subsidiary",
-   "thai": "บริษัทย่อย",
-   "level": "B2",
-   "example": "The deal was completed through its indirect wholly owned subsidiary.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "upskilling",
-   "thai": "การยกระดับหรือพัฒนาทักษะ",
-   "level": "C1",
-   "example": "Companies are upskilling their workforce to manage dense networks.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "intensify",
-   "thai": "ทวีความเข้มข้นหรือเพิ่มขึ้น",
-   "level": "B2",
-   "example": "Demands will grow as digital transformation continues to intensify.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "robust",
-   "thai": "แข็งแกร่งและมั่นคง",
-   "level": "B2",
-   "example": "The goal is to build a robust IT infrastructure for local growth.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "evolving",
-   "thai": "ที่กำลังพัฒนาหรือเปลี่ยนแปลง",
-   "level": "B2",
-   "example": "Facilities are designed to serve the evolving needs of tech enterprises.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "pipeline",
-   "thai": "ในกระบวนการเตรียมการหรือวางแผน",
-   "level": "B2",
-   "example": "The operator has several international expansion projects in the pipeline.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "retrofit",
-   "thai": "การปรับปรุงดัดแปลงของเดิม",
-   "level": "C1",
-   "example": "Operators must decide between a brownfield retrofit and a new greenfield build.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "diversity",
-   "thai": "ความหลากหลายของเส้นทางเชื่อมต่อ",
-   "level": "B2",
-   "example": "The whitepaper advises evaluating route diversity before upgrading fiber pathways.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "core",
-   "thai": "แกนหลัก/ศูนย์กลาง",
-   "level": "B2",
-   "example": "Infrastructure planning must connect edge, regional, and core network tiers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "illicit",
-   "thai": "ที่ผิดกฎหมาย",
-   "level": "C1",
-   "example": "Investigations aimed to confirm whether there were any violations concerning illicit chip transfers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "untoward",
-   "thai": "ที่ไม่เหมาะสม / ที่ผิดปกติ",
-   "level": "C2",
-   "example": "Internal compliance teams stated they found no untoward activity during their review.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "allegation",
-   "thai": "ข้อกล่าวหา",
-   "level": "C1",
-   "example": "Authorities previously looked into allegations of espionage against company executives.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "outsized",
-   "thai": "ใหญ่เป็นพิเศษ, ที่มีผลกระทบมากกว่าปกติ",
-   "level": "C1",
-   "example": "A memory error on a supercomputer can have an outsized audience of affected processes.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "mishap",
-   "thai": "อุบัติเหตุเล็กน้อย, ความผิดพลาด",
-   "level": "B2",
-   "example": "A node failure can be caused by an uncorrectable memory error or a maintenance mishap.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "interval",
-   "thai": "ช่วงเวลา (ระหว่างสองเหตุการณ์)",
-   "level": "B2",
-   "example": "If you stretch the checkpoint interval to 50 minutes, the overhead drops significantly.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "trip up",
-   "thai": "ทำให้สะดุดหรือเกิดข้อผิดพลาด",
-   "level": "B2",
-   "example": "Microsoft's NTLM security changes trip up third-party logins across multiple systems.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "implemented",
-   "thai": "นำไปปฏิบัติหรือติดตั้งใช้งาน",
-   "level": "B2",
-   "example": "Authentication problems may occur if an external vendor implemented the standard incorrectly.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "escape",
-   "thai": "การหลุดรอดข้ามขอบเขตความปลอดภัย (เช่น หลุดจาก VM สู่ Host)",
-   "level": "B2",
-   "example": "A KVM host escape affecting AMD virtualization has not received a vendor fix yet.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "viable",
    "thai": "ที่ใช้การได้จริงหรือสามารถดำเนินต่อไปได้",
@@ -19259,6 +19085,196 @@
    "thai": "การแอบแก้ไขหรือปลอมแปลง",
    "level": "C1",
    "example": "We have no confirmed tampering of Redis packages in the distribution logs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "syndicate",
+   "thai": "กลุ่มองค์กรอาชญากรรมหรือสมาคมธุรกิจ",
+   "level": "C1",
+   "example": "A sophisticated criminal syndicate is believed to be behind the plot to steal AI hardware.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "obscurity",
+   "thai": "ความคลุมเครือหรือไม่เป็นที่รู้จัก",
+   "level": "C1",
+   "example": "Security through obscurity is failing to protect modern systems.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "runtime",
+   "thai": "สภาพแวดล้อมขณะโปรแกรมทำงาน",
+   "level": "B2",
+   "example": "The feature enforces security boundaries directly in the Workers runtime.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "revoke",
+   "thai": "ยกเลิก / เพิกถอน",
+   "level": "B2",
+   "example": "If a static token leaks, it stays valid until you notice and revoke it.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "spurious",
+   "thai": "ปลอม / ไม่แท้จริง",
+   "level": "C1",
+   "example": "DDoS protection can fingerprint a surge in spurious traffic and block it.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "anomaly",
+   "thai": "ความผิดปกติ",
+   "level": "C1",
+   "example": "Protection systems can rely on network-layer signals such as anomalies in packet headers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "verdict",
+   "thai": "คำตัดสิน / ผลการประเมิน",
+   "level": "B2",
+   "example": "Otherwise the custom program runs and its verdict applies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "promptly",
+   "thai": "อย่างทันท่วงที",
+   "level": "B2",
+   "example": "Users are strongly encouraged to prepare to upgrade promptly once the releases become available.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "legacy",
+   "thai": "ระบบเก่าที่ยังใช้งานอยู่",
+   "level": "B2",
+   "example": "Talks cover modernizing legacy codebases and exploring emerging technologies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "emerging",
+   "thai": "ที่กำลังพัฒนาหรืออุบัติใหม่",
+   "level": "B2",
+   "example": "The conference includes topics on emerging technologies in web development.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tenant",
+   "thai": "ผู้เช่า",
+   "level": "B2",
+   "example": "The company will be the sole tenant of the 55MW IC3 SuperWest data center under the deal.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "pushback",
+   "thai": "การต่อต้านหรือคัดค้าน",
+   "level": "C1",
+   "example": "The state delayed an assessment for the project after significant community pushback.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "undisclosed",
+   "thai": "ที่ไม่เปิดเผย",
+   "level": "B2",
+   "example": "ST acquired the laser technology for an undisclosed amount.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "underpin",
+   "thai": "สนับสนุนหรือเป็นรากฐาน",
+   "level": "C1",
+   "example": "The technology will be underpinned by ST Lumiere, the industry's most comprehensive platform.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tranches",
+   "thai": "งวดหรือส่วนแบ่ง (ทางการเงิน)",
+   "level": "C1",
+   "example": "The warrants will vest in tranches over the term of the agreement.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "streamline",
+   "thai": "ปรับกระบวนการให้คล่องตัวและมีประสิทธิภาพ",
+   "level": "B2",
+   "example": "The initiative aims to streamline interconnection reviews and reduce costly delays.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "temporal",
+   "thai": "เกี่ยวกับช่วงเวลา",
+   "level": "C2",
+   "example": "The analysis detects pockets with geographic and temporal capacity on the existing grid.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "breach",
+   "thai": "การละเมิดหรือการเจาะระบบข้อมูล",
+   "level": "B2",
+   "example": "The retail group suffered a serious security breach affecting millions of shoppers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "prompt",
+   "thai": "กระตุ้นหรือผลักดันให้ดำเนินการ",
+   "level": "B2",
+   "example": "The incident prompted authorities to issue urgent password recommendations.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
