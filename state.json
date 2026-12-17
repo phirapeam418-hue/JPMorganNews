@@ -15027,7 +15027,7 @@
    "thai": "การร่วมมือกัน",
    "level": "B2",
    "example": "The tie-up follows a collaboration with Ericsson on EE's Advanced RAN Coordination technology.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16037,7 +16037,7 @@
    "thai": "ระมัดระวัง, รอบคอบ",
    "level": "B2",
    "example": "Buyers should be wary of taking such labels at face value.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17887,7 +17887,7 @@
    "thai": "การใช้ประโยชน์จากช่องโหว่",
    "level": "C1",
    "example": "We see AI-driven exploitation in our own bug bounty reports, and we know we are not the only ones.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19017,7 +19017,7 @@
    "thai": "การแก้ไข / สิ่งที่ช่วยบรรเทา",
    "level": "B2",
    "example": "Security teams must apply the software update to remedy the severe bug.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19237,7 +19237,7 @@
    "thai": "ปรับกระบวนการให้คล่องตัวและมีประสิทธิภาพ",
    "level": "B2",
    "example": "The initiative aims to streamline interconnection reviews and reduce costly delays.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19309,26 +19309,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6104808115864078244": {
-   "word": "implicate",
-   "correct": 1
-  },
-  "6104808115864078245": {
-   "word": "environmental",
-   "correct": 0
-  },
-  "6104808115864078246": {
-   "word": "indicators",
-   "correct": 3
-  },
-  "6104808115864078247": {
-   "word": "tradeoff",
-   "correct": 2
-  },
-  "6104808115864078248": {
-   "word": "respite",
-   "correct": 2
-  },
   "6107044629889156638": {
    "word": "expeditiously",
    "correct": 2
@@ -19508,6 +19488,26 @@
   "6131954735831319414": {
    "word": "capacity",
    "correct": 1
+  },
+  "6134110916788094000": {
+   "word": "exploitation",
+   "correct": 0
+  },
+  "6134110916788094001": {
+   "word": "remedy",
+   "correct": 0
+  },
+  "6134110916788094002": {
+   "word": "collaboration",
+   "correct": 0
+  },
+  "6134110916788094003": {
+   "word": "streamline",
+   "correct": 3
+  },
+  "6134110916788094004": {
+   "word": "wary",
+   "correct": 3
   }
  },
  "fail": {
