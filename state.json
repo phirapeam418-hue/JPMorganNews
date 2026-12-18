@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/virtualization/2026/10/19/linux-kvm-guest-host-escape-rated-critical-may-represent-a-new-way-to-attack-penguin-powered-networking/5303744",
-  "https://lwn.net/Articles/1101143/",
-  "https://phys.org/news/2026-10-rabbits-medieval-royal-luxury-england.html",
-  "https://www.construction-physics.com/p/how-to-train-your-robot",
-  "https://crystl.dev/guides/tmux-for-ai-agents/",
-  "https://oro.gay/posts/flatpak-an-insecurity-nightmare/",
-  "https://contextfirst.blog/superlite-hand-an-agent-a-spec/",
-  "https://www.datacenterdynamics.com/en/news/authorities-in-lithuania-foil-arson-plot-against-starlink-satellite-gateway-station/",
-  "https://www.datacenterdynamics.com/en/news/amazon-and-aep-to-explore-deployment-of-up-to-960mw-of-x-energy-smrs-in-indiana/",
-  "https://www.datacenterdynamics.com/en/news/canada-puts-out-advanced-procurement-notice-for-data-center-in-ontario/",
-  "https://www.datacenterdynamics.com/en/news/russian-official-proposes-data-centers-in-disused-coal-mines-to-protect-from-drone-strikes/",
-  "https://www.datacenterdynamics.com/en/news/400mw-data-center-eyed-at-old-navy-cyber-site-in-san-diego-california/",
-  "https://www.datacenterdynamics.com/en/opinions/power-alone-wont-unlock-the-next-generation-of-ai-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/anthropic-named-as-customer-of-everwinds-data-center-project-in-nova-scotia/",
-  "https://www.datacenterdynamics.com/en/news/google-explores-data-center-site-in-roanoke-county-virginia/",
-  "https://www.datacenterdynamics.com/en/news/european-telco-heavyweights-explore-joint-mss-spectrum-bid-for-d2d-services/",
-  "https://www.datacenterdynamics.com/en/opinions/data-center-siting-in-the-ai-era-a-smarter-approach-to-environmental-and-community-impact/",
-  "https://www.datacenterdynamics.com/en/news/stack-files-for-second-building-at-lancaster-campus-texas/",
-  "https://www.datacenterdynamics.com/en/whitepapers/maximizing-efficiency-and-security-through-global-vendor-consolidation-in-it-asset-disposition/",
-  "https://www.datacenterdynamics.com/en/news/ai-chip-startup-tenstorrent-raises-15bn-at-62bn-valuation/",
-  "https://www.datacenterdynamics.com/en/news/apax-partners-to-take-full-ownership-of-dutch-telco-odido/",
-  "https://www.datacenterdynamics.com/en/news/curtis-hall-proposes-temporary-499mw-gas-power-plant-for-cardiff-data-center-campus-report/",
-  "https://www.theregister.com/offbeat/2026/10/19/uber-dodges-340m-cabbie-lawsuit-after-drivers-miss-legal-deadline/5303872",
-  "https://www.theregister.com/legal/2026/10/19/saps-signavio-hit-with-function-injunction-in-germany/5303835",
   "https://www.theregister.com/software/2026/10/19/admin-i-spent-all-weekend-on-my-servers-after-microsoft-breaks-exchange-server-with-october-updates/5303724",
   "https://www.theregister.com/on-prem/2026/10/19/microsoft-abandons-uk-ai-supercomputer-as-grid-struggles-to-keep-up/5303824",
   "https://www.theregister.com/networks/2026/10/19/broadcom-wi-fi-bug-turns-sweet-16-still-lets-strangers-hijack-your-router/5303771",
@@ -3000,663 +2976,33 @@
   "https://www.terra.security/blog/1leak-1password-autofill-leak",
   "https://mojolang.org/releases/v1.3.0/",
   "https://thijs.net/posts/epstein-files-unshredded",
-  "https://news.ycombinator.com/item?id=50936177"
+  "https://news.ycombinator.com/item?id=50936177",
+  "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+  "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+  "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+  "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+  "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+  "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+  "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+  "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+  "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+  "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+  "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+  "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+  "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+  "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+  "https://meet.hn",
+  "https://github.com/jonathanmuller/NoModem",
+  "https://github.com/web-casa/divemakeup",
+  "https://support.google.com/mail/answer/17101213?hl=en",
+  "https://xkcd.com/3338/",
+  "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+  "https://arxiv.org/abs/2612.26424",
+  "https://defensesindepth.bio/mathocalypse-tracker/",
+  "https://blog.magnolia-ca.eu/hello/"
  ],
  "stories": [
-  {
-   "id": 1616,
-   "ts": "2026-12-04T14:04:23.871706+07:00",
-   "title": "GlobalConnect beefs up Norwegian fiber network with 446km of new routes",
-   "link": "https://www.datacenterdynamics.com/en/news/globalconnect-beefs-up-norwegian-fiber-network-with-446km-of-new-routes/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Regional backbone fiber expansion provides useful context on Scandinavian interconnection routes for DC networks.",
-   "summary": "GlobalConnect is investing in 446 kilometers of new backbone fiber routes across Southern Norway, targeting completion in 2027. The project will enhance connectivity between subsea landing points and regional data centers across Scandinavia.",
-   "vocab": [
-    {
-     "word": "bolster",
-     "thai": "ส่งเสริมหรือเสริมความแข็งแกร่ง",
-     "level": "B2",
-     "example": "The investment will bolster GlobalConnect's presence in Norway as it expands its Nordic network."
-    },
-    {
-     "word": "anticipates",
-     "thai": "คาดการณ์ล่วงหน้า",
-     "level": "B2",
-     "example": "GlobalConnect said it anticipates that the new routes are expected to be completed in 2027."
-    },
-    {
-     "word": "subsea",
-     "thai": "ใต้ทะเล",
-     "level": "B2",
-     "example": "The announcement comes as the fiber firm this week landed its latest subsea cable in Sweden."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1617,
-   "ts": "2026-12-04T14:04:23.871742+07:00",
-   "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
-   "link": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "A massive 1.4GW AI campus faced regulatory delays, highlighting increasing community and political friction facing hyperscale AI infrastructure.",
-   "summary": "Queensland regulators delayed approvals for a proposed 1.44GW data center planned for AI startup Anthropic following extensive community pushback. The state is restructuring data center approval guidelines to address power grid and environmental concerns.",
-   "vocab": [
-    {
-     "word": "pushback",
-     "thai": "การต่อต้านหรือคัดค้าน",
-     "level": "B2",
-     "example": "The Western Downs Digital Park data center saw local pushback, with almost 600 public submissions to the council."
-    },
-    {
-     "word": "postponement",
-     "thai": "การเลื่อนกำหนดเวลาออกไป",
-     "level": "B2",
-     "example": "Submissions called for cancellation or postponement, while environmental rules are established."
-    },
-    {
-     "word": "sovereignty",
-     "thai": "อำนาจอธิปไตยหรือความเป็นเอกเทศ",
-     "level": "C1",
-     "example": "We are making sure new projects help lower power prices and protect our water and data sovereignty."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1618,
-   "ts": "2026-12-04T14:04:23.871764+07:00",
-   "title": "Munters acquires chiller optimization software provider Exergenics",
-   "link": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "M&A in data center cooling optimization software directly affects facility thermal efficiency strategies.",
-   "summary": "HVAC equipment maker Munters has acquired Exergenics, an Australian developer of AI-powered chiller plant optimization software. The technology enables facilities to optimize chilled water plants through predictive modeling without requiring new hardware.",
-   "vocab": [
-    {
-     "word": "site-specific",
-     "thai": "เฉพาะเจาะจงตามพื้นที่",
-     "level": "B2",
-     "example": "The software builds a site-specific model of the chilled water plant to decide how chillers operate."
-    },
-    {
-     "word": "air-gapped",
-     "thai": "แยกขาดจากระบบเครือข่ายภายนอก (เพื่อความปลอดภัย)",
-     "level": "C1",
-     "example": "The solution integrates with existing building management systems, with the option to be installed air-gapped on-premises."
-    },
-    {
-     "word": "aftermarket",
-     "thai": "ตลาดชิ้นส่วนและบริการหลังการขาย",
-     "level": "B2",
-     "example": "Munters said the acquisition adds a new digital aftermarket offering that can drive significant efficiency gains."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1619,
-   "ts": "2026-12-04T14:04:23.871793+07:00",
-   "title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
-   "link": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Semiconductor fabrication constraints at advanced nodes shape future server CPU and AI accelerator availability.",
-   "summary": "Elon Musk has reportedly engaged ASML to procure 100 advanced EUV lithography systems for a massive semiconductor facility planned in Texas. However, ASML has not included this substantial potential demand in its forecasts as both project schedules face delays.",
-   "vocab": [
-    {
-     "word": "extrapolate",
-     "thai": "คาดการณ์จากแนวโน้มข้อมูลที่มีอยู่",
-     "level": "C1",
-     "example": "If Tesla were to extrapolate the best-case scenario for chip production from suppliers, it still wouldn’t be enough."
-    },
-    {
-     "word": "abatement",
-     "thai": "การลดหย่อน (เช่น ภาษี)",
-     "level": "C1",
-     "example": "The project secured a 100 percent property tax abatement after County commissioners voted to approve proposals."
-    },
-    {
-     "word": "adjacent",
-     "thai": "ติดกัน, ใกล้เคียงกัน",
-     "level": "B2",
-     "example": "The site is set to be adjacent to Tesla’s headquarters and run as a joint venture."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1620,
-   "ts": "2026-12-04T14:04:23.871811+07:00",
-   "title": "Sponsored: Cooling strategies for next-generation data centers",
-   "link": "https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Vendor-sponsored thought leadership discussing high-density thermal management and liquid cooling adoption.",
-   "summary": "This article discusses data center cooling physics as AI rack densities climb from traditional levels up to 250kW and higher. It explains why transitioning from air to hybrid and direct liquid cooling creates new operational challenges in filtration and hydronics.",
-   "vocab": [
-    {
-     "word": "paramount",
-     "thai": "สำคัญยิ่ง, สำคัญสูงสุด",
-     "level": "C1",
-     "example": "Liquid cooling solutions become necessary as heat loads scale and water efficiency becomes more paramount."
-    },
-    {
-     "word": "hydronic",
-     "thai": "เกี่ยวกับระบบการทำความเย็นหรือความร้อนด้วยของเหลว",
-     "level": "C2",
-     "example": "These system components include pumps and hydronic specialties."
-    },
-    {
-     "word": "ample",
-     "thai": "เพียงพออย่างเหลือเฟือ",
-     "level": "B2",
-     "example": "Air-cooled solutions have traditionally provided ample thermal management capacity."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 6
-  },
-  {
-   "id": 1621,
-   "ts": "2026-12-04T14:04:23.871829+07:00",
-   "title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
-   "link": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Direct-to-chip two-phase cooling is critical for future high-power AI server racks and thermal infrastructure.",
-   "summary": "Mitsubishi Chemical invested in liquid cooling company ZutaCore as part of an ongoing Series C fundraising effort. The partnership will explore pairing advanced materials chemistry with two-phase direct-to-chip cooling systems for high-power AI processors.",
-   "vocab": [
-    {
-     "word": "undisclosed",
-     "thai": "ไม่เปิดเผย",
-     "level": "B2",
-     "example": "The undisclosed investment is part of the second close of ZutaCore’s Series C funding round."
-    },
-    {
-     "word": "conduction",
-     "thai": "การนำพา (ความร้อนหรือกระแสไฟฟ้า)",
-     "level": "B2",
-     "example": "Two-phase cooling removes heat more effectively than simply using heat conduction."
-    },
-    {
-     "word": "bottleneck",
-     "thai": "อุปสรรคที่ทำให้กระบวนการชะงักงัน (คอขวด)",
-     "level": "B2",
-     "example": "Heat management is becoming one of the key bottlenecks in the infrastructure of AI."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1622,
-   "ts": "2026-12-04T14:05:19.581386+07:00",
-   "title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
-   "link": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Edge AI inferencing and micro data center solutions directly address footprint and power distribution constraints for network operators.",
-   "summary": "Liteon and MaiaEdge have partnered to launch a micro data center and connectivity platform designed for edge AI inference. The setup allows telecom and data center operators to convert existing facilities into inference hubs without overhauling power or building new facilities.",
-   "vocab": [
-    {
-     "word": "enclosure",
-     "thai": "ตู้หรือโครงสำหรับบรรจุอุปกรณ์",
-     "level": "B2",
-     "example": "Liteon’s Server-in-a-Box is a self-contained, single-rack enclosure."
-    },
-    {
-     "word": "transport",
-     "thai": "ช่องทางหรือสื่อกลางในการส่งข้อมูล",
-     "level": "B2",
-     "example": "MaiaEdge lets operators connect them privately over any transport."
-    },
-    {
-     "word": "sovereign",
-     "thai": "ที่มีอำนาจอธิปไตยหรือเป็นอิสระในการควบคุมข้อมูลของตนเอง",
-     "level": "C1",
-     "example": "Every service provider now has the chance to own the gateway to sovereign AI."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1623,
-   "ts": "2026-12-04T14:05:19.581419+07:00",
-   "title": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
-   "link": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Partnership focused on utility load management and AI models tailored to surging data center power demands.",
-   "summary": "SEW.AI is collaborating with Nvidia to build specialized AI agents for electricity and water utilities. The initiative aims to help utilities monitor grid capacity and plan infrastructure for soaring data center energy consumption.",
-   "vocab": [
-    {
-     "word": "disaggregation",
-     "thai": "การแยกแยะองค์ประกอบย่อย",
-     "level": "C1",
-     "example": "The companies will focus on energy and water disaggregation and consumption analysis."
-    },
-    {
-     "word": "affordability",
-     "thai": "ความสามารถในการจ่ายได้หรือความคุ้มค่าด้านราคา",
-     "level": "B2",
-     "example": "The focus includes customer affordability and consumption analysis."
-    },
-    {
-     "word": "grounded",
-     "thai": "มีพื้นฐานหรือตั้งอยู่บนหลักเกณฑ์ที่แน่นอน",
-     "level": "B2",
-     "example": "The combination will help utilities build AI agents grounded in industry knowledge."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1624,
-   "ts": "2026-12-04T14:05:19.581464+07:00",
-   "title": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
-   "link": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Leadership shift at a high-profile AI accelerator startup rebuilding compute capacity after significant talent poaching.",
-   "summary": "Groq has appointed former Google Cloud infrastructure leader Sachin Gupta as its permanent CEO following an exodus of staff to Nvidia. The startup still operates 54MW of capacity across 13 data centers and aims to deploy new hardware clusters by 2027.",
-   "vocab": [
-    {
-     "word": "inflection point",
-     "thai": "จุดเปลี่ยนสำคัญ",
-     "level": "C1",
-     "example": "Groq is at an exciting inflection point, accelerating its growth as a large-scale AI cloud."
-    },
-    {
-     "word": "exodus",
-     "thai": "การอพยพหรือการลาออกพร้อมกันจำนวนมาก",
-     "level": "C1",
-     "example": "Despite the mass exodus 11 months ago, it’s still clinging on."
-    },
-    {
-     "word": "probe",
-     "thai": "การตรวจสอบอย่างละเอียด",
-     "level": "C1",
-     "example": "That deal is currently being probed by both the Department of Justice and the FTC."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1625,
-   "ts": "2026-12-04T14:05:19.581481+07:00",
-   "title": "Cloud switching fees to be prohibited in the EU from January 2027",
-   "link": "https://www.datacenterdynamics.com/en/news/cloud-switching-fees-to-be-prohibited-in-the-eu-from-january-2027/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Major EU regulatory change banning cloud egress and switching fees, impacting procurement and multi-cloud strategies.",
-   "summary": "Starting in January 2027, the EU Data Act will prohibit cloud service providers from charging switching fees to EU customers. While this eliminates financial exit penalties, experts warn that technical complexities and proprietary data formats still present significant migration hurdles.",
-   "vocab": [
-    {
-     "word": "prohibit",
-     "thai": "ห้ามหรือสั่งห้ามตามกฎหมาย",
-     "level": "B2",
-     "example": "Cloud switching fees will be prohibited in the EU from January 2027."
-    },
-    {
-     "word": "reversibility",
-     "thai": "ความสามารถในการย้อนกลับคืนสู่สภาพเดิมหรือการเปลี่ยนระบบกลับ",
-     "level": "C1",
-     "example": "Reversibility is something you prepare for, not something a law can grant you."
-    },
-    {
-     "word": "inhibit",
-     "thai": "ขัดขวางหรือยับยั้ง",
-     "level": "C1",
-     "example": "Unjustified charges inhibit customers from switching providers."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1115,
-   "sent_ts": "2026-12-05T15:57:07.688539+07:00"
-  },
-  {
-   "id": 1626,
-   "ts": "2026-12-04T14:05:19.581500+07:00",
-   "title": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
-   "link": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Modular data center architecture integrating automotive EV battery storage offers practical insights for on-site microgrids.",
-   "summary": "Ecoblox and Rimac have deployed a live modular data center demonstration unit equipped with automotive battery systems in Croatia. The self-contained unit integrates cooling, power, and DCIM to reduce power bottlenecks for high-density AI infrastructure.",
-   "vocab": [
-    {
-     "word": "bottleneck",
-     "thai": "คอขวดหรืออุปสรรคที่ทำให้การทำงานช้าลง",
-     "level": "B2",
-     "example": "We are eliminating the power and footprint bottlenecks that hold back modern AI deployments."
-    },
-    {
-     "word": "centralized",
-     "thai": "แบบรวมศูนย์",
-     "level": "B2",
-     "example": "They claim this enables centralized battery monitoring and automated alarms."
-    },
-    {
-     "word": "footprint",
-     "thai": "พื้นที่ใช้งานหรือขนาดของพื้นที่ที่ระบบครอบครอง",
-     "level": "B2",
-     "example": "The modular unit integrates cooling and IT infrastructure into a single modular footprint."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1627,
-   "ts": "2026-12-04T14:05:19.581524+07:00",
-   "title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
-   "link": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Massive 375MW compute lease demonstrates hyperscaler hunger for non-Nvidia hardware and alternative AI cloud builders.",
-   "summary": "Meta is reportedly finalizing a multi-billion-dollar deal to lease 375MW of Google TPU compute from neocloud startup Crux AI. Crux AI plans to rapidly expand its infrastructure capacity from 500MW to 2GW using tens of billions in financing.",
-   "vocab": [
-    {
-     "word": "turnkey",
-     "thai": "พร้อมใช้งานทันทีแบบเบ็ดเสร็จ",
-     "level": "C1",
-     "example": "Its data centers will be a mixture of powered shells and turnkey partner deals."
-    },
-    {
-     "word": "greenfield",
-     "thai": "การก่อสร้างหรือพัฒนาโครงการใหม่บนพื้นที่ว่างเปล่า",
-     "level": "C1",
-     "example": "The company develops projects through turnkey deals as well as first-party greenfield development."
-    },
-    {
-     "word": "scale",
-     "thai": "ขยายขนาดหรือสัดส่วน",
-     "level": "B2",
-     "example": "Crux AI plans to bring 500MW online and quickly scale to 2GW."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 7
-  },
-  {
-   "id": 1628,
-   "ts": "2026-12-04T14:06:28.758686+07:00",
-   "title": "Nutanix goes low with its own not-a-cloud server virtualization offering",
-   "link": "https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Nutanix introducing a new server virtualization option directly affects enterprise cloud and infrastructure stack choices.",
-   "summary": "Nutanix has announced a new server virtualization offering aimed at enterprise data center deployments. This gives infrastructure operators an additional virtualization stack option amidst shifting industry licensing models.",
-   "vocab": [
-    {
-     "word": "hypervisor",
-     "thai": "ไฮเปอร์ไวเซอร์ (ซอฟต์แวร์บริหารจัดการเครื่องเสมือน)",
-     "level": "C1",
-     "example": "The platform provides a lightweight hypervisor for bare-metal servers."
-    },
-    {
-     "word": "transition",
-     "thai": "การเปลี่ยนผ่าน",
-     "level": "B2",
-     "example": "Organizations face a smooth transition when moving away from legacy platforms."
-    },
-    {
-     "word": "alternative",
-     "thai": "ทางเลือก",
-     "level": "B2",
-     "example": "The new product serves as an alternative to traditional virtualization stacks."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1629,
-   "ts": "2026-12-04T14:06:28.758722+07:00",
-   "title": "Chinese open-weight models now about six months behind the leaders",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Tracking global open-weight model progress provides useful context for AI infrastructure planning and hardware requirements.",
-   "summary": "Chinese open-weight artificial intelligence models are estimated to be only six months behind leading Western proprietary models. This rapid progress highlights intensifying global competition across open AI ecosystems.",
-   "vocab": [
-    {
-     "word": "benchmark",
-     "thai": "เกณฑ์มาตรฐาน",
-     "level": "B2",
-     "example": "The latest open-weight models achieved impressive results on standard benchmarks."
-    },
-    {
-     "word": "proprietary",
-     "thai": "ที่มีลิขสิทธิ์เฉพาะ",
-     "level": "C1",
-     "example": "Open-weight models are narrowing the gap with proprietary systems."
-    },
-    {
-     "word": "lag",
-     "thai": "ความล่าช้า",
-     "level": "B2",
-     "example": "The technical lag between open models and top proprietary systems has shrunk."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 7
-  },
-  {
-   "id": 1630,
-   "ts": "2026-12-04T14:06:28.758767+07:00",
-   "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Cryptographic upgrades directly impact server security, legacy software maintenance, and long-term infrastructure compliance.",
-   "summary": "Upgrading enterprise encryption standards poses severe technical challenges across legacy server infrastructure and software stacks. Systems engineers must begin auditing cryptographic dependencies now to ensure long-term data security.",
-   "vocab": [
-    {
-     "word": "obsolete",
-     "thai": "ล้าสมัย",
-     "level": "B2",
-     "example": "Legacy encryption methods risk becoming obsolete as computing power advances."
-    },
-    {
-     "word": "deadline",
-     "thai": "กำหนดเวลา",
-     "level": "B2",
-     "example": "Unlike Y2K, post-quantum migration lacks a single fixed deadline."
-    },
-    {
-     "word": "imperative",
-     "thai": "ซึ่งจำเป็นอย่างยิ่ง",
-     "level": "C1",
-     "example": "Establishing unified security standards makes clear encryption guidelines imperative."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1116,
-   "sent_ts": "2026-12-05T15:57:08.398963+07:00"
-  },
-  {
-   "id": 1631,
-   "ts": "2026-12-04T14:06:28.758804+07:00",
-   "title": "CPU collab releases sovereign server for European AI",
-   "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "The release of a European sovereign AI server introduces new hardware options for regional AI data center builds.",
-   "summary": "A European consortium released a sovereign AI server built using French processors and Dutch AI hardware accelerators. The initiative provides regional data centers with an independent server stack to reduce dependence on foreign chipmakers.",
-   "vocab": [
-    {
-     "word": "sovereignty",
-     "thai": "อธิปไตย",
-     "level": "C1",
-     "example": "European countries seek tech sovereignty by building domestic AI infrastructure."
-    },
-    {
-     "word": "accelerator",
-     "thai": "ตัวเร่งการประมวลผล",
-     "level": "B2",
-     "example": "The server pairs high-performance processors with custom hardware accelerators."
-    },
-    {
-     "word": "reliance",
-     "thai": "การพึ่งพา",
-     "level": "C1",
-     "example": "Building local hardware reduces reliance on foreign semiconductor supply chains."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1632,
-   "ts": "2026-12-04T14:06:28.758827+07:00",
-   "title": "Nvidia ransomed again, crew claims execs didn’t care",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "A security compromise at a key hardware vendor raises serious supply chain security concerns for enterprise customers.",
-   "summary": "Extortionists claim to have breached Nvidia again, stealing proprietary chip software and confidential customer project data. If verified, the incident underscores significant cybersecurity risks in the hardware supply chain.",
-   "vocab": [
-    {
-     "word": "exfiltrate",
-     "thai": "แอบดึงข้อมูลออก",
-     "level": "C2",
-     "example": "Attackers claimed to exfiltrate proprietary software code from internal servers."
-    },
-    {
-     "word": "extortion",
-     "thai": "การกรรโชกทรัพย์",
-     "level": "C1",
-     "example": "The cybercrime group resorted to extortion after stealing sensitive customer data."
-    },
-    {
-     "word": "breach",
-     "thai": "การละเมิดระบบ",
-     "level": "B2",
-     "example": "Security teams investigated the data breach to assess the potential damage."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 7,
-   "msg_id": 1117,
-   "sent_ts": "2026-12-05T15:57:09.101506+07:00"
-  },
-  {
-   "id": 1633,
-   "ts": "2026-12-04T14:06:28.758844+07:00",
-   "title": "Socket polishes RubyGems to make packages nearly flawless",
-   "link": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Improving open source package security helps DevOps teams protect software build pipelines against supply chain attacks.",
-   "summary": "Security platform Socket updated the RubyGems ecosystem to correct malformed and vulnerable package releases. The effort helps DevOps teams secure their automated build pipelines against malicious dependencies.",
-   "vocab": [
-    {
-     "word": "malformed",
-     "thai": "ที่ผิดรูปแบบ",
-     "level": "C1",
-     "example": "Automated tooling identifies malformed packages before they enter the repository."
-    },
-    {
-     "word": "flawless",
-     "thai": "ไม่มีข้อบกพร่อง",
-     "level": "C1",
-     "example": "The scanning process aims to make package dependencies nearly flawless."
-    },
-    {
-     "word": "pipeline",
-     "thai": "ระบบขั้นตอนการทำงาน",
-     "level": "B2",
-     "example": "Securing code repositories protects the automated software deployment pipeline."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 8
-  },
   {
    "id": 1634,
    "ts": "2026-12-04T23:37:05.906064+07:00",
@@ -14744,11 +14090,13 @@
      "example": "Older companion applications were sent to the scrapheap after their official retirement."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 7,
    "urgency": 8,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1348,
+   "sent_ts": "2026-12-18T14:29:02.040573+07:00"
   },
   {
    "id": 1933,
@@ -14852,105 +14200,521 @@
      "example": "The inline menu is the drop-down the browser extension shows under a name field."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 7,
    "urgency": 7,
    "scale": 8,
+   "credibility": 9,
+   "msg_id": 1349,
+   "sent_ts": "2026-12-18T14:29:02.572068+07:00"
+  },
+  {
+   "id": 1936,
+   "ts": "2026-12-18T14:33:45.259791+07:00",
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "source": "www.theregister.com - Articles",
+   "score": 9,
+   "watch": false,
+   "reason": "Critical VMware host vulnerabilities including a VM escape directly threaten enterprise server hypervisors.",
+   "summary": "VMware released patches addressing three critical vulnerabilities that allow attackers to execute code on host systems, including a VM escape flaw. Administrators should patch affected hypervisors immediately to protect core server infrastructure.",
+   "vocab": [
+    {
+     "word": "hypervisor",
+     "thai": "ไฮเปอร์ไวเซอร์ (ซอฟต์แวร์จัดการระบบเสมือน)",
+     "level": "C1",
+     "example": "An administrator must patch the hypervisor to protect host servers."
+    },
+    {
+     "word": "execute",
+     "thai": "ประมวลผลหรือรันคำสั่ง",
+     "level": "B2",
+     "example": "Attackers can execute code on the host system."
+    },
+    {
+     "word": "compromise",
+     "thai": "ทำให้ตกอยู่ในอันตรายหรือสร้างความเสียหายต่อระบบ",
+     "level": "B2",
+     "example": "The vulnerability could compromise the security of the host server."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1350,
+   "sent_ts": "2026-12-18T14:33:45.796402+07:00"
+  },
+  {
+   "id": 1937,
+   "ts": "2026-12-18T14:33:45.796604+07:00",
+   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+   "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+   "source": "www.theregister.com - Articles",
+   "score": 8,
+   "watch": false,
+   "reason": "DRAM memory shortages and rising prices directly impact server hardware procurement budgets and expansion plans.",
+   "summary": "Micron announced that DRAM memory prices will continue to escalate while overall supply tightens further. The vendor revealed it has already sold out its high-bandwidth memory supply for next year due to heavy AI hardware demand.",
+   "vocab": [
+    {
+     "word": "escalate",
+     "thai": "เพิ่มสูงขึ้นอย่างรวดเร็ว",
+     "level": "B2",
+     "example": "Memory prices will continue to escalate over the coming quarters."
+    },
+    {
+     "word": "procurement",
+     "thai": "การจัดซื้อจัดหา",
+     "level": "C1",
+     "example": "Data center operators face higher hardware procurement costs."
+    },
+    {
+     "word": "bottleneck",
+     "thai": "คอขวดหรืออุปสรรคที่ทำให้กระบวนการล่าช้า",
+     "level": "B2",
+     "example": "DRAM shortages are creating a severe supply chain bottleneck."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 6,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1351,
+   "sent_ts": "2026-12-18T14:33:46.332723+07:00"
+  },
+  {
+   "id": 1938,
+   "ts": "2026-12-18T14:33:46.332896+07:00",
+   "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+   "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "This is a sponsored promotional explainer about automated patching technology rather than breaking operational news.",
+   "summary": "Palo Alto Networks introduced a feature called Frontier Virtual Patching that uses AI to mitigate security vulnerabilities proactively. The software aims to shield cloud workloads before official vendor patches are deployed.",
+   "vocab": [
+    {
+     "word": "mitigate",
+     "thai": "บรรเทาหรือลดความรุนแรง",
+     "level": "B2",
+     "example": "Virtual patching helps mitigate security risks before vendors release updates."
+    },
+    {
+     "word": "proactive",
+     "thai": "เชิงรุก",
+     "level": "B2",
+     "example": "Security teams need a proactive strategy to protect cloud infrastructure."
+    },
+    {
+     "word": "persistent",
+     "thai": "ที่เกิดขึ้นต่อเนื่องหรือไม่ย่อท้อ",
+     "level": "B2",
+     "example": "The system offers persistent defense against incoming threats."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 6
+  },
+  {
+   "id": 1939,
+   "ts": "2026-12-18T14:33:46.332960+07:00",
+   "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "Details extreme power and liquid cooling requirements for new NVIDIA AI hardware racks, directly relevant to data center engineering.",
+   "summary": "ASUS detailed its liquid-cooled server racks designed for NVIDIA's Vera Rubin NVL72 platform to support intense AI demands. The systems consume up to 227 kilowatts per rack, requiring data center operators to significantly modify power and cooling facilities.",
+   "vocab": [
+    {
+     "word": "dense",
+     "thai": "หนาแน่นหรือเข้มข้นสูง",
+     "level": "B2",
+     "example": "Modern AI clusters require dense compute configurations with liquid cooling."
+    },
+    {
+     "word": "compound",
+     "thai": "ทวีคูณหรือสั่งสมความรุนแรงมากขึ้น",
+     "level": "B2",
+     "example": "Any latency delay in the AI pipeline compounds across multiple reasoning steps."
+    },
+    {
+     "word": "state",
+     "thai": "สถานะข้อมูลของระบบ",
+     "level": "B2",
+     "example": "Maintaining state places heavy demands on GPU memory capacity."
+    }
+   ],
+   "status": "queued",
+   "impact": 8,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1940,
+   "ts": "2026-12-18T14:33:46.333032+07:00",
+   "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+   "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Sponsored explainer article discussing software firewalls for containerized and hybrid cloud workloads.",
+   "summary": "This article explains how legacy hardware firewalls struggle to handle machine-speed AI workloads and containerized internal network traffic. It presents software-defined firewalls as a solution for unified visibility across hybrid environments.",
+   "vocab": [
+    {
+     "word": "baseline",
+     "thai": "ระดับพื้นฐานสำหรับเปรียบเทียบ",
+     "level": "B2",
+     "example": "AI workloads push baseline network capacity far beyond legacy limits."
+    },
+    {
+     "word": "dynamic",
+     "thai": "ที่มีการเปลี่ยนแปลงและเคลื่อนไหวตลอดเวลา",
+     "level": "B2",
+     "example": "Dynamic cloud environments require firewalls that adapt to changing workloads."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 6
+  },
+  {
+   "id": 1941,
+   "ts": "2026-12-18T14:33:46.333055+07:00",
+   "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+   "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+   "source": "www.theregister.com - Articles",
+   "score": 9,
+   "watch": false,
+   "reason": "A critical CVSS 10.0 Cisco firewall vulnerability is actively being exploited to gain full root access.",
+   "summary": "Cisco confirmed that a maximum-severity firewall vulnerability rated 10.0 is currently being actively exploited in the wild. The security flaw allows remote unauthenticated attackers to acquire root access and fully compromise target appliances.",
+   "vocab": [
+    {
+     "word": "rampant",
+     "thai": "แพร่ระบาดอย่างรวดเร็วโดยไม่สามารถควบคุมได้",
+     "level": "C1",
+     "example": "The firewall flaw allows attackers to gain root and run rampant across the network."
+    },
+    {
+     "word": "maximum",
+     "thai": "สูงสุด",
+     "level": "B2",
+     "example": "The vulnerability received a maximum severity rating of 10.0 on the CVSS scale."
+    },
+    {
+     "word": "appliance",
+     "thai": "อุปกรณ์เฉพาะทาง (เช่น อุปกรณ์ฮาร์ดแวร์เครือข่าย)",
+     "level": "B2",
+     "example": "Attackers can take full control of vulnerable network security appliances."
+    }
+   ],
+   "status": "sent",
+   "impact": 9,
+   "urgency": 10,
+   "scale": 9,
+   "credibility": 9,
+   "msg_id": 1352,
+   "sent_ts": "2026-12-18T14:33:46.867447+07:00"
+  },
+  {
+   "id": 1942,
+   "ts": "2026-12-18T14:35:22.679210+07:00",
+   "title": "Inception joins the ARTEX hacking party",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Palo Alto Unit 42 detected extortion group Inception leveraging the ARTEX AI framework to target organizations.",
+   "summary": "Security researchers found that the Inception extortion group is using the ARTEX AI framework to automate cyberattacks against organizations. This highlights the growing trend of threat actors adopting artificial intelligence to increase the efficiency and scale of their operations.",
+   "vocab": [
+    {
+     "word": "extortionist",
+     "thai": "ผู้กรรโชกทรัพย์",
+     "level": "C1",
+     "example": "Unit 42 spotted the extortionists using the AI framework to target organizations."
+    },
+    {
+     "word": "framework",
+     "thai": "กรอบการทำงานหรือระบบ",
+     "level": "B2",
+     "example": "The hackers utilized an open-source AI framework to automate their attacks."
+    },
+    {
+     "word": "leverage",
+     "thai": "ใช้ประโยชน์จาก",
+     "level": "C1",
+     "example": "Cybercriminals leverage new technologies to increase the speed of their intrusion."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1943,
+   "ts": "2026-12-18T14:35:22.679252+07:00",
+   "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+   "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "A spyware vendor developed a zero-click exploit targeting WeChat users, posing client-side mobile security risks.",
+   "summary": "Cybersecurity researchers discovered a zero-click exploit in WeChat developed by a commercial spyware vendor to compromise mobile devices silently. While primarily affecting mobile messaging users, it highlights vulnerabilities in widespread communication software.",
+   "vocab": [
+    {
+     "word": "stealthy",
+     "thai": "แนบเนียนหรือแอบแฝง",
+     "level": "C1",
+     "example": "Spyware creators rely on stealthy techniques to infect devices without user action."
+    },
+    {
+     "word": "compromise",
+     "thai": "ทำให้ระบบหรือความปลอดภัยถูกบุกรุก",
+     "level": "B2",
+     "example": "A zero-click exploit can compromise a smartphone without any interaction from the victim."
+    },
+    {
+     "word": "vendor",
+     "thai": "ผู้จำหน่ายสินค้าหรือบริการ",
+     "level": "B2",
+     "example": "The spyware maker operated as a commercial vendor selling targeted surveillance tools."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1944,
+   "ts": "2026-12-18T14:35:22.679340+07:00",
+   "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
+   "link": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "US policy discussions regarding export restrictions on older-generation AI hardware affect global compute availability and supply chains.",
+   "summary": "US officials suggested that China may eventually be permitted to purchase older generation AI hardware once Western firms have upgraded. This policy position highlights ongoing trade tensions and strategic controls over global semiconductor supply chains.",
+   "vocab": [
+    {
+     "word": "restriction",
+     "thai": "ข้อจำกัดหรือการควบคุม",
+     "level": "B2",
+     "example": "Export restrictions determine which countries can purchase advanced processing chips."
+    },
+    {
+     "word": "semiconductor",
+     "thai": "สารกึ่งตัวนำ (ชิป)",
+     "level": "B2",
+     "example": "Governments strictly monitor semiconductor trade to maintain technological advantages."
+    },
+    {
+     "word": "policy",
+     "thai": "นโยบาย",
+     "level": "B2",
+     "example": "The agency released a updated policy outline regarding international tech hardware sales."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1945,
+   "ts": "2026-12-18T14:35:22.679376+07:00",
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "link": "https://github.com/jonathanmuller/NoModem",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "An open-source project demonstrates running an LTE stack directly on ESP32-S3 hardware via software-defined radio, useful for edge IoT.",
+   "summary": "The open-source project NoModem turns a cheap ESP32-S3 microcontroller into an LTE radio using software-defined radio techniques without a hardware cellular modem. This innovation enables low-cost cellular connectivity experiments for embedded and edge systems.",
+   "vocab": [
+    {
+     "word": "transmitter",
+     "thai": "เครื่องส่งสัญญาณ",
+     "level": "B2",
+     "example": "The code sends calculated samples directly out of the microchip transmitter."
+    },
+    {
+     "word": "broadcast",
+     "thai": "การแพร่สัญญาณกระจายเสียง/ภาพ",
+     "level": "B2",
+     "example": "Receiving the cell broadcast signal allows the board to scan local cell towers."
+    },
+    {
+     "word": "dedicated",
+     "thai": "ที่ออกแบบมาเฉพาะทาง",
+     "level": "B2",
+     "example": "The board functions as a mobile radio without requiring a dedicated modem chip."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 1946,
+   "ts": "2026-12-18T14:38:18.006578+07:00",
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "link": "https://support.google.com/mail/answer/17101213?hl=en",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "This update concerns end-user Gmail settings rather than enterprise cloud or server infrastructure operations.",
+   "summary": "Google announced it will keep the 'Send as' feature in Gmail for third-party email addresses following user feedback. However, web support for fetching external email via POP and Gmailify will still end in January 2027.",
+   "vocab": [
+    {
+     "word": "alias",
+     "thai": "นามแฝงหรือชื่ออีเมลสำรอง",
+     "level": "B2",
+     "example": "Learn how to send emails from a different address or alias."
+    },
+    {
+     "word": "external",
+     "thai": "ภายนอก",
+     "level": "B2",
+     "example": "The account was configured using an external mail server."
+    },
+    {
+     "word": "timeline",
+     "thai": "กรอบเวลาหรือลำดับเวลา",
+     "level": "B2",
+     "example": "The company released a timeline of upcoming service changes."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 10
+  },
+  {
+   "id": 1947,
+   "ts": "2026-12-18T14:38:18.006623+07:00",
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Keycloak is widely used for enterprise identity and access management in server infrastructure, making auth bypass bugs critical.",
+   "summary": "A security flaw in the Keycloak authentication platform allows attackers to bypass login checks and take over accounts. Server administrators using Keycloak should review their installations and apply patches promptly.",
+   "vocab": [
+    {
+     "word": "bypass",
+     "thai": "การข้ามขั้นตอนหรือระบบความปลอดภัย",
+     "level": "C1",
+     "example": "An authentication bypass allowed unauthorized users to log in."
+    },
+    {
+     "word": "takeover",
+     "thai": "การยึดครอง",
+     "level": "B2",
+     "example": "The vulnerability could lead to a full account takeover."
+    },
+    {
+     "word": "vulnerability",
+     "thai": "ช่องโหว่ด้านความปลอดภัย",
+     "level": "B2",
+     "example": "The team discovered a critical security vulnerability in the system."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1948,
+   "ts": "2026-12-18T14:38:18.006657+07:00",
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "link": "https://arxiv.org/abs/2612.26424",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Formal verification of security code at the machine level is relevant to cryptographic server security, though it remains specialized research.",
+   "summary": "Researchers used AI agents to formally verify the machine code of Signal's encryption library using the Lean proof assistant. This marks the first time AI has mathematically proven security properties for compiled, production cryptographic code.",
+   "vocab": [
+    {
+     "word": "rigorous",
+     "thai": "ที่เข้มงวดและแม่นยำ",
+     "level": "C1",
+     "example": "Formal verification provides rigorous mathematical guarantees for software."
+    },
+    {
+     "word": "autonomous",
+     "thai": "ที่ทำงานได้ด้วยตนเอง",
+     "level": "C1",
+     "example": "Autonomous AI agents wrote machine-checked proofs."
+    },
+    {
+     "word": "semantics",
+     "thai": "ความหมายเชิงโครงสร้างหรือระบบ",
+     "level": "C1",
+     "example": "The team formalized the semantics of Arm machine code."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1949,
+   "ts": "2026-12-18T14:38:18.006687+07:00",
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "link": "https://blog.magnolia-ca.eu/hello/",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Post-quantum TLS and ACME certificate authorities directly impact modern web server security and identity infrastructure management.",
+   "summary": "Geomys launched Magnolia, a free European certificate authority designed to issue post-quantum Merkle Tree Certificates via ACME. This initiative aims to reduce certificate bandwidth overhead as web infrastructure transitions to post-quantum encryption.",
+   "vocab": [
+    {
+     "word": "counterpart",
+     "thai": "สิ่งที่มีหน้าที่หรือลักษณะสอดคล้องกัน",
+     "level": "C1",
+     "example": "Post-quantum signatures are much larger than their classical counterparts."
+    },
+    {
+     "word": "substituting",
+     "thai": "การแทนที่",
+     "level": "B2",
+     "example": "Simply substituting old keys with post-quantum keys increases bandwidth costs."
+    },
+    {
+     "word": "drastic",
+     "thai": "ที่รุนแรงหรืออย่างมาก",
+     "level": "B2",
+     "example": "The cryptographic transition follows drastic progress in code-breaking."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 7,
    "credibility": 9
   }
  ],
- "next_id": 1936,
+ "next_id": 1950,
  "vocab": [
-  {
-   "word": "deter",
-   "thai": "ขัดขวาง, ทำให้ลังเล",
-   "level": "C1",
-   "example": "A data center outage could therefore deter an ABS investor.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "opposition",
-   "thai": "การต่อต้าน",
-   "level": "B2",
-   "example": "Proposed developments have been receiving considerable opposition from locals.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exceed",
-   "thai": "เกินกว่า",
-   "level": "B2",
-   "example": "Cash outflows in respect of investing activities continued to exceed cash inflows.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "accelerate",
-   "thai": "เร่งความเร็ว",
-   "level": "B2",
-   "example": "The company accelerated the deployment of next-generation GPU clusters.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "incur",
-   "thai": "ก่อให้เกิด (หนี้สิน/ค่าใช้จ่าย)",
-   "level": "C1",
-   "example": "Sharon AI is in an investment phase and is incurring material earnings losses.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "electrochemical",
-   "thai": "เกี่ยวกับเคมีไฟฟ้า",
-   "level": "C1",
-   "example": "It converts fuels into electricity through an electrochemical process without combustion.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "redacted",
-   "thai": "ที่ถูกเซ็นเซอร์หรือปกปิดข้อมูลบางส่วน",
-   "level": "C1",
-   "example": "The filed agreements are redacted, and as a result, the size and terms are not publicly available.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "jurisdiction",
-   "thai": "เขตอำนาจศาลหรืออำนาจหน้าที่",
-   "level": "C1",
-   "example": "Cheyenne Light said that while FERC does not have jurisdiction over retail agreements...",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "fallout",
-   "thai": "ผลกระทบที่ตามมา (ในทางลบ)",
-   "level": "C1",
-   "example": "The rule was issued as a result of the fallout from recent high-profile security investigations.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "offensive",
    "thai": "เกี่ยวกับการโจมตีทางไซเบอร์",
@@ -19856,6 +19620,96 @@
    "thai": "อำนาจอธิปไตย",
    "level": "C1",
    "example": "China claims sovereignty over Taiwan and opposes local independence ideas.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sympathy",
+   "thai": "ความเห็นใจ",
+   "level": "B2",
+   "example": "The company offered temporary exemptions but no sympathy for blocked automated mail.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "destined",
+   "thai": "ถูกกำหนดเป้าหมายไว้",
+   "level": "B2",
+   "example": "A developer recreated companion tools destined for retirement.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "brute force",
+   "thai": "การลองสุ่มโจมตีทุกรูปแบบซ้ำๆ",
+   "level": "B2",
+   "example": "The page writes a guess and checks if the menu is still there in a simple brute force.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "clickjacking",
+   "thai": "การลวงคลิกบนหน้าเว็บเพื่อสั่งงานแอบแฝง",
+   "level": "C1",
+   "example": "The hiding technique comes from DOM-based extension clickjacking research.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "drop-down",
+   "thai": "เมนูแบบเลื่อนลง",
+   "level": "B2",
+   "example": "The inline menu is the drop-down the browser extension shows under a name field.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "execute",
+   "thai": "ประมวลผลหรือรันคำสั่ง",
+   "level": "B2",
+   "example": "Attackers can execute code on the host system.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "rampant",
+   "thai": "แพร่ระบาดอย่างรวดเร็วโดยไม่สามารถควบคุมได้",
+   "level": "C1",
+   "example": "The firewall flaw allows attackers to gain root and run rampant across the network.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "maximum",
+   "thai": "สูงสุด",
+   "level": "B2",
+   "example": "The vulnerability received a maximum severity rating of 10.0 on the CVSS scale.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "appliance",
+   "thai": "อุปกรณ์เฉพาะทาง (เช่น อุปกรณ์ฮาร์ดแวร์เครือข่าย)",
+   "level": "B2",
+   "example": "Attackers can take full control of vulnerable network security appliances.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
