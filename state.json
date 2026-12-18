@@ -13643,7 +13643,7 @@
      "example": "Hyperscaler appetite for smaller models pushes storage firms toward higher capacities."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -13679,11 +13679,13 @@
      "example": "The vulnerability allows arbitrary file overwrite via the network path."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 6,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1340,
+   "sent_ts": "2026-12-18T13:27:38.843779+07:00"
   },
   {
    "id": 1904,
@@ -13753,7 +13755,7 @@
      "example": "Amid public pressure, the FTC deal forced a complete reversal from Google."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 2,
    "urgency": 3,
    "scale": 5,
@@ -13792,11 +13794,13 @@
      "example": "China claims sovereignty over Taiwan and opposes local independence ideas."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1347,
+   "sent_ts": "2026-12-18T13:27:44.015863+07:00"
   },
   {
    "id": 1907,
@@ -13828,11 +13832,13 @@
      "example": "Aggressive web scraping by automated tools continues to strain Wikipedia's server infrastructure."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1341,
+   "sent_ts": "2026-12-18T13:27:39.593224+07:00"
   },
   {
    "id": 1908,
@@ -13864,7 +13870,7 @@
      "example": "Crabs struggle to survive in the most corrosive waters."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 1,
    "urgency": 1,
    "scale": 8,
@@ -13900,11 +13906,13 @@
      "example": "This demonstrates that Louisiana can attract transformational economic development."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1342,
+   "sent_ts": "2026-12-18T13:27:40.354302+07:00"
   },
   {
    "id": 1910,
@@ -13936,7 +13944,7 @@
      "example": "The partner understands the importance of working with local stakeholders across the project lifecycle."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 2,
    "scale": 7,
@@ -13972,7 +13980,7 @@
      "example": "Also included in the broader deal is the recently energized 31MW Mulwala Solar Farm."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -14008,7 +14016,7 @@
      "example": "The facility will manufacture the electric car maker's forthcoming AI6 chip."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 8,
@@ -14044,7 +14052,7 @@
      "example": "We developed infrastructure within the timeframes and cost parameters we established."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 3,
    "scale": 6,
@@ -14080,7 +14088,7 @@
      "example": "The company hints it could turn to other radio suppliers for future rollouts."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 8,
@@ -14116,7 +14124,7 @@
      "example": "The presence of this continuous noise is pervasive and inescapable."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
@@ -14152,7 +14160,7 @@
      "example": "It is ruggedized and outdoor rated for sites where you do not have a cabinet or shelter."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -14188,7 +14196,7 @@
      "example": "The partnership is expected to enable earlier connections without requiring extensive upfront infrastructure upgrades."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
@@ -14224,7 +14232,7 @@
      "example": "Teams lose money renting oversized clusters that sit idle between jobs."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -14260,7 +14268,7 @@
      "example": "The signing of this agreement marks an important step towards deepening our strategic partnership."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -14296,7 +14304,7 @@
      "example": "The old facility was demolished and replaced with Colt's new purpose-built data center."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -14332,7 +14340,7 @@
      "example": "The funding would mainly be used to cover compute power needed for AI to help in combat contexts."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
@@ -14368,7 +14376,7 @@
      "example": "Mistral AI has secured €229 million in debt funding to expand its AI compute capacity."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -14404,7 +14412,7 @@
      "example": "Broadcom has been offering custom AI accelerators developed in collaboration with major hyperscalers."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14440,7 +14448,7 @@
      "example": "The shared architecture helps support a more sustainable deployment."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -14476,11 +14484,13 @@
      "example": "DC power architectures can simplify the electrical infrastructure and reduce conversion steps."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1343,
+   "sent_ts": "2026-12-18T13:27:41.120545+07:00"
   },
   {
    "id": 1926,
@@ -14512,11 +14522,13 @@
      "example": "We are providing the long-term supply reliability our customers depend on."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1344,
+   "sent_ts": "2026-12-18T13:27:41.863153+07:00"
   },
   {
    "id": 1927,
@@ -14548,7 +14560,7 @@
      "example": "The project was halted despite the data center itself receiving conditional site plan approval."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
@@ -14584,11 +14596,13 @@
      "example": "Backblaze says AI hard disk shortage limits its choice of drives."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 8,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1345,
+   "sent_ts": "2026-12-18T13:27:42.548961+07:00"
   },
   {
    "id": 1929,
@@ -14620,11 +14634,13 @@
      "example": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 8,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1346,
+   "sent_ts": "2026-12-18T13:27:43.272171+07:00"
   },
   {
    "id": 1930,
@@ -14656,7 +14672,7 @@
      "example": "New contribution policy bars chatbot credits while downstream projects maintain bans."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 4,
@@ -14692,7 +14708,7 @@
      "example": "Downloads surge as organizations grow wary of relying on foreign technology providers."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 5,
    "scale": 5,
@@ -14764,7 +14780,7 @@
      "example": "Creator turns to coding assistants as AI-generated bug reports swamp small team."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -14800,7 +14816,7 @@
      "example": "Three years ago Mistral 7B proved small models work; Nano is its proud heir."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
@@ -14845,206 +14861,6 @@
  ],
  "next_id": 1936,
  "vocab": [
-  {
-   "word": "validation",
-   "thai": "การพิสูจน์ความถูกต้อง / การตรวจสอบ",
-   "level": "C1",
-   "example": "The new lab will strengthen product validation for next-generation liquid cooling systems.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "microsecond",
-   "thai": "ไมโครวินาที",
-   "level": "C1",
-   "example": "Power electronic devices can interrupt or switch current in microseconds.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "modular",
-   "thai": "ซึ่งจัดแยกเป็นส่วนๆ ได้",
-   "level": "C1",
-   "example": "Taking a modular approach to power management helps simplify critical electrical systems.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "voluntarily",
-   "thai": "โดยสมัครใจ",
-   "level": "B2",
-   "example": "Vantage voluntarily initiated a review of alternative sites following local community concerns.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "complementary",
-   "thai": "ที่ส่งเสริมกัน / เติมเต็มกัน",
-   "level": "C1",
-   "example": "Ziehl-Abegg is highly complementary to ABB's existing portfolio of motors and drives.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "trajectory",
-   "thai": "เส้นทางการพัฒนา / แนวโน้ม",
-   "level": "C1",
-   "example": "This acquisition represents the natural continuation of the company's growth trajectory.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "axial",
-   "thai": "ตามแนวแกน",
-   "level": "C2",
-   "example": "The company manufactures axial and centrifugal fans for data center cooling.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "forcing function",
-   "thai": "ปัจจัยบังคับให้เกิดการเปลี่ยนแปลง",
-   "level": "C1",
-   "example": "Density is the forcing function, but it isn't acting alone.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unison",
-   "thai": "การทำงานพร้อมกันหรือเป็นหนึ่งเดียว",
-   "level": "C1",
-   "example": "When tens of megawatts of GPUs operate in unison, the resulting load swings ripple upstream.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "maturity",
-   "thai": "วันครบกำหนดชำระหนี้สิน",
-   "level": "C1",
-   "example": "The bridge facility consists of a delayed draw term loan with a 364-day maturity.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "programmatic",
-   "thai": "ที่เป็นไปตามแผนงานหรือโครงสร้างที่วางไว้",
-   "level": "C1",
-   "example": "Equity was funded through our $5 billion programmatic equity partnership.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "propagation",
-   "thai": "การแพร่กระจาย (เช่น ข้อมูล DNS)",
-   "level": "C1",
-   "example": "This post covers how we measure propagation across the edge.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "rollout",
-   "thai": "การเปิดตัวหรือเริ่มนำระบบมาใช้งานจริง",
-   "level": "B2",
-   "example": "A bug in the rollout of the service caused DNS records to remain unpublished.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "provisioning",
-   "thai": "การจัดสรรทรัพยากรหรือการเตรียมสิทธิ์ใช้งาน",
-   "level": "B2",
-   "example": "A provisioning invite is specifically used for our SCIM Bridge or Hosted Provisioning.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "alphanumeric",
-   "thai": "ซึ่งประกอบด้วยตัวอักษรและตัวเลข",
-   "level": "B2",
-   "example": "We have expanded the code from six numeric digits to ten alphanumeric digits.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "repository",
-   "thai": "คลังเก็บข้อมูลหรือซอร์สโค้ด",
-   "level": "B2",
-   "example": "The attacker copied source code from private repositories.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exploratory",
-   "thai": "ในเชิงสำรวจ",
-   "level": "C1",
-   "example": "The discussions are strictly part of ongoing exploratory long-term infrastructure planning.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "municipality",
-   "thai": "เทศบาล",
-   "level": "C1",
-   "example": "Google has approached several municipalities in the area looking for a suitable site.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "feasibility",
-   "thai": "ความเป็นไปได้",
-   "level": "C1",
-   "example": "The energy provider will bring technical expertise to discussions on the project's feasibility.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "collateralized",
-   "thai": "ที่มีหลักทรัพย์ค้ำประกัน",
-   "level": "C1",
-   "example": "ABS are a type of financial investment that is collateralized by an underlying pool of assets.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "deter",
    "thai": "ขัดขวาง, ทำให้ลังเล",
@@ -19840,6 +19656,206 @@
    "thai": "การยกเลิกการเชื่อมโยง",
    "level": "C1",
    "example": "It resumed the login of a client before unlinking it from the server connection.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "advisories",
+   "thai": "ประกาศแจ้งเตือนอย่างเป็นทางการ",
+   "level": "C1",
+   "example": "This section lists the Security Advisories and Errata Notices since the last release.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "consult",
+   "thai": "เปิดอ่านดูข้อมูล/ปรึกษา",
+   "level": "B2",
+   "example": "All readers are encouraged to consult the errata before installation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "grappling",
+   "thai": "การพยายามแก้ไขปัญหายากๆ",
+   "level": "C1",
+   "example": "Wikipedia's publisher is grappling with significantly higher hardware costs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "soaring",
+   "thai": "พุ่งสูงขึ้นอย่างรวดเร็ว",
+   "level": "B2",
+   "example": "The organization reported its annual hardware purchases soaring from $5 million to $13 million.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "ratepayers",
+   "thai": "ผู้จ่ายค่าสาธารณูปโภค (เช่น ค่าไฟฟ้า)",
+   "level": "C1",
+   "example": "Entergy claims the deal will save other ratepayers more than $2bn over 20 years.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hardship",
+   "thai": "ความยากลำบากทางเศรษฐกิจหรือการเงิน",
+   "level": "B2",
+   "example": "The program provides bill assistance to vulnerable customers and families facing financial hardship.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "transformational",
+   "thai": "ที่ก่อให้เกิดการเปลี่ยนแปลงครั้งใหญ่",
+   "level": "C1",
+   "example": "This demonstrates that Louisiana can attract transformational economic development.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tailored",
+   "thai": "ที่ปรับให้เหมาะสมเฉพาะ",
+   "level": "B2",
+   "example": "Eaton has launched its medium-voltage solid-state transformer system tailored to the AI data center sector.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commercial",
+   "thai": "เชิงพาณิชย์",
+   "level": "B2",
+   "example": "The company announced the commercial launch of its NeoCore system.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "conversion",
+   "thai": "การแปลงสภาพ, การเปลี่ยน",
+   "level": "B2",
+   "example": "DC power architectures can simplify the electrical infrastructure and reduce conversion steps.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bolster",
+   "thai": "เสริมกำลัง, สนับสนุน",
+   "level": "C1",
+   "example": "ABB will invest $200m to bolster European production capacity of critical power infrastructure.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "portfolio",
+   "thai": "ชุดผลิตภัณฑ์หรือบริการ",
+   "level": "B2",
+   "example": "The investment boosts manufacturing for its recently launched direct current portfolio.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reliability",
+   "thai": "ความน่าเชื่อถือ, ความมั่นคง",
+   "level": "B2",
+   "example": "We are providing the long-term supply reliability our customers depend on.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "blackout",
+   "thai": "ภาวะไฟฟ้าดับเป็นวงกว้าง",
+   "level": "B2",
+   "example": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "appetite",
+   "thai": "ความต้องการอย่างมาก",
+   "level": "B2",
+   "example": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "shortage",
+   "thai": "การขาดแคลน",
+   "level": "B2",
+   "example": "Backblaze says AI hard disk shortage limits its choice of drives.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "squash",
+   "thai": "กำจัดหรือบดขยี้",
+   "level": "B2",
+   "example": "Oracle squashes critical database bug that's been lurking since 2002.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "lurking",
+   "thai": "แอบแฝงหรือซุ่มซ่อน",
+   "level": "B2",
+   "example": "The security team fixed a database bug that had been lurking undetected for years.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "credentials",
+   "thai": "ข้อมูลประจำตัวหรือข้อมูลการเข้าสู่ระบบ",
+   "level": "B2",
+   "example": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sovereignty",
+   "thai": "อำนาจอธิปไตย",
+   "level": "C1",
+   "example": "China claims sovereignty over Taiwan and opposes local independence ideas.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
