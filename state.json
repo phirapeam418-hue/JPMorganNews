@@ -1,14 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://github.com/deepseek-ai/DeepInfer",
-  "https://github.com/microg/GmsCore/wiki",
-  "https://www.science.org/doi/10.1126/science.ael8752",
-  "https://k.sosnierz.me/08-11-24/",
-  "https://www.datacenterdynamics.com/en/news/orange-says-au-revoir-to-2g-network-in-france/",
-  "https://www.datacenterdynamics.com/en/news/cable-theft-causes-openreach-broadband-outage-for-thousands-in-thurnscoe-uk/",
-  "https://www.datacenterdynamics.com/en/news/amazon-pledges-16bn-investment-in-germany-in-2027/",
-  "https://www.datacenterdynamics.com/en/news/nexfibre-rejects-fundamentally-flawed-cma-verdict-on-2bn-netomnia-acquisition/",
   "https://www.datacenterdynamics.com/en/news/san-francisco-shopping-mall-targeted-for-potential-data-center/",
   "https://www.datacenterdynamics.com/en/analysis/closed-loop-cooling-data-center-gradiant/",
   "https://www.datacenterdynamics.com/en/news/ovhcloud-has-110mw-of-data-center-capacity-up-for-grabs/",
@@ -3000,271 +2992,17 @@
   "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
   "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
   "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-  "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+  "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+  "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+  "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+  "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+  "https://news.ycombinator.com/item?id=50962809",
+  "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+  "https://mylesmarino.com/posts/ibm",
+  "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+  "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
  ],
  "stories": [
-  {
-   "id": 1669,
-   "ts": "2026-12-05T16:57:04.130697+07:00",
-   "title": "Sponsored: The progression of power",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "It offers practical operational insights into handling extreme power density jumps from AI hardware inside facilities.",
-   "summary": "Data center operators are dealing with a sharp jump in power requirements as AI racks push power densities beyond 100kW. Managing these uneven and shifting electrical loads requires flexible power architectures such as open-channel busways.",
-   "vocab": [
-    {
-     "word": "inflection point",
-     "thai": "จุดเปลี่ยนสำคัญ",
-     "level": "B2",
-     "example": "Data center power needs are at an inflection point."
-    },
-    {
-     "word": "simultaneously",
-     "thai": "ในเวลาเดียวกัน, พร้อมกัน",
-     "level": "B2",
-     "example": "Operators are being asked to juggle all of these power architectures simultaneously."
-    },
-    {
-     "word": "escalate",
-     "thai": "เพิ่มสูงขึ้นอย่างรวดเร็ว",
-     "level": "B2",
-     "example": "For operators moving into AI model training, that figure can escalate substantially."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 7,
-   "msg_id": 1133,
-   "sent_ts": "2026-12-06T15:45:20.406836+07:00"
-  },
-  {
-   "id": 1670,
-   "ts": "2026-12-05T16:57:04.130747+07:00",
-   "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
-   "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "This is major financial news for an AI infrastructure platform, but it has little immediate impact on operational routines.",
-   "summary": "AI workload platform Baseten has raised three billion dollars in Series G funding to expand its multi-cloud GPU compute footprint. The platform aims to help enterprises run diverse AI models across more than twenty cloud providers without lock-in.",
-   "vocab": [
-    {
-     "word": "tranche",
-     "thai": "งวดเงินทุน, ส่วนแบ่ง",
-     "level": "C1",
-     "example": "The capital was raised across two tranches, with company valuations at $26bn in the first tranche."
-    },
-    {
-     "word": "proprietary",
-     "thai": "ที่มีกรรมสิทธิ์เฉพาะ, ซึ่งเป็นความลับทางการค้า",
-     "level": "C1",
-     "example": "A model trained on proprietary data improves with every loop."
-    },
-    {
-     "word": "constraint",
-     "thai": "ข้อจำกัด",
-     "level": "B2",
-     "example": "This setup reduces exposure to regional and cloud-specific capacity constraints."
-    }
-   ],
-   "status": "sent",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8,
-   "msg_id": 1137,
-   "sent_ts": "2026-12-06T15:45:22.468356+07:00"
-  },
-  {
-   "id": 1671,
-   "ts": "2026-12-05T16:57:04.130780+07:00",
-   "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-   "link": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "UK parliamentary scrutiny on data center power consumption highlights growing political and grid constraints for operators.",
-   "summary": "A UK parliamentary committee is investigating the real costs of massive AI data center construction on national energy bills and communities. The probe could lead to tighter energy regulations and planning constraints for British infrastructure facilities.",
-   "vocab": [
-    {
-     "word": "probe",
-     "thai": "ตรวจสอบ, สืบสวนอย่างละเอียด",
-     "level": "B2",
-     "example": "MPs probe the price of Britain's AI infrastructure ambitions."
-    },
-    {
-     "word": "ambition",
-     "thai": "ความทะเยอทะยาน, เป้าหมายอันแรงกล้า",
-     "level": "B2",
-     "example": "Parliament launched an inquiry into Britain's AI infrastructure ambitions."
-    },
-    {
-     "word": "intruder",
-     "thai": "ผู้บุกรุก",
-     "level": "B2",
-     "example": "The delivery giant turns the same technology against intruders."
-    }
-   ],
-   "status": "sent",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8,
-   "msg_id": 1138,
-   "sent_ts": "2026-12-06T15:45:22.945851+07:00"
-  },
-  {
-   "id": 1672,
-   "ts": "2026-12-05T16:57:44.720621+07:00",
-   "title": "NSA, NIST, and post-quantum cryptography",
-   "link": "https://blog.cr.yp.to/20220805-nsa.html",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Informative historical analysis of NSA manipulation of cryptographic standards, but without immediate operational impact on infrastructure.",
-   "summary": "An essay examines historical evidence showing how the NSA intentionally weakened early encryption standards such as DES. Understanding this history gives operators useful context for ongoing debates around post-quantum cryptography.",
-   "vocab": [
-    {
-     "word": "sabotage",
-     "thai": "การบ่อนทำลาย / ก่อวินาศกรรม",
-     "level": "B2",
-     "example": "NSA's policy decision to sabotage public cryptographic standards."
-    },
-    {
-     "word": "manipulate",
-     "thai": "บงการหรือควบคุมจัดการอย่างไม่โปร่งใส",
-     "level": "B2",
-     "example": "This triggered an internal debate within NSA, culminating in NSA deciding to manipulate public standards."
-    },
-    {
-     "word": "allegation",
-     "thai": "ข้อกล่าวหา",
-     "level": "C1",
-     "example": "This allegation is totally false."
-    }
-   ],
-   "status": "sent",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8,
-   "msg_id": 1139,
-   "sent_ts": "2026-12-06T15:45:23.446726+07:00"
-  },
-  {
-   "id": 1673,
-   "ts": "2026-12-05T16:57:44.720682+07:00",
-   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Directly actionable security guide for infrastructure engineers to audit and replace server SSH and PGP keys.",
-   "summary": "Following moves by major browsers to deprecate P-256 curves, this guide explains how to detect and upgrade vulnerable SSH and PGP keys. System administrators should transition their server access keys to stronger alternatives like P-384 or RSA-4096.",
-   "vocab": [
-    {
-     "word": "intermediate",
-     "thai": "ตัวกลาง / ระดับกลาง",
-     "level": "B2",
-     "example": "Google announced that root and intermediate CA certificates would not be accepted."
-    },
-    {
-     "word": "prudent",
-     "thai": "รอบคอบและระมัดระวัง",
-     "level": "C1",
-     "example": "The timeline of 'next three months' seems prudent."
-    },
-    {
-     "word": "stop-gap",
-     "thai": "มาตรการแก้ขัดชั่วคราว",
-     "level": "C1",
-     "example": "Having an RSA-4096 key is a decent stop-gap at this point until you can upgrade to a quantum-safe key."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1123,
-   "sent_ts": "2026-12-05T16:57:45.435948+07:00"
-  },
-  {
-   "id": 1674,
-   "ts": "2026-12-05T16:58:05.126938+07:00",
-   "title": "FreeHand",
-   "link": "https://microsoft.github.io/FreeHand/",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Presents an open-source autonomous agent harness architecture, which is relevant for AI tool integration and DevOps workflows.",
-   "summary": "Researchers introduced Freehand, a minimalist agent harness that replaces prescriptive rules and rigid tools with basic shell access and context self-management. Benchmark results show it outperforms first-party harnesses across frontier models while significantly lowering execution time and operational costs.",
-   "vocab": [
-    {
-     "word": "harness",
-     "thai": "โครงสร้างควบคุมหรือระบบจัดการส่วนประกอบ",
-     "level": "C1",
-     "example": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods."
-    },
-    {
-     "word": "prescribe",
-     "thai": "กำหนดหรือวางเงื่อนไข",
-     "level": "C1",
-     "example": "Prompts prescribe how to approach a task, tool suites and timeouts fix how to act."
-    },
-    {
-     "word": "prune",
-     "thai": "ตัดทอนสิ่งที่ไม่จำเป็นออก",
-     "level": "B2",
-     "example": "The conversation history is a file the model can edit, so it prunes stale output when it chooses."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 7
-  },
-  {
-   "id": 1675,
-   "ts": "2026-12-05T16:58:05.126979+07:00",
-   "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-   "source": "Ars Technica",
-   "score": 5,
-   "watch": false,
-   "reason": "Covers consumer-facing California legislation regarding customer service AI, which tangentially affects enterprise chatbot policies.",
-   "summary": "California enacted a law requiring large enterprises to offer human customer support within 15 minutes of an inquiry rather than relying entirely on chatbots. The legislation also demands explicit disclosures whenever automated AI interfaces are deployed for customer service.",
-   "vocab": [
-    {
-     "word": "embodied",
-     "thai": "มีตัวตนจริง",
-     "level": "C1",
-     "example": "Californians will have the right to speak to a real, live, actual, embodied, human customer service agent."
-    },
-    {
-     "word": "bypass",
-     "thai": "ข้ามหรือหลีกเลี่ยง",
-     "level": "B2",
-     "example": "The new law allows residents of the Golden State to bypass AI-only chatbots."
-    },
-    {
-     "word": "conspicuous",
-     "thai": "ที่เห็นได้อย่างเด่นชัด",
-     "level": "C1",
-     "example": "Chatbots must provide a clear and conspicuous disclosure that the customer service chatbot is artificially generated."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 9
-  },
   {
    "id": 1676,
    "ts": "2026-12-06T01:33:06.299872+07:00",
@@ -15104,9 +14842,117 @@
    "credibility": 9,
    "msg_id": 1373,
    "sent_ts": "2026-12-19T14:12:07.636993+07:00"
+  },
+  {
+   "id": 1996,
+   "ts": "2026-12-19T20:43:18.057072+07:00",
+   "title": "Sponsored: Rethinking the inner workings of the data center",
+   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Offers practical architectural insights into direct-to-chip liquid cooling and piping challenges for data centers, though it is sponsored content.",
+   "summary": "Direct-to-chip liquid cooling requires data center operators to carefully integrate coolant distribution units and standardized piping systems. Planning modular headers and addressing space limits are essential when upgrading existing air-cooled facilities.",
+   "vocab": [
+    {
+     "word": "prefabricated",
+     "thai": "ผลิตชิ้นส่วนสำเร็จรูปไว้ล่วงหน้า",
+     "level": "B2",
+     "example": "We are seeing more designs built around repeatable assemblies like prefabricated headers and racks."
+    },
+    {
+     "word": "constraints",
+     "thai": "ข้อจำกัด",
+     "level": "B2",
+     "example": "Operators have to work within the constraints of the existing footprint and dimensions."
+    },
+    {
+     "word": "retrofitted",
+     "thai": "ดัดแปลงปรับปรุงเพื่อติดตั้งระบบใหม่",
+     "level": "C1",
+     "example": "Rethinking these systems is also required for retrofitted facilities."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 7
+  },
+  {
+   "id": 1997,
+   "ts": "2026-12-19T20:43:18.057119+07:00",
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers a newly discovered strain of ICS malware targeting critical water utility infrastructure.",
+   "summary": "Security researchers identified Turntag, a newly discovered malware strain used in cyberattacks against US water systems. The incident underscores escalating security threats facing critical industrial control networks and utility operations.",
+   "vocab": [
+    {
+     "word": "strain",
+     "thai": "สายพันธุ์ (ของมัลแวร์หรือไวรัส)",
+     "level": "B2",
+     "example": "Turntag is the tenth known strain of ICS malware."
+    },
+    {
+     "word": "syndicate",
+     "thai": "องค์กรอาชญากรรมหรือกลุ่มผลประโยชน์",
+     "level": "C1",
+     "example": "A sophisticated criminal syndicate is believed to be behind the plot to steal AI hardware."
+    },
+    {
+     "word": "capricious",
+     "thai": "เอาแน่เอานอนไม่ได้ หรือเปลี่ยนแปลงรวดเร็ว",
+     "level": "C2",
+     "example": "Tariffs and capricious policies are not great for international business."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1998,
+   "ts": "2026-12-19T20:43:18.057227+07:00",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Discusses federal environmental policy and methane regulations, which affect energy suppliers broadly but do not directly impact facility operations.",
+   "summary": "The US EPA is drafting weaker methane emission rules for oil and gas infrastructure to replace stricter previous policies. The shift affects natural gas supply chains and corporate carbon compliance, though it carries no direct operational action for data centers.",
+   "vocab": [
+    {
+     "word": "stringent",
+     "thai": "เข้มงวดหรือเคร่งครัดมาก",
+     "level": "C1",
+     "example": "The administration aims to cement standards that are much less stringent than earlier drafts."
+    },
+    {
+     "word": "compliance",
+     "thai": "การปฏิบัติตามกฎระเบียบหรือมาตรฐาน",
+     "level": "B2",
+     "example": "Exporters need to demonstrate compliance to maintain buyers in foreign markets."
+    },
+    {
+     "word": "repeal",
+     "thai": "ยกเลิกหรือเพิกถอนกฎหมาย",
+     "level": "C1",
+     "example": "The agency chose not to simply repeal the framework entirely."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
   }
  ],
- "next_id": 1996,
+ "next_id": 1999,
  "vocab": [
   {
    "word": "payday",
