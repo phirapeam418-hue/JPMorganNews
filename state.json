@@ -13020,7 +13020,7 @@
      "example": "The system offers persistent defense against incoming threats."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -13056,11 +13056,13 @@
      "example": "Maintaining state places heavy demands on GPU memory capacity."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1366,
+   "sent_ts": "2026-12-19T13:05:21.513796+07:00"
   },
   {
    "id": 1940,
@@ -13086,7 +13088,7 @@
      "example": "Dynamic cloud environments require firewalls that adapt to changing workloads."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -13160,7 +13162,7 @@
      "example": "Cybercriminals leverage new technologies to increase the speed of their intrusion."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 5,
    "scale": 5,
@@ -13196,7 +13198,7 @@
      "example": "The spyware maker operated as a commercial vendor selling targeted surveillance tools."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 4,
    "scale": 5,
@@ -13232,7 +13234,7 @@
      "example": "The agency released a updated policy outline regarding international tech hardware sales."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
@@ -13268,7 +13270,7 @@
      "example": "The board functions as a mobile radio without requiring a dedicated modem chip."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -13304,7 +13306,7 @@
      "example": "The company released a timeline of upcoming service changes."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 7,
@@ -13340,11 +13342,13 @@
      "example": "The team discovered a critical security vulnerability in the system."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 8,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1365,
+   "sent_ts": "2026-12-19T13:05:20.781512+07:00"
   },
   {
    "id": 1948,
@@ -13376,7 +13380,7 @@
      "example": "The team formalized the semantics of Arm machine code."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -13412,11 +13416,13 @@
      "example": "The cryptographic transition follows drastic progress in code-breaking."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1367,
+   "sent_ts": "2026-12-19T13:05:22.234501+07:00"
   },
   {
    "id": 1950,
@@ -13448,7 +13454,7 @@
      "example": "The application was recommended for approval by the Waukee city planning and zoning commission."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -13484,7 +13490,7 @@
      "example": "Working with Overwatch will help us execute with greater control and predictability."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 2,
    "scale": 5,
@@ -13520,7 +13526,7 @@
      "example": "It also helps the company resolve its antitrust lawsuit against its creditors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 7,
@@ -13556,7 +13562,7 @@
      "example": "Domestically, Khazna is currently developing hyperscale facilities."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -13592,7 +13598,7 @@
      "example": "They target sites that already have power and permits in place."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -13628,7 +13634,7 @@
      "example": "The customer has a right of first refusal on up to 800MW more capacity."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -13664,7 +13670,7 @@
      "example": "Meta's VP of communications posted on X that reports were intellectual dishonesty."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
@@ -13738,7 +13744,7 @@
      "example": "Cologix is expanding their footprint to continue serving Minnesota customers."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 5,
@@ -13774,7 +13780,7 @@
      "example": "It represents the consortium's first offtake agreement with a surficial mineralization firm."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -13810,7 +13816,7 @@
      "example": "The technology generates power without combusting the natural gas."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 5,
@@ -13846,7 +13852,7 @@
      "example": "The company's first gigafactory will be based in Abu Dhabi to produce modular units."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
@@ -13882,11 +13888,13 @@
      "example": "The project is designed to be a self-sustaining, circular industrial ecosystem."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1368,
+   "sent_ts": "2026-12-19T13:05:23.034481+07:00"
   },
   {
    "id": 1963,
@@ -13918,11 +13926,13 @@
      "example": "Airbus saw bug alarms go off as AI flaw finding went into overdrive."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1369,
+   "sent_ts": "2026-12-19T13:05:23.762864+07:00"
   },
   {
    "id": 1964,
@@ -13954,7 +13964,7 @@
      "example": "Planemaker logged ten P-zero panics as AI flaw finding goes into overdrive."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -13990,7 +14000,7 @@
      "example": "Budget increases are projected to be consumed by hardware price hikes."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
@@ -14026,7 +14036,7 @@
      "example": "IT teams are working through remaining outages to mitigate the impact."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 6,
    "scale": 5,
@@ -14062,11 +14072,13 @@
      "example": "Replacing proprietary platforms requires extensive architecture changes."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1370,
+   "sent_ts": "2026-12-19T13:05:24.492852+07:00"
   },
   {
    "id": 1968,
@@ -14098,7 +14110,7 @@
      "example": "Financial payment data remained secure and was not compromised."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 2,
    "urgency": 3,
    "scale": 5,
@@ -14134,7 +14146,7 @@
      "example": "With a new leadership team in place, we are building on that foundation with a clear focus on execution."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 5,
@@ -14170,7 +14182,7 @@
      "example": "By repurposing the electricity used by AI data centers in the form of heat, we are able to warm greenhouses."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 5,
@@ -14206,7 +14218,7 @@
      "example": "We are preparing to build a green AI facility based on Jeju's abundant renewable energy."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -14242,7 +14254,7 @@
      "example": "AI cloud revenue contributed $200m, up 182 percent sequentially."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
@@ -14278,11 +14290,13 @@
      "example": "Nvidia told its data center partners that they needed to reduce their exposure to Chinese customers."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1371,
+   "sent_ts": "2026-12-19T13:05:25.380121+07:00"
   },
   {
    "id": 1974,
@@ -14314,7 +14328,7 @@
      "example": "It offers a practical blueprint for staying ahead of the next wave of AI."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -14350,7 +14364,7 @@
      "example": "The agreement aims to reduce red tape while protecting local communities."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -14386,11 +14400,13 @@
      "example": "The review disqualified 18 projects totaling 11.2GW of peak load."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1372,
+   "sent_ts": "2026-12-19T13:05:26.106452+07:00"
   },
   {
    "id": 1977,
@@ -14422,7 +14438,7 @@
      "example": "A cooling fault in an unattended unit can stall an AI project."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 2,
    "scale": 6,
@@ -14496,7 +14512,7 @@
      "example": "The model can distinguish between speakers even in noisy environments."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
@@ -14532,7 +14548,7 @@
      "example": "It excels as a parallel subagent running background research and file lookups."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 7,
@@ -14568,7 +14584,7 @@
      "example": "Downstream distributions maintain their ban on AI-assisted code."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -14604,7 +14620,7 @@
      "example": "Speed up inference by using speculative decoding with a smaller draft model."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -14678,7 +14694,7 @@
      "example": "Codebases can now be reproduced at a scale that was not feasible before."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
@@ -14714,7 +14730,7 @@
      "example": "Among the 64 kernels without certification, 26 are confirmed to have violations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -14750,7 +14766,7 @@
      "example": "It scales up to functional correctness proofs and clearly states its assumptions on its environment."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 4,
@@ -14786,7 +14802,7 @@
      "example": "A judge ruled in May that Nine PBS had the immediate right to possess the data."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 2,
    "scale": 3,
@@ -14860,7 +14876,7 @@
      "example": "The government is exploiting its authority to gather intrusive intelligence on public critics."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 4,
    "scale": 5,
@@ -14896,7 +14912,7 @@
      "example": "The drone used dolphin-like acoustic signals to secretly alert other units."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 5,
    "scale": 8,
@@ -14970,7 +14986,7 @@
      "example": "AI agents were prompted to analyze publicly available genomic data."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -14979,156 +14995,6 @@
  ],
  "next_id": 1993,
  "vocab": [
-  {
-   "word": "update",
-   "thai": "การปรับปรุง",
-   "level": "B2",
-   "example": "Always test the security update before deploying it to production servers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "ambient",
-   "thai": "โดยรอบ",
-   "level": "C1",
-   "example": "High ambient temperatures make data center cooling much more difficult.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "strategy",
-   "thai": "กลยุทธ์",
-   "level": "B2",
-   "example": "Operators need a new cooling strategy to handle high-density AI racks.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "prevent",
-   "thai": "ป้องกัน",
-   "level": "B2",
-   "example": "Redundant systems help prevent unexpected hardware downtime.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "equity",
-   "thai": "ส่วนของเจ้าของหรือหุ้นทุน",
-   "level": "B2",
-   "example": "Meridian has invested to secure an 11.27 percent equity stake in Datagrid.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "commencing",
-   "thai": "เริ่มต้น",
-   "level": "B2",
-   "example": "The agreement would run for 15 years, commencing between July 2028 and January 2029.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "colocation",
-   "thai": "บริการฝากวางเซิร์ฟเวอร์",
-   "level": "B2",
-   "example": "The company offers colocation, cloud infrastructure, and managed hosting services.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "transcript",
-   "thai": "สำเนาข้อความที่ถอดเสียง",
-   "level": "B2",
-   "example": "According to the transcript of the Chief Minister's remarks, the project is moving forward.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "rely",
-   "thai": "พึ่งพา",
-   "level": "B2",
-   "example": "Cloud providers rely heavily on automated infrastructure management.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "productivity",
-   "thai": "ผลผลิต",
-   "level": "B2",
-   "example": "Office software tools are designed to boost daily enterprise productivity.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "synchronization",
-   "thai": "การซิงโครไนซ์",
-   "level": "C1",
-   "example": "File synchronization ensures local and cloud versions match.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "seamless",
-   "thai": "ราบรื่นไร้รอยต่อ",
-   "level": "C1",
-   "example": "The platform provides seamless integration between web and desktop apps.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "regulator",
-   "thai": "หน่วยงานกำกับดูแล",
-   "level": "B2",
-   "example": "It is the first time in US history the regulator has approved a constellation of data centers in space.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "altitude",
-   "thai": "ระดับความสูง",
-   "level": "B2",
-   "example": "SpaceX's Starmind satellites will operate in low-Earth orbit at altitudes ranging between 500 and 2,000km.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "resilient",
-   "thai": "มีความยืดหยุ่นทนทาน",
-   "level": "C1",
-   "example": "It will use radio frequency links to help maintain resilient command and control.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "expedite",
    "thai": "เร่งรัดกระบวนการ",
@@ -19974,6 +19840,156 @@
    "thai": "ทำให้สับสนหรือปกปิด",
    "level": "C1",
    "example": "Using proxy relays helped the attackers obfuscate the true destination endpoint.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "takeover",
+   "thai": "การยึดครอง",
+   "level": "B2",
+   "example": "The vulnerability could lead to a full account takeover.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "vulnerability",
+   "thai": "ช่องโหว่ด้านความปลอดภัย",
+   "level": "B2",
+   "example": "The team discovered a critical security vulnerability in the system.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "state",
+   "thai": "สถานะข้อมูลของระบบ",
+   "level": "B2",
+   "example": "Maintaining state places heavy demands on GPU memory capacity.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "counterpart",
+   "thai": "สิ่งที่มีหน้าที่หรือลักษณะสอดคล้องกัน",
+   "level": "C1",
+   "example": "Post-quantum signatures are much larger than their classical counterparts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "substituting",
+   "thai": "การแทนที่",
+   "level": "B2",
+   "example": "Simply substituting old keys with post-quantum keys increases bandwidth costs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "drastic",
+   "thai": "ที่รุนแรงหรืออย่างมาก",
+   "level": "B2",
+   "example": "The cryptographic transition follows drastic progress in code-breaking.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "validation",
+   "thai": "การตรวจสอบความถูกต้อง / การพิสูจน์ยืนยัน",
+   "level": "B2",
+   "example": "The facility is intended to support model training and validation for physical AI applications.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "circular",
+   "thai": "แบบหมุนเวียน",
+   "level": "B2",
+   "example": "The project is designed to be a self-sustaining, circular industrial ecosystem.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "bogus",
+   "thai": "ปลอม / กำมะลอ",
+   "level": "C1",
+   "example": "1Password will ditch corporate Linux devices after a bogus job interview led to a breach.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "overdrive",
+   "thai": "สภาวะที่ทำงานอย่างหนักหน่วงเกินปกติ",
+   "level": "C2",
+   "example": "Airbus saw bug alarms go off as AI flaw finding went into overdrive.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "compatibility",
+   "thai": "ความเข้ากันได้",
+   "level": "B2",
+   "example": "Application compatibility complicates moving core databases to PostgreSQL.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commitment",
+   "thai": "ข้อผูกมัดหรือคำมั่นสัญญา",
+   "level": "B2",
+   "example": "The company is looking for multi-year commitments from the cloud providers to use its latest GPUs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "exposure",
+   "thai": "การเปิดรับความเสี่ยงต่อสิ่งใดสิ่งหนึ่ง",
+   "level": "C1",
+   "example": "Nvidia told its data center partners that they needed to reduce their exposure to Chinese customers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "exemption",
+   "thai": "การยกเว้น",
+   "level": "B2",
+   "example": "ERCOT anticipates seeking a regulatory exemption to extend its deadline.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "disqualifying",
+   "thai": "การตัดสิทธิ์ออกจากการพิจารณา",
+   "level": "B2",
+   "example": "The review disqualified 18 projects totaling 11.2GW of peak load.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
