@@ -1,13 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/news/developer-looks-to-convert-hotel-basement-into-data-center-in-lancashire-uk/",
-  "https://www.theregister.com/cyber-crime/2026/10/20/palo-altos-firewall-os-has-been-under-attack-from-multiple-ransomware-groups-since-june/5304226",
-  "https://www.theregister.com/security/2026/10/20/swamped-curl-maintainers-take-low-level-flaws-public-to-survive-vulnerability-avalanche/5304198",
-  "https://www.theregister.com/ai-and-ml/2026/10/20/onedrive-loses-bunch-of-copilot-shortcuts-in-file-explorer-clear-out/5304149",
-  "https://www.theregister.com/os-platforms/2026/10/20/openeuler-brings-chinas-enterprise-linux-ambitions-to-the-desktop/5304145",
-  "https://www.theregister.com/ai-and-ml/2026/10/20/sponsored-how-going-dual-native-means-vm/container-co-existence-and-sovereign-security-in-the-ai-era/5303862",
-  "https://www.theregister.com/software/2026/10/20/enterprises-blow-nearly-a-third-of-software-budgets-on-upgrades-they-never-asked-for/5304181",
   "https://www.theregister.com/science/2026/10/20/hpe-to-launch-ai-straight-to-the-moon/5303983",
   "https://www.theregister.com/cyber-crime/2026/10/20/password1-and-a-forgotten-test-account-land-welsh-outfits-in-hot-water/5304139",
   "https://mistral.ai/news/voxtral-3/",
@@ -3000,229 +2993,16 @@
   "https://github.com/drcode/lisperati-1000-diy",
   "https://justanotherelectronicsblog.com/?p=1331",
   "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-  "https://johnlian.net/posts/wingdex/"
+  "https://johnlian.net/posts/wingdex/",
+  "https://news.ycombinator.com/item?id=50968353",
+  "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+  "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+  "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+  "https://news.ycombinator.com/item?id=50968901",
+  "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+  "https://brennan.day/the-shoebox-mindset/"
  ],
  "stories": [
-  {
-   "id": 1676,
-   "ts": "2026-12-06T01:33:06.299872+07:00",
-   "title": "Sponsored: Thermal triage: Not every watt needs intensive care",
-   "link": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Sponsored article explaining multi-loop cooling architecture for high-density AI data centers.",
-   "summary": "The article advocates for separating AI data center cooling into three dedicated water loops instead of relying on a single facility setpoint. This thermal triage allows hotter direct-to-chip liquid cooling to operate efficiently without over-cooling support infrastructure.",
-   "vocab": [
-    {
-     "word": "triage",
-     "thai": "การคัดแยกผู้ป่วยหรือสิ่งของตามลำดับความเร่งด่วน",
-     "level": "C1",
-     "example": "A triage team is there to sort arrivals by severity."
-    },
-    {
-     "word": "ambient",
-     "thai": "โดยรอบ หรือ สภาพแวดล้อมรอบข้าง",
-     "level": "B2",
-     "example": "The coolant can be warmer than the ambient room air."
-    },
-    {
-     "word": "tolerances",
-     "thai": "ค่าความคลาดเคลื่อนที่ยอมรับได้",
-     "level": "C1",
-     "example": "Battery rooms require tight temperature control to remain within strict equipment tolerances."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 6
-  },
-  {
-   "id": 1677,
-   "ts": "2026-12-06T01:33:06.299918+07:00",
-   "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
-   "link": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Announces 142MW of containerized AI data center capacity across two industrial locations in Japan.",
-   "summary": "Nocera has partnered with Archi Home and GetWorks to develop 142MW of containerized data center capacity in Japan. The deployments will repurpose industrial real estate, including a former paper mill site powered by coal and biomass.",
-   "vocab": [
-    {
-     "word": "containerized",
-     "thai": "ที่บรรจุในตู้คอนเทนเนอร์",
-     "level": "B2",
-     "example": "Nocera is partnering with a provider to deploy containerized data centers in Japan."
-    },
-    {
-     "word": "affiliate",
-     "thai": "บริษัทหรือองค์กรในเครือ",
-     "level": "B2",
-     "example": "Nocera or an affiliate will fund the acquisition of the land and equipment."
-    },
-    {
-     "word": "conglomerate",
-     "thai": "กลุ่มบริษัทธุรกิจขนาดใหญ่ที่มีกิจการหลากหลาย",
-     "level": "C1",
-     "example": "The site features a power station owned by the company and its parent conglomerate."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1678,
-   "ts": "2026-12-06T01:33:06.300062+07:00",
-   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Major default algorithm change in OpenSSH directly impacting system administrators and server key generation.",
-   "summary": "OpenSSH has committed a change updating the default generated key type to ECDSA NIST P-384. This shift directly impacts secure shell management and system administration defaults across Linux and Unix infrastructure.",
-   "vocab": [
-    {
-     "word": "commit",
-     "thai": "การบันทึกการเปลี่ยนแปลงรหัสต้นฉบับลงระบบควบคุมเวอร์ชัน",
-     "level": "B2",
-     "example": "Repository navigation shows commit details for the project."
-    },
-    {
-     "word": "switch",
-     "thai": "สลับหรือเปลี่ยนไปใช้อีกสิ่งหนึ่ง",
-     "level": "B2",
-     "example": "Switch default key type generated to ECDSA NISTP384."
-    },
-    {
-     "word": "dismiss",
-     "thai": "ปิดทิ้ง หรือเพิกเฉย",
-     "level": "B2",
-     "example": "You can dismiss alert notifications on the web page."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 1130,
-   "sent_ts": "2026-12-06T08:20:10.470890+07:00"
-  },
-  {
-   "id": 1679,
-   "ts": "2026-12-06T01:33:06.300089+07:00",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "link": "https://mistral.ai/products/vibe/",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Product marketing release for Mistral's coding agent, relevant to DevOps and software teams but not an operational emergency.",
-   "summary": "Mistral has introduced Vibe, an autonomous coding agent designed to handle development and deployment tasks across large enterprise codebases. It offers multi-step automation and full data residency support across private clouds and data centers.",
-   "vocab": [
-    {
-     "word": "scaffold",
-     "thai": "สร้างโครงร่างหรือโครงสร้างเริ่มต้น",
-     "level": "C1",
-     "example": "Scaffold multi-file features with tests, types, and documentation from single prompts."
-    },
-    {
-     "word": "anomalies",
-     "thai": "ความผิดปกติ หรือสิ่งผิดแปลกไปจากเดิม",
-     "level": "C1",
-     "example": "Connect databases to spot patterns, flag anomalies, and extract signals."
-    },
-    {
-     "word": "residency",
-     "thai": "การพำนักหรือถิ่นที่ตั้ง (ในทางข้อมูล หมายถึงตำแหน่งที่ตั้งของข้อมูล)",
-     "level": "C1",
-     "example": "The platform offers enterprise deployments with full data residency."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1680,
-   "ts": "2026-12-06T01:34:22.566629+07:00",
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
-   "link": "https://github.com/openai/mcpfs",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "This announces an experimental developer tool from OpenAI for mounting AI Model Context Protocol servers onto Linux hosts.",
-   "summary": "OpenAI published mcpfs, an open-source tool that exposes Model Context Protocol servers as standard Linux filesystems via FUSE or virtio-fs. This allows administrators to inspect AI agent endpoints, tools, and prompts using normal Unix command-line utilities.",
-   "vocab": [
-    {
-     "word": "unprivileged",
-     "thai": "ที่ไม่มีสิทธิ์ระดับผู้ดูแลระบบ (non-root)",
-     "level": "C1",
-     "example": "For an unprivileged mount, the user needs access to /dev/fuse and helper binaries."
-    },
-    {
-     "word": "invoke",
-     "thai": "เรียกใช้งานฟังก์ชันหรือคำสั่ง",
-     "level": "B2",
-     "example": "The test mounts the fixture, reads a resource, invokes a tool, and unmounts on exit."
-    },
-    {
-     "word": "fixture",
-     "thai": "ข้อมูลหรือชุดทดสอบจำลองที่จัดเตรียมไว้ล่วงหน้า",
-     "level": "C1",
-     "example": "It mounts the bundled Python fixture to verify server responses."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1681,
-   "ts": "2026-12-06T01:34:22.566665+07:00",
-   "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-   "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "This provides a technical analysis of how recent NSA elliptic curve disclosures affect physical security keys, HSMs, and TPMs.",
-   "summary": "A detailed security analysis evaluates the integrity of hardware authentication tokens like YubiKeys and TPMs after warnings against P-256 elliptic curves. Security teams are advised to assess their cryptographic inventories and plan an orderly upgrade path toward P-384.",
-   "vocab": [
-    {
-     "word": "advisory",
-     "thai": "คำเตือนหรือประกาศแจ้งเตือนอย่างเป็นทางการ",
-     "level": "B2",
-     "example": "The advisory came after AI labs privately disclosed discoveries affecting current algorithms."
-    },
-    {
-     "word": "omission",
-     "thai": "การละเว้น / สิ่งที่ถูกตัดออกไป",
-     "level": "C1",
-     "example": "The advisory points at your curves by omission."
-    },
-    {
-     "word": "warranted",
-     "thai": "สมควรแก่เหตุ / มีเหตุผลอันควร",
-     "level": "C1",
-     "example": "He does not think the panic is warranted, but agrees the discovery is real and important."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1132,
-   "sent_ts": "2026-12-06T15:45:19.935308+07:00"
-  },
   {
    "id": 1682,
    "ts": "2026-12-06T08:21:01.702268+07:00",
@@ -14950,9 +14730,45 @@
    "urgency": 3,
    "scale": 7,
    "credibility": 9
+  },
+  {
+   "id": 1999,
+   "ts": "2026-12-20T03:53:05.689989+07:00",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "An open-source tool that intercepts and deceives AI-driven vulnerability probes offers useful defensive capability for web and API infrastructure.",
+   "summary": "Manifold has released Chicane, an open-source defensive proxy designed to confuse automated AI scanning agents with fake decoy responses. This strategy delays malicious bot reconnaissance and prevents automated requests from ever reaching backend application servers.",
+   "vocab": [
+    {
+     "word": "decoy",
+     "thai": "สิ่งล่อหลอกหรือเป้าหมายจำลอง",
+     "level": "B2",
+     "example": "Chicane slows attackers down by giving their agents convincing decoys to explore."
+    },
+    {
+     "word": "probing",
+     "thai": "การตรวจค้นหรือสำรวจเจาะลึก",
+     "level": "C1",
+     "example": "The agents can fan out across a site, probing different parts of it at the same time."
+    },
+    {
+     "word": "fictional",
+     "thai": "ที่ถูกแต่งขึ้นหรือไม่มีอยู่จริง",
+     "level": "B2",
+     "example": "Chicane can show the agent a fake page with fictional records."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 8
   }
  ],
- "next_id": 1999,
+ "next_id": 2000,
  "vocab": [
   {
    "word": "payday",
