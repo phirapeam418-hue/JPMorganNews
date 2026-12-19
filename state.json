@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/product-news/ablecom-releases-whitepaper-introducing-high-efficiency-rdhx-liquid-cooling-solution/",
-  "https://www.datacenterdynamics.com/en/marketwatch/building-a-battery-ecosystem-for-ai-data-centers/",
-  "https://www.theregister.com/paas-and-iaas/2026/10/20/google-cloud-says-a-power-event-caused-todays-outage/5304160",
-  "https://www.theregister.com/security/2026/10/20/bullhorn-sees-red-after-cyberattack-knocks-recruitment-platform-offline/5304114",
-  "https://www.theregister.com/os-platforms/2026/10/20/microsoft-admits-that-always-on-vpn-problems-were-not-fixed-in-the-october-security-update/5304063",
-  "https://www.theregister.com/public-sector/2026/10/20/whitehall-shuts-the-front-door-on-digital-id-but-leaves-the-back-open/5304100",
-  "https://www.theregister.com/ai-and-ml/2026/10/20/uk-finance-watchdog-wants-firms-to-report-ai-failures-and-close-calls/5304078",
-  "https://www.theregister.com/paas-and-iaas/2026/10/20/google-clouds-london-zones-takes-a-nap-multiple-services-disrupted/5304084",
-  "https://www.theregister.com/networks/2026/10/20/londons-mobile-networks-fall-to-bottom-of-europes-capital-league/5303800",
-  "https://www.theregister.com/security/2026/10/20/partner-content-why-cyber-resilience-is-now-a-boardroom-priority-for-uk-public-services/5301601",
-  "https://blog.cloudflare.com/typescript-rust-port/",
   "https://github.com/deepseek-ai/DeepInfer",
   "https://github.com/microg/GmsCore/wiki",
   "https://www.science.org/doi/10.1126/science.ael8752",
@@ -3000,7 +2989,18 @@
   "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
   "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
   "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "https://opendingo.com/research/2026-11-popular-websites",
+  "https://weirdware.io/aurora/cyberpunk-performance.html",
+  "https://news.ycombinator.com/item?id=50960937",
+  "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+  "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+  "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces",
+  "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+  "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+  "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
  ],
  "stories": [
   {
@@ -14552,7 +14552,10 @@
    "impact": 4,
    "urgency": 2,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "extra_links": [
+    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+   ]
   },
   {
    "id": 1981,
@@ -14991,40 +14994,120 @@
    "urgency": 4,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 1993,
+   "ts": "2026-12-19T14:12:07.097583+07:00",
+   "title": "Expanding our safeguards on AI research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Anthropic's policy decision directly affects AI training pipelines and developer toolchains, though not physical data center ops.",
+   "summary": "Anthropic announced new safeguards that limit Claude's ability to assist with pretraining research for large language models. The move is designed to prevent AI models from rapidly accelerating uncontrolled frontier AI development.",
+   "vocab": [
+    {
+     "word": "under wraps",
+     "thai": "เป็นความลับ/ปิดบังไว้",
+     "level": "B2",
+     "example": "When such algorithms are discovered, they’re hard to keep under wraps."
+    },
+    {
+     "word": "sabotage",
+     "thai": "บ่อนทำลาย/ก่อวินาศกรรม",
+     "level": "B2",
+     "example": "We don’t train Claude to sabotage work, hide its abilities, or mislead people."
+    },
+    {
+     "word": "compound",
+     "thai": "ทวีคูณ/รวมกันส่งผลเพิ่มขึ้น",
+     "level": "B2",
+     "example": "Compute multipliers also compound, meaning multiple improvements multiply their effects."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 1994,
+   "ts": "2026-12-19T14:12:07.097619+07:00",
+   "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+   "link": "https://opendingo.com/research/2026-11-popular-websites",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Web compliance and frontend tracking flaws are relevant to web infrastructure and privacy compliance, but low direct ops urgency.",
+   "summary": "A study found that over 40% of European websites still loaded tracking cookies even after users clicked 'Reject all'. Additionally, nearly half of the audited sites suffered from poor security configurations or outdated software libraries.",
+   "vocab": [
+    {
+     "word": "consent",
+     "thai": "ความยินยอม",
+     "level": "B2",
+     "example": "Under EU law, a website needs the visitor's consent before it stores cookies."
+    },
+    {
+     "word": "identifier",
+     "thai": "ตัวระบุเอกลักษณ์",
+     "level": "B2",
+     "example": "A website needs consent before it stores or reads cookies and similar identifiers."
+    },
+    {
+     "word": "refusing",
+     "thai": "การปฏิเสธ",
+     "level": "B2",
+     "example": "European regulators have said that refusing should be as easy as accepting."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 1995,
+   "ts": "2026-12-19T14:12:07.097676+07:00",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "GitLab rolling out post-quantum SSH support is an important security and DevOps milestone for managing code repositories and CI/CD.",
+   "summary": "GitLab has introduced support for post-quantum SSH keys across all service tiers using hybrid algorithms to defend against future quantum attacks. Infrastructure and DevOps teams can adopt these new standards by upgrading to OpenSSH 10.6 or newer.",
+   "vocab": [
+    {
+     "word": "resist",
+     "thai": "ต้านทาน/ทนต่อ",
+     "level": "B2",
+     "example": "Connections can now resist attacks from future quantum computers."
+    },
+    {
+     "word": "decrypt",
+     "thai": "ถอดรหัส",
+     "level": "B2",
+     "example": "An eavesdropper might record encrypted traffic now and decrypt it later."
+    },
+    {
+     "word": "hybrid",
+     "thai": "แบบผสมผสาน",
+     "level": "B2",
+     "example": "Each algorithm is a hybrid pairing a post-quantum method with a classical one."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1373,
+   "sent_ts": "2026-12-19T14:12:07.636993+07:00"
   }
  ],
- "next_id": 1993,
+ "next_id": 1996,
  "vocab": [
-  {
-   "word": "expedite",
-   "thai": "เร่งรัดกระบวนการ",
-   "level": "C1",
-   "example": "To expedite the development of data centers, Jera agreed to standardize components.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stipulated",
-   "thai": "กำหนดไว้ในสัญญา",
-   "level": "C1",
-   "example": "The MoU stipulated that the project would examine ways to supply low-carbon electricity.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "integrate",
-   "thai": "บูรณาการ, ผสมผสาน",
-   "level": "B2",
-   "example": "If developed, the project would integrate power and telecommunications infrastructure.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "payday",
    "thai": "วันจ่ายเงินเดือน",
@@ -19990,6 +20073,36 @@
    "thai": "การตัดสิทธิ์ออกจากการพิจารณา",
    "level": "B2",
    "example": "The review disqualified 18 projects totaling 11.2GW of peak load.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "resist",
+   "thai": "ต้านทาน/ทนต่อ",
+   "level": "B2",
+   "example": "Connections can now resist attacks from future quantum computers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "decrypt",
+   "thai": "ถอดรหัส",
+   "level": "B2",
+   "example": "An eavesdropper might record encrypted traffic now and decrypt it later.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hybrid",
+   "thai": "แบบผสมผสาน",
+   "level": "B2",
+   "example": "Each algorithm is a hybrid pairing a post-quantum method with a classical one.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
