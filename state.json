@@ -17309,7 +17309,7 @@
    "thai": "ขายออกไป, ปลดภาระ",
    "level": "C1",
    "example": "The software giant chose to offload non-core assets to raise cash.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17759,7 +17759,7 @@
    "thai": "ภาวะชะงักงัน (ไม่มีฝ่ายใดรุกคืบได้)",
    "level": "C1",
    "example": "The conflict is currently in a tense stalemate marked by naval blockades.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19109,7 +19109,7 @@
    "thai": "ในทิศทางด้านข้างหรือระหว่างระบบ",
    "level": "C1",
    "example": "The exploit enables lateral movement between containers on cloud servers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19129,7 +19129,7 @@
    "thai": "สถานะหรือแนวทางด้านความปลอดภัย",
    "level": "C1",
    "example": "We are improving our security posture further by generating signatures in AWS KMS.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19369,7 +19369,7 @@
    "thai": "ประกาศแจ้งเตือนอย่างเป็นทางการ",
    "level": "C1",
    "example": "This section lists the Security Advisories and Errata Notices since the last release.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19961,26 +19961,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6111463541351385390": {
-   "word": "corporate",
-   "correct": 1
-  },
-  "6111463541351385391": {
-   "word": "transitional",
-   "correct": 2
-  },
-  "6111463541351385392": {
-   "word": "inference",
-   "correct": 3
-  },
-  "6111463541351385393": {
-   "word": "siphon",
-   "correct": 0
-  },
-  "6111463541351385394": {
-   "word": "demand",
-   "correct": 2
-  },
   "6115967140978754723": {
    "word": "tiresome",
    "correct": 0
@@ -20160,6 +20140,26 @@
   "6138614516415464180": {
    "word": "fouling",
    "correct": 0
+  },
+  "6141164468563870525": {
+   "word": "offload",
+   "correct": 1
+  },
+  "6141164468563870526": {
+   "word": "posture",
+   "correct": 3
+  },
+  "6141164468563870527": {
+   "word": "advisories",
+   "correct": 1
+  },
+  "6141164468563870528": {
+   "word": "stalemate",
+   "correct": 1
+  },
+  "6141164468563870529": {
+   "word": "lateral",
+   "correct": 3
   }
  },
  "fail": {
