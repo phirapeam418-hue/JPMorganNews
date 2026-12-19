@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://arstechnica.com/gadgets/2026/10/diy-vr-how-to-build-your-own-headset-and-why-you-probably-wont-want-to/",
-  "https://arstechnica.com/gadgets/2026/10/trans-pacific-journey-tested-stratospheric-cell-tower-concept-in-japan/",
-  "https://www.theregister.com/personal-tech/2026/10/20/sony-updates-the-walkman-as-a-5900-gold-plated-mp3-player/5304051",
-  "https://www.theregister.com/legal/2026/10/20/david-beckham-was-briefly-the-worlds-second-worst-manga-pirate/5304044",
-  "https://www.theregister.com/networks/2026/10/20/icann-testing-tech-to-let-law-enforcement-access-non-public-whois-info/5304036",
-  "https://www.theregister.com/security/2026/10/20/deepseek-deep-sixed-at-all-us-federal-civilian-agencies/5304010",
-  "https://github.com/tywr/Nordwand-Mono",
-  "https://www.openbsd.org/80.html",
-  "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
-  "https://deathplanswitch.com/",
-  "https://github.com/golang/go/issues/82345",
-  "https://janmichalek.com/blog/vite-plus-agentni-vyvoj?lang=en",
-  "https://www.reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19/",
-  "https://cretezy.com/2026/ad-free-android-tv",
-  "https://arstechnica.com/space/2026/10/japan-launches-mission-to-bring-home-a-piece-of-the-martian-moon-phobos/",
-  "https://www.datacenterdynamics.com/en/news/ballistic-strike-in-kyiv-ukraine-leaves-datagroup-data-center-inoperable/",
-  "https://www.datacenterdynamics.com/en/news/google-experiences-service-disruption-in-uk-cloud-region/",
-  "https://www.datacenterdynamics.com/en/whitepapers/data-centers-transform-communities-heres-how-to-prove-it-before-breaking-ground/",
-  "https://www.datacenterdynamics.com/en/news/anthropic-and-nscale-in-talks-for-second-45bn-deal-report/",
-  "https://www.datacenterdynamics.com/en/news/enersense-and-betolar-oyj-to-develop-security-solutions-for-substations-and-data-centers-across-the-baltics/",
-  "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-22mw-data-center-in-ankara-t%C3%BCrkiye/",
-  "https://www.datacenterdynamics.com/en/news/google-backed-symbiosis-coalition-signs-320000-ton-carbon-removal-deal-with-agroforestry-firm-working-trees/",
-  "https://www.datacenterdynamics.com/en/news/google-expands-partnership-with-entergy-arkansas-will-fund-renewable-energy-and-grid-upgrades-for-west-memphis-data-center/",
-  "https://www.datacenterdynamics.com/en/news/1gw-data-center-proposed-alongside-solar-farm-in-norfolk-uk/",
   "https://www.datacenterdynamics.com/en/product-news/ablecom-releases-whitepaper-introducing-high-efficiency-rdhx-liquid-cooling-solution/",
   "https://www.datacenterdynamics.com/en/marketwatch/building-a-battery-ecosystem-for-ai-data-centers/",
   "https://www.theregister.com/paas-and-iaas/2026/10/20/google-cloud-says-a-power-event-caused-todays-outage/5304160",
@@ -3000,608 +2976,33 @@
   "https://openai.com/index/introducing-gpt-live-1-2/",
   "https://github.com/emberian/swarmholler",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-  "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+  "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+  "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+  "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+  "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "https://dev.meta.ai/models/muse-glimmer",
+  "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+  "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "https://github.com/V3sr/chonk.cpp",
+  "https://portwatch-vi.xyz/",
+  "https://bongo.cat/",
+  "https://arxiv.org/abs/2612.28930",
+  "https://arxiv.org/abs/2612.14168",
+  "https://github.com/Amon0x/noita-eyes",
+  "https://github.com/anthropics/rattle",
+  "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+  "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+  "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+  "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+  "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
  ],
  "stories": [
-  {
-   "id": 1653,
-   "ts": "2026-12-05T07:22:33.790096+07:00",
-   "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
-   "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Drax is planning a massive data center co-located at the UK's largest biomass plant, drawing interest from hyperscalers.",
-   "summary": "Drax is holding discussions with hyperscalers to co-locate up to 1GW of data center capacity at its 2.6GW biomass power station in North Yorkshire. The multi-billion pound project highlights how data center developers are increasingly targeting direct power generation sites to secure energy.",
-   "vocab": [
-    {
-     "word": "biomass",
-     "thai": "ชีวมวล",
-     "level": "B2",
-     "example": "Drax operates a 2.6GW biomass power station in Selby, UK."
-    },
-    {
-     "word": "negotiation",
-     "thai": "การเจรจาต่อรอง",
-     "level": "B2",
-     "example": "The company had commenced negotiations following an initial investment from Brookfield."
-    },
-    {
-     "word": "credential",
-     "thai": "คุณสมบัติหรือหลักฐานรับรอง",
-     "level": "C1",
-     "example": "Concerns have been raised about the proposed data center's low-carbon credentials."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1654,
-   "ts": "2026-12-05T07:22:33.790144+07:00",
-   "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
-   "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Coravel is expanding its Dallas-Fort Worth campus with two additional buildings to support a major hyperscaler deployment.",
-   "summary": "Coravel has filed permits to construct two more data center buildings at its Fort Worth campus, expanding capacity for an unnamed hyperscaler. The expansion demonstrates continuing aggressive data center construction in the Dallas-Fort Worth metro area backed by BlackRock and ACS.",
-   "vocab": [
-    {
-     "word": "tenant",
-     "thai": "ผู้เช่า",
-     "level": "B2",
-     "example": "The company has secured an unnamed hyperscaler tenant for 140MW of IT load."
-    },
-    {
-     "word": "pipeline",
-     "thai": "แผนงานหรือโครงการที่อยู่ระหว่างดำเนินการ",
-     "level": "B2",
-     "example": "Coravel launched with a 1.7GW development pipeline across the US, Europe, and Australia."
-    },
-    {
-     "word": "expansion",
-     "thai": "การขยายขนาดหรือพื้นที่",
-     "level": "B2",
-     "example": "The deal includes 140MW of IT load with 100MW of potential expansion."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1655,
-   "ts": "2026-12-05T07:22:33.790172+07:00",
-   "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
-   "link": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Fluidstack is advancing plans for a multi-gigawatt campus in Cameron County, Texas, filing for two large facilities.",
-   "summary": "Fluidstack has filed plans to construct two data center buildings worth $1.8 billion at its Cameron County campus in South Texas. The campus is planned to support up to 1.5GW of capacity and will utilize closed-loop cooling to minimize water consumption.",
-   "vocab": [
-    {
-     "word": "abatement",
-     "thai": "การลดหย่อนภาษีหรือค่าธรรมเนียม",
-     "level": "C1",
-     "example": "The company has pledged to cover costs and has not requested tax abatements."
-    },
-    {
-     "word": "tract",
-     "thai": "ผืนดินขนาดใหญ่",
-     "level": "B2",
-     "example": "The project was slated for construction on a 444-acre tract just east of the city."
-    },
-    {
-     "word": "pledge",
-     "thai": "ให้คำมั่นสัญญา",
-     "level": "B2",
-     "example": "The company has pledged to cover costs for the campus's energy, infrastructure, and water."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1656,
-   "ts": "2026-12-05T07:22:33.790225+07:00",
-   "title": "Microsoft and Adani Group partner on data center in Dholera, India",
-   "link": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Microsoft and Adani are expanding their cloud infrastructure footprint in India with a new project in Gujarat.",
-   "summary": "Microsoft and the Adani Group have confirmed a partnership to develop a new data center project in Dholera, Gujarat. The deal reinforces Microsoft's cloud infrastructure footprint in India and supports Adani's goal of building 5GW of data center capacity across the country.",
-   "vocab": [
-    {
-     "word": "sparse",
-     "thai": "เบาบาง หรือมีอยู่น้อยมาก",
-     "level": "C1",
-     "example": "The project was confirmed by the chairman, but details remain sparse."
-    },
-    {
-     "word": "disclose",
-     "thai": "เปิดเผยข้อมูล",
-     "level": "B2",
-     "example": "Information about the investment size, capacity, and project timeline has not been disclosed."
-    },
-    {
-     "word": "portfolio",
-     "thai": "กลุ่มโครงการหรือสินทรัพย์ในความดูแล",
-     "level": "B2",
-     "example": "The expanded roadmap builds on the existing 2GW data center portfolio and pipeline."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1657,
-   "ts": "2026-12-05T07:22:33.790251+07:00",
-   "title": "Former CU Boulder professor Kyri Baker moves to Google DeepMind to work on grid operations and planning",
-   "link": "https://www.datacenterdynamics.com/en/news/former-cu-boulder-professor-kyri-baker-moves-to-google-deepmind-to-work-on-grid-operations-and-planning/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Google DeepMind hired an academic specialist to lead AI initiatives aimed at electrical grid operations and planning.",
-   "summary": "Former engineering professor Kyri Baker has joined Google DeepMind full-time to apply AI models toward electrical grid operations and planning. The move highlights how hyperscalers are investing in power grid analytics to address surging data center energy constraints.",
-   "vocab": [
-    {
-     "word": "tenured",
-     "thai": "ที่ได้รับบรรจุเป็นอาจารย์ประจำถาวร",
-     "level": "C1",
-     "example": "A former tenured professor at CU Boulder has joined Google DeepMind full-time."
-    },
-    {
-     "word": "optimization",
-     "thai": "การปรับให้เกิดประสิทธิภาพสูงสุด",
-     "level": "B2",
-     "example": "She held the role of distributed optimization of power systems engineer."
-    },
-    {
-     "word": "expertise",
-     "thai": "ความเชี่ยวชาญเฉพาะทาง",
-     "level": "B2",
-     "example": "I want to attempt to leverage my domain expertise to help steer these models."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1658,
-   "ts": "2026-12-05T07:22:33.790273+07:00",
-   "title": "Google acquires property for data center project in Rincon, Georgia",
-   "link": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Google is securing industrial land in Rincon, Georgia, indicating potential long-term data center expansion near Savannah.",
-   "summary": "Google has purchased an industrial site in Rincon, Georgia, to begin evaluating a potential data center campus. The acquisition comes amid rising data center activity in the region, which also hosts OpenAI's planned Project Camellia site.",
-   "vocab": [
-    {
-     "word": "evaluate",
-     "thai": "ประเมินผลหรือความเป็นไปได้",
-     "level": "B2",
-     "example": "We are in the early phases of evaluating a potential campus in Effingham County."
-    },
-    {
-     "word": "transparently",
-     "thai": "อย่างโปร่งใส",
-     "level": "B2",
-     "example": "We look forward to coordinating with the city and working transparently with local government leaders."
-    },
-    {
-     "word": "controversy",
-     "thai": "ข้อพิพาทหรือความขัดแย้งในที่สาธารณะ",
-     "level": "B2",
-     "example": "The development in Rincon has been rife with controversy."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1659,
-   "ts": "2026-12-05T07:22:33.790314+07:00",
-   "title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
-   "link": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Regulatory challenges against SpaceX's mobile spectrum acquisition primarily affect consumer cellular satellite services rather than data center ops.",
-   "summary": "AT&T and Ukrainian-American advocacy groups have asked the FCC to scrutinize or halt SpaceX's proposed $8 billion acquisition of 800MHz spectrum. AT&T claims the transaction could lead to anti-competitive spectrum warehousing without concrete direct-to-device deployment commitments.",
-   "vocab": [
-    {
-     "word": "warehousing",
-     "thai": "การกักตุน (เช่น การถือครองคลื่นความถี่ไว้โดยไม่นำมาใช้งานจริง)",
-     "level": "C1",
-     "example": "AT&T said the transaction could instead facilitate spectrum warehousing."
-    },
-    {
-     "word": "foreclose",
-     "thai": "ปิดกั้นหรือตัดโอกาส",
-     "level": "C2",
-     "example": "The commission should ensure the deal does not foreclose competitive alternatives."
-    },
-    {
-     "word": "intermediary",
-     "thai": "คนกลางหรือตัวกลาง",
-     "level": "C1",
-     "example": "AT&T questioned whether Grain served as an intermediary to obtain favorable conditions."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1660,
-   "ts": "2026-12-05T07:23:50.263520+07:00",
-   "title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
-   "link": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Amazon signs a long-term renewable power purchase agreement in Malaysia to power future regional cloud data centers.",
-   "summary": "Amazon Data Services signed a 20-year power purchase agreement for a 114MWac solar and battery project in Malaysia. The clean power will help support AWS's expanding cloud data center operations in the region starting in 2029.",
-   "vocab": [
-    {
-     "word": "bilateral",
-     "thai": "ทวิภาคี, สองฝ่าย",
-     "level": "B2",
-     "example": "As part of the mechanism, developers and corporate offtakers negotiate bilateral PPAs."
-    },
-    {
-     "word": "mechanism",
-     "thai": "กลไก, วิธีการทำงาน",
-     "level": "B2",
-     "example": "As part of the mechanism, developers negotiate bilateral PPAs while paying system access charges."
-    },
-    {
-     "word": "initiative",
-     "thai": "โครงการริเริ่ม",
-     "level": "B2",
-     "example": "CRESS is a Malaysian government-led initiative that allows businesses to purchase renewable energy directly."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1661,
-   "ts": "2026-12-05T07:23:50.263561+07:00",
-   "title": "AWS launches Interconnect - last mile with AT&T",
-   "link": "https://www.datacenterdynamics.com/en/news/aws-launches-interconnect-last-mile-with-att/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "A major hybrid networking improvement for connecting enterprise facilities directly to AWS via AT&T without manual cross-connects.",
-   "summary": "AWS launched AWS Interconnect - last mile with AT&T to let enterprises connect their on-premises sites to the cloud without manual cross-connects. Network administrators can provision redundant links scaling up to 100 Gbps directly through the AWS console or APIs.",
-   "vocab": [
-    {
-     "word": "redundant",
-     "thai": "ซ้ำซ้อนเพื่อเป็นระบบสำรอง",
-     "level": "B2",
-     "example": "The connection is provisioned by default across two physically diverse locations with four redundant links."
-    },
-    {
-     "word": "provision",
-     "thai": "จัดสรร, จัดเตรียมระบบ",
-     "level": "B2",
-     "example": "Network administrators can click a button to provision bandwidth in the same physical circuit."
-    },
-    {
-     "word": "latency",
-     "thai": "ความหน่วงเวลาในการส่งข้อมูล",
-     "level": "B2",
-     "example": "They may add more PoP locations to enhance the latency between some of the last miles in the regions."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1120,
-   "sent_ts": "2026-12-05T15:57:11.235822+07:00"
-  },
-  {
-   "id": 1662,
-   "ts": "2026-12-05T07:23:50.263589+07:00",
-   "title": "AWS reduces data center development timeline to 12 months",
-   "link": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "AWS demonstrates how modular prefabrication and parallel manufacturing have dramatically slashed cloud data center build times.",
-   "summary": "Amazon Web Services announced it has reduced its data center construction timeline from 30 months down to just 12 months. The company achieved this by standardizing modular components and manufacturing electrical and mechanical systems off-site in parallel.",
-   "vocab": [
-    {
-     "word": "parallel",
-     "thai": "ดำเนินการไปพร้อมกัน, ขนานกัน",
-     "level": "B2",
-     "example": "Millions of hours of engineering work are happening in parallel to the data centers being built."
-    },
-    {
-     "word": "monolithic",
-     "thai": "เป็นชิ้นเดียวขนาดใหญ่ที่เปลี่ยนแปลงยาก",
-     "level": "C1",
-     "example": "You have all tried to build big monolithic systems that you push out once a year."
-    },
-    {
-     "word": "constraint",
-     "thai": "ข้อจำกัด, อุปสรรค",
-     "level": "B2",
-     "example": "AWS is attempting to anticipate the constraints that are going to hold back infrastructure development."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 8,
-   "credibility": 9,
-   "extra_links": [
-    "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
-   ],
-   "msg_id": 1121,
-   "sent_ts": "2026-12-05T15:57:11.944572+07:00"
-  },
-  {
-   "id": 1663,
-   "ts": "2026-12-05T07:23:50.263647+07:00",
-   "title": "RETN sues US government over ‘baseless’ network ban",
-   "link": "https://www.datacenterdynamics.com/en/news/retn-sues-us-government-over-baseless-network-ban/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "A major network transit provider faces a US ban that could disrupt global BGP interconnections and carrier transit.",
-   "summary": "Network provider RETN has filed a lawsuit against the US government over a sudden Commerce Department order barring it from US networks. The operator warned that the ban could disrupt international Border Gateway Protocol routing and severely harm global connectivity.",
-   "vocab": [
-    {
-     "word": "injunction",
-     "thai": "คำสั่งคุ้มครองชั่วคราวของศาล, คำสั่งห้ามของศาล",
-     "level": "C1",
-     "example": "RETN filed suit requesting a preliminary injunction to prevent implementation of the order."
-    },
-    {
-     "word": "arbitrary",
-     "thai": "ตามอำเภอใจ, ไร้หลักเกณฑ์ที่แน่นอน",
-     "level": "B2",
-     "example": "The CEO argued that this is a baseless, arbitrary decision by the government."
-    },
-    {
-     "word": "detrimental",
-     "thai": "ที่ก่อให้เกิดความเสียหาย, เป็นผลร้าย",
-     "level": "B2",
-     "example": "The company emphasized the detrimental impact of the decision on customers."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1122,
-   "sent_ts": "2026-12-05T15:57:12.932281+07:00"
-  },
-  {
-   "id": 1664,
-   "ts": "2026-12-05T07:23:50.263693+07:00",
-   "title": "Attackers batter open source medical record system a day after bugs disclosed",
-   "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Attackers are actively exploiting newly disclosed vulnerabilities in open-source medical record software OpenEMR, demanding rapid patching.",
-   "summary": "Threat actors have begun attacking OpenEMR systems just one day after critical vulnerabilities were publicly disclosed. Administrators running the open-source medical record platform are urged to update to the patched version immediately.",
-   "vocab": [
-    {
-     "word": "batter",
-     "thai": "ระดมโจมตีอย่างหนัก, ถล่ม",
-     "level": "B2",
-     "example": "Attackers batter open source medical record system a day after bugs disclosed."
-    },
-    {
-     "word": "disclose",
-     "thai": "เปิดเผย",
-     "level": "B2",
-     "example": "Flaws were attacked immediately after vulnerabilities were disclosed."
-    },
-    {
-     "word": "intruder",
-     "thai": "ผู้บุกรุก",
-     "level": "B2",
-     "example": "Delivery giant turns the same technology against intruders attempting to access data."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 8,
-   "scale": 4,
-   "credibility": 8,
-   "extra_links": [
-    "https://www.vulncheck.com/blog/openemr-under-siege"
-   ]
-  },
-  {
-   "id": 1665,
-   "ts": "2026-12-05T07:25:08.225087+07:00",
-   "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-   "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Browser vendors enforcing the phase-out of P-256 certificates requires urgent review of TLS and network security.",
-   "summary": "Google and Mozilla are preparing to drop support for P-256 elliptic curve encryption following reports of an algorithmic weakness. Operations teams must check their TLS certificates and cipher suites to ensure compatibility within the three-month timeline.",
-   "vocab": [
-    {
-     "word": "wake",
-     "thai": "ผลที่ตามมา สืบเนื่องจาก",
-     "level": "B2",
-     "example": "Browser vendors are acting in the wake of newly discovered algorithmic weaknesses."
-    },
-    {
-     "word": "mystery",
-     "thai": "ปริศนา ความลึกลับ",
-     "level": "B2",
-     "example": "The advisory warned of a mystery weakness in widely used algorithms."
-    },
-    {
-     "word": "deadline",
-     "thai": "กำหนดเวลาสิ้นสุด",
-     "level": "B2",
-     "example": "A three-month deadline was set to raise the robustness of web infrastructure."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1112,
-   "sent_ts": "2026-12-05T07:25:08.797855+07:00",
-   "extra_links": [
-    "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-    "https://www.int08h.com/post/how-cooked-are-your-keys/"
-   ]
-  },
-  {
-   "id": 1666,
-   "ts": "2026-12-05T07:25:08.798077+07:00",
-   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-   "link": "https://blog.cloudflare.com/project-quantum-leap/",
-   "source": "Cloudflare Blog",
-   "score": 8,
-   "watch": false,
-   "reason": "Cloudflare accelerating post-quantum upgrades signals faster industry-wide migration timelines for edge and web infrastructure.",
-   "summary": "Cloudflare announced it will accelerate its transition to post-quantum encryption, completing the migration by 2027 instead of 2029. The decision follows recent security warnings and pushes edge infrastructure toward quantum-resistant protocols much earlier.",
-   "vocab": [
-    {
-     "word": "expeditiously",
-     "thai": "อย่างรวดเร็วและมีประสิทธิภาพ",
-     "level": "C1",
-     "example": "Industry and government need to expeditiously upgrade digital infrastructure."
-    },
-    {
-     "word": "transition",
-     "thai": "การเปลี่ยนผ่าน",
-     "level": "B2",
-     "example": "New certificates are vital to the coming full post-quantum transition."
-    },
-    {
-     "word": "protocol",
-     "thai": "โพรโทคอล ระเบียบวิธีสื่อสาร",
-     "level": "B2",
-     "example": "Engineers began upgrading the protocol that secures connections to websites."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1113,
-   "sent_ts": "2026-12-05T07:25:09.274980+07:00"
-  },
-  {
-   "id": 1667,
-   "ts": "2026-12-05T07:25:09.275165+07:00",
-   "title": "Varlock is joining Cloudflare",
-   "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-   "source": "Cloudflare Blog",
-   "score": 6,
-   "watch": false,
-   "reason": "Cloudflare bringing Varlock in-house enhances secrets management options for DevOps and cloud operations.",
-   "summary": "The creators of Varlock, an open-source schema tool for environment variables, are joining Cloudflare to enhance its platform secrets management. The tool will remain open source while providing standardized configuration guardrails for infrastructure and automated agents.",
-   "vocab": [
-    {
-     "word": "bespoke",
-     "thai": "ที่สร้างขึ้นเฉพาะทาง ปรับแต่งเฉพาะ",
-     "level": "C1",
-     "example": "Most projects lack a single standard and rely on bespoke configuration logic."
-    },
-    {
-     "word": "fragile",
-     "thai": "เปราะบาง เสียหายง่าย",
-     "level": "B2",
-     "example": "Automated coding agents turned this fragile chore into an immediate security risk."
-    },
-    {
-     "word": "guardrail",
-     "thai": "กลไกป้องกันความเสี่ยง แนวทางป้องกัน",
-     "level": "C1",
-     "example": "The schema adds security guardrails so agents interact safely with secrets."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1668,
-   "ts": "2026-12-05T07:25:09.275195+07:00",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "link": "https://an.dywa.ng/ecc.html",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Speculation on AI breaking standard elliptic curves highlights potential long-term cryptographic risks for network operators.",
-   "summary": "An analysis suggests recent official warnings against 256-bit elliptic curves indicate that modern AI models may have rediscovered known cryptographic vulnerabilities. If confirmed, infrastructure operators will need to migrate core protocols like WireGuard and TLS toward larger key sizes or quantum-safe algorithms.",
-   "vocab": [
-    {
-     "word": "feasible",
-     "thai": "เป็นไปได้จริง ทำได้จริง",
-     "level": "B2",
-     "example": "The algorithmic flaw allowed for expensive but feasible attacks on 256-bit curves."
-    },
-    {
-     "word": "surveillance",
-     "thai": "การสอดแนม การเฝ้าระวัง",
-     "level": "B2",
-     "example": "The risk of continued public exposure outweighed its surveillance benefits."
-    },
-    {
-     "word": "imminently",
-     "thai": "อย่างกระชั้นชิด ในเร็วๆ นี้",
-     "level": "C1",
-     "example": "Experts debated whether the attack could be optimized to break larger curves imminently."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 6,
-   "extra_links": [
-    "https://www.anthropic.com/news/joint-statement-cryptography"
-   ]
-  },
   {
    "id": 1669,
    "ts": "2026-12-05T16:57:04.130697+07:00",
@@ -15057,11 +14458,13 @@
      "example": "Deploying diverse validator implementations could help mitigate similar incidents."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1360,
+   "sent_ts": "2026-12-19T07:57:32.701279+07:00"
   },
   {
    "id": 1979,
@@ -15134,100 +14537,448 @@
    "urgency": 2,
    "scale": 7,
    "credibility": 9
+  },
+  {
+   "id": 1981,
+   "ts": "2026-12-19T07:59:40.959906+07:00",
+   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Using open-weight models for diagnosing outages is directly relevant to SRE and operations tooling.",
+   "summary": "A study highlights that open-weight language models perform comparably to proprietary frontier models in troubleshooting system outages. This enables infrastructure teams to self-host automated incident diagnosis tools with lower privacy and cost overheads.",
+   "vocab": [
+    {
+     "word": "diagnose",
+     "thai": "วินิจฉัยหาสาเหตุ",
+     "level": "B2",
+     "example": "Open-weight models are as good as frontier LLMs for diagnosing outages."
+    },
+    {
+     "word": "inference",
+     "thai": "การประมวลผลคำตอบของโมเดล AI",
+     "level": "B2",
+     "example": "The offering promises super-fast inference by making long-time rivals play nice."
+    },
+    {
+     "word": "downstream",
+     "thai": "ปลายน้ำ หรือขั้นตอนต่อเนื่องถัดไป",
+     "level": "B2",
+     "example": "Downstream distributions maintain their ban on AI-assisted code."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 7
+  },
+  {
+   "id": 1982,
+   "ts": "2026-12-19T07:59:40.959952+07:00",
+   "title": "Muse Glimmer 1.5",
+   "link": "https://dev.meta.ai/models/muse-glimmer",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "A 30B open-weights model for local machines helps local DevOps scripting but does not impact large-scale infrastructure.",
+   "summary": "Muse Glimmer 1.5 is a new 30-billion-parameter multimodal open model engineered for high-performance agentic coding on single GPUs. It provides DevOps and engineering teams with an accessible option for running automated tasks locally without cloud API dependencies.",
+   "vocab": [
+    {
+     "word": "persistent",
+     "thai": "คงอยู่ต่อเนื่องไม่สูญหาย",
+     "level": "B2",
+     "example": "Persistent state across restarts and self-managed memory keep agents working reliably."
+    },
+    {
+     "word": "multimodal",
+     "thai": "หลายรูปแบบสื่อ (เช่น ข้อความและภาพ)",
+     "level": "C1",
+     "example": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model."
+    },
+    {
+     "word": "speculative",
+     "thai": "ซึ่งคาดเดาไว้ล่วงหน้าเพื่อเพิ่มความเร็ว",
+     "level": "C1",
+     "example": "Speed up inference by using speculative decoding with a smaller draft model."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 1983,
+   "ts": "2026-12-19T07:59:40.959972+07:00",
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Compromised Redis build infrastructure led to signing key rotation that breaks downstream package installations and CI pipelines.",
+   "summary": "Attackers hijacked Redis engineer accounts to plant secret-harvesting workflows inside GitHub Actions, compromising build pipelines and requiring an immediate repository signing key rotation. Downstream systems and Docker build pipelines pinning the old key began failing with signature errors, requiring sysadmins to refresh repository keys promptly.",
+   "vocab": [
+    {
+     "word": "compromise",
+     "thai": "ทำให้ตกอยู่ในอันตรายหรือถูกเจาะระบบ",
+     "level": "B2",
+     "example": "One compromised build environment held the private key that signs the Redis APT repository."
+    },
+    {
+     "word": "serialize",
+     "thai": "แปลงโครงสร้างข้อมูลให้อยู่ในรูปข้อความหรือไบต์ต่อเนื่อง",
+     "level": "C1",
+     "example": "The expression serializes every secret available to the job into a single string."
+    },
+    {
+     "word": "artifact",
+     "thai": "ไฟล์ผลลัพธ์จากการบิลด์ซอฟต์แวร์",
+     "level": "B2",
+     "example": "A bad artifact signed with a valid key would look authentic."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 9,
+   "credibility": 9,
+   "msg_id": 1361,
+   "sent_ts": "2026-12-19T07:59:41.454758+07:00"
+  },
+  {
+   "id": 1984,
+   "ts": "2026-12-19T07:59:41.454921+07:00",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "A major distributed SQL database used in resilient architectures is closing its source code, impacting vendor evaluation.",
+   "summary": "Cockroach Labs announced that future versions of CockroachDB and the Pebble storage engine will be closed source rather than source-available. The company justified the move by pointing to security risks from AI-assisted vulnerability discovery and competitive code replication.",
+   "vocab": [
+    {
+     "word": "consolidate",
+     "thai": "รวมเข้าด้วยกันเพื่อความมั่นคง",
+     "level": "B2",
+     "example": "We evolved our licensing model further to consolidate around the software license."
+    },
+    {
+     "word": "calculus",
+     "thai": "การประเมินสถานการณ์หรือผลได้เสีย",
+     "level": "C2",
+     "example": "AI fundamentally changes the security calculus of source availability."
+    },
+    {
+     "word": "feasible",
+     "thai": "เป็นไปได้จริงในทางปฏิบัติ",
+     "level": "B2",
+     "example": "Codebases can now be reproduced at a scale that was not feasible before."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 1985,
+   "ts": "2026-12-19T08:01:25.050603+07:00",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "link": "https://arxiv.org/abs/2612.14168",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Pallas is used for low-level TPU acceleration; formal verification helps prevent memory race conditions and kernel bugs in AI hardware clusters.",
+   "summary": "A research group developed LePallas, a Lean 4 framework designed to formally verify Google TPU Pallas kernels against memory race conditions and execution defects. The tool discovered confirmed violations across dozens of open-source TPU kernels.",
+   "vocab": [
+    {
+     "word": "discrepancy",
+     "thai": "ความคลาดเคลื่อน / ความไม่สอดคล้องกัน",
+     "level": "B2",
+     "example": "They are vulnerable to subtle defects in block tiling or discrepancies with JAX references."
+    },
+    {
+     "word": "complementary",
+     "thai": "ซึ่งส่งเสริมกันและกัน",
+     "level": "B2",
+     "example": "LePallas verifies TPU kernels against defects through two complementary workflows."
+    },
+    {
+     "word": "violation",
+     "thai": "การฝ่าฝืน / การละเมิดข้อกำหนด",
+     "level": "B2",
+     "example": "Among the 64 kernels without certification, 26 are confirmed to have violations."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 8
+  },
+  {
+   "id": 1986,
+   "ts": "2026-12-19T08:01:25.050643+07:00",
+   "title": "Anthropic's Rattle Language",
+   "link": "https://github.com/anthropics/rattle",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "A new experimental systems programming language from Anthropic focused on verified systems code and kernel development.",
+   "summary": "Anthropic released a research preview of Rattle, a Rust-like dependently typed systems language intended for building formally verified low-level software. The language targets high performance and verified correctness for operating systems and distributed runtimes.",
+   "vocab": [
+    {
+     "word": "incremental",
+     "thai": "ที่เพิ่มขึ้นทีละนิด / แบบค่อยเป็นค่อยไป",
+     "level": "C1",
+     "example": "Rattle aims for fast incremental builds, with less than 100ms from an edit to a binary."
+    },
+    {
+     "word": "expressive",
+     "thai": "ที่สื่อความหมายหรือฟังก์ชันได้ชัดเจนและยืดหยุ่น",
+     "level": "C1",
+     "example": "Rattle is as expressive as Rust and is suitable for low-level systems programming."
+    },
+    {
+     "word": "assumption",
+     "thai": "สมมติฐาน / ข้อสันนิษฐาน",
+     "level": "B2",
+     "example": "It scales up to functional correctness proofs and clearly states its assumptions on its environment."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 4,
+   "credibility": 8
+  },
+  {
+   "id": 1987,
+   "ts": "2026-12-19T08:01:25.050687+07:00",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "Directly illustrates cloud and colocation risk when upstream MSP/SaaS vendors fail, locking physical hardware inside third-party data centers.",
+   "summary": "Nine PBS regained access to 50TB of vital archival records after suing colocation giant Iron Mountain when its direct cloud vendor abruptly collapsed. A court ordered the release of the physical devices, illustrating significant legal and operational risks of multi-tenant vendor dependencies.",
+   "vocab": [
+    {
+     "word": "affiliate",
+     "thai": "บริษัทหรือสถานีในเครือ",
+     "level": "B2",
+     "example": "A PBS affiliate has successfully retrieved decades’ worth of data."
+    },
+    {
+     "word": "delinquent",
+     "thai": "ค้างชำระ / ไม่ปฏิบัติตามข้อผูกพัน",
+     "level": "C1",
+     "example": "OSS, it turned out, was delinquent with the Colorado Secretary of State."
+    },
+    {
+     "word": "possess",
+     "thai": "ครอบครอง",
+     "level": "B2",
+     "example": "A judge ruled in May that Nine PBS had the immediate right to possess the data."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 2,
+   "scale": 3,
+   "credibility": 9
+  },
+  {
+   "id": 1988,
+   "ts": "2026-12-19T08:04:25.300926+07:00",
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "source": "Ars Technica",
+   "score": 8,
+   "watch": false,
+   "reason": "Server vulnerabilities in IIS web servers and emergency system shutdowns directly affect enterprise infrastructure management.",
+   "summary": "The US State Department took several systems offline to investigate a potential cybersecurity incident linked to the critical NemesIIS vulnerability. Although no data theft has been confirmed, officials took aggressive security measures while the investigation continues.",
+   "vocab": [
+    {
+     "word": "remediation",
+     "thai": "การแก้ไขเยียวยา",
+     "level": "C1",
+     "example": "Affected systems are expected to stay offline during the investigation and remediation process."
+    },
+    {
+     "word": "integrity",
+     "thai": "ความสมบูรณ์ถูกต้องของข้อมูล",
+     "level": "C1",
+     "example": "The vulnerability puts both data integrity and system operations at risk."
+    },
+    {
+     "word": "intrusion",
+     "thai": "การบุกรุกระบบ",
+     "level": "C1",
+     "example": "The agency has not confirmed whether any intrusion actually occurred."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9,
+   "msg_id": 1362,
+   "sent_ts": "2026-12-19T08:04:25.781081+07:00"
+  },
+  {
+   "id": 1989,
+   "ts": "2026-12-19T08:04:25.781286+07:00",
+   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+   "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "Legal disputes over user unmasking concern platform privacy policies rather than core infrastructure operations.",
+   "summary": "The ACLU warned that federal officials are using grand jury subpoenas to unmask anonymous social media users who criticize government agencies. A judge declined to issue a temporary restraining order, allowing the government to demand user data while legal challenges continue.",
+   "vocab": [
+    {
+     "word": "subpoena",
+     "thai": "หมายเรียกพยานหรือเอกสาร",
+     "level": "C1",
+     "example": "Officials were abusing grand jury subpoenas to compel social media companies to identify users."
+    },
+    {
+     "word": "retaliate",
+     "thai": "แก้แค้นหรือตอบโต้",
+     "level": "C1",
+     "example": "Critics claim the government used legal threats to retaliate against political protesters."
+    },
+    {
+     "word": "intrusive",
+     "thai": "ซึ่งก้าวก่ายสิทธิส่วนบุคคล",
+     "level": "C1",
+     "example": "The government is exploiting its authority to gather intrusive intelligence on public critics."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 1990,
+   "ts": "2026-12-19T08:04:25.781311+07:00",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "source": "Ars Technica",
+   "score": 7,
+   "watch": false,
+   "reason": "Subsea cable security directly impacts global internet connectivity and data center network backbones.",
+   "summary": "European defense companies are deploying autonomous underwater drones designed to protect subsea internet cables from sabotage. The drones communicate using encrypted acoustic signals that mimic dolphin sounds to secretly track underwater threats.",
+   "vocab": [
+    {
+     "word": "surveillance",
+     "thai": "การเฝ้าระวังและการสอดแนม",
+     "level": "B2",
+     "example": "The autonomous underwater vehicle was designed for stealthy surveillance missions."
+    },
+    {
+     "word": "sabotage",
+     "thai": "การก่อวินาศกรรม",
+     "level": "C1",
+     "example": "European governments view sabotage as a growing threat to subsea internet infrastructure."
+    },
+    {
+     "word": "acoustic",
+     "thai": "เกี่ยวกับเสียง",
+     "level": "C1",
+     "example": "The drone used dolphin-like acoustic signals to secretly alert other units."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 1991,
+   "ts": "2026-12-19T08:04:25.781349+07:00",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "source": "Ars Technica",
+   "score": 8,
+   "watch": false,
+   "reason": "Novel web traffic exfiltration methods using WebRTC directly challenge network security monitoring and perimeter defenses.",
+   "summary": "Attackers are using sophisticated card skimmers on major e-commerce websites to steal payment information. The malicious scripts use WebRTC and Cloudflare relays to bypass standard security monitoring and exfiltrate data undetected.",
+   "vocab": [
+    {
+     "word": "exfiltration",
+     "thai": "การลักลอบส่งข้อมูลออกภายนอก",
+     "level": "C2",
+     "example": "A test payment card confirmed that data exfiltration worked as intended by the attackers."
+    },
+    {
+     "word": "obfuscate",
+     "thai": "ทำให้สับสนหรือปกปิด",
+     "level": "C1",
+     "example": "Using proxy relays helped the attackers obfuscate the true destination endpoint."
+    },
+    {
+     "word": "transaction",
+     "thai": "การทำธุรกรรม",
+     "level": "B2",
+     "example": "Security researchers initiated a transaction to detect the hidden malicious code."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 7,
+   "scale": 7,
+   "credibility": 9,
+   "msg_id": 1363,
+   "sent_ts": "2026-12-19T08:04:26.259165+07:00"
+  },
+  {
+   "id": 1992,
+   "ts": "2026-12-19T08:04:26.259353+07:00",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "AI-driven scientific discovery initiatives demonstrate practical AI capabilities but have secondary relevance to infrastructure management.",
+   "summary": "Anthropic released a public catalog containing thousands of biological hypotheses generated by its Claude AI models. The company is offering $100 million in grants to help external scientists test and validate these AI-generated discoveries in real-world laboratories.",
+   "vocab": [
+    {
+     "word": "conjecture",
+     "thai": "ข้อสันนิษฐาน",
+     "level": "C1",
+     "example": "Anthropic invites scientists to conduct research on these AI-generated conjectures."
+    },
+    {
+     "word": "biophysics",
+     "thai": "ชีวฟิสิกส์",
+     "level": "C1",
+     "example": "The technology executive earned a doctorate in biophysics before working in artificial intelligence."
+    },
+    {
+     "word": "genomic",
+     "thai": "เกี่ยวกับจีโนมหรือรหัสพันธุกรรม",
+     "level": "C1",
+     "example": "AI agents were prompted to analyze publicly available genomic data."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
   }
  ],
- "next_id": 1981,
+ "next_id": 1993,
  "vocab": [
-  {
-   "word": "conspiracy",
-   "thai": "ทฤษฎีสมคบคิด",
-   "level": "B2",
-   "example": "Tech's outage problem needs proper maintenance, not conspiracy theories.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "attendant",
-   "thai": "ที่ติดตามมาหรือเกิดขึ้นควบคู่กัน",
-   "level": "C1",
-   "example": "Hardware companies are offering AI solutions with attendant risks and opportunities.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sovereign",
-   "thai": "ที่เป็นของตนเองโดยสมบูรณ์หรือมีอธิปไตยทางเทคโนโลยี",
-   "level": "C1",
-   "example": "Britain wants sovereign capability to test military AI before deployment.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "contractor",
-   "thai": "ผู้รับเหมา",
-   "level": "B2",
-   "example": "Feng Li was reportedly a contractor on the site when the fire broke out.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "allocate",
-   "thai": "จัดสรร",
-   "level": "B2",
-   "example": "The firm planned to allocate 30MW to self-mining and 20MW to hosting other customers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "modifications",
-   "thai": "การปรับ 3 แก้ไข",
-   "level": "B2",
-   "example": "EcoHash had completed modifications to an existing AI-focused section supporting up to 3MW.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "reprimand",
-   "thai": "การตำหนิอย่างเป็นทางการ",
-   "level": "C1",
-   "example": "The ICO reprimand follows failings that risked wrongful detention.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "administrator",
-   "thai": "ผู้ดูแลระบบ",
-   "level": "B2",
-   "example": "The server administrator applied the hotpatch to prevent system crashes.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stability",
-   "thai": "ความเสถียร",
-   "level": "B2",
-   "example": "Network stability is crucial for uninterrupted data center operations.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "update",
    "thai": "การปรับปรุง",
@@ -20133,6 +19884,96 @@
    "thai": "การจัดลำดับขั้นตอน",
    "level": "C1",
    "example": "Construction activities will focus on underground utilities and sequencing equipment procurement.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "propagation",
+   "thai": "การแพร่กระจายหรือการส่งต่อของข้อมูลในระบบเครือข่าย",
+   "level": "C1",
+   "example": "To understand what happened in BGP, we must examine the propagation of RPKI data.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "relying party",
+   "thai": "ฝ่ายที่ต้องพึ่งพาหรือนำข้อมูลรับรองไปตรวจสอบใช้งาน",
+   "level": "B2",
+   "example": "A relying party starts its validation process by downloading the TA certificate.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mitigate",
+   "thai": "บรรเทาหรือลดผลกระทบของปัญหา",
+   "level": "B2",
+   "example": "Deploying diverse validator implementations could help mitigate similar incidents.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "serialize",
+   "thai": "แปลงโครงสร้างข้อมูลให้อยู่ในรูปข้อความหรือไบต์ต่อเนื่อง",
+   "level": "C1",
+   "example": "The expression serializes every secret available to the job into a single string.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "artifact",
+   "thai": "ไฟล์ผลลัพธ์จากการบิลด์ซอฟต์แวร์",
+   "level": "B2",
+   "example": "A bad artifact signed with a valid key would look authentic.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "remediation",
+   "thai": "การแก้ไขเยียวยา",
+   "level": "C1",
+   "example": "Affected systems are expected to stay offline during the investigation and remediation process.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "integrity",
+   "thai": "ความสมบูรณ์ถูกต้องของข้อมูล",
+   "level": "C1",
+   "example": "The vulnerability puts both data integrity and system operations at risk.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "exfiltration",
+   "thai": "การลักลอบส่งข้อมูลออกภายนอก",
+   "level": "C2",
+   "example": "A test payment card confirmed that data exfiltration worked as intended by the attackers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "obfuscate",
+   "thai": "ทำให้สับสนหรือปกปิด",
+   "level": "C1",
+   "example": "Using proxy relays helped the attackers obfuscate the true destination endpoint.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
