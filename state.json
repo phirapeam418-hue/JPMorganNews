@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/science/2026/10/20/hpe-to-launch-ai-straight-to-the-moon/5303983",
-  "https://www.theregister.com/cyber-crime/2026/10/20/password1-and-a-forgotten-test-account-land-welsh-outfits-in-hot-water/5304139",
-  "https://mistral.ai/news/voxtral-3/",
-  "https://www.theregister.com/systems/2026/10/20/tens-of-thousands-of-nvidia-gpus-sit-idle-in-metas-prometheus-supercluster-just-waiting-for-a-failure/5304269",
-  "https://blog.cloudflare.com/emudhra-certificate-compromise/",
-  "https://permit.petercai.com/",
-  "https://stevekrouse.com/ends",
-  "https://github.com/google-pytorch/torch_tpu",
-  "https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md",
-  "https://teddysvoronos.com/2026-10-19-apple-broke-an-essential-presentation-feature-of-ipads/",
-  "https://prestonbyrne.com/2026/10/20/ofcom-concedes-defeat/",
   "https://www.youtube.com/watch?v=zcWkApGjyGM",
   "https://e360.yale.edu/digest/deepwater-horizon-deep-sea-recovery",
   "https://emudhra.we-have-a-problem.com/",
@@ -3000,7 +2989,18 @@
   "https://www.manifold.security/blog/chicane-open-source-web-decoy",
   "https://news.ycombinator.com/item?id=50968901",
   "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-  "https://brennan.day/the-shoebox-mindset/"
+  "https://brennan.day/the-shoebox-mindset/",
+  "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "https://quin.fyi/posts/what-code-looks-like.html",
+  "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+  "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+  "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+  "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+  "https://github.com/marcoarment/flame",
+  "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+  "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+  "https://sshu.sh/",
+  "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
  ],
  "stories": [
   {
@@ -14766,9 +14766,45 @@
    "urgency": 4,
    "scale": 5,
    "credibility": 8
+  },
+  {
+   "id": 2000,
+   "ts": "2026-12-20T07:19:35.994581+07:00",
+   "title": "SSHush – a policy-aware SSH agent",
+   "link": "https://sshu.sh/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "It introduces an open-source security tool for controlling SSH key usage by AI agents and local processes, which is relevant to DevOps and system administration workflows.",
+   "summary": "SSHush is an open-source SSH agent for macOS designed to monitor and regulate which processes or AI coding agents can access SSH keys. It provides detailed prompts showing the calling process, server, and repository before approving operations via Touch ID or hardware keys.",
+   "vocab": [
+    {
+     "word": "flaky",
+     "thai": "ไม่เสถียร (ติดๆ ดับๆ เอาแน่เอานอนไม่ได้)",
+     "level": "C1",
+     "example": "Claude was asked to fix the flaky test and push."
+    },
+    {
+     "word": "pinned",
+     "thai": "ถูกตรึงไว้ (การตรึงค่าคีย์เพื่อความปลอดภัย)",
+     "level": "B2",
+     "example": "Every request shows the server checked against its pinned host key."
+    },
+    {
+     "word": "refuse",
+     "thai": "ปฏิเสธ",
+     "level": "B2",
+     "example": "Requests for anything else are refused before the key even blinks."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 7
   }
  ],
- "next_id": 2000,
+ "next_id": 2001,
  "vocab": [
   {
    "word": "payday",
