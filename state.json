@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/marketwatch/the-metric-that-matters-why-ai-data-centers-should-be-measured-in-value-not-volume/",
-  "https://www.theregister.com/public-sector/2026/10/21/mps-urge-uk-government-to-play-venture-capitalist-with-taxpayer-funded-tech/5304212",
-  "https://www.theregister.com/networks/2026/10/21/nervous-isps-replace-chrome-as-strange-consumers-of-dns-resources/5304344",
-  "https://www.joshwcomeau.com/css/interop-2027/",
-  "https://news-web.php.net/php.announce/509",
-  "https://maevyn.codes/decoherence",
-  "https://www.quantamagazine.org/in-hilbert-space-all-things-are-quantumly-possible-20260826/",
-  "https://mariusbancila.ro/blog/2026/10/18/composite-objects-and-cpp26-the-stdpolymorphic-type/",
-  "https://beyondloom.com/blog/fouryearsdecker.html",
-  "https://www.dorchester3d.com/printing/blog/2020/11/zx-spectrum-next-laptop-version-2",
-  "https://github.com/timriker/bzo",
   "https://arstechnica.com/security/2026/10/php-maintainers-tell-web-devs-to-prepare-themselves-for-critical-security-patches/",
   "https://www.datacenterdynamics.com/en/news/water-harvesting-firm-aquaria-launches-pilot-for-modular-onsite-water-supply-system-for-data-center-sector/",
   "https://www.datacenterdynamics.com/en/news/amazon-withdraws-application-for-data-center-campus-at-gwu-site-in-ashburn-virginia/",
@@ -3000,123 +2989,20 @@
   "https://www.youtube.com/watch?v=t78lDbjub_c",
   "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
   "https://newsletter.kentbeck.com/p/human-need-beauty",
-  "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+  "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+  "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "https://github.com/deepseek-ai/3fs",
+  "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "https://news.ycombinator.com/item?id=50977627",
+  "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+  "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "https://github.com/wojfil/iskierka",
+  "https://luxir.org/",
+  "https://octopus-os.si/experiments/silent-earth/",
+  "https://loderunner2099.techpique.com",
+  "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
  ],
  "stories": [
-  {
-   "id": 1688,
-   "ts": "2026-12-07T01:25:30.400251+07:00",
-   "title": "Why every CFO in the data center industry is suddenly worried about energy",
-   "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Analysis of data center power constraints and grid interconnection queues directly affects long-term infrastructure planning and facility energization.",
-   "summary": "Data center operators are facing severe grid interconnection delays and project roadblocks that threaten investment returns. CFOs must now prioritize power availability as a core financial risk rather than treating it as a secondary facility issue.",
-   "vocab": [
-    {
-     "word": "intrinsic",
-     "thai": "ที่อยู่ภายใน, โดยเนื้อแท้",
-     "level": "C1",
-     "example": "While every CFO understands the intrinsic value of energy, few truly understand the immense challenges it creates."
-    },
-    {
-     "word": "interconnection",
-     "thai": "การเชื่อมต่อโครงข่ายเข้าด้วยกัน",
-     "level": "B2",
-     "example": "Grid interconnection queues are lengthening, often now measured in years rather than months."
-    },
-    {
-     "word": "underwriting",
-     "thai": "การประเมินและยอมรับความเสี่ยงทางการเงิน",
-     "level": "C2",
-     "example": "Queue timing and regulatory approvals carry costs that force more conservative underwriting."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1151,
-   "sent_ts": "2026-12-07T16:43:57.064329+07:00"
-  },
-  {
-   "id": 1689,
-   "ts": "2026-12-07T01:25:30.400351+07:00",
-   "title": "How fast can *you* break an elliptic curve?",
-   "link": "https://ecdlp.live/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Tracks the difficulty of breaking ECC curves relevant to TLS, SSH, and server security amid ongoing cryptographic weakness discussions.",
-   "summary": "A new live canary site tracks the operational work required to break various elliptic curve sizes using Pollard's rho algorithm. This provides visibility into real-world brute-force difficulty as industry conversations regarding curve vulnerabilities intensify.",
-   "vocab": [
-    {
-     "word": "canary",
-     "thai": "ระบบเตือนภัยล่วงหน้า",
-     "level": "B2",
-     "example": "A daily speedrun and live canary tracking how fast elliptic curves can actually be broken."
-    },
-    {
-     "word": "stepping stone",
-     "thai": "สะพานเชื่อมหรือก้าวทดสอบเบื้องต้น",
-     "level": "B2",
-     "example": "Smaller curves act as a legacy stepping stone toward larger cryptographic targets."
-    },
-    {
-     "word": "production",
-     "thai": "สภาพแวดล้อมที่ใช้งานจริง",
-     "level": "B2",
-     "example": "Curves like Ed25519 and P-256 serve as production canaries for enterprise crypto."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 7,
-   "msg_id": 1153,
-   "sent_ts": "2026-12-07T16:43:58.018540+07:00"
-  },
-  {
-   "id": 1690,
-   "ts": "2026-12-07T01:25:30.400403+07:00",
-   "title": "Mid-conversation system instructions in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Relevant to DevOps and platform engineers building AI agent workflows and LLM tool integrations.",
-   "summary": "Google has updated its Gemini Interactions API to support mid-conversation system instructions without invalidating the prompt cache. This allows multi-turn agents to enforce dynamic operational rules and tool access while curbing latency and token expenses.",
-   "vocab": [
-    {
-     "word": "invalidating",
-     "thai": "ทำให้เป็นโมฆะหรือไม่ถูกต้อง",
-     "level": "C1",
-     "example": "Changing tools invalidates the prompt cache and increases cost."
-    },
-    {
-     "word": "precedence",
-     "thai": "สิทธิพิเศษในการได้รับการพิจารณาก่อนหรือความสำคัญเหนือกว่า",
-     "level": "C1",
-     "example": "It carries the same authority as your top-level prompt and takes precedence over user messages."
-    },
-    {
-     "word": "diagnostics",
-     "thai": "การตรวจหาสาเหตุหรือการวินิจฉัยปัญหา",
-     "level": "B2",
-     "example": "Recommend read-only diagnostics and do not allow further rollouts during a freeze."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1154,
-   "sent_ts": "2026-12-07T16:43:58.640722+07:00"
-  },
   {
    "id": 1691,
    "ts": "2026-12-07T08:36:29.573963+07:00",
@@ -14880,9 +14766,153 @@
    "urgency": 4,
    "scale": 8,
    "credibility": 9
+  },
+  {
+   "id": 2009,
+   "ts": "2026-12-21T05:57:53.863930+07:00",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Reports an authorization flaw in Google Gemini's push notifications exposing session titles cross-user, which is relevant to cloud/AI security posture.",
+   "summary": "A security researcher discovered an authorization bug in Google Gemini that leaked active chat titles and IDs to unauthenticated users. The flaw occurred because notifications lacked proper access checks despite containing user identifiers.",
+   "vocab": [
+    {
+     "word": "scope",
+     "thai": "ขอบเขต",
+     "level": "B2",
+     "example": "That’s where the scope of the subscription changed."
+    },
+    {
+     "word": "distinction",
+     "thai": "ความแตกต่างชัดเจน",
+     "level": "B2",
+     "example": "And that distinction ended up being pretty useful when I went back to check the fix."
+    },
+    {
+     "word": "echoing",
+     "thai": "การสะท้อนกลับ หรือส่งข้อมูลซ้ำ",
+     "level": "C1",
+     "example": "I also wanted to rule out the service just echoing something I’d sent it."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2010,
+   "ts": "2026-12-21T05:57:53.863965+07:00",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "link": "https://github.com/deepseek-ai/3fs",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Directly impacts AI infrastructure operations by presenting a high-throughput distributed filesystem tailored for model training and inference storage.",
+   "summary": "The open-source 3FS project introduced a high-performance distributed filesystem optimized for large-scale AI training and inference. It utilizes modern NVMe SSDs and RDMA networks to sustain terabytes per second of throughput for checkpointing and KV caching.",
+   "vocab": [
+    {
+     "word": "throughput",
+     "thai": "ปริมาณงานที่ประมวลผลได้ต่อหนึ่งหน่วยเวลา",
+     "level": "C1",
+     "example": "Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes."
+    },
+    {
+     "word": "bursts",
+     "thai": "พุ่งสูงขึ้นอย่างรวดเร็วในช่วงสั้นๆ",
+     "level": "B2",
+     "example": "Every 20 minutes, write bandwidth bursts to around 3 TiB/s for about 6 seconds during checkpoint writes."
+    },
+    {
+     "word": "redundant",
+     "thai": "ซ้ำซ้อนหรือไม่จำเป็น",
+     "level": "B2",
+     "example": "It avoids redundant computations by caching key and value vectors."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2011,
+   "ts": "2026-12-21T05:57:53.863984+07:00",
+   "title": "Mistral 5 Architecture Notes",
+   "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Explains architectural innovations of new frontier AI models that influence infrastructure memory and compute efficiency.",
+   "summary": "Mistral and NVIDIA released new Mistral 5 models featuring a hybrid architecture that blends multi-query attention with linear attention. The technical design minimizes memory usage and optimizes KV cache handling across very long context windows.",
+   "vocab": [
+    {
+     "word": "tweaks",
+     "thai": "การปรับแต่งเล็กน้อยเพื่อเพิ่มประสิทธิภาพ",
+     "level": "C1",
+     "example": "There are a few interesting tweaks to the model architecture."
+    },
+    {
+     "word": "partnership",
+     "thai": "ความเป็นหุ้นส่วนหรือความร่วมมือ",
+     "level": "B2",
+     "example": "The model was pre-trained in partnership between the teams."
+    },
+    {
+     "word": "sparse",
+     "thai": "เบาบาง หรือกระจัดกระจาย",
+     "level": "C1",
+     "example": "In addition, they borrowed the sparse part from DeepSeek Sparse Attention."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2012,
+   "ts": "2026-12-21T05:57:53.864026+07:00",
+   "title": "A 17 year old macOS bug",
+   "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Discusses CI/CD runner environments, intermediate CA compromises, and an operating system level file flag bug affecting tools.",
+   "summary": "Developers configuring CI/CD security encountered a long-standing macOS bug that makes compressed files appear empty when altering file flags. The issue arose while patching runner images in response to a widespread intermediate certificate authority compromise.",
+   "vocab": [
+    {
+     "word": "detour",
+     "thai": "การเบี่ยงเบนออกนอกเส้นทางหรือนอกประเด็น",
+     "level": "B2",
+     "example": "We first need to go on a bit of a detour."
+    },
+    {
+     "word": "orchestrated",
+     "thai": "ถูกจัดการหรือประสานงานอย่างเป็นระบบ",
+     "level": "C1",
+     "example": "Our CI/CD runners are orchestrated through GitHub Actions."
+    },
+    {
+     "word": "intervention",
+     "thai": "การแทรกแซงหรือการเข้าจัดการ",
+     "level": "B2",
+     "example": "Windows performs these updates without requiring a reboot or any other intervention."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
   }
  ],
- "next_id": 2009,
+ "next_id": 2013,
  "vocab": [
   {
    "word": "penetrate",
@@ -20094,7 +20124,7 @@
  },
  "fail": {
   "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 1
+  "https://www.theregister.com/headlines.atom": 0
  },
  "level": "B2",
  "answers": []
