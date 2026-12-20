@@ -3004,120 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1682,
-   "ts": "2026-12-06T08:21:01.702268+07:00",
-   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-   "link": "https://dreamstation.systems/personal/dkimdebian.html",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Reveals that top domains still publish predictable Debian keys in DKIM DNS records, exposing email infrastructure to spoofing.",
-   "summary": "A security scan found that nearly one hundred top internet domains still use predictable cryptographic keys generated during a 2008 Debian OpenSSL flaw. This persistent misconfiguration allows malicious actors to forge validly signed emails for those organizations.",
-   "vocab": [
-    {
-     "word": "entropy",
-     "thai": "ความไม่แน่นอนหรือความสุ่มของข้อมูล",
-     "level": "C1",
-     "example": "Most of the entropy powering the random number generator was not being fed into the pool."
-    },
-    {
-     "word": "enumerate",
-     "thai": "ระบุหรือแจกแจงทีละรายการ",
-     "level": "C1",
-     "example": "Every possible key was quickly enumerated once the bug became public."
-    },
-    {
-     "word": "forge",
-     "thai": "ปลอมแปลง",
-     "level": "B2",
-     "example": "Attackers can easily forge mail that appears validly signed for the domain."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 8,
-   "msg_id": 1134,
-   "sent_ts": "2026-12-06T15:45:20.901194+07:00"
-  },
-  {
-   "id": 1683,
-   "ts": "2026-12-06T08:21:17.644821+07:00",
-   "title": "Cryptography rumors are getting more specific",
-   "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Provides specific technical context on recent elliptic curve cryptography concerns affecting infrastructure key security.",
-   "summary": "Recent cryptography rumors suggest a new theoretical attack reduces 256-bit elliptic curve security from 128 bits down to 85 bits. Although mounting such an attack remains prohibitively expensive, it reinforces recommendations to transition to 384-bit curves.",
-   "vocab": [
-    {
-     "word": "colloquial",
-     "thai": "เชิงภาษาพูดหรือไม่เป็นทางการ",
-     "level": "C1",
-     "example": "This is a huge difference, but it wouldn't mean that ECC is 'broken' in the colloquial sense."
-    },
-    {
-     "word": "computation",
-     "thai": "การคำนวณ",
-     "level": "B2",
-     "example": "An attack would take as much computation as breaking AES with a key x bits long."
-    },
-    {
-     "word": "logarithmic",
-     "thai": "เชิงลอการิทึม",
-     "level": "C1",
-     "example": "Attacking a key with x + 1 bits takes twice as much effort, so bits of security is a logarithmic scale."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 9,
-   "credibility": 5,
-   "msg_id": 1135,
-   "sent_ts": "2026-12-06T15:45:21.379176+07:00"
-  },
-  {
-   "id": 1684,
-   "ts": "2026-12-06T08:21:17.644903+07:00",
-   "title": "An unprecedented El Niño is making a bad climate situation worse",
-   "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-   "source": "Ars Technica",
-   "score": 6,
-   "watch": false,
-   "reason": "General global weather patterns that have macro implications for cooling and grid stress, but lack direct operational specifics.",
-   "summary": "The World Meteorological Organization warned that an unprecedented 'super' El Niño will prolong extreme weather and record global temperatures into 2027. Climatologists reported that recent global temperature anomalies have shattered previous historical records.",
-   "vocab": [
-    {
-     "word": "anomaly",
-     "thai": "ความผิดปกติหรือค่าที่เบี่ยงเบนจากมาตรฐาน",
-     "level": "C1",
-     "example": "Copernicus data shows November beats the previous highest anomaly by more than one-quarter of a degree."
-    },
-    {
-     "word": "enshrined",
-     "thai": "ที่ถูกบรรจุไว้อย่างมั่นคง",
-     "level": "C1",
-     "example": "Hausfather noted that temperatures don't mean the world surpassed the goal enshrined in the Paris Agreement."
-    },
-    {
-     "word": "superlatives",
-     "thai": "คำสรรเสริญหรือคำชมขั้นสูงสุด",
-     "level": "C2",
-     "example": "It is quite clear that we are running out of superlatives for this event."
-    }
-   ],
-   "status": "sent",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 1136,
-   "sent_ts": "2026-12-06T15:45:21.925254+07:00"
-  },
-  {
    "id": 1685,
    "ts": "2026-12-06T16:39:54.025205+07:00",
    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
@@ -14543,11 +14429,13 @@
      "example": "Compute multipliers also compound, meaning multiple improvements multiply their effects."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1381,
+   "sent_ts": "2026-12-20T13:08:11.471301+07:00"
   },
   {
    "id": 1994,
@@ -14579,11 +14467,13 @@
      "example": "European regulators have said that refusing should be as easy as accepting."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 3,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1382,
+   "sent_ts": "2026-12-20T13:08:11.925769+07:00"
   },
   {
    "id": 1995,
@@ -14653,11 +14543,13 @@
      "example": "Rethinking these systems is also required for retrofitted facilities."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1386,
+   "sent_ts": "2026-12-20T13:08:13.783371+07:00"
   },
   {
    "id": 1997,
@@ -14689,11 +14581,13 @@
      "example": "Tariffs and capricious policies are not great for international business."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1383,
+   "sent_ts": "2026-12-20T13:08:12.387400+07:00"
   },
   {
    "id": 1998,
@@ -14725,11 +14619,13 @@
      "example": "The agency chose not to simply repeal the framework entirely."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 3,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1384,
+   "sent_ts": "2026-12-20T13:08:12.841044+07:00"
   },
   {
    "id": 1999,
@@ -14761,11 +14657,13 @@
      "example": "Chicane can show the agent a fake page with fictional records."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1385,
+   "sent_ts": "2026-12-20T13:08:13.318405+07:00"
   },
   {
    "id": 2000,
@@ -14797,155 +14695,17 @@
      "example": "Requests for anything else are refused before the key even blinks."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1387,
+   "sent_ts": "2026-12-20T13:08:14.239229+07:00"
   }
  ],
  "next_id": 2001,
  "vocab": [
-  {
-   "word": "payday",
-   "thai": "วันจ่ายเงินเดือน",
-   "level": "B2",
-   "example": "Lloyds and Bank of Scotland apps fall over on payday.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "transaction",
-   "thai": "ธุรกรรม",
-   "level": "B2",
-   "example": "Customers could not complete their banking transactions during the outage.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unexpected",
-   "thai": "ที่ไม่ได้คาดคิด",
-   "level": "B2",
-   "example": "An unexpected server error caused the mobile banking apps to crash.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "operator",
-   "thai": "ผู้ให้บริการ, ผู้ควบคุม",
-   "level": "B2",
-   "example": "AI boom leaves network operators waiting up to 18 months for kit.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "equipment",
-   "thai": "อุปกรณ์",
-   "level": "B2",
-   "example": "Network operators are experiencing long delivery delays for networking equipment.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "demand",
-   "thai": "ความต้องการ",
-   "level": "B2",
-   "example": "High infrastructure demand has strained global hardware supply chains.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "technician",
-   "thai": "ช่างเทคนิค",
-   "level": "B2",
-   "example": "British social security system techies yank services offline.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "incident",
-   "thai": "เหตุการณ์",
-   "level": "B2",
-   "example": "Services were taken offline following an unexpected cyber incident.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "schedule",
-   "thai": "กำหนดการ",
-   "level": "B2",
-   "example": "Pensioners were assured that their payments remain on schedule.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "flagship",
-   "thai": "เรือธง, สำคัญที่สุด",
-   "level": "B2",
-   "example": "Galaxy Digital has filed to develop another building at its flagship campus in Texas.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "greenfield",
-   "thai": "โครงการพัฒนาใหม่บนพื้นที่ว่าง",
-   "level": "C1",
-   "example": "Greenfield development is underway on the 260MW of the Phase II build.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "harnessing",
-   "thai": "การใช้ประโยชน์, การควบคุม",
-   "level": "B2",
-   "example": "By harnessing the power of AI, we're delivering faster speeds.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "successive",
-   "thai": "ที่ต่อเนื่องกัน",
-   "level": "B2",
-   "example": "BT's deployment shows how successive software enhancements can improve network performance.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "collaboration",
-   "thai": "การร่วมมือกัน",
-   "level": "B2",
-   "example": "The tie-up follows a collaboration with Ericsson on EE's Advanced RAN Coordination technology.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "petition",
    "thai": "คำร้อง, การล่ารายชื่อ",
@@ -19801,6 +19561,146 @@
    "thai": "แบบผสมผสาน",
    "level": "B2",
    "example": "Each algorithm is a hybrid pairing a post-quantum method with a classical one.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "under wraps",
+   "thai": "เป็นความลับ/ปิดบังไว้",
+   "level": "B2",
+   "example": "When such algorithms are discovered, they’re hard to keep under wraps.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "consent",
+   "thai": "ความยินยอม",
+   "level": "B2",
+   "example": "Under EU law, a website needs the visitor's consent before it stores cookies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "identifier",
+   "thai": "ตัวระบุเอกลักษณ์",
+   "level": "B2",
+   "example": "A website needs consent before it stores or reads cookies and similar identifiers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "refusing",
+   "thai": "การปฏิเสธ",
+   "level": "B2",
+   "example": "European regulators have said that refusing should be as easy as accepting.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stringent",
+   "thai": "เข้มงวดหรือเคร่งครัดมาก",
+   "level": "C1",
+   "example": "The administration aims to cement standards that are much less stringent than earlier drafts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "repeal",
+   "thai": "ยกเลิกหรือเพิกถอนกฎหมาย",
+   "level": "C1",
+   "example": "The agency chose not to simply repeal the framework entirely.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "decoy",
+   "thai": "สิ่งล่อหลอกหรือเป้าหมายจำลอง",
+   "level": "B2",
+   "example": "Chicane slows attackers down by giving their agents convincing decoys to explore.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "probing",
+   "thai": "การตรวจค้นหรือสำรวจเจาะลึก",
+   "level": "C1",
+   "example": "The agents can fan out across a site, probing different parts of it at the same time.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "fictional",
+   "thai": "ที่ถูกแต่งขึ้นหรือไม่มีอยู่จริง",
+   "level": "B2",
+   "example": "Chicane can show the agent a fake page with fictional records.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "constraints",
+   "thai": "ข้อจำกัด",
+   "level": "B2",
+   "example": "Operators have to work within the constraints of the existing footprint and dimensions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "retrofitted",
+   "thai": "ดัดแปลงปรับปรุงเพื่อติดตั้งระบบใหม่",
+   "level": "C1",
+   "example": "Rethinking these systems is also required for retrofitted facilities.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "flaky",
+   "thai": "ไม่เสถียร (ติดๆ ดับๆ เอาแน่เอานอนไม่ได้)",
+   "level": "C1",
+   "example": "Claude was asked to fix the flaky test and push.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "pinned",
+   "thai": "ถูกตรึงไว้ (การตรึงค่าคีย์เพื่อความปลอดภัย)",
+   "level": "B2",
+   "example": "Every request shows the server checked against its pinned host key.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "refuse",
+   "thai": "ปฏิเสธ",
+   "level": "B2",
+   "example": "Requests for anything else are refused before the key even blinks.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
