@@ -14949,7 +14949,7 @@
    "thai": "สถานที่ / อาคารปฏิบัติการ",
    "level": "B2",
    "example": "The company submitted filings to develop two new facilities.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16289,7 +16289,7 @@
    "thai": "กำหนดหรือแต่งตั้งอย่างเป็นทางการ",
    "level": "B2",
    "example": "The nine designated GX data center regions cover ten sites across Hokkaido, Akita, and other prefectures.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18369,7 +18369,7 @@
    "thai": "อัตรากำไร",
    "level": "B2",
    "example": "Non-GAAP operating income grew 39 percent to $9.3 billion with a margin of 42 percent.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18709,7 +18709,7 @@
    "thai": "งานช่างฝีมือเฉพาะทาง",
    "level": "B2",
    "example": "Construction will generate over one million hours of work for electricians and other trades.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18959,7 +18959,7 @@
    "thai": "ความผิดปกติ",
    "level": "C1",
    "example": "Protection systems can rely on network-layer signals such as anomalies in packet headers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19891,26 +19891,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6115967140978754723": {
-   "word": "tiresome",
-   "correct": 0
-  },
-  "6115967140978754725": {
-   "word": "timetable",
-   "correct": 2
-  },
-  "6115967140978754726": {
-   "word": "haul",
-   "correct": 3
-  },
-  "6115967140978754727": {
-   "word": "boundary",
-   "correct": 0
-  },
-  "6115967140978754728": {
-   "word": "implemented",
-   "correct": 2
-  },
   "6115924784011280959": {
    "word": "overlay",
    "correct": 0
@@ -20089,6 +20069,26 @@
   },
   "6141164468563870529": {
    "word": "lateral",
+   "correct": 3
+  },
+  "6143266365428990892": {
+   "word": "trades",
+   "correct": 0
+  },
+  "6143266365428990893": {
+   "word": "facility",
+   "correct": 2
+  },
+  "6143266365428990894": {
+   "word": "margin",
+   "correct": 0
+  },
+  "6143266365428990895": {
+   "word": "designate",
+   "correct": 2
+  },
+  "6143266365428990896": {
+   "word": "anomaly",
    "correct": 3
   }
  },
