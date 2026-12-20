@@ -1,21 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://arstechnica.com/space/2026/10/spacex-and-tesla-into-a-single-company-has-a-lot-of-merit-musk-says/",
-  "https://arstechnica.com/health/2026/10/cops-raid-office-of-rfk-jr-allies-planning-unethical-vaccine-trial-on-babies/",
-  "https://arstechnica.com/gaming/2026/10/report-microsofts-project-helix-planned-for-2028-at-1200-to-1800-price/",
-  "https://arstechnica.com/gadgets/2026/10/justwatch-which-tackles-streaming-fragmentation-launches-own-streaming-service/",
-  "https://arstechnica.com/tech-policy/2026/10/meta-drops-the-word-train-from-its-commercial-tos-after-ai-backlash/",
-  "https://arstechnica.com/google/2026/10/geminis-personal-intelligence-is-coming-to-cars/",
-  "https://arstechnica.com/gadgets/2026/10/openbsd-8-0-lands-with-intel-arc-graphics-support/",
-  "https://arstechnica.com/security/2026/10/the-internet-goes-on-high-alert-after-discovery-of-8-compromised-tls-certs/",
-  "https://arstechnica.com/tech-policy/2026/10/tp-link-tries-to-appease-trump-admin-with-pledge-to-assemble-routers-in-us/",
-  "https://arstechnica.com/space/2026/10/does-anyone-actually-want-to-win-the-medium-lift-race-in-the-united-states/",
-  "https://www.theregister.com/security/2026/10/20/indian-certification-authority-emudhras-private-keys-compromised-one-of-them-was-the-number-4/5304312",
-  "https://www.theregister.com/cyber-crime/2026/10/20/auto-tech-startup-claims-it-traced-hack-attempt-back-to-rivals-ip-address/5304281",
-  "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-  "https://www.newyorker.com/magazine/2026/10/19/were-learning-to-live-with-waymos-its-going-weird",
-  "https://www.thebeliever.net/the-other-epidemic/",
   "https://unsung.aresluna.org/good-type-against-all-odds/",
   "https://arstechnica.com/gadgets/2026/10/ukraines-drone-rescue-of-wounded-soldier-puts-much-touted-idea-into-practice/",
   "https://arstechnica.com/science/2026/10/quantum-error-correction-goes-well-beyond-breakeven/",
@@ -3000,121 +2985,24 @@
   "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
   "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
   "https://github.com/gianklug/esp-dect",
-  "https://www.daniellitt.com/research-preview/"
+  "https://www.daniellitt.com/research-preview/",
+  "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
+  "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+  "https://github.com/LEXUGE/robotic",
+  "https://news.ycombinator.com/item?id=50975131",
+  "https://colinhacks.com/essays/typescript-content-mappers",
+  "https://www.dcaulfield.com/memorisation-chatgpt",
+  "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+  "https://news.ycombinator.com/item?id=50929628",
+  "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+  "https://mightycamera.com/pro",
+  "https://github.com/jordanful/supergif",
+  "https://windigoproductions.itch.io/rome-rise-and-fall",
+  "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+  "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
  ],
  "stories": [
-  {
-   "id": 1685,
-   "ts": "2026-12-06T16:39:54.025205+07:00",
-   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "OpenSSH is critical server infrastructure software, and adding post-quantum composite keys prepares systems for upcoming cryptographic standards.",
-   "summary": "OpenSSH has committed support for a composite ML-DSA 87 and ECDSA P-384 key type in ssh-keygen. This helps administrators test and adopt post-quantum hybrid keys for secure server administration.",
-   "vocab": [
-    {
-     "word": "composite",
-     "thai": "ที่ประกอบขึ้นจากหลายส่วน",
-     "level": "B2",
-     "example": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384."
-    },
-    {
-     "word": "fatal",
-     "thai": "ร้ายแรงถึงขั้นทำให้ระบบล้มเหลว",
-     "level": "B2",
-     "example": "The program returned a fatal error when an invalid key type was selected."
-    },
-    {
-     "word": "usage",
-     "thai": "วิธีใช้, คำแนะนำการใช้งาน",
-     "level": "B2",
-     "example": "The utility prints the standard usage command when run with incorrect parameters."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1150,
-   "sent_ts": "2026-12-07T16:43:56.586843+07:00"
-  },
-  {
-   "id": 1686,
-   "ts": "2026-12-06T16:39:54.025252+07:00",
-   "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
-   "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Hardware CPU execution bugs affecting multithreading can cause performance degradation or system stalls in server and workstation fleets.",
-   "summary": "Intel confirmed an unfixable hardware flaw in several CPU generations that causes one logical thread to delay another sharing the same physical core. While Intel will not revise the silicon, motherboard firmware updates may help mitigate the issue.",
-   "vocab": [
-    {
-     "word": "erratum",
-     "thai": "ข้อผิดพลาดที่ระบุไว้ในเอกสารทางเทคนิค",
-     "level": "C2",
-     "example": "Intel marks the erratum as 'No Fix' for silicon."
-    },
-    {
-     "word": "mitigate",
-     "thai": "บรรเทา, ลดความรุนแรง",
-     "level": "B2",
-     "example": "Motherboard firmware updates may mitigate the problem."
-    },
-    {
-     "word": "negligible",
-     "thai": "เล็กน้อยมากจนไม่สำคัญ",
-     "level": "C1",
-     "example": "Some argue the real-world performance impact is negligible for most users."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1140,
-   "sent_ts": "2026-12-06T16:39:54.621634+07:00"
-  },
-  {
-   "id": 1687,
-   "ts": "2026-12-06T16:39:54.621793+07:00",
-   "title": "Minisign 2 Is Here",
-   "link": "https://00f.net/2026/12/04/minisign2/",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "Release of a file-signing tool version relevant to release engineering and DevOps pipeline verification, but not critical core infrastructure.",
-   "summary": "The creator of Minisign announced Minisign 2 to address future needs for software signing and post-quantum security. The lightweight tool remains widely used in certain open-source release pipelines.",
-   "vocab": [
-    {
-     "word": "viable",
-     "thai": "ที่ใช้การได้จริง",
-     "level": "B2",
-     "example": "PGP was the only viable option at the time."
-    },
-    {
-     "word": "payload",
-     "thai": "ข้อมูลหลักที่ส่งหรือประมวลผล",
-     "level": "B2",
-     "example": "It let you attach signed, human-readable data to the payload."
-    },
-    {
-     "word": "unforgeable",
-     "thai": "ไม่สามารถปลอมแปลงได้",
-     "level": "C1",
-     "example": "An unforgeable timestamp is bound directly to the signature."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 9
-  },
   {
    "id": 1688,
    "ts": "2026-12-07T01:25:30.400251+07:00",
@@ -14738,40 +14626,264 @@
    "urgency": 3,
    "scale": 7,
    "credibility": 8
+  },
+  {
+   "id": 2002,
+   "ts": "2026-12-20T20:56:38.091011+07:00",
+   "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+   "link": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "The article directly addresses high-density rack power demands and cooling challenges shaping modern data center design.",
+   "summary": "Data center operators face severe challenges designing long-term facilities as AI technology rapidly alters rack power densities and cooling needs. Infrastructure teams must plan for rack demands reaching 150kW and adopt liquid cooling to keep facility designs viable.",
+   "vocab": [
+    {
+     "word": "premise",
+     "thai": "สมมติฐาน",
+     "level": "B2",
+     "example": "So are we designing these facilities according to a flawed premise?"
+    },
+    {
+     "word": "accommodate",
+     "thai": "รองรับ",
+     "level": "B2",
+     "example": "Infrastructure conceived for one generation may need modifications to accommodate the next."
+    },
+    {
+     "word": "mainstream",
+     "thai": "ที่เป็นกระแสหลัก",
+     "level": "B2",
+     "example": "Liquid cooling is becoming a mainstream requirement for high-density computing."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1389,
+   "sent_ts": "2026-12-20T20:56:38.711477+07:00"
+  },
+  {
+   "id": 2003,
+   "ts": "2026-12-20T20:56:38.711670+07:00",
+   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+   "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "This news digest covers hardware supply issues, stolen GPUs, and industrial malware impacting server operations.",
+   "summary": "A tech news roundup reports on AI hardware supply constraints and high-profile thefts of server components. It also covers industrial malware threats and ongoing software security incidents affecting public services.",
+   "vocab": [
+    {
+     "word": "syndicate",
+     "thai": "องค์กรอาชญากรรม",
+     "level": "C1",
+     "example": "A sophisticated criminal syndicate is believed to be behind the hardware theft."
+    },
+    {
+     "word": "pounce",
+     "thai": "จู่โจมอย่างรวดเร็ว",
+     "level": "C1",
+     "example": "Attackers will soon only need an hour to pounce."
+    },
+    {
+     "word": "capricious",
+     "thai": "ที่เปลี่ยนแปลงง่าย",
+     "level": "C2",
+     "example": "Maybe tariffs and capricious policies are not great for business."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2004,
+   "ts": "2026-12-20T20:56:38.711694+07:00",
+   "title": "Block Anthropic traffic from your websites",
+   "link": "https://github.com/LEXUGE/robotic",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Provides practical firewall and Cloudflare configurations for network engineers to block Anthropic web crawlers and IP ranges.",
+   "summary": "Developers released open-source firewall configurations to block IP ranges and crawlers operated by Anthropic. The initiative responds to Anthropic restricting public AI research access while maintaining internal research capabilities.",
+   "vocab": [
+    {
+     "word": "persistence",
+     "thai": "การบันทึกค่าอย่างถาวร",
+     "level": "C1",
+     "example": "For persistence, copy the file to your firewall configuration directory."
+    },
+    {
+     "word": "explicit",
+     "thai": "อย่างชัดเจน",
+     "level": "B2",
+     "example": "Remove withdrawn addresses explicitly when refreshing the network list."
+    },
+    {
+     "word": "render",
+     "thai": "ประมวลผลแสดงผล",
+     "level": "C1",
+     "example": "Use the render flag to regenerate rules from local data without fetching."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2005,
+   "ts": "2026-12-20T20:56:38.711725+07:00",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "link": "https://colinhacks.com/essays/typescript-content-mappers",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Announces a major plugin architectural change in TypeScript that benefits developer tooling, though less relevant to physical IT infrastructure.",
+   "summary": "TypeScript 7.1 introduces Content Mappers, allowing developers to import non-TypeScript files like SQL or TOML directly with full type checks. This first-party compiler plugin feature eliminates complex language server workarounds.",
+   "vocab": [
+    {
+     "word": "workaround",
+     "thai": "วิธีการแก้ไขชั่วคราว",
+     "level": "B2",
+     "example": "For ten years, developers relied on complex workarounds to import non-code files."
+    },
+    {
+     "word": "vanilla",
+     "thai": "แบบดั้งเดิมมาตรฐาน",
+     "level": "B2",
+     "example": "The code compiles seamlessly using vanilla TypeScript."
+    },
+    {
+     "word": "signature",
+     "thai": "รูปแบบโครงสร้างข้อมูล",
+     "level": "B2",
+     "example": "Hover over any variable to inspect its complete type signature."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2006,
+   "ts": "2026-12-20T20:56:38.711754+07:00",
+   "title": "40C3 – Schedule Calendar",
+   "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "A schedule listing for a security conference containing no technical operational news.",
+   "summary": "The schedule for the upcoming 40C3 Chaos Communication Congress has been published online. The event features numerous talks covering cybersecurity, technology policy, and digital rights.",
+   "vocab": [
+    {
+     "word": "malpractice",
+     "thai": "การประพฤติผิดในวิชาชีพ",
+     "level": "C2",
+     "example": "Speakers presented research on systemic issues and software malpractice."
+    },
+    {
+     "word": "refusal",
+     "thai": "การปฏิเสธ",
+     "level": "C1",
+     "example": "The artist collective named Total Refusal participated in the congress."
+    },
+    {
+     "word": "session",
+     "thai": "การประชุม",
+     "level": "B2",
+     "example": "Attendees can view the schedule to plan which session to join."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 2007,
+   "ts": "2026-12-20T20:58:17.048544+07:00",
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Cloudflare's blocking behavior affects edge network traffic, proxy configurations, and privacy enforcement for web applications.",
+   "summary": "Cloudflare is reportedly blocking web traffic from visitors who attempt to disable or evade browser fingerprinting techniques. This move impacts privacy-conscious users and network operators managing edge security policies.",
+   "vocab": [
+    {
+     "word": "fingerprinted",
+     "thai": "ถูกระบุพฤติกรรมหรือลายนิ้วมือดิจิทัล",
+     "level": "C1",
+     "example": "Systems detect browser details to ensure users can be accurately fingerprinted."
+    },
+    {
+     "word": "blocking",
+     "thai": "การปิดกั้นการเข้าถึง",
+     "level": "B2",
+     "example": "Automated traffic blocking affects users who alter default browser headers."
+    },
+    {
+     "word": "tracking",
+     "thai": "การติดตามข้อมูลพฤติกรรม",
+     "level": "B2",
+     "example": "Many users try to block online tracking to protect their personal privacy."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 7
+  },
+  {
+   "id": 2008,
+   "ts": "2026-12-20T20:58:17.048592+07:00",
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Extreme global weather events and heatwaves put severe pressure on data center cooling systems and regional power grid reliability.",
+   "summary": "Global surface temperatures crossed critical warming thresholds in late 2026, fueling unprecedented heatwaves and severe weather disasters worldwide. Climate scientists emphasize that long-term warming trends played a key role alongside weather phenomena like El Niño.",
+   "vocab": [
+    {
+     "word": "threshold",
+     "thai": "ระดับเกณฑ์หรือจุดเปลี่ยนสำคัญ",
+     "level": "B2",
+     "example": "Average global temperatures crossed a critical warming threshold in 2026."
+    },
+    {
+     "word": "catastrophic",
+     "thai": "ที่ก่อให้เกิดภัยพิบัติร้ายแรง",
+     "level": "C1",
+     "example": "The ice melt triggered catastrophic flash floods across mountain valleys."
+    },
+    {
+     "word": "instability",
+     "thai": "ความไม่มั่นคงหรือความไม่เสถียร",
+     "level": "C1",
+     "example": "Rising temperatures contribute to glacier instability in high-altitude zones."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 8,
+   "credibility": 9
   }
  ],
- "next_id": 2002,
+ "next_id": 2009,
  "vocab": [
-  {
-   "word": "petition",
-   "thai": "คำร้อง, การล่ารายชื่อ",
-   "level": "B2",
-   "example": "Ministers point to project-level environmental checks as petition passes 39,000 signatures.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "environmental",
-   "thai": "เกี่ยวกับสิ่งแวดล้อม",
-   "level": "B2",
-   "example": "Ministers point to project-level environmental checks.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "dissipate",
-   "thai": "สลายตัว / กระจายออก",
-   "level": "C1",
-   "example": "Dry air removes the natural path for static electricity to dissipate safely.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "penetrate",
    "thai": "แทรกซึม / เจาะทะลุ",
@@ -19737,6 +19849,36 @@
    "thai": "ปฏิเสธ",
    "level": "B2",
    "example": "Requests for anything else are refused before the key even blinks.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "premise",
+   "thai": "สมมติฐาน",
+   "level": "B2",
+   "example": "So are we designing these facilities according to a flawed premise?",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "accommodate",
+   "thai": "รองรับ",
+   "level": "B2",
+   "example": "Infrastructure conceived for one generation may need modifications to accommodate the next.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mainstream",
+   "thai": "ที่เป็นกระแสหลัก",
+   "level": "B2",
+   "example": "Liquid cooling is becoming a mainstream requirement for high-density computing.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
