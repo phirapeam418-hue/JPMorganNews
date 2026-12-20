@@ -1,12 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.youtube.com/watch?v=zcWkApGjyGM",
-  "https://e360.yale.edu/digest/deepwater-horizon-deep-sea-recovery",
-  "https://emudhra.we-have-a-problem.com/",
-  "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
-  "https://blogs.lse.ac.uk/impactofsocialsciences/2026/10/19/academics-have-a-duty-to-defend-open-knowledge-systems-like-wikipedia/",
-  "https://www.bolkunov.com/p/on-ai-writing",
   "https://arstechnica.com/space/2026/10/spacex-and-tesla-into-a-single-company-has-a-lot-of-merit-musk-says/",
   "https://arstechnica.com/health/2026/10/cops-raid-office-of-rfk-jr-allies-planning-unethical-vaccine-trial-on-babies/",
   "https://arstechnica.com/gaming/2026/10/report-microsofts-project-helix-planned-for-2028-at-1200-to-1800-price/",
@@ -3000,7 +2994,13 @@
   "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
   "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
   "https://sshu.sh/",
-  "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+  "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+  "https://compute.cheap/models/deepseek-v4-1-flash",
+  "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+  "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+  "https://github.com/gianklug/esp-dect",
+  "https://www.daniellitt.com/research-preview/"
  ],
  "stories": [
   {
@@ -14702,9 +14702,45 @@
    "credibility": 7,
    "msg_id": 1387,
    "sent_ts": "2026-12-20T13:08:14.239229+07:00"
+  },
+  {
+   "id": 2001,
+   "ts": "2026-12-20T14:21:54.267371+07:00",
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "This detailed architectural analysis of AMD's upcoming Zen 6 server platform provides valuable planning insights for server hardware procurement.",
+   "summary": "A deep dive examines AMD's upcoming Venice server processors, detailing their dual IO die architecture and MRDIMM memory support. The platform more than doubles socket memory bandwidth over Turin, which will significantly improve memory-intensive data center workloads.",
+   "vocab": [
+    {
+     "word": "theoretical",
+     "thai": "ในทางทฤษฎี",
+     "level": "B2",
+     "example": "The server achieved bandwidth close to its theoretical limit."
+    },
+    {
+     "word": "interconnect",
+     "thai": "จุดเชื่อมต่อระหว่างระบบ / ส่วนเชื่อมโยง",
+     "level": "C1",
+     "example": "Traffic between the two dies must pass through a high-speed interconnect."
+    },
+    {
+     "word": "latency",
+     "thai": "ความหน่วงเวลาในการส่งข้อมูล",
+     "level": "C1",
+     "example": "Accessing memory across remote dies adds measurable latency to processing tasks."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 8
   }
  ],
- "next_id": 2001,
+ "next_id": 2002,
  "vocab": [
   {
    "word": "petition",
