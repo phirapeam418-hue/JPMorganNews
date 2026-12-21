@@ -14281,11 +14281,13 @@
      "example": "Accessing memory across remote dies adds measurable latency to processing tasks."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 3,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1399,
+   "sent_ts": "2026-12-21T14:08:46.691720+07:00"
   },
   {
    "id": 2002,
@@ -14355,11 +14357,13 @@
      "example": "Maybe tariffs and capricious policies are not great for business."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1400,
+   "sent_ts": "2026-12-21T14:08:47.428658+07:00"
   },
   {
    "id": 2004,
@@ -14391,11 +14395,13 @@
      "example": "Use the render flag to regenerate rules from local data without fetching."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1401,
+   "sent_ts": "2026-12-21T14:08:48.117543+07:00"
   },
   {
    "id": 2005,
@@ -14427,11 +14433,13 @@
      "example": "Hover over any variable to inspect its complete type signature."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1402,
+   "sent_ts": "2026-12-21T14:08:48.853890+07:00"
   },
   {
    "id": 2006,
@@ -14463,7 +14471,7 @@
      "example": "Attendees can view the schedule to plan which session to join."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 3,
    "scale": 5,
@@ -14499,11 +14507,13 @@
      "example": "Many users try to block online tracking to protect their personal privacy."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1397,
+   "sent_ts": "2026-12-21T14:08:45.307538+07:00"
   },
   {
    "id": 2008,
@@ -14535,11 +14545,13 @@
      "example": "Rising temperatures contribute to glacier instability in high-altitude zones."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1403,
+   "sent_ts": "2026-12-21T14:08:49.541164+07:00"
   },
   {
    "id": 2009,
@@ -14571,11 +14583,13 @@
      "example": "I also wanted to rule out the service just echoing something I’d sent it."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 2,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1404,
+   "sent_ts": "2026-12-21T14:08:50.241540+07:00"
   },
   {
    "id": 2010,
@@ -14607,7 +14621,7 @@
      "example": "It avoids redundant computations by caching key and value vectors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 3,
    "scale": 5,
@@ -14643,7 +14657,7 @@
      "example": "In addition, they borrowed the sparse part from DeepSeek Sparse Attention."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -14679,7 +14693,7 @@
      "example": "Windows performs these updates without requiring a reboot or any other intervention."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14715,7 +14729,7 @@
      "example": "The framework explicitly calls for new oversight laws in 2027."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
@@ -14751,7 +14765,7 @@
      "example": "The consequence is a growing performance divide."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 7,
@@ -14787,7 +14801,7 @@
      "example": "It reads current-loop local KV with preceding-loop memory."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -14823,195 +14837,17 @@
      "example": "Shared cloud choke points kept pushing single-event bills higher."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 9,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1398,
+   "sent_ts": "2026-12-21T14:08:45.984721+07:00"
   }
  ],
  "next_id": 2017,
  "vocab": [
-  {
-   "word": "penetrate",
-   "thai": "แทรกซึม / เจาะทะลุ",
-   "level": "B2",
-   "example": "A leaking building envelope allows outdoor weather to penetrate the structure.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sanitization",
-   "thai": "การล้างข้อมูลอย่างปลอดภัย",
-   "level": "C1",
-   "example": "Retired drives require sanitization before being moved offsite.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "auditable",
-   "thai": "ที่สามารถตรวจสอบรายละเอียดหรือบัญชีได้",
-   "level": "C1",
-   "example": "Automated in-rack erasure gives you auditable proof of data destruction.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "custody",
-   "thai": "การดูแลอารักขา",
-   "level": "C1",
-   "example": "Operators must maintain a strict chain of custody for retired storage drives.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stipulate",
-   "thai": "ระบุเงื่อนไข",
-   "level": "C1",
-   "example": "The filings stipulate that the project is privately funded on private land.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "target",
-   "thai": "ตั้งเป้าหมาย",
-   "level": "B2",
-   "example": "The company was targeting a gas-powered data center site in Texas.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "facility",
-   "thai": "สถานที่ / อาคารปฏิบัติการ",
-   "level": "B2",
-   "example": "The company submitted filings to develop two new facilities.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "tract",
-   "thai": "ผืนดิน / พื้นที่ขนาดใหญ่",
-   "level": "C1",
-   "example": "The project is slated for construction on a 444-acre tract of land.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "resumption",
-   "thai": "การกลับมาเริ่มต้นใหม่",
-   "level": "C1",
-   "example": "Permits were issued following the resumption of environmental reviews in Texas.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "footprint",
-   "thai": "ขนาดพื้นที่ให้บริการหรือดำเนินงาน",
-   "level": "B2",
-   "example": "Vodafone plans to triple the data center footprint of its subsidiary.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "limbo",
-   "thai": "สภาวะค้างคา / ความไม่แน่นอน",
-   "level": "C1",
-   "example": "The corporate acquisition is currently in limbo following a high court ruling.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "organic",
-   "thai": "ที่เติบโตจากภายในธุรกิจเอง",
-   "level": "B2",
-   "example": "Service revenue increased significantly on an organic basis.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "precaution",
-   "thai": "การป้องกันไว้ก่อน",
-   "level": "B2",
-   "example": "Government websites were taken offline as a security precaution.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "snapshot",
-   "thai": "ภาพรวมข้อมูล ณ จุดเวลาหนึ่ง",
-   "level": "B2",
-   "example": "Between the snapshot date and today, the share of outdated sites fell slightly.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "register",
-   "thai": "ปรากฏให้เห็นหรือแสดงผล",
-   "level": "B2",
-   "example": "The newest PHP version was released recently and is barely registering in usage statistics.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "intermittent",
-   "thai": "ติดๆ ดับๆ หรือเป็นระยะๆ ไม่ต่อเนื่อง",
-   "level": "C1",
-   "example": "A facility can still lose availability to an intermittent sensor connection.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "envelope",
-   "thai": "ขอบเขตหรือกรอบจำกัด",
-   "level": "C1",
-   "example": "ASHRAE TC 9.9 thermal guidelines place moisture limits inside the environmental envelope designers must hold.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "appended",
-   "thai": "ต่อท้ายหรือเพิ่มเข้าไปข้างท้าย",
-   "level": "C1",
-   "example": "The malicious program travels inside the model file itself, appended after the last tensor.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "indicators",
    "thai": "ดัชนีชี้วัดหรือสัญญาณบ่งชี้ (เช่น ภัยคุกคามทางไซเบอร์)",
@@ -19831,6 +19667,186 @@
    "wrong": 0,
    "streak": 0,
    "mastered": false
+  },
+  {
+   "word": "fingerprinted",
+   "thai": "ถูกระบุพฤติกรรมหรือลายนิ้วมือดิจิทัล",
+   "level": "C1",
+   "example": "Systems detect browser details to ensure users can be accurately fingerprinted.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "blocking",
+   "thai": "การปิดกั้นการเข้าถึง",
+   "level": "B2",
+   "example": "Automated traffic blocking affects users who alter default browser headers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tracking",
+   "thai": "การติดตามข้อมูลพฤติกรรม",
+   "level": "B2",
+   "example": "Many users try to block online tracking to protect their personal privacy.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tally",
+   "thai": "จำนวนนับหรือการบันทึกยอดรวม",
+   "level": "C1",
+   "example": "US data compromises tripled in the Identity Theft Resource Center tally.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "choke points",
+   "thai": "จุดคอขวดหรือจุดเปราะบางที่ส่งผลกระทบวงกว้าง",
+   "level": "C1",
+   "example": "Shared cloud choke points kept pushing single-event bills higher.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "theoretical",
+   "thai": "ในทางทฤษฎี",
+   "level": "B2",
+   "example": "The server achieved bandwidth close to its theoretical limit.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interconnect",
+   "thai": "จุดเชื่อมต่อระหว่างระบบ / ส่วนเชื่อมโยง",
+   "level": "C1",
+   "example": "Traffic between the two dies must pass through a high-speed interconnect.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "pounce",
+   "thai": "จู่โจมอย่างรวดเร็ว",
+   "level": "C1",
+   "example": "Attackers will soon only need an hour to pounce.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "persistence",
+   "thai": "การบันทึกค่าอย่างถาวร",
+   "level": "C1",
+   "example": "For persistence, copy the file to your firewall configuration directory.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "render",
+   "thai": "ประมวลผลแสดงผล",
+   "level": "C1",
+   "example": "Use the render flag to regenerate rules from local data without fetching.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "workaround",
+   "thai": "วิธีการแก้ไขชั่วคราว",
+   "level": "B2",
+   "example": "For ten years, developers relied on complex workarounds to import non-code files.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "vanilla",
+   "thai": "แบบดั้งเดิมมาตรฐาน",
+   "level": "B2",
+   "example": "The code compiles seamlessly using vanilla TypeScript.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "signature",
+   "thai": "รูปแบบโครงสร้างข้อมูล",
+   "level": "B2",
+   "example": "Hover over any variable to inspect its complete type signature.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "catastrophic",
+   "thai": "ที่ก่อให้เกิดภัยพิบัติร้ายแรง",
+   "level": "C1",
+   "example": "The ice melt triggered catastrophic flash floods across mountain valleys.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "instability",
+   "thai": "ความไม่มั่นคงหรือความไม่เสถียร",
+   "level": "C1",
+   "example": "Rising temperatures contribute to glacier instability in high-altitude zones.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scope",
+   "thai": "ขอบเขต",
+   "level": "B2",
+   "example": "That’s where the scope of the subscription changed.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "distinction",
+   "thai": "ความแตกต่างชัดเจน",
+   "level": "B2",
+   "example": "And that distinction ended up being pretty useful when I went back to check the fix.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "echoing",
+   "thai": "การสะท้อนกลับ หรือส่งข้อมูลซ้ำ",
+   "level": "C1",
+   "example": "I also wanted to rule out the service just echoing something I’d sent it.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
   }
  ],
  "feedback": {
@@ -20042,7 +20058,8 @@
  },
  "fail": {
   "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 0
+  "https://www.theregister.com/headlines.atom": 0,
+  "telegram": 1
  },
  "level": "B2",
  "answers": []
