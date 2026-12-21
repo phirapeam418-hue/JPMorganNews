@@ -16665,7 +16665,7 @@
    "thai": "ที่ถูกสำรองไว้",
    "level": "B2",
    "example": "Previously reserved capacity arrangements will remain in place.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17075,7 +17075,7 @@
    "thai": "เชิงภาษาพูดหรือไม่เป็นทางการ",
    "level": "C1",
    "example": "This is a huge difference, but it wouldn't mean that ECC is 'broken' in the colloquial sense.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17885,7 +17885,7 @@
    "thai": "การส่งกำลังบำรุงหรือโลจิสติกส์",
    "level": "B2",
    "example": "The security team investigated an intrusion into a global logistics provider.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18265,7 +18265,7 @@
    "thai": "การย่ายย่าอย",
    "level": "B2",
    "example": "Developers relying on the framework must plan for future migration paths.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20105,7 +20105,7 @@
    "thai": "การแทนที่",
    "level": "B2",
    "example": "Simply substituting old keys with post-quantum keys increases bandwidth costs.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20627,26 +20627,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6115924784011280959": {
-   "word": "overlay",
-   "correct": 0
-  },
-  "6115924784011280960": {
-   "word": "tract",
-   "correct": 1
-  },
-  "6115924784011280961": {
-   "word": "blueprint",
-   "correct": 2
-  },
-  "6115924784011280962": {
-   "word": "stale",
-   "correct": 2
-  },
-  "6115924784011280963": {
-   "word": "corrupts",
-   "correct": 3
-  },
   "6120708930902426869": {
    "word": "appended",
    "correct": 1
@@ -20826,6 +20806,26 @@
   "6143266365428990896": {
    "word": "anomaly",
    "correct": 3
+  },
+  "6147769965056361525": {
+   "word": "migration",
+   "correct": 3
+  },
+  "6147769965056361526": {
+   "word": "colloquial",
+   "correct": 2
+  },
+  "6147769965056361527": {
+   "word": "reserved",
+   "correct": 2
+  },
+  "6147769965056361528": {
+   "word": "substituting",
+   "correct": 0
+  },
+  "6147769965056361529": {
+   "word": "logistics",
+   "correct": 1
   }
  },
  "fail": {
