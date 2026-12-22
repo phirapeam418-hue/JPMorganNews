@@ -15706,7 +15706,7 @@
    "thai": "ขีดจำกัด, จุดเริ่มต้น",
    "level": "B2",
    "example": "Submitting information for each facility that meets the 1MW capacity threshold.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17866,7 +17866,7 @@
    "thai": "หดตัวลง หรือทำให้สั้นลง/เล็กลง",
    "level": "B2",
    "example": "OpenWrt shrinks security support window, citing its small and part-time team.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19876,7 +19876,7 @@
    "thai": "สถานะข้อมูลของระบบ",
    "level": "B2",
    "example": "Maintaining state places heavy demands on GPU memory capacity.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19976,7 +19976,7 @@
    "thai": "การเปิดรับความเสี่ยงต่อสิ่งใดสิ่งหนึ่ง",
    "level": "C1",
    "example": "Nvidia told its data center partners that they needed to reduce their exposure to Chinese customers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20086,7 +20086,7 @@
    "thai": "ยกเลิกหรือเพิกถอนกฎหมาย",
    "level": "C1",
    "example": "The agency chose not to simply repeal the framework entirely.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20648,26 +20648,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6120708930902426869": {
-   "word": "appended",
-   "correct": 1
-  },
-  "6120708930902426870": {
-   "word": "escape",
-   "correct": 3
-  },
-  "6120708930902426871": {
-   "word": "ratepayer",
-   "correct": 1
-  },
-  "6120708930902426872": {
-   "word": "regulator",
-   "correct": 2
-  },
-  "6120708930902426873": {
-   "word": "invariant",
-   "correct": 0
-  },
   "6122960730716111944": {
    "word": "operator",
    "correct": 2
@@ -20847,6 +20827,26 @@
   "6147769965056361529": {
    "word": "logistics",
    "correct": 1
+  },
+  "6150163296927351636": {
+   "word": "threshold",
+   "correct": 3
+  },
+  "6150163296927351637": {
+   "word": "shrink",
+   "correct": 0
+  },
+  "6150163296927351638": {
+   "word": "exposure",
+   "correct": 0
+  },
+  "6150163296927351639": {
+   "word": "repeal",
+   "correct": 3
+  },
+  "6150163296927351640": {
+   "word": "state",
+   "correct": 2
   }
  },
  "fail": {
