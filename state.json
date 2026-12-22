@@ -14207,7 +14207,7 @@
      "example": "A cloud partner that matches their velocity and scales seamlessly as their ambitions grow."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -14243,11 +14243,13 @@
      "example": "Commercializing and scaling advanced nuclear technology is a fundamental building block."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1415,
+   "sent_ts": "2026-12-22T14:29:22.760887+07:00"
   },
   {
    "id": 2019,
@@ -14279,7 +14281,7 @@
      "example": "We need infrastructure that makes us less vulnerable to outages and external dependencies."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 4,
@@ -14315,7 +14317,7 @@
      "example": "Particular attention will be paid to the practical application of AI."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -14351,7 +14353,7 @@
      "example": "Polar DC delivers the interdependencies between AI workloads and electrical skills."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -14387,7 +14389,7 @@
      "example": "This ended up becoming a fix to the HTML spec itself."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -14461,7 +14463,7 @@
      "example": "The new library provides a robust framework for financial analysis."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14535,11 +14537,13 @@
      "example": "Our initial hypothesis was that we would see a noticeable before-and-after effect."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 4,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1421,
+   "sent_ts": "2026-12-22T14:29:26.014585+07:00"
   },
   {
    "id": 2027,
@@ -14571,7 +14575,7 @@
      "example": "A certified kernel generated from a unified specification."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -14607,7 +14611,7 @@
      "example": "The UK launched its AI Growth Zones initiative to incentivize data center development."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -14643,7 +14647,7 @@
      "example": "Altice recently spun off its French data center assets into a new company."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
@@ -14679,11 +14683,13 @@
      "example": "The company does not disclose absolute emissions associated with customer usage."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 2,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1422,
+   "sent_ts": "2026-12-22T14:29:26.527898+07:00"
   },
   {
    "id": 2031,
@@ -14715,7 +14721,7 @@
      "example": "The company is in discussions with prospective customers."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 3,
    "scale": 5,
@@ -14751,7 +14757,7 @@
      "example": "They recommend building a single-hall proof of concept to verify data."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 2,
    "scale": 5,
@@ -14787,11 +14793,13 @@
      "example": "Even with approval, the project still faces several regulatory hurdles."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1416,
+   "sent_ts": "2026-12-22T14:29:23.383179+07:00"
   },
   {
    "id": 2034,
@@ -14808,7 +14816,7 @@
     "encompasses",
     "conundrum"
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 1,
    "scale": 6,
@@ -14829,7 +14837,7 @@
     "autonomy",
     "aligned"
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 5,
@@ -14850,7 +14858,7 @@
     "redundancy",
     "complement"
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
@@ -14871,7 +14879,7 @@
     "volatility",
     "trestle"
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -14907,11 +14915,13 @@
      "example": "Traditional storage hardware refresh cycles are becoming untenable."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1417,
+   "sent_ts": "2026-12-22T14:29:23.922693+07:00"
   },
   {
    "id": 2039,
@@ -14943,11 +14953,13 @@
      "example": "In this scenario, requests can originate from anywhere, and our current rate limit system is partitioned."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1418,
+   "sent_ts": "2026-12-22T14:29:24.436308+07:00"
   },
   {
    "id": 2040,
@@ -14979,7 +14991,7 @@
      "example": "The model was tuned to fully leverage their compute capacities."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -15015,14 +15027,16 @@
      "example": "The models showed improvements on most measures of misaligned behavior."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 8,
    "credibility": 10,
    "extra_links": [
     "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-   ]
+   ],
+   "msg_id": 1419,
+   "sent_ts": "2026-12-22T14:29:24.959807+07:00"
   },
   {
    "id": 2042,
@@ -15054,7 +15068,7 @@
      "example": "You can pull and push images from any standard container registry."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
@@ -15090,11 +15104,13 @@
      "example": "An information disclosure issue was addressed with improved state management."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 6,
    "scale": 8,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1420,
+   "sent_ts": "2026-12-22T14:29:25.489665+07:00"
   },
   {
    "id": 2044,
@@ -15126,7 +15142,7 @@
      "example": "Our models helped improve AMD's flagship GPU and CPU designs."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -15200,7 +15216,7 @@
      "example": "One reason that AI has felt so disruptive is a widespread cultural belief going back millennia."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -15236,7 +15252,7 @@
      "example": "Total US solar power installations face a growing labor shortage."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 6,
    "scale": 6,
@@ -15272,7 +15288,7 @@
      "example": "The rush to ink deals entirely omitted the competitive bidding typical of government procurement."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 5,
    "scale": 7,
@@ -15308,7 +15324,7 @@
      "example": "We have plenty of theoretical models about how these stars formed."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 2,
    "urgency": 2,
    "scale": 8,
@@ -15317,216 +15333,6 @@
  ],
  "next_id": 2050,
  "vocab": [
-  {
-   "word": "disproportionate",
-   "thai": "ที่ไม่ได้สัดส่วนกัน",
-   "level": "C1",
-   "example": "Relatively cheap kamikaze drones can inflict disproportionate economic costs on hyperscale facilities.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "munition",
-   "thai": "ยุทธภัณฑ์/อาวุธ",
-   "level": "C2",
-   "example": "The cost of the munition is extremely low compared to the massive disruption caused to cloud operations.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "thermal runaway",
-   "thai": "ภาวะความร้อนขึ้นสูงจนควบคุมไม่ได้ในระบบแบตเตอรี่",
-   "level": "C1",
-   "example": "Thermal runaway can release heat and flammable gases, damaging nearby equipment.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "deliberately",
-   "thai": "อย่างเจตนาหรือตั้งใจ",
-   "level": "B2",
-   "example": "It asks whether a deliberately initiated event spreads to neighboring equipment.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "dilution",
-   "thai": "การเจือจางหรือลดทอนความเข้มข้น",
-   "level": "C1",
-   "example": "This dynamically combines outputs from previous layers, preventing the information dilution seen in traditional residual connections.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "negligible",
-   "thai": "เล็กน้อยมากจนแทบไม่มีนัยสำคัญ",
-   "level": "C1",
-   "example": "This architectural improvement allows models to achieve the same quality up to three times faster with a negligible increase in parameters.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "degraded",
-   "thai": "เสื่อมสภาพหรือลดทอนคุณภาพลง",
-   "level": "B2",
-   "example": "The original learning signal can become severely degraded or lost by the time it reaches all layers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "catch-all",
-   "thai": "ครอบคลุมทั้งหมด (ในระบบอีเมลคือการรับอีเมลทุกชื่อที่ส่งมายังโดเมน)",
-   "level": "C1",
-   "example": "My setup was catch-all forwarding into Gmail.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "plainly",
-   "thai": "อย่างชัดเจนและตรงไปตรงมา",
-   "level": "B2",
-   "example": "Google says plainly that you can keep auto-forwarding another provider’s mail.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "alias",
-   "thai": "ชื่อแทนหรือนามแฝง (เช่น ที่อยู่อีเมลสำรอง)",
-   "level": "B2",
-   "example": "Send as will still work for aliases on a Google Workspace account.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "coercion",
-   "thai": "การบีบบังคับ",
-   "level": "C1",
-   "example": "Critics described the government's aggressive demands on the company as pure coercion.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "extortion",
-   "thai": "การกรรโชกทรัพย์หรือข่มขู่เอาผลประโยชน์",
-   "level": "C1",
-   "example": "The lawsuit alleges that the board gave in to government extortion.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "overriding",
-   "thai": "ที่สำคัญเหนือสิ่งอื่นใด",
-   "level": "C1",
-   "example": "A single overriding concern was whether private firms would provide direct cash returns to the state.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unencrypted",
-   "thai": "ที่ไม่ได้เข้ารหัส",
-   "level": "B2",
-   "example": "The researcher discovered a database that was completely unencrypted.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "artifacts",
-   "thai": "ร่องรอยหรือข้อมูลตกค้างทางดิจิทัล",
-   "level": "C1",
-   "example": "The leaked logs contained authentication artifacts and session tokens.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "whistleblower",
-   "thai": "ผู้แจ้งเบาะแสการกระทำผิด",
-   "level": "C1",
-   "example": "Legitimate whistleblower platforms use onion services to protect sensitive communications.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "diverted",
-   "thai": "ที่ถูกเบี่ยงเบนเส้นทาง/ที่ถูกยักยอก",
-   "level": "B2",
-   "example": "Prosecutors have charged eleven people, naming roughly $974 million in diverted chips and servers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scheme",
-   "thai": "แผนการฉ้อฉล/อุบาย",
-   "level": "B2",
-   "example": "The scheme moved $160 million in chips before agents caught it.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "failover",
-   "thai": "การสลับการทำงานไปยังระบบสำรองเมื่อระบบหลักมีปัญหา",
-   "level": "B2",
-   "example": "If you want failover to work well, you should use it often.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stale",
-   "thai": "เก่า, ค้าง, หมดอายุหรือไม่สามารถใช้การได้แล้ว",
-   "level": "B2",
-   "example": "Those database connections could become stale without your application realizing it.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "incorporate",
-   "thai": "รวมเข้าด้วยกันหรือนำมารวมในกระบวนการ",
-   "level": "B2",
-   "example": "These challenges become easier to address when you incorporate failover into normal operations.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "ambition",
    "thai": "ความทะเยอทะยานหรือเป้าหมายอันยิ่งใหญ่",
@@ -20312,6 +20118,216 @@
    "thai": "คลายหรือแยกไฟล์บีบอัดออกมา",
    "level": "B2",
    "example": "The script unpacks a hidden payload that downloads and runs a Windows executable.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "feasibility",
+   "thai": "ความเป็นไปได้ (ของโครงการ)",
+   "level": "B2",
+   "example": "Amazon is expected to sign a long-term agreement once the project completes feasibility studies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "meltdown",
+   "thai": "การหลอมละลายของแกนปฏิกรณ์นิวเคลียร์",
+   "level": "C1",
+   "example": "The company claims its fuel prevents a meltdown without requiring active systems.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commercializing",
+   "thai": "การทำให้เชิงพาณิชย์หรือขายสู่ตลาดได้จริง",
+   "level": "C1",
+   "example": "Commercializing and scaling advanced nuclear technology is a fundamental building block.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "setbacks",
+   "thai": "อุปสรรคหรือความล้มเหลวชั่วคราว",
+   "level": "B2",
+   "example": "The pipeline has faced several major setbacks over the past year.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "force majeure",
+   "thai": "เหตุสุดวิสัย",
+   "level": "C2",
+   "example": "Oracle sent a force majeure notice to shield itself from potential costs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hurdles",
+   "thai": "อุปสรรคหรือขวากหนาม",
+   "level": "B2",
+   "example": "Even with approval, the project still faces several regulatory hurdles.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "concomitant",
+   "thai": "สิ่งที่เกิดขึ้นควบคู่กัน",
+   "level": "C2",
+   "example": "Traditional storage refresh cycles once served as a predictable concomitant to VMware migrations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stopgap",
+   "thai": "มาตรการแก้ปัญหาชั่วคราว",
+   "level": "C1",
+   "example": "Instead, they are exploring alternative approaches to serve as immediate stopgaps.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "untenable",
+   "thai": "ไม่สามารถรักษาหรือดำเนินต่อไปได้",
+   "level": "C1",
+   "example": "Traditional storage hardware refresh cycles are becoming untenable.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "primitive",
+   "thai": "องค์ประกอบพื้นฐานในการประมวลผล",
+   "level": "C1",
+   "example": "Rate limiting is a core security primitive, preventing overuse of resources.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sliding window",
+   "thai": "อัลกอริทึมแบบเลื่อนกรอบเวลา",
+   "level": "C1",
+   "example": "It builds on the infrastructure and sliding window algorithm behind our existing rate limiting.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "partitioned",
+   "thai": "ถูกแบ่งส่วนหรือแยกการทำงาน",
+   "level": "B2",
+   "example": "In this scenario, requests can originate from anywhere, and our current rate limit system is partitioned.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "conscientious",
+   "thai": "รอบคอบและพิถีพิถัน",
+   "level": "C1",
+   "example": "It is more conscientious than earlier versions, reading sources deeply to check its work.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "misaligned",
+   "thai": "ที่ไม่สอดคล้องกับเป้าหมายหรือไม่พึงประสงค์",
+   "level": "C1",
+   "example": "The models showed improvements on most measures of misaligned behavior.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intercept",
+   "thai": "ดักจับหรือสกัดกั้น",
+   "level": "B2",
+   "example": "An attacker in a privileged network position may be able to intercept network traffic.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "endorsement",
+   "thai": "การให้การรับรองหรือสนับสนุนอย่างเป็นทางการ",
+   "level": "B2",
+   "example": "Information about products not manufactured by Apple is provided without recommendation or endorsement.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "empirical",
+   "thai": "เชิงประจักษ์",
+   "level": "C1",
+   "example": "Researchers relied on empirical data to test their initial hypotheses.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "utilization",
+   "thai": "การนำไปใช้ประโยชน์",
+   "level": "B2",
+   "example": "The relentless rise of AI utilization in scientific writing is a clear trend.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hypothesis",
+   "thai": "สมมติฐาน",
+   "level": "B2",
+   "example": "Our initial hypothesis was that we would see a noticeable before-and-after effect.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intensity",
+   "thai": "ความเข้มข้นหรือระดับความรุนแรง",
+   "level": "B2",
+   "example": "They committed to reduce the emissions intensity associated with GPU use.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "baseline",
+   "thai": "เกณฑ์มาตรฐานหรือจุดอ้างอิงเริ่มต้น",
+   "level": "B2",
+   "example": "Emissions targets were measured against a FY2023 baseline.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
