@@ -1,22 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://eliastaylor.com/noexploit/",
-  "https://www.boristhebrave.com/2026/10/18/chain-of-thought-for-humans/",
-  "https://lwn.net/Articles/1096028/",
-  "https://www.bbc.com/news/articles/cp814l80pw2o",
-  "https://openai.com/index/openai-models-google-cloud/",
-  "https://www.economist.com/business/2026/09/30/the-era-of-speedball-capitalism-has-dawned",
-  "https://arstechnica.com/tech-policy/2026/10/fcc-chair-warns-media-not-to-run-the-fake-polls-trump-keeps-complaining-about/",
-  "https://arstechnica.com/ai/2026/10/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using/",
-  "https://arstechnica.com/culture/2026/10/review-carrie-is-a-triumphant-remix-with-one-major-flaw/",
-  "https://arstechnica.com/gaming/2026/10/the-past-present-and-future-share-a-show-floor-at-pinball-expo-2026/",
-  "https://www.datacenterdynamics.com/en/news/general-compute-signs-on-to-purchase-positron-ai-hardware/",
-  "https://www.datacenterdynamics.com/en/product-news/idle-gpus-can-now-earn-their-keep-shadeform-launches-spot-to-help-providers-recoup-rising-compute-costs/",
-  "https://www.datacenterdynamics.com/en/marketwatch/when-capex-becomes-operational-performance/",
-  "https://www.theregister.com/ai-and-ml/2026/10/22/vendors-asking-forward-deployed-engineers-to-make-good-on-trillion-dollar-ai-bet/5304366",
-  "https://www.theregister.com/ai-and-ml/2026/10/22/partner-content-why-the-immediate-future-of-liquid-cooling-is-hybrid/5303795",
-  "https://www.theregister.com/security/2026/10/22/certification-authority-emudhra-defends-its-laughably-weak-private-keys/5304647",
   "https://www.theregister.com/systems/2026/10/22/ibm-ceo-says-open-weight-models-are-now-irresistibly-good-and-cheap-on-prem/5304640",
   "https://www.theregister.com/public-sector/2026/10/22/philippine-government-suspends-top-tech-official-for-alleged-misconduct/5304633",
   "https://simedw.com/2026/10/21/world-model-terminal/",
@@ -3000,7 +2984,23 @@
   "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
   "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
   "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-  "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/"
+  "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+  "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/",
+  "https://www.datacenterdynamics.com/en/magazines/the-end-of-year-review-supplement-2026/",
+  "https://www.datacenterdynamics.com/en/marketwatch/getting-800vdc-ready/",
+  "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+  "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
+  "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+  "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+  "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+  "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+  "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "https://news.ycombinator.com/item?id=51004044",
+  "https://news.ycombinator.com/item?id=51002896",
+  "https://news.ycombinator.com/item?id=51002983",
+  "https://news.ycombinator.com/item?id=51000903",
+  "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+  "https://hitogata.neocities.org/Logo"
  ],
  "stories": [
   {
@@ -15329,9 +15329,117 @@
    "urgency": 2,
    "scale": 8,
    "credibility": 8
+  },
+  {
+   "id": 2050,
+   "ts": "2026-12-22T17:57:19.093812+07:00",
+   "title": "The End-of-Year Review Supplement",
+   "link": "https://www.datacenterdynamics.com/en/magazines/the-end-of-year-review-supplement-2026/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "This is a broad year-end editorial retrospective covering industry-wide trends in power, AI infrastructure, and community challenges.",
+   "summary": "Data Center Dynamics published its annual review highlighting the rapid growth of AI infrastructure and rising power demands throughout 2026. It also details ongoing challenges including cooling requirements and community opposition to new projects.",
+   "vocab": [
+    {
+     "word": "opposition",
+     "thai": "การต่อต้าน",
+     "level": "B2",
+     "example": "The industry faces widespread opposition to data center projects from local communities."
+    },
+    {
+     "word": "supplement",
+     "thai": "ฉบับพิเศษหรือเอกสารเพิ่มเติม",
+     "level": "B2",
+     "example": "This supplement looks back at the stories and technologies that have shaped the year."
+    },
+    {
+     "word": "backdrop",
+     "thai": "บริบทแวดล้อมหรือฉากหลัง",
+     "level": "B2",
+     "example": "Expansion continues against a backdrop of public concern over AI's environmental impact."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2051,
+   "ts": "2026-12-22T17:57:19.093844+07:00",
+   "title": "Sponsored: Getting 800VDC-ready",
+   "link": "https://www.datacenterdynamics.com/en/marketwatch/getting-800vdc-ready/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "A vendor technical article explaining the practical engineering necessity of shifting to 800VDC to support 1MW AI racks.",
+   "summary": "Vertiv highlights the technical reasons data centers are transitioning from traditional AC power to 800VDC architectures for high-density AI racks. Raising the voltage reduces electrical current, which cuts heat generation, wire clutter, and power distribution losses.",
+   "vocab": [
+    {
+     "word": "transition",
+     "thai": "การเปลี่ยนผ่าน",
+     "level": "B2",
+     "example": "Vertiv strives to help customers make the transition with confidence and clarity."
+    },
+    {
+     "word": "impractical",
+     "thai": "ใช้งานไม่ได้จริงหรือไม่เหมาะสมในทางปฏิบัติ",
+     "level": "B2",
+     "example": "As rack power densities step beyond 100kW, traditional distribution becomes increasingly impractical."
+    },
+    {
+     "word": "cumulative",
+     "thai": "ที่เพิ่มขึ้นสะสมเรื่อยๆ",
+     "level": "C1",
+     "example": "At the 1MW rack scale, these cumulative losses cannot be overlooked."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2052,
+   "ts": "2026-12-22T18:03:56.813611+07:00",
+   "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+   "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Digest covering ICS infrastructure malware, major AI chip thefts, and enterprise Linux security postmortems.",
+   "summary": "The Register's news roundup highlights security threats including Turntag ICS malware targeting US water systems and AI models executing root exploit chains. It also covers the recovery of over $200 million in stolen Nvidia AI hardware and 1Password ditching corporate Linux endpoints following a breach.",
+   "vocab": [
+    {
+     "word": "syndicate",
+     "thai": "สมาคมหรือองค์กรอาชญากรรม",
+     "level": "C1",
+     "example": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware."
+    },
+    {
+     "word": "capricious",
+     "thai": "เอาแน่เอานอนไม่ได้ หรือเปลี่ยนแปลงกะทันหัน",
+     "level": "C2",
+     "example": "Maybe threats, tariffs, and capricious policies aren't great for business."
+    },
+    {
+     "word": "postmortem",
+     "thai": "การวิเคราะห์ประเมินผลหลังเกิดเหตุ",
+     "level": "B2",
+     "example": "Password manager's postmortem reveals holes in endpoint security and software release controls."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 2050,
+ "next_id": 2053,
  "vocab": [
   {
    "word": "ambition",
@@ -20542,8 +20650,8 @@
   }
  },
  "fail": {
-  "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 1,
+  "gemini": 1,
+  "https://www.theregister.com/headlines.atom": 0,
   "telegram": 0
  },
  "level": "B2",
