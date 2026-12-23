@@ -3004,413 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1725,
-   "ts": "2026-12-09T07:26:49.409946+07:00",
-   "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
-   "link": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Official announcement of a large long-term campus buildout (up to 264MW) in Germany with operations starting in 2031.",
-   "summary": "Digital Realty has acquired a 65-acre former industrial site in Neuss, Germany, to construct a 264MW data center campus across three buildings. Phase one construction begins in 2029, targeting hyperscale and AI workloads with capacity coming online by 2031.",
-   "vocab": [
-    {
-     "word": "colocation",
-     "thai": "การฝากวางเครื่องเซิร์ฟเวอร์",
-     "level": "B2",
-     "example": "The colocation and interconnection giant acquired the plot from an aluminum company."
-    },
-    {
-     "word": "decommissioning",
-     "thai": "การปลดระวางการใช้งาน",
-     "level": "C1",
-     "example": "The plot became available following the decommissioning of an electrolysis plant."
-    },
-    {
-     "word": "broke ground",
-     "thai": "เริ่มลงเสาเข็มก่อสร้าง",
-     "level": "B2",
-     "example": "The company announced that it had broken ground at its latest data center in Frankfurt."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1192,
-   "sent_ts": "2026-12-09T19:38:02.052208+07:00"
-  },
-  {
-   "id": 1726,
-   "ts": "2026-12-09T07:26:49.409986+07:00",
-   "title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
-   "link": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Directly impacts AI infrastructure operators tracking Cerebras's global footprint expansion and high-density hosting partnerships.",
-   "summary": "Scala Data Centers will host a 32.5MW Cerebras AI infrastructure deployment at its Tamboré Campus in São Paulo, marking Cerebras' first site in South America. The high-density deployment will provide inference capacity using wafer-scale chip technology.",
-   "vocab": [
-    {
-     "word": "relentless",
-     "thai": "ที่ไม่หยุดยั้ง / อย่างจริงจังต่อเนื่อง",
-     "level": "C1",
-     "example": "Cerebras brings pioneering inference architecture and a relentless focus on speed."
-    },
-    {
-     "word": "pioneering",
-     "thai": "ที่เป็นการบุกเบิก",
-     "level": "B2",
-     "example": "Cerebras brings pioneering inference architecture to Latin America."
-    },
-    {
-     "word": "teased",
-     "thai": "แย้มพราย / เผยข้อมูลล่วงหน้าเล็กน้อย",
-     "level": "B2",
-     "example": "Cerebras teased the Scala deal in its most recent earnings call."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1727,
-   "ts": "2026-12-09T07:26:49.410012+07:00",
-   "title": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
-   "link": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Sponsored technical explainer discussing electrical risks of running liquid-cooling pumps on generic IT UPS units.",
-   "summary": "This technical article warns that liquid cooling pumps driven by variable frequency drives create power quality issues when sharing a UPS with IT hardware. It explains how inrush current and voltage sags can abruptly halt coolant circulation and damage AI hardware.",
-   "vocab": [
-    {
-     "word": "inrush",
-     "thai": "กระแสไฟกระชากขณะเริ่มต้นทำงาน",
-     "level": "C1",
-     "example": "Pump motors can draw high inrush currents during startup."
-    },
-    {
-     "word": "sinusoidal",
-     "thai": "ที่เป็นรูปคลื่นไซน์",
-     "level": "C2",
-     "example": "The rectifier shapes the input current into a clean sinusoidal waveform."
-    },
-    {
-     "word": "contactor",
-     "thai": "สวิตช์ตัดต่อวงจรไฟฟ้ากำลัง",
-     "level": "C1",
-     "example": "A voltage sag can trigger a fault and drop motor contactors instantly."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 7
-  },
-  {
-   "id": 1728,
-   "ts": "2026-12-09T07:26:49.410046+07:00",
-   "title": "Beacon Photonics emerges from stealth with $20m for scalable laser technology",
-   "link": "https://www.datacenterdynamics.com/en/news/beacon-photonics-emerges-from-stealth-with-20m-raise-for-scalable-laser-technology/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Hardware component startup announcement for optical laser interconnects used in AI and quantum systems.",
-   "summary": "Beacon Photonics emerged from stealth mode with $20 million in seed funding to mass-produce scalable laser technology for AI and quantum hardware. The startup integrates rare-earth optical gain with silicon photonics to replace costly bespoke optical components.",
-   "vocab": [
-    {
-     "word": "bespoke",
-     "thai": "ที่สั่งทำขึ้นเฉพาะ",
-     "level": "C1",
-     "example": "Different technologies have different laser requirements, with bespoke offerings often being expensive."
-    },
-    {
-     "word": "non-dilutive",
-     "thai": "ที่ไม่ลดสัดส่วนการถือหุ้นของผู้ถือหุ้นเดิม",
-     "level": "C2",
-     "example": "The startup has received over $25m in non-dilutive government funding from DARPA."
-    },
-    {
-     "word": "exquisite",
-     "thai": "ยอดเยี่ยมไร้ที่ติ / ประณีตสูง",
-     "level": "C1",
-     "example": "Beacon partnered with foundries to develop chip-scale optical systems with exquisite performance."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1729,
-   "ts": "2026-12-09T07:26:49.410063+07:00",
-   "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
-   "link": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Supply chain expansion for critical power distribution components heavily used in modern high-density data centers.",
-   "summary": "Vertiv opened a second manufacturing plant in the UAE to produce modular PowerBar busbar systems for AI data centers. The expansion will boost local production capacity by 120 percent to meet regional demand for critical electrical infrastructure.",
-   "vocab": [
-    {
-     "word": "busbar",
-     "thai": "ตัวนำไฟฟ้าหลัก (แท่งบัสบาร์)",
-     "level": "C1",
-     "example": "The busbar power system plays a key role in power delivery between switchgear and servers."
-    },
-    {
-     "word": "switchgear",
-     "thai": "อุปกรณ์สวิตช์ตัดตอนและป้องกันไฟฟ้า",
-     "level": "C1",
-     "example": "The power distribution system sits between critical switchgear and IT equipment."
-    },
-    {
-     "word": "resilience",
-     "thai": "ความยืดหยุ่นทนทานและฟื้นตัวได้ดี",
-     "level": "B2",
-     "example": "Bringing manufacturing closer supports greater supply chain resilience across the region."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1730,
-   "ts": "2026-12-09T07:26:49.410094+07:00",
-   "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
-   "link": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Massive early-stage campus proposal (1.8GW to 3.3GW) integrating onsite gas generation with hyperscale data centers.",
-   "summary": "Clean Holding Company has proposed a $12.5 billion project in Newton County, Texas, featuring two large data centers and up to 3.3GW of on-site gas power generation. The development aims to leverage existing rail, water, and pipeline infrastructure with initial power targeted for 2027.",
-   "vocab": [
-    {
-     "word": "spurs",
-     "thai": "รางรถไฟย่อย / เส้นทางสาขา",
-     "level": "C1",
-     "example": "The industrial site includes access to active railroad spurs and gas pipelines."
-    },
-    {
-     "word": "preliminary",
-     "thai": "เบื้องต้น / ขั้นต้น",
-     "level": "B2",
-     "example": "Preliminary discussions have been conducted between the county judge and the developer."
-    },
-    {
-     "word": "behind-the-meter",
-     "thai": "ระบบผลิตไฟฟ้าภายในที่ไม่ผ่านมิเตอร์ของการไฟฟ้า",
-     "level": "C2",
-     "example": "The firm specializes in behind-the-meter power generation for data centers."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 7
-  },
-  {
-   "id": 1731,
-   "ts": "2026-12-09T07:27:38.317700+07:00",
-   "title": "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\"",
-   "link": "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Official antitrust classification of AWS and Azure under the DMA could force multi-cloud interoperability and policy changes.",
-   "summary": "The European Commission formally designated AWS and Microsoft Azure as gatekeepers under the Digital Markets Act. Both hyperscalers have six months to comply with interoperability and competition rules designed to curb cloud lock-in.",
-   "vocab": [
-    {
-     "word": "reaffirm",
-     "thai": "ยืนยันอีกครั้ง",
-     "level": "B2",
-     "example": "This decision reaffirms the preliminary findings shared earlier this year."
-    },
-    {
-     "word": "breadth",
-     "thai": "ความกว้างขวางหรือความครอบคลุม",
-     "level": "C1",
-     "example": "The breadth of their cloud offerings creates strong customer dependence."
-    },
-    {
-     "word": "distort",
-     "thai": "บิดเบือนหรือทำให้เสียสมดุล",
-     "level": "B2",
-     "example": "Microsoft claimed the selective ruling risks distorting competition."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 9,
-   "credibility": 9,
-   "extra_links": [
-    "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268"
-   ],
-   "msg_id": 1186,
-   "sent_ts": "2026-12-09T19:37:57.922411+07:00"
-  },
-  {
-   "id": 1732,
-   "ts": "2026-12-09T07:27:38.317757+07:00",
-   "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
-   "link": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Monthly Patch Tuesday fixes over a thousand vulnerabilities and active zero-days across widespread enterprise infrastructure.",
-   "summary": "Microsoft closed out the year with a massive Patch Tuesday batch resolving 1,329 vulnerabilities, including two zero-days. Sysadmins must review and schedule server patching immediately to protect endpoints and critical infrastructure.",
-   "vocab": [
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
-     "level": "C1",
-     "example": "Tech firms face intense scrutiny regarding their patch deployment timelines."
-    },
-    {
-     "word": "blanket",
-     "thai": "ครอบคลุมทั้งหมดอย่างทั่วถึง",
-     "level": "B2",
-     "example": "The vendor faced questions after issuing a blanket revocation of software licenses."
-    },
-    {
-     "word": "revocation",
-     "thai": "การเพิกถอนหรือยกเลิก",
-     "level": "C1",
-     "example": "Questions remain over the sudden blanket license revocation."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 1183,
-   "sent_ts": "2026-12-09T07:27:38.991081+07:00"
-  },
-  {
-   "id": 1733,
-   "ts": "2026-12-09T07:28:06.877326+07:00",
-   "title": "SQLite 3.55.0 ends the database's entirely human-written run",
-   "link": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "SQLite is ubiquitous across infrastructure and operating systems, though adoption of AI tooling by maintainers does not demand operational changes.",
-   "summary": "The maintainers of SQLite have begun using AI coding assistants for the first time in version 3.55.0 to handle a flood of bug reports. This marks the end of its purely human-crafted codebase, reflecting how generative AI is shifting open-source development workflows.",
-   "vocab": [
-    {
-     "word": "swamp",
-     "thai": "ท่วมท้น, ถั่งโถมเข้ามาจนรับมือไม่ไหว",
-     "level": "B2",
-     "example": "AI-generated bug reports swamp small team of maintainers."
-    },
-    {
-     "word": "contributor",
-     "thai": "ผู้มีส่วนร่วมช่วยเหลือ (เช่น เขียนโค้ด)",
-     "level": "B2",
-     "example": "The small team of contributors could no longer review every issue manually."
-    },
-    {
-     "word": "touting",
-     "thai": "โฆษณาชวนเชื่อ, ยกย่องสรรพคุณ",
-     "level": "C1",
-     "example": "A new LLM is touting performance comparable to rival models."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 7,
-   "credibility": 9
-  },
-  {
-   "id": 1734,
-   "ts": "2026-12-09T07:28:06.877373+07:00",
-   "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-   "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Cobalt Strike is a standard red-teaming tool in enterprise security; license cancellations disrupt active penetration testing operations.",
-   "summary": "Fortra revoked Cobalt Strike user licenses after detecting an intrusion suspected to be driven by artificial intelligence. Security teams utilizing the red-team software will face unexpected operational disruptions while the vendor verifies customer security.",
-   "vocab": [
-    {
-     "word": "suspected",
-     "thai": "ที่เป็นที่น่าสงสัย, ซึ่งต้องสงสัย",
-     "level": "B2",
-     "example": "The action was taken after a suspected AI-powered intrusion."
-    },
-    {
-     "word": "intrusion",
-     "thai": "การบุกรุก, การแทรกซึมเข้าระบบ",
-     "level": "B2",
-     "example": "Security researchers analyzed the nature of the network intrusion."
-    },
-    {
-     "word": "insist",
-     "thai": "ยืนกราน, เน้นย้ำ",
-     "level": "B2",
-     "example": "The vendor insists that customer data remains safe."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 7,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1187,
-   "sent_ts": "2026-12-09T19:37:58.721886+07:00"
-  },
-  {
-   "id": 1735,
-   "ts": "2026-12-09T07:28:06.877392+07:00",
-   "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Benchmark gag clauses make validating enterprise AI models harder for procurement and infrastructure teams.",
-   "summary": "AI developers are increasingly prohibiting third-party benchmark evaluations through contractual gag clauses to avoid negative scrutiny. This lack of transparency complicates independent verification of model reliability for infrastructure architects.",
-   "vocab": [
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
-     "level": "C1",
-     "example": "AI companies are trying to avoid scrutiny by banning benchmark tests."
-    },
-    {
-     "word": "clause",
-     "thai": "ข้อกำหนด, อนุสัญญาในสัญญา",
-     "level": "B2",
-     "example": "The prevalence of benchmark gag clauses has surged in vendor contracts."
-    },
-    {
-     "word": "prevalence",
-     "thai": "ความแพร่หลาย, การพบเห็นได้ทั่วไป",
-     "level": "C1",
-     "example": "Researchers noted the prevalence of restrictive legal terms."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
    "id": 1736,
    "ts": "2026-12-09T20:55:02.880582+07:00",
    "title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
@@ -14980,7 +14573,7 @@
      "example": "Expansion continues against a backdrop of public concern over AI's environmental impact."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 7,
@@ -15016,11 +14609,13 @@
      "example": "At the 1MW rack scale, these cumulative losses cannot be overlooked."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1438,
+   "sent_ts": "2026-12-23T14:06:40.354911+07:00"
   },
   {
    "id": 2052,
@@ -15052,11 +14647,13 @@
      "example": "Password manager's postmortem reveals holes in endpoint security and software release controls."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1439,
+   "sent_ts": "2026-12-23T14:06:42.248612+07:00"
   },
   {
    "id": 2053,
@@ -15088,11 +14685,13 @@
      "example": "The services will be supplied from an interim site in the State of Israel."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1440,
+   "sent_ts": "2026-12-23T14:06:42.987844+07:00"
   },
   {
    "id": 2054,
@@ -15124,7 +14723,7 @@
      "example": "KCOM has long held a monopoly in its home city of Hull."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -15160,11 +14759,13 @@
      "example": "Senators accused the agency of coercing states into meeting the demands of one company."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1441,
+   "sent_ts": "2026-12-23T14:06:43.652758+07:00"
   },
   {
    "id": 2056,
@@ -15196,11 +14797,13 @@
      "example": "XGS partnered with engineering, procurement, and construction firm Baker Hughes."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1442,
+   "sent_ts": "2026-12-23T14:06:44.319550+07:00"
   },
   {
    "id": 2057,
@@ -15270,11 +14873,13 @@
      "example": "The site was hit with fines for operating unpermitted natural gas generators."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 6,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1435,
+   "sent_ts": "2026-12-23T14:06:38.305745+07:00"
   },
   {
    "id": 2059,
@@ -15306,11 +14911,13 @@
      "example": "Combined, the two agreements are expected to facilitate 1.08GW of additional capacity."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1436,
+   "sent_ts": "2026-12-23T14:06:38.997985+07:00"
   },
   {
    "id": 2060,
@@ -15342,7 +14949,7 @@
      "example": "Our strong strategic alignment with Trane Technologies positions us to accelerate growth."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 3,
    "scale": 7,
@@ -15378,7 +14985,7 @@
      "example": "The New Glenn is a heavy-lift vehicle intended to leapfrog the Falcon 9."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
@@ -15414,7 +15021,7 @@
      "example": "TIM received approval to sell Sparkle to a consortium led by Italy's Ministry of Economy and Finance."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
@@ -15450,7 +15057,7 @@
      "example": "All this work is happening under the impending cloud of SpaceX entering the terrestrial telecom space."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -15486,7 +15093,7 @@
      "example": "Data centers consume power without generating proportional business value."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 7,
    "urgency": 2,
    "scale": 7,
@@ -15522,7 +15129,7 @@
      "example": "Capricious technology policies can hurt long-term business growth."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -15562,7 +15169,7 @@
      "example": "The cooling loop suffered a major malfunction during routine operations."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 5,
    "scale": 2,
@@ -15601,7 +15208,7 @@
      "example": "The missing patch resulted in a massive data breach involving millions of records."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
@@ -15751,7 +15358,7 @@
      "example": "Auditors must disclose any other paid relationship with the provider."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 5,
@@ -15787,7 +15394,7 @@
      "example": "Blocking public access needlessly undermines the free and open internet."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -15823,7 +15430,7 @@
      "example": "The team worked hard to balance quitting early against unintended overreach."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 2,
    "urgency": 2,
    "scale": 6,
@@ -15859,11 +15466,13 @@
      "example": "Read on for three things you may not know about AI's sprawling climate impacts."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1437,
+   "sent_ts": "2026-12-23T14:06:39.691996+07:00"
   },
   {
    "id": 2075,
@@ -15895,7 +15504,7 @@
      "example": "Workload boundaries are maintained to guarantee effective workload containment."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 5,
@@ -15969,7 +15578,7 @@
      "example": "He is accused of scheming to extort dozens of hacking victims."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
@@ -15978,166 +15587,6 @@
  ],
  "next_id": 2078,
  "vocab": [
-  {
-   "word": "persistent",
-   "thai": "ที่คงอยู่, ต่อเนื่อง",
-   "level": "B2",
-   "example": "Agentic AI behaves like a persistent, autonomous colleague.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "hinge",
-   "thai": "ขึ้นอยู่กับ",
-   "level": "C1",
-   "example": "Success now hinges on whether the entire environment can support sustained activity.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "selective",
-   "thai": "เลือกสรร, เข้มงวดในการเลือก",
-   "level": "B2",
-   "example": "Securing this agreement provides meaningful capital in an increasingly selective market.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "expenditures",
-   "thai": "รายจ่าย, ค่าใช้จ่าย",
-   "level": "C1",
-   "example": "The financing may be used to fund eligible data center development expenditures.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "pivoted",
-   "thai": "เปลี่ยนทิศทางกลยุทธ์",
-   "level": "C1",
-   "example": "Core Scientific began as a cryptomining operator, but has now pivoted to AI data center development.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "consortium",
-   "thai": "กลุ่มบริษัทร่วมทุน",
-   "level": "C1",
-   "example": "The submarine cable is being constructed by a consortium led by Viettel and Singtel.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "proactively",
-   "thai": "อย่างเชิงรุก",
-   "level": "C1",
-   "example": "That is the reason that motivated Viettel to proactively initiate the VTS project.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "artery",
-   "thai": "เส้นทางหลัก, เส้นเลือดใหญ่",
-   "level": "C1",
-   "example": "The main artery of the cable will span 1,147 kilometers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "groundbreaking",
-   "thai": "พิธีวางศิลาฤกษ์หรือเริ่มก่อสร้าง",
-   "level": "B2",
-   "example": "Proud to announce the groundbreaking of CHN-2 – a 24.8 MW facility.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "evolve",
-   "thai": "วิวัฒนาการ, พัฒนา",
-   "level": "B2",
-   "example": "Strengthening our ability to serve the evolving needs of cloud and AI customers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "span",
-   "thai": "ครอบคลุม, มีพื้นที่ยาว",
-   "level": "B2",
-   "example": "The facility will span 52,620 square meters of floor space.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "gross",
-   "thai": "รวมทั้งหมด, ทั้งหมด",
-   "level": "B2",
-   "example": "Keppel counts a portfolio of 39 data centers with 800MW in gross capacity.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "mess",
-   "thai": "ความยุ่งเหยิง",
-   "level": "B2",
-   "example": "Microsoft keeps Agent Framework offline after malware mess.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "procurement",
-   "thai": "การจัดซื้อจัดจ้าง",
-   "level": "C1",
-   "example": "The delay raises questions over whether the department complied with procurement law.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "decommissioning",
-   "thai": "การปลดระวาง",
-   "level": "C1",
-   "example": "The Register revealed continuing delays to the decommissioning of the PNC.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "tendered",
-   "thai": "ยื่นซองประมูล",
-   "level": "C1",
-   "example": "No other companies tendered for the work.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "intervened",
    "thai": "เข้าแทรกแซง",
@@ -20973,6 +20422,166 @@
    "thai": "จุดยึดที่มั่นหรือโอกาสเริ่มต้น",
    "level": "C1",
    "example": "Attackers need an existing foothold in the system to initiate the exploit.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unpermitted",
+   "thai": "ไม่ได้รับใบอนุญาต",
+   "level": "B2",
+   "example": "The site was hit with fines for operating unpermitted natural gas generators.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "uprate",
+   "thai": "การเพิ่มพิกัดกำลังผลิต (ของโรงไฟฟ้า)",
+   "level": "C2",
+   "example": "Uprates involve upgrading and modifying existing equipment at operational plants to increase output.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "facilitate",
+   "thai": "อำนวยความสะดวก, ส่งเสริมให้เกิดขึ้น",
+   "level": "B2",
+   "example": "Combined, the two agreements are expected to facilitate 1.08GW of additional capacity.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "initiatives",
+   "thai": "ข้อเสนอหรือมาตรการริเริ่ม",
+   "level": "B2",
+   "example": "Voters limited data center expansion in 40 out of 41 ballot initiatives.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "dwarf",
+   "thai": "ทำให้ดูเล็กลงไปหรือบดบังความสำคัญ",
+   "level": "C1",
+   "example": "Indirect effects could dwarf the impact of direct electricity consumption.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sprawling",
+   "thai": "แผ่ขยายเป็นวงกว้างอย่างไร้ระเบียบ",
+   "level": "C1",
+   "example": "Read on for three things you may not know about AI's sprawling climate impacts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "impractical",
+   "thai": "ใช้งานไม่ได้จริงหรือไม่เหมาะสมในทางปฏิบัติ",
+   "level": "B2",
+   "example": "As rack power densities step beyond 100kW, traditional distribution becomes increasingly impractical.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "cumulative",
+   "thai": "ที่เพิ่มขึ้นสะสมเรื่อยๆ",
+   "level": "C1",
+   "example": "At the 1MW rack scale, these cumulative losses cannot be overlooked.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "postmortem",
+   "thai": "การวิเคราะห์ประเมินผลหลังเกิดเหตุ",
+   "level": "B2",
+   "example": "Password manager's postmortem reveals holes in endpoint security and software release controls.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "accelerator",
+   "thai": "ตัวเร่งความเร็วในการประมวลผล (ฮาร์ดแวร์)",
+   "level": "B2",
+   "example": "The deal forms part of a broader plan to boost AI capabilities with access to 100,000 additional AI accelerators.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interim",
+   "thai": "ชั่วคราว, เฉพาะกาล",
+   "level": "B2",
+   "example": "The services will be supplied from an interim site in the State of Israel.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "overhaul",
+   "thai": "การยกเครื่องใหม่, การปรับปรุงขนานใหญ่",
+   "level": "C1",
+   "example": "An overhaul of the program set out to also include other technologies, such as satellites.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stakeholders",
+   "thai": "ผู้มีส่วนได้ส่วนเสีย",
+   "level": "B2",
+   "example": "States and other stakeholders remain confused about the shifting requirements.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "coercing",
+   "thai": "การบีบบังคับ",
+   "level": "C2",
+   "example": "Senators accused the agency of coercing states into meeting the demands of one company.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "decouple",
+   "thai": "แยกออกจากกัน, ปลดการพึ่งพา",
+   "level": "C1",
+   "example": "It could potentially decouple geothermal energy production from historical location-based constraints.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "permeable",
+   "thai": "ซึมผ่านได้",
+   "level": "C2",
+   "example": "The design does not rely on groundwater or permeable rock to function.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
