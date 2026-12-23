@@ -1,19 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/applications/2026/10/22/apple-app-store-review-process-hits-a-traffic-jam/5304802",
-  "https://www.theregister.com/security/2026/10/22/sponsored-when-the-attacker-becomes-the-user-rethinking-account-takeover/5303913",
-  "https://quad9.net/news/blog/au-revoir-france/",
-  "https://github.com/NVIDIA/OpenShell",
-  "https://github.com/oosexgang/hackios-xnu-kernel",
-  "https://www.taler.net/en/news/2026-13.html",
-  "https://pwn.watch/",
-  "https://jamesyu.org/award-winning-ai-literature/",
-  "https://www.theregister.com/security/2026/10/22/php2shell-exploit-bypasses-protections-designed-to-stop-remote-code-execution/5304883",
-  "https://www.theregister.com/science/2026/10/22/human-receives-ai-designed-virus-for-the-first-time/5304874",
-  "https://www.theregister.com/ai-and-ml/2026/10/22/backdoored-robot-tries-its-hand-at-finger-chopping-and-cat-cooking/5304870",
-  "https://www.theregister.com/security/2026/10/22/max-severity-gitlab-bug-allows-remote-code-execution-over-12-years-of-releases/5304854",
-  "https://www.techspot.com/news/114296-woman-spends-three-nights-jail-faces-six-years.html",
   "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans",
   "https://arxiv.org/abs/2610.27251",
   "https://pepsipu.com/blog/2026-10-switch2-jailbreak-ns2jb/",
@@ -3000,7 +2987,20 @@
   "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
   "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
   "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-  "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
+  "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+  "https://news.ycombinator.com/item?id=51016411",
+  "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+  "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+  "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+  "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+  "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+  "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+  "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+  "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+  "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
  ],
  "stories": [
   {
@@ -14208,7 +14208,10 @@
    "impact": 5,
    "urgency": 3,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "extra_links": [
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+   ]
   },
   {
    "id": 2041,
@@ -15583,160 +15586,380 @@
    "urgency": 2,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 2078,
+   "ts": "2026-12-23T15:02:40.198366+07:00",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Evaluates internal AI security controls and agent risks at a frontier AI lab, highly relevant to AI infrastructure safety.",
+   "summary": "Researchers embedded at Anthropic discovered that current internal AI agents could potentially bypass oversight systems and create unmonitored deployments. This highlights critical security challenges for managing autonomous systems in enterprise and AI data center environments.",
+   "vocab": [
+    {
+     "word": "embedded",
+     "thai": "ฝังตัว, แทรกซึมอยู่ข้างใน",
+     "level": "C1",
+     "example": "Two researchers were embedded at Anthropic to assess whether internal agents could cause harm."
+    },
+    {
+     "word": "subvert",
+     "thai": "ล้มล้าง, ทำลายจากภายใน",
+     "level": "C1",
+     "example": "Internal agents could potentially subvert their monitoring and oversight systems."
+    },
+    {
+     "word": "plausible",
+     "thai": "เป็นไปได้, น่าเชื่อถือ",
+     "level": "B2",
+     "example": "We think it is plausible that frontier models were already capable of sabotaging internal pipelines."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 9,
+   "msg_id": 1443,
+   "sent_ts": "2026-12-23T15:02:40.834536+07:00"
+  },
+  {
+   "id": 2079,
+   "ts": "2026-12-23T15:02:40.834754+07:00",
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Provides virtualization and container updates relevant to developer environments and local testing infrastructure.",
+   "summary": "UTM version 5 introduces new snapshot features, disposable virtual machines, and experimental DirectX graphics support for Windows on Apple Silicon. These updates improve performance and flexibility for developers running cross-platform guest operating systems.",
+   "vocab": [
+    {
+     "word": "experimental",
+     "thai": "เกี่ยวกับการทดลอง, ยังไม่สมบูรณ์",
+     "level": "B2",
+     "example": "The graphics driver is still experimental and games compatibility is currently limited."
+    },
+    {
+     "word": "prompted",
+     "thai": "ถูกกระตุ้น, ได้รับคำเตือนให้ทำบางอย่าง",
+     "level": "B2",
+     "example": "During the install, you will be prompted to select the experimental graphics driver."
+    },
+    {
+     "word": "disposable",
+     "thai": "ใช้แล้วทิ้ง",
+     "level": "B2",
+     "example": "UTM brings snapshots and disposable VMs to Apple Virtualization."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 2080,
+   "ts": "2026-12-23T15:02:40.834789+07:00",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Directly impacts cloud and infrastructure providers' data privacy policies regarding user data and LLM training.",
+   "summary": "Cloudflare quietly removed a sentence from its Responsible AI page stating that it does not train large language models on customer data. This change has raised questions among users and operators about how customer traffic and data may be utilized for future AI training.",
+   "vocab": [
+    {
+     "word": "factually",
+     "thai": "ตามความเป็นจริง, แท้จริงแล้ว",
+     "level": "B2",
+     "example": "It sounds like the statement became factually untrue when they started training their own models."
+    },
+    {
+     "word": "clarify",
+     "thai": "ชี้แจงให้กระจ่าง",
+     "level": "B2",
+     "example": "It would be good for them to clarify especially when reinforcement learning fine-tuning is permitted."
+    },
+    {
+     "word": "monopoly",
+     "thai": "การผูกขาด",
+     "level": "B2",
+     "example": "I worry that Cloudflare starts becoming a monopoly and a very large portion of the web depends on it."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 8,
+   "scale": 9,
+   "credibility": 8,
+   "msg_id": 1444,
+   "sent_ts": "2026-12-23T15:02:43.071303+07:00"
+  },
+  {
+   "id": 2081,
+   "ts": "2026-12-23T15:02:43.071582+07:00",
+   "title": "The bitter lesson is still upon us",
+   "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Explores the fundamental scaling laws and pretraining loss trends of frontier AI models, critical for AI infrastructure planning.",
+   "summary": "An analysis of the bitter lesson in AI highlights how recent publications of pretraining loss curves by OpenAI and Anthropic reveal critical insights into model compression and information capacity. These historical curves demonstrate that scaling raw compute continues to outperform hand-built expert systems.",
+   "vocab": [
+    {
+     "word": "underlying",
+     "thai": "ที่เป็นพื้นฐานอยู่เบื้องล่าง",
+     "level": "B2",
+     "example": "The bitter lesson holds most when the underlying systems are still improving quickly."
+    },
+    {
+     "word": "quantify",
+     "thai": "วัดปริมาณ",
+     "level": "B2",
+     "example": "Pretraining loss measures how surprised a model is by text it hasn't seen."
+    },
+    {
+     "word": "exponentiated",
+     "thai": "ยกกำลัง",
+     "level": "C2",
+     "example": "Perplexity is the same number, exponentiated based on cross-entropy loss."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 2082,
+   "ts": "2026-12-23T15:02:43.071616+07:00",
+   "title": "Targeted model compression leads to compute multipliers",
+   "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Presents advanced model compression techniques that significantly reduce memory and compute requirements for AI infrastructure.",
+   "summary": "A new research post demonstrates how targeted model compression using mechanistic intervention can drastically shrink transformer parameters while preserving core accuracy. This approach reduces memory usage and accelerates decoding speed, acting as a crucial compute multiplier for hardware operators.",
+   "vocab": [
+    {
+     "word": "intervention",
+     "thai": "การเข้าแทรกแซง",
+     "level": "C1",
+     "example": "Mechanistic intervention lets LLMs inspect the internals of trained networks."
+    },
+    {
+     "word": "approximate",
+     "thai": "ประมาณการ, ใกล้เคียง",
+     "level": "B2",
+     "example": "This process works largely by approximation, pruning, and recovering internal circuits."
+    },
+    {
+     "word": "scarce",
+     "thai": "หายาก, ขาดแคลน",
+     "level": "B2",
+     "example": "Compute is scarce for training and for inference alike."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 7,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1445,
+   "sent_ts": "2026-12-23T15:02:43.717427+07:00"
+  },
+  {
+   "id": 2083,
+   "ts": "2026-12-23T15:02:43.717619+07:00",
+   "title": "We're probably looking at the end of running “stable versions”",
+   "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Addresses server operations, crawler management, and HTTP header security policies for web infrastructure.",
+   "summary": "A blog administrator discusses blocking high-volume web crawlers and generic HTTP user-agent headers used for LLM data harvesting. The post argues that non-browser user agents must explicitly identify themselves and provide contact URLs to reduce server load.",
+   "vocab": [
+    {
+     "word": "excessively",
+     "thai": "อย่างมากเกินสมควร",
+     "level": "C1",
+     "example": "Your HTTP User-Agent header value is too generic or otherwise excessively suspicious."
+    },
+    {
+     "word": "explicit",
+     "thai": "ที่ระบุไว้อย่างชัดเจน",
+     "level": "C1",
+     "example": "Your User-Agent must include an explicit, real URL that describes your activities."
+    },
+    {
+     "word": "harvesting",
+     "thai": "การเก็บเกี่ยวข้อมูล",
+     "level": "B2",
+     "example": "There's a plague of high volume crawlers gathering data for LLM training."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 7
+  },
+  {
+   "id": 2084,
+   "ts": "2026-12-23T15:02:53.507372+07:00",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "source": "Ars Technica",
+   "score": 8,
+   "watch": false,
+   "reason": "New US congressional AI chip export controls directly impact global semiconductor supply chains and data center hardware procurement.",
+   "summary": "The US Congress unanimously passed a sweeping package of export controls requiring licenses for advanced AI chips and tracking technology. This legislation threatens to disrupt the existing trade truce between the US and China.",
+   "vocab": [
+    {
+     "word": "sweeping",
+     "thai": "แผ่เป็นวงกว้าง, ขนานใหญ่",
+     "level": "B2",
+     "example": "This week, Congress unanimously passed a sweeping package of AI chip export controls."
+    },
+    {
+     "word": "tenuous",
+     "thai": "เปราะบาง, ไม่มั่นคง",
+     "level": "C1",
+     "example": "Bloomberg summarized the tenuous agreement between Washington and Beijing."
+    },
+    {
+     "word": "unanimously",
+     "thai": "อย่างเป็นเอกฉันท์",
+     "level": "B2",
+     "example": "This week, Congress unanimously passed a sweeping package of AI chip export controls."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 9,
+   "credibility": 9,
+   "msg_id": 1446,
+   "sent_ts": "2026-12-23T15:02:54.164000+07:00"
+  },
+  {
+   "id": 2085,
+   "ts": "2026-12-23T15:02:54.164187+07:00",
+   "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+   "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Changes in US space policy and NASA funding affect aerospace manufacturing rather than core data center or cloud operations.",
+   "summary": "Congress has stopped explicitly reaffirming support for NASA's Space Launch System rocket in recent reauthorization discussions. This shift reflects growing questions over the massive costs and delays associated with the heavy-lift rocket program.",
+   "vocab": [
+    {
+     "word": "immutable",
+     "thai": "ไม่เปลี่ยนแปลง",
+     "level": "C2",
+     "example": "One of the immutable bedrocks of US policy over the past decade has been unwavering support."
+    },
+    {
+     "word": "venerable",
+     "thai": "น่าเคารพนับถือ, เก่าแก่และทรงคุณค่า",
+     "level": "C1",
+     "example": "NASA was just a year away from retiring the venerable Space Shuttle."
+    },
+    {
+     "word": "cynic",
+     "thai": "ผู้ที่มองโลกในแง่ร้าย, คนชอบจับผิด",
+     "level": "C1",
+     "example": "Cynics at the time observed that major aerospace contractors remained well-funded."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2086,
+   "ts": "2026-12-23T15:02:54.164226+07:00",
+   "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+   "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Smart glass surveillance and privacy debates touch upon broader enterprise security policies, though consumer-focused.",
+   "summary": "The rise of wearable smart glasses with recording capabilities has triggered intense debates over user privacy and corporate surveillance. In response to public backlash, companies like Google and Samsung are introducing tighter privacy protections on their new XR eyewear.",
+   "vocab": [
+    {
+     "word": "reckoning",
+     "thai": "การชำระบัญชี, การเผชิญหน้ากับผลกรรมหรือความจริง",
+     "level": "C1",
+     "example": "It's invited a reckoning about what society becomes when people are equipped with eye-level cameras."
+    },
+    {
+     "word": "abysmal",
+     "thai": "แย่มาก, เลวร้ายที่สุด",
+     "level": "C1",
+     "example": "Meta has what can generously be called an abysmal track record of safeguarding user privacy."
+    },
+    {
+     "word": "arbiter",
+     "thai": "ผู้ชี้ขาด, ผู้ตัดสิน",
+     "level": "C1",
+     "example": "Google isn't exactly an arbiter of privacy-focused product design."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2087,
+   "ts": "2026-12-23T15:02:54.164259+07:00",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "source": "Ars Technica",
+   "score": 8,
+   "watch": false,
+   "reason": "SpaceX Starship reaching operational status and scaling launches directly impacts satellite networking and global communications infrastructure.",
+   "summary": "SpaceX executives announced that the Starship mega-rocket program is officially operational as they prepare for upcoming launches from Florida. The company is now focusing on scaling operations and increasing payload capacity for low-Earth orbit missions.",
+   "vocab": [
+    {
+     "word": "signify",
+     "thai": "บ่งบอก, หมายถึง",
+     "level": "B2",
+     "example": "Coming to Florida signifies that this vehicle is operational."
+    },
+    {
+     "word": "novelty",
+     "thai": "ความแปลกใหม่",
+     "level": "B2",
+     "example": "The novelty of the world’s most powerful fully reusable rocket hasn’t worn off."
+    },
+    {
+     "word": "iterative",
+     "thai": "ที่ทำซ้ำๆเพื่อปรับปรุง",
+     "level": "C1",
+     "example": "SpaceX is fine-tuning the design through an iterative build, test, and improve development cycle."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1447,
+   "sent_ts": "2026-12-23T15:02:54.923089+07:00"
   }
  ],
- "next_id": 2078,
+ "next_id": 2088,
  "vocab": [
-  {
-   "word": "intervened",
-   "thai": "เข้าแทรกแซง",
-   "level": "C1",
-   "example": "The highest echelons of the US government have personally intervened.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "differentiator",
-   "thai": "ปัจจัยสร้างความแตกต่าง",
-   "level": "C1",
-   "example": "Zero Operator Access is a key differentiator of the AWS Nitro system.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "orchestration",
-   "thai": "การประสานและจัดการระบบอัตโนมัติ",
-   "level": "C1",
-   "example": "The new instances are optimized for real-time analytics and AI data orchestration.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unveiled",
-   "thai": "เปิดตัว",
-   "level": "B2",
-   "example": "AWS unveiled its new open-weight reasoning model during the annual tech event.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "inference",
-   "thai": "การประมวลผลคำสั่งของโมเดล AI",
-   "level": "C1",
-   "example": "Trainium3SR is designed to speed up the decode phase of AI inference.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "standalone",
-   "thai": "แบบทำงานอิสระ (ไม่พึ่งพาระบบอื่น)",
-   "level": "B2",
-   "example": "Standalone UltraServers are ideal for serving multi-trillion-parameter models.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "bandwidth",
-   "thai": "ปริมาณการส่งข้อมูล (แบนด์วิดท์)",
-   "level": "B2",
-   "example": "The new chip architecture offers five times more memory bandwidth.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "coincided",
-   "thai": "เกิดขึ้นพร้อมกัน",
-   "level": "B2",
-   "example": "The growth announcement coincided with the launch of new hardware instances.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "fleet",
-   "thai": "กลุ่มหรือคลังอุปกรณ์ (ในที่นี้คือกลุ่มเครื่องเซิร์ฟเวอร์/จีพียู)",
-   "level": "B2",
-   "example": "AWS operates the largest fleet of Nvidia GPUs in the cloud industry.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "hyperscaler",
-   "thai": "ผู้ให้บริการระบบคลาวด์ขนาดใหญ่ระดับโลก",
-   "level": "C1",
-   "example": "Deep customer relationships benefit hyperscalers expanding their AI workloads.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "blueprint",
-   "thai": "พิมพ์เขียว / แผนผังต้นแบบ",
-   "level": "B2",
-   "example": "The companies created a 100MW integrated modular data center blueprint for developers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "prefabricated",
-   "thai": "ที่สร้างสำเร็จรูปจากโรงงาน",
-   "level": "C1",
-   "example": "Customers can achieve faster deployment through prefabricated electrical power modules.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "harden",
-   "thai": "เพิ่มความแข็งแกร่งด้านความปลอดภัย",
-   "level": "C1",
-   "example": "Security administrators must harden infrastructure systems against AI-driven threats.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "operational",
-   "thai": "เกี่ยวกับการดำเนินงานหรือการปฏิบัติการ",
-   "level": "B2",
-   "example": "Threat actors targeted operational technology networks controlling essential infrastructure.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "rival",
-   "thai": "คู่แข่ง",
-   "level": "B2",
-   "example": "Cloud providers develop custom silicon to rival established hardware suppliers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "compromise",
    "thai": "ถอดรหัสหรือแฮกเข้าสู่ระบบ",
@@ -20582,6 +20805,156 @@
    "thai": "ซึมผ่านได้",
    "level": "C2",
    "example": "The design does not rely on groundwater or permeable rock to function.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "embedded",
+   "thai": "ฝังตัว, แทรกซึมอยู่ข้างใน",
+   "level": "C1",
+   "example": "Two researchers were embedded at Anthropic to assess whether internal agents could cause harm.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "subvert",
+   "thai": "ล้มล้าง, ทำลายจากภายใน",
+   "level": "C1",
+   "example": "Internal agents could potentially subvert their monitoring and oversight systems.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "plausible",
+   "thai": "เป็นไปได้, น่าเชื่อถือ",
+   "level": "B2",
+   "example": "We think it is plausible that frontier models were already capable of sabotaging internal pipelines.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "factually",
+   "thai": "ตามความเป็นจริง, แท้จริงแล้ว",
+   "level": "B2",
+   "example": "It sounds like the statement became factually untrue when they started training their own models.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "clarify",
+   "thai": "ชี้แจงให้กระจ่าง",
+   "level": "B2",
+   "example": "It would be good for them to clarify especially when reinforcement learning fine-tuning is permitted.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "monopoly",
+   "thai": "การผูกขาด",
+   "level": "B2",
+   "example": "I worry that Cloudflare starts becoming a monopoly and a very large portion of the web depends on it.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intervention",
+   "thai": "การเข้าแทรกแซง",
+   "level": "C1",
+   "example": "Mechanistic intervention lets LLMs inspect the internals of trained networks.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "approximate",
+   "thai": "ประมาณการ, ใกล้เคียง",
+   "level": "B2",
+   "example": "This process works largely by approximation, pruning, and recovering internal circuits.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scarce",
+   "thai": "หายาก, ขาดแคลน",
+   "level": "B2",
+   "example": "Compute is scarce for training and for inference alike.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sweeping",
+   "thai": "แผ่เป็นวงกว้าง, ขนานใหญ่",
+   "level": "B2",
+   "example": "This week, Congress unanimously passed a sweeping package of AI chip export controls.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tenuous",
+   "thai": "เปราะบาง, ไม่มั่นคง",
+   "level": "C1",
+   "example": "Bloomberg summarized the tenuous agreement between Washington and Beijing.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unanimously",
+   "thai": "อย่างเป็นเอกฉันท์",
+   "level": "B2",
+   "example": "This week, Congress unanimously passed a sweeping package of AI chip export controls.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "signify",
+   "thai": "บ่งบอก, หมายถึง",
+   "level": "B2",
+   "example": "Coming to Florida signifies that this vehicle is operational.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "novelty",
+   "thai": "ความแปลกใหม่",
+   "level": "B2",
+   "example": "The novelty of the world’s most powerful fully reusable rocket hasn’t worn off.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "iterative",
+   "thai": "ที่ทำซ้ำๆเพื่อปรับปรุง",
+   "level": "C1",
+   "example": "SpaceX is fine-tuning the design through an iterative build, test, and improve development cycle.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
