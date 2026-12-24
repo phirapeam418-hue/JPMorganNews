@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.maps.com/star-map-charts-stars-and-constellations-of-northern-hemisphere/",
-  "https://arstechnica.com/gaming/2026/10/switch-2-jailbreak-gives-hackers-new-ways-to-run-homebrew-and-mod-games/",
-  "https://arstechnica.com/health/2026/10/personalized-mrna-cancer-vaccine-cut-melanoma-death-recurrence-by-42/",
-  "https://arstechnica.com/space/2026/10/latest-estimate-for-starship-launches-required-to-support-a-moon-landing-22/",
-  "https://arstechnica.com/tech-policy/2026/10/comcast-loses-more-customers-claims-other-isps-cheap-prices-are-irrational/",
-  "https://www.datacenterdynamics.com/en/marketwatch/rethinking-power-infrastructure-to-scale-ai-data-centers/",
-  "https://www.datacenterdynamics.com/en/product-news/why-is-kazakhstan-building-central-asias-first-tier-iv-data-center/",
-  "https://www.theregister.com/offbeat/2026/10/23/beware-the-claw-do-you-want-to-win-the-bunny-or-reboot-android/5304172",
-  "https://www.theregister.com/ai-and-ml/2026/10/23/vendor-affiliated-ai-agent-tech-gets-adopted-by-friendly-funded-foundation/5304912",
-  "https://www.theregister.com/personal-tech/2026/10/23/windows-said-modem-worked-fine-that-unmistakable-scorched-electronics-smell-suggested-otherwise/5304375",
-  "https://edjefferson.com/localwiki/",
-  "https://www.lesswrong.com/posts/WHEQps5PK8LrrcTAb/how-does-fable-5-1-hide-messages-in-images",
-  "https://developer.chrome.com/blog/html-in-canvas-origin-trial",
-  "https://arxiv.org/abs/2603.01092",
-  "https://www.awakin.org/v2/read/view.php?tid=468",
-  "https://github.com/dsmurrell/onkey",
-  "https://www.sciencealert.com/a-lost-schrdinger-manuscript-reveals-a-surprising-twist-in-quantum-physics",
-  "https://jank-lang.org/",
-  "https://www.datacenterdynamics.com/en/news/googles-fiber-unit-to-snap-up-dark-fiber-leasing-contract-from-ting-fiber-in-colorado-springs/",
-  "https://www.datacenterdynamics.com/en/news/vertical-semiconductor-awarded-73m-in-chips-act-funding-to-support-vgan-transistor-development/",
-  "https://www.datacenterdynamics.com/en/news/a-data-center-outage-leaves-portugals-sns-without-prescriptions/",
-  "https://www.datacenterdynamics.com/en/news/telefonica-and-iqm-to-install-madrids-first-quantum-computer/",
-  "https://www.datacenterdynamics.com/en/news/insurtech-company-reliance-global-group-to-acquire-gpu-cloud-company-and-pivot-strategy/",
-  "https://www.datacenterdynamics.com/en/news/swiss-federal-govt-publishes-85bn-tender-for-cloud-services/",
   "https://www.datacenterdynamics.com/en/news/krolmap-plans-a-225mw-off-grid-data-center-in-zaragoza-spain/",
   "https://www.datacenterdynamics.com/en/whitepapers/shaping-a-sustainable-future/",
   "https://www.datacenterdynamics.com/en/news/sttgdc-to-host-neysa-gpus-at-data-center-in-noida-india/",
@@ -3000,7 +2976,31 @@
   "https://blog.cloudflare.com/tepd-disaggregation/",
   "https://eieio.games/shellvetica/",
   "https://www.adriankrebs.ch/hn-lab-sentiment/",
-  "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+  "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "https://lithowar.com/stand-with-asml/",
+  "https://devin.ai/blog/neon-vs-opus",
+  "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+  "https://news.ycombinator.com/item?id=51027707",
+  "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+  "https://pagedout.institute/download/PagedOut_010.pdf",
+  "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "https://hexagonmath.org/2612.06298v1",
+  "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+  "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+  "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+  "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+  "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+  "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+  "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+  "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
  ],
  "stories": [
   {
@@ -15508,7 +15508,10 @@
    "scale": 8,
    "credibility": 9,
    "msg_id": 1447,
-   "sent_ts": "2026-12-23T15:02:54.923089+07:00"
+   "sent_ts": "2026-12-23T15:02:54.923089+07:00",
+   "extra_links": [
+    "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+   ]
   },
   {
    "id": 2088,
@@ -15900,11 +15903,13 @@
      "example": "The system enables precise cache routing without session affinity hints."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 6,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1454,
+   "sent_ts": "2026-12-24T09:01:52.987621+07:00"
   },
   {
    "id": 2099,
@@ -15941,30 +15946,226 @@
    "urgency": 4,
    "scale": 5,
    "credibility": 7
+  },
+  {
+   "id": 2100,
+   "ts": "2026-12-24T09:05:01.954595+07:00",
+   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+   "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "NVIDIA's new model architecture allows dynamic looping to boost reasoning without increasing parameter counts, which is useful for AI inference optimization.",
+   "summary": "NVIDIA released Nemotron Dory2.0 4B, an open language model that uses looped layer execution to scale compute dynamically during inference. This approach improves accuracy on complex tasks while maintaining a small hardware memory footprint.",
+   "vocab": [
+    {
+     "word": "recurrence",
+     "thai": "การทำซ้ำหรือการเกิดขึ้นอีกครั้ง",
+     "level": "C1",
+     "example": "The model was trained with Elastic Latent Recurrence to scale compute per token."
+    },
+    {
+     "word": "offset",
+     "thai": "ชดเชยหรือหักล้าง",
+     "level": "B2",
+     "example": "Shorter outputs and higher completion rates can offset additional compute costs."
+    },
+    {
+     "word": "footprint",
+     "thai": "ขนาดทรัพยากรหรือพื้นที่ที่ใช้",
+     "level": "B2",
+     "example": "The model delivers strong general-purpose reasoning on a small memory footprint."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2101,
+   "ts": "2026-12-24T09:05:01.954673+07:00",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "link": "https://news.ycombinator.com/item?id=51027707",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Discusses AI model safety alignment over-refusals that block legitimate cybersecurity analysis and reverse engineering tasks.",
+   "summary": "Users report that commercial AI models are increasingly refusing legitimate cybersecurity tasks, such as analyzing CTF challenge binaries or basic XOR operations. Developers express frustration over strict safety filters that impair useful coding and security analysis.",
+   "vocab": [
+    {
+     "word": "contagious",
+     "thai": "ซึ่งแพร่กระจายได้ง่าย",
+     "level": "B2",
+     "example": "The author worried that model safety over-refusal was becoming contagious."
+    },
+    {
+     "word": "lenient",
+     "thai": "ผ่อนปรนหรือยืดหยุ่น",
+     "level": "C1",
+     "example": "Some AI providers have policies that are more lenient than their competitors."
+    },
+    {
+     "word": "democratization",
+     "thai": "การทำให้ทุกคนเข้าถึงได้",
+     "level": "C1",
+     "example": "Strong open-source competition has led to the democratization of AI tech."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 7
+  },
+  {
+   "id": 2102,
+   "ts": "2026-12-24T09:05:41.685626+07:00",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "It offers an actionable architectural comparison between Firecracker and gVisor for sandboxing untrusted AI agent workloads in cloud environments.",
+   "summary": "This technical comparison highlights the trade-offs between Firecracker microVMs and gVisor containers for sandboxing AI agents. Firecracker offers hardware-level isolation for complex workloads, while gVisor provides better integration with Kubernetes and GPU access.",
+   "vocab": [
+    {
+     "word": "isolate",
+     "thai": "แยกออก",
+     "level": "B2",
+     "example": "Firecracker and gVisor isolate agent code from the host kernel in different ways."
+    },
+    {
+     "word": "orchestrator",
+     "thai": "ระบบจัดลำดับและบริหารจัดการระบบอัตโนมัติ",
+     "level": "C1",
+     "example": "The platform isolation should be a RuntimeClass rather than a new orchestrator."
+    },
+    {
+     "word": "unprivileged",
+     "thai": "ที่ไม่มีสิทธิ์พิเศษในการเข้าถึงระบบ",
+     "level": "C1",
+     "example": "The jailer starts Firecracker as an unprivileged process to enhance security."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2103,
+   "ts": "2026-12-24T09:05:41.685683+07:00",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "The story focuses on regulatory policy and political inquiries surrounding satellite internet services rather than technical network management.",
+   "summary": "SpaceX published a lengthy statement clarifying its restrictions on Starlink and Starshield satellite internet services in Ukraine ahead of expected US congressional inquiries. The company reiterated that commercial Starlink services are prohibited from military drone operations.",
+   "vocab": [
+    {
+     "word": "inquiry",
+     "thai": "การไต่สวนหรือการสอบสวน",
+     "level": "B2",
+     "example": "The senator formally opened an inquiry into Starlink service disruptions."
+    },
+    {
+     "word": "misinformation",
+     "thai": "ข้อมูลที่เป็นเท็จหรือบิดเบือน",
+     "level": "B2",
+     "example": "The company directly addressed misinformation about Starlink service terms."
+    },
+    {
+     "word": "curtail",
+     "thai": "จำกัดหรือลดลง",
+     "level": "C1",
+     "example": "The central question is who decided to curtail the performance of Starshield assets."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 2104,
+   "ts": "2026-12-24T09:06:36.599796+07:00",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "source": "Ars Technica",
+   "score": 7,
+   "watch": false,
+   "reason": "Potential rare earth export bans could severely impact server and AI chip manufacturing schedules for data centers.",
+   "summary": "China may restrict exports of rare earth elements required to produce advanced computer chips used in AI and server infrastructure. This trade dispute could deepen global hardware supply shortages and delay data center expansions by 2027.",
+   "vocab": [
+    {
+     "word": "retaliate",
+     "thai": "ตอบโต้",
+     "level": "B2",
+     "example": "China may retaliate with an outright export ban."
+    },
+    {
+     "word": "fabricate",
+     "thai": "ผลิตหรือประกอบ",
+     "level": "C1",
+     "example": "These materials make it possible to fabricate more reliable chips."
+    },
+    {
+     "word": "lapse",
+     "thai": "หมดอายุหรือสิ้นสุดลง",
+     "level": "B2",
+     "example": "US firms dependent on rare earths are waiting to renew licenses which lapsed in November."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 2105,
+   "ts": "2026-12-24T09:06:36.599847+07:00",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "While AI policy influences high-level compliance, it does not directly affect day-to-day data center operations.",
+   "summary": "The debate surrounding federal artificial intelligence regulation in the US remains stalled despite growing state-level legislative efforts. Experts suggest that clearer policy guidelines are needed to balance technological innovation with public accountability.",
+   "vocab": [
+    {
+     "word": "disavow",
+     "thai": "ปฏิเสธความเกี่ยวข้องหรือการสนับสนุน",
+     "level": "C1",
+     "example": "Even though the administration disavowed this approach, the document remains influential."
+    },
+    {
+     "word": "helplessness",
+     "thai": "ความรู้สึกพึ่งพาตัวเองไม่ได้",
+     "level": "B2",
+     "example": "Many people have developed a sense of learned helplessness about AI regulation."
+    },
+    {
+     "word": "accountability",
+     "thai": "ความรับผิดชอบที่ตรวจสอบได้",
+     "level": "C1",
+     "example": "A new Congress is demanding accountability for artificial intelligence software."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 2100,
+ "next_id": 2106,
  "vocab": [
-  {
-   "word": "compromise",
-   "thai": "ถอดรหัสหรือแฮกเข้าสู่ระบบ",
-   "level": "B2",
-   "example": "The AI model managed to compromise a simulated network during safety testing.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "simulation",
-   "thai": "การจำลองสถานการณ์",
-   "level": "B2",
-   "example": "Researchers tested security risks within a controlled network simulation.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "safeguard",
    "thai": "มาตรการป้องกัน",
@@ -20944,6 +21145,26 @@
    "wrong": 0,
    "streak": 0,
    "mastered": false
+  },
+  {
+   "word": "disaggregation",
+   "thai": "การแยกส่วนระบบออกจากกัน",
+   "level": "C1",
+   "example": "We efficiently serve frontier models using prefill-decode disaggregation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "affinity",
+   "thai": "ความเชื่อมโยง ความผูกพันเฉพาะเจาะจง",
+   "level": "C1",
+   "example": "The system enables precise cache routing without session affinity hints.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
   }
  ],
  "feedback": {
@@ -21155,7 +21376,7 @@
  },
  "fail": {
   "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 0,
+  "https://www.theregister.com/headlines.atom": 1,
   "telegram": 0
  },
  "level": "B2",
