@@ -16597,7 +16597,7 @@
    "thai": "การเปลี่ยนผ่าน",
    "level": "B2",
    "example": "New certificates are vital to the coming full post-quantum transition.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17607,7 +17607,7 @@
    "thai": "คำสั่งหรือข้อบังคับอย่างเป็นทางการ",
    "level": "C1",
    "example": "Under the directive, any data center project of 25MW or larger must complete the audit.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17787,7 +17787,7 @@
    "thai": "การเปิดเผยข้อมูล",
    "level": "B2",
    "example": "Attacks surged just hours after the security flaw's public disclosure.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17927,7 +17927,7 @@
    "thai": "อย่างชัดเจนอย่างยิ่ง (มักใช้กับการปฏิเสธ)",
    "level": "C2",
    "example": "The company rejected the media report, calling it patently false.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20077,7 +20077,7 @@
    "thai": "ต้านทาน/ทนต่อ",
    "level": "B2",
    "example": "Connections can now resist attacks from future quantum computers.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -21399,26 +21399,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6129749557887632033": {
-   "word": "mitigation",
-   "correct": 1
-  },
-  "6129749557887632034": {
-   "word": "intermittent",
-   "correct": 1
-  },
-  "6129749557887632035": {
-   "word": "microsecond",
-   "correct": 0
-  },
-  "6129749557887632036": {
-   "word": "harnessing",
-   "correct": 1
-  },
-  "6129749557887632037": {
-   "word": "provision",
-   "correct": 1
-  },
   "6129702936017634128": {
    "word": "voluntarily",
    "correct": 2
@@ -21598,6 +21578,26 @@
   "6152203024140862342": {
    "word": "runtime",
    "correct": 3
+  },
+  "6154454823954547512": {
+   "word": "disclosure",
+   "correct": 2
+  },
+  "6154454823954547513": {
+   "word": "resist",
+   "correct": 1
+  },
+  "6154454823954547514": {
+   "word": "patently",
+   "correct": 3
+  },
+  "6154454823954547515": {
+   "word": "transition",
+   "correct": 2
+  },
+  "6154454823954547516": {
+   "word": "directive",
+   "correct": 2
   }
  },
  "fail": {
