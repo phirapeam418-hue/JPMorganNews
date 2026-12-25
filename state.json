@@ -15391,7 +15391,7 @@
      "example": "Megaspeed had previously been accused of helping ship embargoed Nvidia hardware into China."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -15465,11 +15465,13 @@
      "example": "Protection coordination must be evaluated across the fault pathway so the closest device clears the fault."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1477,
+   "sent_ts": "2026-12-25T14:35:50.982252+07:00"
   },
   {
    "id": 2109,
@@ -15501,11 +15503,13 @@
      "example": "Maybe threats, tariffs, and capricious policies aren't great for business."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1474,
+   "sent_ts": "2026-12-25T14:35:49.472312+07:00"
   },
   {
    "id": 2110,
@@ -15537,7 +15541,7 @@
      "example": "It is first in accuracy retained and first in speed on Apple silicon."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -15573,7 +15577,7 @@
      "example": "Device IDs are saved in automations and will repopulate when you re-add the integration."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 3,
    "urgency": 4,
    "scale": 5,
@@ -15609,7 +15613,7 @@
      "example": "Interactivity should be part of the model itself rather than external scaffolding."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -15645,7 +15649,7 @@
      "example": "The capital expenditure is partially offset by a prepayment from the customer."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -15719,7 +15723,7 @@
      "example": "Security researchers uncovered a suspected in-the-wild exploit targeting devices."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
@@ -15755,11 +15759,13 @@
      "example": "The engineer developed open-source companion apps to replace deprecated tools."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1478,
+   "sent_ts": "2026-12-25T14:35:51.462226+07:00"
   },
   {
    "id": 2117,
@@ -15791,11 +15797,13 @@
      "example": "Developers rescued legacy applications destined for the technology scrapheap."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1479,
+   "sent_ts": "2026-12-25T14:35:51.965051+07:00"
   },
   {
    "id": 2118,
@@ -15827,11 +15835,13 @@
      "example": "Before you believe the most outlandish claims about AI, consider who's making them and why."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1480,
+   "sent_ts": "2026-12-25T14:35:52.445840+07:00"
   },
   {
    "id": 2119,
@@ -15863,11 +15873,13 @@
      "example": "You cannot address threat asymmetry unless one side of it is practically free."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1475,
+   "sent_ts": "2026-12-25T14:35:49.968546+07:00"
   },
   {
    "id": 2120,
@@ -15899,7 +15911,7 @@
      "example": "For other topologies, use the built-in iSCSI or NBD targets."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 4,
@@ -15935,11 +15947,13 @@
      "example": "Those workflows created rogue administrative accounts at organizations that gave no consent."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1476,
+   "sent_ts": "2026-12-25T14:35:50.461031+07:00"
   },
   {
    "id": 2122,
@@ -15971,11 +15985,13 @@
      "example": "The group aims to push back against legislation they see as misguided."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 3,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1481,
+   "sent_ts": "2026-12-25T14:35:52.929225+07:00"
   },
   {
    "id": 2123,
@@ -16007,7 +16023,7 @@
      "example": "There are hardware options available only for the exquisitely affluent."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -16081,7 +16097,7 @@
      "example": "Only one function in the glue code connecting BoringSSL changed."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 4,
    "scale": 7,
@@ -16117,7 +16133,7 @@
      "example": "Separating interfaces supports good software engineering practice and discipline."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
@@ -16153,7 +16169,7 @@
      "example": "A minor text modification can dramatically change the classifier's prediction."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -16189,7 +16205,7 @@
      "example": "The author explores alternative design metaphors for file management."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -16225,7 +16241,7 @@
      "example": "Today, you can scaffold a brand new Rails app and see it rendered via ractors."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -16261,7 +16277,7 @@
      "example": "Security teams must verify if any unauthorized access occurred during the incident."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 6,
    "scale": 5,
@@ -16270,176 +16286,6 @@
  ],
  "next_id": 2131,
  "vocab": [
-  {
-   "word": "objective",
-   "thai": "เป้าหมาย, วัตถุประสงค์",
-   "level": "B2",
-   "example": "This supports the EU's objective of promoting trusted vendors.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "tangible",
-   "thai": "ที่จับต้องได้, ชัดเจน",
-   "level": "C1",
-   "example": "Europe is helping drive digital transformation, turning shared ambitions into tangible impact.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scrutiny",
-   "thai": "การตรวจสอบอย่างละเอียด",
-   "level": "C1",
-   "example": "Some public scrutiny of data center energy usage is justified.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "qualification",
-   "thai": "การรับรองคุณสมบัติ",
-   "level": "C1",
-   "example": "Procurement and qualification of new hardware can take several quarters.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "durable",
-   "thai": "ทนทาน",
-   "level": "B2",
-   "example": "A new storage technology might be faster and more durable than existing media.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "archival",
-   "thai": "เกี่ยวกับการเก็บถาวร",
-   "level": "C1",
-   "example": "More data is moving into colder or archival tiers of storage.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "cryptography",
-   "thai": "วิทยาการรหัสลับ",
-   "level": "C1",
-   "example": "Organizations must update their cryptography to stay secure against future threats.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "realized",
-   "thai": "ทำให้เป็นจริง",
-   "level": "B2",
-   "example": "Quantum computers have not yet been fully realized for large-scale attacks.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "increasing",
-   "thai": "ที่เพิ่มขึ้น",
-   "level": "B2",
-   "example": "There is an increasing risk to data security due to new AI tools.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "monetize",
-   "thai": "สร้างรายได้จากทรัพย์สิน",
-   "level": "C1",
-   "example": "Such break-ups are gaining traction as companies look to monetize their assets.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "terrestrial",
-   "thai": "บนพื้นโลก",
-   "level": "C1",
-   "example": "This has long been the norm in the terrestrial telecoms industry.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "surge",
-   "thai": "การเพิ่มขึ้นอย่างรวดเร็ว",
-   "level": "B2",
-   "example": "Data center demand in Sweden continues to surge.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "reserved",
-   "thai": "ที่ถูกสำรองไว้",
-   "level": "B2",
-   "example": "Previously reserved capacity arrangements will remain in place.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "evict",
-   "thai": "ขับไล่ออกไป",
-   "level": "C1",
-   "example": "Password resets alone will not evict attackers from compromised networks.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "corporate",
-   "thai": "เกี่ยวกับองค์กรหรือบริษัท",
-   "level": "B2",
-   "example": "Phishers made themselves at home in hundreds of corporate networks.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "wake",
-   "thai": "ผลที่ตามมา สืบเนื่องจาก",
-   "level": "B2",
-   "example": "Browser vendors are acting in the wake of newly discovered algorithmic weaknesses.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "mystery",
-   "thai": "ปริศนา ความลึกลับ",
-   "level": "B2",
-   "example": "The advisory warned of a mystery weakness in widely used algorithms.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "deadline",
    "thai": "กำหนดเวลาสิ้นสุด",
@@ -21265,6 +21111,176 @@
    "thai": "โค้ดเริ่มต้นขนาดเล็กที่โหลดมัลแวร์ตัวเต็มมาประมวลผล",
    "level": "C2",
    "example": "The specific payload is unknown, but presumably is a stager that runs additional code.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "outlandish",
+   "thai": "แปลกประหลาดอย่างยิ่งหรือเกินจริง",
+   "level": "B2",
+   "example": "Before you believe the most outlandish claims about AI, consider who's making them.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "rifle through",
+   "thai": "ค้นหาหรือรื้อค้นอย่างรวดเร็ว",
+   "level": "B2",
+   "example": "Stolen application credentials were used to rifle through customers' Microsoft environments.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "reinstated",
+   "thai": "ได้รับการแต่งตั้งกลับคืนสู่ตำแหน่ง",
+   "level": "C1",
+   "example": "In an interview released Tuesday, his first since the board reinstated him, Huang outlined new plans.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "coalition",
+   "thai": "กลุ่มพันธมิตรที่ร่วมมือกัน",
+   "level": "C1",
+   "example": "The language push runs through a coalition, not a consumer chatbot.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "asymmetry",
+   "thai": "ความไม่สมดุลหรือความได้เปรียบเสียเปรียบที่ไม่เท่ากัน",
+   "level": "C1",
+   "example": "You cannot address threat asymmetry unless one side of it is practically free.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "rogue",
+   "thai": "แปลกแยก ควบคุมไม่ได้ หรือไม่ได้รับอนุญาต",
+   "level": "C1",
+   "example": "Those workflows created rogue administrative accounts at organizations that gave no consent.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "conductor",
+   "thai": "ตัวนำไฟฟ้า",
+   "level": "B2",
+   "example": "The standard requires energized electrical conductors to be placed in a safe condition before work begins.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "boundary",
+   "thai": "แนวขอบเขตที่กำหนด",
+   "level": "B2",
+   "example": "Safety procedures are required whenever a technician works within the limited approach boundary.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "coordination",
+   "thai": "การประสานสอดคล้องกัน",
+   "level": "B2",
+   "example": "Protection coordination must be evaluated across the fault pathway so the closest device clears the fault.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "long-awaited",
+   "thai": "ที่รอคอยมาเป็นเวลานาน",
+   "level": "B2",
+   "example": "The company gave admins festive cheer with a long-awaited authentication fix.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "festive",
+   "thai": "เกี่ยวกับเทศกาลหรือการเฉลิมฉลอง",
+   "level": "B2",
+   "example": "The patch provided some festive cheer to overworked IT support staff.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "companion",
+   "thai": "ที่ใช้งานร่วมกันหรือเป็นคู่หู",
+   "level": "B2",
+   "example": "The engineer developed open-source companion apps to replace deprecated tools.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sunset",
+   "thai": "การปลดระวางหรือยุติการให้บริการอย่างเป็นทางการ",
+   "level": "C1",
+   "example": "Solaris gets closer to a final sunset as vendor support winds down.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "wary",
+   "thai": "ระมัดระวังหรือไม่ไว้วางใจ",
+   "level": "B2",
+   "example": "European enterprises grow wary of foreign proprietary software dependencies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "coalesce",
+   "thai": "รวมตัวเข้าด้วยกันเป็นกลุ่มก้อน",
+   "level": "C2",
+   "example": "Advocates are looking to coalesce in Washington ahead of a drawn-out political fight.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "entrench",
+   "thai": "ฝังรากลึก หรือเสริมความมั่นคงอย่างเหนียวแน่น",
+   "level": "C2",
+   "example": "Proposed regulations were feared to entrench the biggest players in the industry.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "misguided",
+   "thai": "เข้าใจผิด หรือถูกชี้นำไปในทางที่ผิด",
+   "level": "B2",
+   "example": "The group aims to push back against legislation they see as misguided.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
