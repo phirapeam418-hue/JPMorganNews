@@ -1,18 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://grapheneos.social/@GrapheneOS/117492375462459244",
-  "https://1000awesomethings.com/2026/10/08/576-appreciating-the-beauty-of-all-your-bodys-scars-and-scratches-4/",
-  "https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497",
-  "https://larstofus.com/2025/11/16/how-to-run-a-city-builder-on-12-5-mhz/",
-  "https://torrentfreak.com/ai-assisted-paper-on-z-library-cites-a-torrentfreak-article-that-doesnt-exist/",
-  "https://arstechnica.com/science/2026/10/a-1000-mile-cloud-on-mars-may-reveal-physics-never-seen-in-nature/",
-  "https://arstechnica.com/science/2026/10/ice-sheet-expansion-may-have-started-2000-years-go-but-we-canceled-that/",
-  "https://www.theregister.com/ai-and-ml/2026/10/23/ai-models-describe-humans-as-a-bunch-of-amoral-sheep/5305123",
-  "https://blog.roku.com/developer/gitlab-move",
-  "https://freedns.afraid.org/",
-  "https://actu.epfl.ch/news/neural-chip-decodes-interactions-between-brain-r-2/",
-  "https://de.numista.com/9866",
   "https://www.infoq.com/news/2026/10/tornadovm-7-gpu/",
   "https://github.com/Zagitta/gpu-unlock",
   "https://dreamlabs.ai/research/dream-1/",
@@ -3000,7 +2988,19 @@
   "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
   "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
   "https://microsprite.com/",
-  "https://news.ycombinator.com/item?id=51050386"
+  "https://news.ycombinator.com/item?id=51050386",
+  "https://freenet.org/about/news/freenet-1-0/",
+  "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+  "https://spectrum.ieee.org/ieee-150-years-telephone",
+  "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "https://news.ycombinator.com/item?id=51053147",
+  "https://github.com/daedlock/hyperbox",
+  "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+  "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+  "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+  "https://teletext.mb21.co.uk/",
+  "https://heartofthelake.art/",
+  "https://github.com/italianconcerto/roguelm"
  ],
  "stories": [
   {
@@ -15685,9 +15685,45 @@
    "urgency": 5,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 2134,
+   "ts": "2026-12-26T06:37:47.719813+07:00",
+   "title": "Freenet 1.0",
+   "link": "https://freenet.org/about/news/freenet-1-0/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Official 1.0 release of a peer-to-peer web alternative that eliminates servers, which is conceptually interesting for infrastructure engineers but has low immediate operational relevance.",
+   "summary": "Freenet has officially launched version 1.0, offering a serverless, peer-to-peer alternative to the World Wide Web that distributes hosting among participants. The release guarantees backward compatibility for applications while seeking a broader real-world user base.",
+   "vocab": [
+    {
+     "word": "inherent",
+     "thai": "ที่มีอยู่แต่กำเนิด หรือโดยธรรมชาติ",
+     "level": "C1",
+     "example": "Freenet allows developers to build applications without giving anyone inherent control over users."
+    },
+    {
+     "word": "synchronization",
+     "thai": "การประสานเวลาหรือทำให้ข้อมูลตรงกัน",
+     "level": "B2",
+     "example": "We spent that year learning how routing and synchronization behave under real-world conditions."
+    },
+    {
+     "word": "compatibility",
+     "thai": "ความเข้ากันได้",
+     "level": "B2",
+     "example": "1.0 is a commitment to backwards compatibility for applications."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 9
   }
  ],
- "next_id": 2134,
+ "next_id": 2135,
  "vocab": [
   {
    "word": "deadline",
