@@ -1,8 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://arstechnica.com/science/2026/10/crows-can-evaluate-visual-info-twice-as-fast-as-mammals/",
-  "https://arstechnica.com/ai/2026/10/intel-gets-waiver-after-worries-fuzzy-us-ban-on-foreign-made-robots-may-hit-fabs/",
   "https://arstechnica.com/health/2026/10/rfk-jr-s-vaccine-injury-clinic-could-damage-nih-hospital-board-warns/",
   "https://arstechnica.com/tech-policy/2026/10/knicks-sent-employees-fake-offer-of-championship-rings-in-phishing-test-report/",
   "https://arstechnica.com/gaming/2026/10/everybody-panic-a-valve-developer-said-hlx-in-public/",
@@ -3000,7 +2998,9 @@
   "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
   "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
   "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-  "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+  "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+  "https://nithinbekal.com/posts/ruby-4-1/",
+  "https://status.zerotier.com/posts/details/PEAUZTB"
  ],
  "stories": [
   {
@@ -15681,11 +15681,13 @@
      "example": "The vulnerability was publicly disclosed, but there is no known exploitation yet."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 8,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1471,
+   "sent_ts": "2026-12-25T10:46:20.216688+07:00"
   },
   {
    "id": 2115,
@@ -16041,11 +16043,13 @@
      "example": "The specific payload is unknown, but presumably is a stager that runs additional code."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 9,
    "scale": 8,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1472,
+   "sent_ts": "2026-12-25T10:46:20.766292+07:00"
   },
   {
    "id": 2125,
@@ -16190,20 +16194,82 @@
    "urgency": 2,
    "scale": 5,
    "credibility": 8
+  },
+  {
+   "id": 2129,
+   "ts": "2026-12-25T10:49:13.389288+07:00",
+   "title": "What's New in Ruby 4.1",
+   "link": "https://nithinbekal.com/posts/ruby-4-1/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "It covers developer features and performance updates in Ruby 4.1, which is useful for software engineering but not directly critical to server infrastructure.",
+   "summary": "Ruby 4.1 has officially been released, bringing production readiness to the ZJIT compiler alongside faster boot times. It introduces developer improvements such as trailing commas in method definitions and lazy loading for error-handling gems.",
+   "vocab": [
+    {
+     "word": "hazy",
+     "thai": "ไม่ชัดเจน",
+     "level": "B2",
+     "example": "In Ruby 4.0, YJIT was the recommended compiler, but now choices between JIT engines are a bit more hazy."
+    },
+    {
+     "word": "counterpart",
+     "thai": "สิ่งหรือผู้ที่มีหน้าที่สอดคล้องกัน",
+     "level": "C1",
+     "example": "A counterpart to ancestors, this method returns all modules and classes that inherit from the current one."
+    },
+    {
+     "word": "scaffold",
+     "thai": "สร้างโครงร่างพื้นฐาน",
+     "level": "C1",
+     "example": "Today, you can scaffold a brand new Rails app and see it rendered via ractors."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2130,
+   "ts": "2026-12-25T10:49:13.389322+07:00",
+   "title": "Zerotier Data Security Incident",
+   "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "It alerts readers to a security incident at ZeroTier, a widely used overlay networking tool in IT operations.",
+   "summary": "ZeroTier has published a notification regarding a recent data security incident affecting its service. Infrastructure administrators using ZeroTier should monitor official advisory channels for details on potential impacts.",
+   "vocab": [
+    {
+     "word": "incident",
+     "thai": "เหตุการณ์ที่ไม่พึงประสงค์",
+     "level": "B2",
+     "example": "ZeroTier reported a data security incident on its network management platform."
+    },
+    {
+     "word": "support",
+     "thai": "รองรับการทำงาน",
+     "level": "B2",
+     "example": "Sorry, your browser does not support JavaScript!"
+    },
+    {
+     "word": "access",
+     "thai": "การเข้าถึง",
+     "level": "B2",
+     "example": "Security teams must verify if any unauthorized access occurred during the incident."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 6,
+   "scale": 5,
+   "credibility": 6
   }
  ],
- "next_id": 2129,
+ "next_id": 2131,
  "vocab": [
-  {
-   "word": "mobilize",
-   "thai": "ระดม (ทุนหรือทรัพยากร)",
-   "level": "C1",
-   "example": "That strategy aims to mobilize development finance to attain sustainable development.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "objective",
    "thai": "เป้าหมาย, วัตถุประสงค์",
@@ -21189,6 +21255,16 @@
    "thai": "การจัดซื้อจัดหา",
    "level": "C1",
    "example": "Hyperscalers are increasingly striking large-scale power procurement agreements with nuclear operators.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stager",
+   "thai": "โค้ดเริ่มต้นขนาดเล็กที่โหลดมัลแวร์ตัวเต็มมาประมวลผล",
+   "level": "C2",
+   "example": "The specific payload is unknown, but presumably is a stager that runs additional code.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
