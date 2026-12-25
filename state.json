@@ -17824,7 +17824,7 @@
    "thai": "กองขยะหรือสิ่งที่ถูกทิ้ง",
    "level": "C1",
    "example": "Several deprecated utility applications were destined for the software scrapheap.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18814,7 +18814,7 @@
    "thai": "ข้อมูลประจำตัวหรือข้อมูลการเข้าสู่ระบบ",
    "level": "B2",
    "example": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19094,7 +19094,7 @@
    "thai": "ที่รุนแรงหรืออย่างมาก",
    "level": "B2",
    "example": "The cryptographic transition follows drastic progress in code-breaking.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19364,7 +19364,7 @@
    "thai": "สมมติฐาน",
    "level": "B2",
    "example": "So are we designing these facilities according to a flawed premise?",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20454,7 +20454,7 @@
    "thai": "ความน่าเชื่อถือทางการเงินในการชำระหนี้",
    "level": "C1",
    "example": "Credit analysis is looking beyond tenant creditworthiness to evaluate operational risk.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20696,26 +20696,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6129702936017634128": {
-   "word": "voluntarily",
-   "correct": 2
-  },
-  "6129702936017634129": {
-   "word": "flurry",
-   "correct": 3
-  },
-  "6129702936017634130": {
-   "word": "retroactively",
-   "correct": 0
-  },
-  "6129702936017634131": {
-   "word": "capricious",
-   "correct": 1
-  },
-  "6129702936017634132": {
-   "word": "monorepo",
-   "correct": 2
-  },
   "6131954735831319410": {
    "word": "blanket",
    "correct": 2
@@ -20895,6 +20875,26 @@
   "6154454823954547516": {
    "word": "directive",
    "correct": 2
+  },
+  "6159164629256766136": {
+   "word": "scrapheap",
+   "correct": 3
+  },
+  "6159164629256766137": {
+   "word": "premise",
+   "correct": 2
+  },
+  "6159164629256766138": {
+   "word": "drastic",
+   "correct": 1
+  },
+  "6159164629256766139": {
+   "word": "credentials",
+   "correct": 3
+  },
+  "6159164629256766140": {
+   "word": "creditworthiness",
+   "correct": 0
   }
  },
  "fail": {
