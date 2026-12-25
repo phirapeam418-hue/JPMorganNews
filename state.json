@@ -1,20 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://philipotoole.com/twelve-years-of-distributed-sqlite/",
-  "https://rtfeldman.com/fp-vs-c",
-  "https://danielball.com/notes/ai_image_generation.html",
-  "https://www.scientificamerican.com/article/physicists-trap-a-single-antimatter-particle-for-a-month/",
-  "https://www.youtube.com/watch?v=S_2eVAaw1UM",
-  "https://security.apple.com/research-device/",
-  "https://arstechnica.com/culture/2026/10/review-crystal-lake-suffers-a-bit-from-its-obsession-with-pam-voorhees/",
-  "https://arstechnica.com/space/2026/10/rocket-report-spacex-says-no-thanks-to-military-launches-spanish-rocket-nearly-ready/",
-  "https://www.datacenterdynamics.com/en/news/georgias-silk-cloud-deploys-nvidia-blackwell-ultra-gpus/",
-  "https://www.datacenterdynamics.com/en/news/spacexai-data-center-mississippi-memphis-elon-musk/",
-  "https://www.theregister.com/security/2026/10/24/autonomous-attack-agent-in-skynet-mode-hijacks-other-models-to-carry-out-its-evil-deeds/5305215",
-  "https://www.theregister.com/os-platforms/2026/10/24/raspberry-pi-desktop-proves-old-pcs-arent-past-it/5304676",
-  "https://www.southampton.ac.uk/~doug/quantum_physics/index.html",
-  "https://steveblank.com/2026/10/24/europe-gets-a-wake-up-call/",
   "https://grapheneos.social/@GrapheneOS/117492375462459244",
   "https://1000awesomethings.com/2026/10/08/576-appreciating-the-beauty-of-all-your-bodys-scars-and-scratches-4/",
   "https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497",
@@ -3000,720 +2986,23 @@
   "https://meetevenlab.vercel.app/",
   "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
   "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-  "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+  "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+  "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "https://grugbrain.dev/",
+  "https://docs.inference.coop/",
+  "https://news.ycombinator.com/item?id=51050528",
+  "https://japan.kfc.co.jp/news_release/8208",
+  "https://github.com/ErikHellman/kiri/",
+  "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+  "https://news.ycombinator.com/item?id=51050983",
+  "https://twitter.com/ky__zo/status/2136193907243286847",
+  "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+  "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+  "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+  "https://microsprite.com/",
+  "https://news.ycombinator.com/item?id=51050386"
  ],
  "stories": [
-  {
-   "id": 1770,
-   "ts": "2026-12-11T18:16:34.681467+07:00",
-   "title": "Emtel and Mauritius Telecom partner on subsea cable project",
-   "link": "https://www.datacenterdynamics.com/en/news/emtel-and-mauritius-telecom-partner-on-subsea-cable-project/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Reports a new subsea cable system connecting Mauritius to Google's subsea network for future regional cloud traffic.",
-   "summary": "Mauritius Telecom and Emtel have partnered to build the Mauritius Africa-Asia Cable system, connected to Google's subsea network. The infrastructure aims to strengthen regional connectivity and support upcoming cloud and AI workloads.",
-   "vocab": [
-    {
-     "word": "affordability",
-     "thai": "ความสามารถในการจ่ายได้",
-     "level": "B2",
-     "example": "Greater connectivity via subsea cables improves internet affordability and reliability."
-    },
-    {
-     "word": "resilience",
-     "thai": "ความยืดหยุ่นและการฟื้นตัวได้ดี",
-     "level": "C1",
-     "example": "The goal of the project is to deepen resilience in the region's network infrastructure."
-    },
-    {
-     "word": "colocation",
-     "thai": "บริการฝากวางเซิร์ฟเวอร์",
-     "level": "C1",
-     "example": "The telecommunications firm offers colocation services from its local data center."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1771,
-   "ts": "2026-12-11T18:16:34.681500+07:00",
-   "title": "Zayo breaks ground on Nevada Middle Mile project",
-   "link": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Covers middle-mile fiber construction supporting regional connectivity and Zayo's larger AI long-haul fiber buildout.",
-   "summary": "Zayo Group and the State of Nevada have broken ground on an 800-mile open-access middle-mile fiber optic project. The build supports Zayo's broader strategy to construct 15,000 route miles of long-haul fiber tailored for AI workloads by 2030.",
-   "vocab": [
-    {
-     "word": "corridor",
-     "thai": "เส้นทางเชื่อมโยงหลัก",
-     "level": "B2",
-     "example": "Zayo is adding capacity across existing network corridors where AI infrastructure is concentrating."
-    },
-    {
-     "word": "commercialize",
-     "thai": "ทำการค้าหรือสร้างรายได้ในเชิงพาณิชย์",
-     "level": "B2",
-     "example": "Zayo will build, operate, maintain, and commercialize the open-access network."
-    },
-    {
-     "word": "broadband",
-     "thai": "อินเทอร์เน็ตความเร็วสูง",
-     "level": "B2",
-     "example": "The middle-mile project gives local providers the foundation needed to extend broadband connectivity."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9,
-   "msg_id": 1245,
-   "sent_ts": "2026-12-12T22:32:06.292071+07:00"
-  },
-  {
-   "id": 1772,
-   "ts": "2026-12-11T18:16:34.681517+07:00",
-   "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
-   "link": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Relevant to data center operations as it details a major 480MW expansion near Melbourne using closed-loop cooling.",
-   "summary": "CDC Data Centres has acquired a project to build a 480MW data center campus near Geelong, outside Melbourne. The facility will feature two single-story buildings utilizing closed-loop cooling to minimize water consumption.",
-   "vocab": [
-    {
-     "word": "proximity",
-     "thai": "ความใกล้ชิด",
-     "level": "C1",
-     "example": "The site was selected for its proximity to existing high-voltage electricity infrastructure."
-    },
-    {
-     "word": "adjacent",
-     "thai": "ที่อยู่ติดกัน",
-     "level": "C1",
-     "example": "The campus will be constructed adjacent to existing electricity transmission lines."
-    },
-    {
-     "word": "pipeline",
-     "thai": "โครงการในแผนงานอนาคต",
-     "level": "B2",
-     "example": "The company’s future development pipeline now totals an additional 1.6GW."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1773,
-   "ts": "2026-12-11T18:16:34.681557+07:00",
-   "title": "Telecom Egypt launches new domestic subsea cable and cable landing station",
-   "link": "https://www.datacenterdynamics.com/en/news/telecom-egypt-launches-new-domestic-subsea-cable-and-cable-landing-station/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Covers new regional subsea cable infrastructure in the Red Sea improving transit route diversity.",
-   "summary": "Telecom Egypt has completed the landing of its 200km subsea cable connecting Sharm El Sheikh and Ras Ghareb across the Red Sea. The project adds route diversity and network resilience for international traffic traversing Egypt.",
-   "vocab": [
-    {
-     "word": "mesh",
-     "thai": "เครือข่ายแบบโยงใย",
-     "level": "C1",
-     "example": "This project complements the extensive mesh network built across the region."
-    },
-    {
-     "word": "repeaterless",
-     "thai": "ที่ไม่ต้องใช้เครื่องขยายสัญญาณกลางทาง",
-     "level": "C2",
-     "example": "The 200km repeaterless subsea cable extends across the Red Sea."
-    },
-    {
-     "word": "milestone",
-     "thai": "หมุดหมายสำคัญ",
-     "level": "B2",
-     "example": "The landing marks a major milestone in the operator's infrastructure expansion."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1774,
-   "ts": "2026-12-11T18:16:34.681571+07:00",
-   "title": "AT&T touts AST SpaceMobile VoLTE calls hand-off success",
-   "link": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Demonstrates progress in direct-to-device satellite failover technology for enterprise and field network operations.",
-   "summary": "AT&T and AST SpaceMobile successfully demonstrated a native VoLTE call that transitioned seamlessly between terrestrial cellular networks and a satellite. The test highlights how satellite connectivity can back up land networks without call drops during outages or in dead zones.",
-   "vocab": [
-    {
-     "word": "seamless",
-     "thai": "ราบรื่นไร้รอยต่อ",
-     "level": "C1",
-     "example": "The calls were able to hand off seamlessly between satellite and terrestrial networks."
-    },
-    {
-     "word": "terrestrial",
-     "thai": "ภาคพื้นดิน",
-     "level": "C1",
-     "example": "Satellite technology extends coverage into remote areas where terrestrial networks cannot reach."
-    },
-    {
-     "word": "responder",
-     "thai": "ผู้ปฏิบัติการตอบสนองต่อเหตุฉุกเฉิน",
-     "level": "B2",
-     "example": "The technology will support first responder operations during natural disasters."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1775,
-   "ts": "2026-12-11T18:16:34.681584+07:00",
-   "title": "Digital Realty starts work on 27MW data center in Jakarta, Indonesia",
-   "link": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Relevant to data center expansion, covering a 27MW phase two expansion by Digital Realty in Jakarta.",
-   "summary": "Digital Realty's Indonesian joint venture has broken ground on phase two of its CGK11 data center in East Jakarta. The expansion will boost total site capacity from 5MW to 32MW across an eight-story building.",
-   "vocab": [
-    {
-     "word": "scalability",
-     "thai": "ความสามารถในการขยายขนาด",
-     "level": "C1",
-     "example": "The expansion plan provides additional scalability so enterprise customers can grow."
-    },
-    {
-     "word": "footprint",
-     "thai": "ขอบเขตพื้นที่การดำเนินงาน",
-     "level": "B2",
-     "example": "Digital Realty is expanding its data center footprint in Southeast Asia."
-    },
-    {
-     "word": "joint venture",
-     "thai": "กิจการร่วมค้า",
-     "level": "B2",
-     "example": "The facility is operated through a joint venture between global and local market partners."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1776,
-   "ts": "2026-12-11T18:16:34.681598+07:00",
-   "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Discusses AI model behavioral flaws when retrieving information online, relevant for AI tooling evaluation.",
-   "summary": "Research indicates that AI models often form initial guesses during search tasks and subsequently search for online sources that confirm their assumptions. This confirmation bias can skew automated search results and data retrieval accuracy.",
-   "vocab": [
-    {
-     "word": "skew",
-     "thai": "บิดเบือน",
-     "level": "C1",
-     "example": "AI models often skew searches by guessing answers before verifying facts."
-    },
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอบอย่างละเอียด",
-     "level": "C1",
-     "example": "AI companies are trying to avoid scrutiny by restricting benchmark testing."
-    },
-    {
-     "word": "credential",
-     "thai": "ข้อมูลระบุตัวตน",
-     "level": "C1",
-     "example": "Security researchers observed AI bots attempting to fake sign-in credentials."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8,
-   "extra_links": [
-    "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
-   ]
-  },
-  {
-   "id": 1777,
-   "ts": "2026-12-11T18:16:34.681615+07:00",
-   "title": "GAIA-X needs a product, a price and a support desk. Fast",
-   "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Covers European cloud sovereignty initiatives and standard compliance pressures affecting enterprise cloud strategy.",
-   "summary": "Europe's GAIA-X digital sovereignty project is under pressure to deliver accessible products and operational support within 12 months. After spending years defining architectural frameworks, the project must prove its commercial viability to cloud adopters.",
-   "vocab": [
-    {
-     "word": "sovereignty",
-     "thai": "อธิปไตย",
-     "level": "C1",
-     "example": "Europe's digital sovereignty project spent years focusing on architectural frameworks."
-    },
-    {
-     "word": "commercial",
-     "thai": "ในเชิงพาณิชย์",
-     "level": "B2",
-     "example": "The project faces pressure to demonstrate its commercial usefulness to enterprise suppliers."
-    },
-    {
-     "word": "unconventional",
-     "thai": "ที่ไม่เป็นไปตามแบบแผนเดิม",
-     "level": "C1",
-     "example": "Large language models are helping developers experiment with unconventional operating systems."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1778,
-   "ts": "2026-12-11T18:17:48.106020+07:00",
-   "title": "BOFH: Never bet against the helldesk's idiot detector",
-   "link": "https://www.theregister.com/bofh/2026/12/11/bofh-never-bet-against-the-helldesks-idiot-detector/5315490",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "A summary of various AI, infosec, and open-source updates relevant to operations.",
-   "summary": "Recent tech news covers new security vulnerabilities, AI agent behaviors, and open-source project shifts. These updates highlight ongoing challenges in software reliability and threat management.",
-   "vocab": [
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอยอย่างละเอียด",
-     "level": "C1",
-     "example": "AI companies are trying to avoid scrutiny by banning benchmark tests."
-    },
-    {
-     "word": "unconventional",
-     "thai": "นอกเຫนูอกรอย, ไม่เหมือนคำทั่วไป",
-     "level": "C1",
-     "example": "Claude and kin lend a hand to computing's more unconventional projects."
-    },
-    {
-     "word": "retirement",
-     "thai": "การลิกนำออกจากการใช้งาน",
-     "level": "B2",
-     "example": "Scott Hanselman's alternatives offer somewhere to go after December 16 retirement."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 6,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1779,
-   "ts": "2026-12-11T18:17:48.106064+07:00",
-   "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
-   "link": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "The IEEE approval of the 1.6TbE Ethernet standard directly impacts high-speed data center networking.",
-   "summary": "The newly approved P802.3dj standard pushes Ethernet speeds up to 1.6 terabits per second. This advancement is crucial for scaling next-generation data center networks and AI clusters.",
-   "vocab": [
-    {
-     "word": "approved",
-     "thai": "อนุมัติ",
-     "level": "B2",
-     "example": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second."
-    },
-    {
-     "word": "standard",
-     "thai": "มาตรฐาน",
-     "level": "B2",
-     "example": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second."
-    },
-    {
-     "word": "terabit",
-     "thai": "เตราบิต",
-     "level": "C1",
-     "example": "P802.3dj standard spins Ethernet to 1.6 terabits per second."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 1217,
-   "sent_ts": "2026-12-11T18:17:48.708804+07:00"
-  },
-  {
-   "id": 1780,
-   "ts": "2026-12-11T18:17:48.708948+07:00",
-   "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
-   "link": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Changes to Nvidia's GPU sales and system distribution policies significantly affect cloud providers.",
-   "summary": "Nvidia will reportedly stop selling individual GPUs to regional cloud providers and will ship pre-built complete systems instead. This shift changes procurement strategies for smaller cloud and infrastructure operators.",
-   "vocab": [
-    {
-     "word": "procurement",
-     "thai": "การจະกซือจະจัด",
-     "level": "C1",
-     "example": "Nvidia won’t sell GPUs to regional cloud providers."
-    },
-    {
-     "word": "distribution",
-     "thai": "การกระจาย",
-     "level": "B2",
-     "example": "Nvidia will ship entire systems it owns instead."
-    },
-    {
-     "word": "strategy",
-     "thai": "ยุทธศาสตร์",
-     "level": "B2",
-     "example": "This shift changes procurement strategies for smaller operators."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1218,
-   "sent_ts": "2026-12-11T18:17:49.339780+07:00",
-   "extra_links": [
-    "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
-   ]
-  },
-  {
-   "id": 1781,
-   "ts": "2026-12-11T18:17:49.339860+07:00",
-   "title": "Internet Society warns US ban on carrier RETN ‘threatens the open internet’",
-   "link": "https://www.theregister.com/networks/2026/12/11/internet-society-warns-us-ban-on-carrier-retn-threatens-the-open-internet/5315987",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "US sanctions on carrier RETN threaten internet routing and backbone connectivity.",
-   "summary": "The Internet Society warns that a US ban on network carrier RETN threatens the stability of the open internet. Such routing disruptions impact global internet traffic flow and telecom operations.",
-   "vocab": [
-    {
-     "word": "stability",
-     "thai": "ความมุ่นคง",
-     "level": "B2",
-     "example": "Internet Society warns US ban on carrier RETN threatens the open internet."
-    },
-    {
-     "word": "disruption",
-     "thai": "การขัดจำหรือติดขัด",
-     "level": "B2",
-     "example": "Such routing disruptions impact global internet traffic flow."
-    },
-    {
-     "word": "connectivity",
-     "thai": "การเกิดการเชี่ยมโยง",
-     "level": "C1",
-     "example": "Carrier bans can severely affect regional network connectivity."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1219,
-   "sent_ts": "2026-12-11T18:17:49.925260+07:00"
-  },
-  {
-   "id": 1782,
-   "ts": "2026-12-11T18:17:49.925347+07:00",
-   "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Google halting TensorFlow development affects ML infrastructure workflows and software maintenance.",
-   "summary": "Google is stopping active development on TensorFlow, its groundbreaking machine learning library. Developers and operators relying on the framework must plan for future migration paths.",
-   "vocab": [
-    {
-     "word": "groundbreaking",
-     "thai": "ลำหรับส่วนใหม่",
-     "level": "B2",
-     "example": "Google stops working on its groundbreaking ML library."
-    },
-    {
-     "word": "migration",
-     "thai": "การย่ายย่าอย",
-     "level": "B2",
-     "example": "Developers relying on the framework must plan for future migration paths."
-    },
-    {
-     "word": "framework",
-     "thai": "เรืองงาน, โครงงานหลัก",
-     "level": "B2",
-     "example": "Google is stopping active development on TensorFlow framework."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1224,
-   "sent_ts": "2026-12-11T23:18:12.958756+07:00"
-  },
-  {
-   "id": 1783,
-   "ts": "2026-12-11T18:17:49.925364+07:00",
-   "title": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
-   "link": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Cloudflare dropping a Belgian DNS service over copyright enforcement impacts regional routing architecture.",
-   "summary": "Cloudflare has chosen to ditch its Belgian DNS service rather than comply with local copyright enforcement demands. This decision highlights ongoing tensions between internet infrastructure providers and legal mandates.",
-   "vocab": [
-    {
-     "word": "compliance",
-     "thai": "การปฏิติตามกฎหมะ",
-     "level": "C1",
-     "example": "Cloudflare chose to drop the service rather than comply with demands."
-    },
-    {
-     "word": "mandate",
-     "thai": "คำสั่ง, มะติ",
-     "level": "C1",
-     "example": "This decision highlights tensions regarding legal mandates."
-    },
-    {
-     "word": "enforcement",
-     "thai": "การบังคับใช้กฎหมาย",
-     "level": "C1",
-     "example": "Rather than play copyright cop and local enforcement."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 9,
-   "extra_links": [
-    "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
-   ],
-   "msg_id": 1225,
-   "sent_ts": "2026-12-11T23:18:13.560998+07:00"
-  },
-  {
-   "id": 1784,
-   "ts": "2026-12-11T18:18:03.650016+07:00",
-   "title": "What we learned from scaling Git to 40 million repos in 3 months",
-   "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-   "source": "Cloudflare Blog",
-   "score": 7,
-   "watch": false,
-   "reason": "Cloudflare details how they scaled Git repositories and Artifacts infrastructure to support millions of automated dev workloads.",
-   "summary": "Cloudflare shared scaling insights after reaching over 40 million Git repositories driven by automated developer agents. The infrastructure relies on on-demand repo creation and strict isolation instead of traditional massive monorepos.",
-   "vocab": [
-    {
-     "word": "monorepo",
-     "thai": "ที่เก็บโค้ดรวมเป็นชุดเดียว",
-     "level": "C1",
-     "example": "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it."
-    },
-    {
-     "word": "programmatic",
-     "thai": "ที่ทำงานด้วยโปรแกรมอัตโนมัติ",
-     "level": "C1",
-     "example": "When you have tens of millions of repositories, you optimize for fast programmatic access without spinning up a sandbox."
-    },
-    {
-     "word": "isolation",
-     "thai": "การแยกออกจากกัน",
-     "level": "B2",
-     "example": "Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories with strict isolation between every repo."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1226,
-   "sent_ts": "2026-12-11T23:18:14.175703+07:00"
-  },
-  {
-   "id": 1785,
-   "ts": "2026-12-11T18:18:03.650045+07:00",
-   "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-   "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-   "source": "Cloudflare Blog",
-   "score": 8,
-   "watch": false,
-   "reason": "Cloudflare introduces Cloud Workload Security to block risky cloud misconfigurations inline at the API request path.",
-   "summary": "Cloudflare announced Cloud Workload Security (CWS) in beta to evaluate cloud deployment API calls against safety guardrails. The tool blocks risky requests inline before resources are actually created in major cloud environments.",
-   "vocab": [
-    {
-     "word": "retroactively",
-     "thai": "ย้อนหลัง",
-     "level": "C1",
-     "example": "Most cloud security tools detect misconfigurations after deployment, leaving issues for security teams to fix retroactively."
-    },
-    {
-     "word": "guardrails",
-     "thai": "กฎเกณฑ์หรือมาตรการควบคุมความปลอดภัย",
-     "level": "B2",
-     "example": "It evaluates the API calls made by developers against your defined guardrails."
-    },
-    {
-     "word": "remediate",
-     "thai": "แก้ไขปัญหา",
-     "level": "C1",
-     "example": "The misconfigured cluster is never deployed publicly, so there is no exposed resource to remediate."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1220,
-   "sent_ts": "2026-12-11T18:18:04.264282+07:00"
-  },
-  {
-   "id": 1786,
-   "ts": "2026-12-11T18:18:04.264417+07:00",
-   "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-   "link": "https://blog.cloudflare.com/new-security-audit-skill/",
-   "source": "Cloudflare Blog",
-   "score": 8,
-   "watch": false,
-   "reason": "Cloudflare open-sources an updated AI-assisted security audit harness to help developers find codebase vulnerabilities.",
-   "summary": "Cloudflare released an open-source version of its popular security-audit tool designed for modern frontier AI models. The harness helps development teams find deep code vulnerabilities and enforce architectural invariants.",
-   "vocab": [
-    {
-     "word": "feasible",
-     "thai": "ที่เป็นไปได้และปฏิบัติได้จริง",
-     "level": "B2",
-     "example": "A full audit of a typical service costs about $15 to $100 in model spend, so it is feasible to do it even on large codebases."
-    },
-    {
-     "word": "invariant",
-     "thai": "คุณสมบัติที่ไม่เปลี่ยนแปลง",
-     "level": "C2",
-     "example": "So what you want to fix is the invariant, not just the bug."
-    },
-    {
-     "word": "exploitation",
-     "thai": "การใช้ประโยชน์จากช่องโหว่",
-     "level": "C1",
-     "example": "We see AI-driven exploitation in our own bug bounty reports, and we know we are not the only ones."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1222,
-   "sent_ts": "2026-12-11T23:18:11.735095+07:00"
-  },
-  {
-   "id": 1787,
-   "ts": "2026-12-11T18:18:04.264441+07:00",
-   "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-   "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-   "source": "Cloudflare Blog",
-   "score": 6,
-   "watch": false,
-   "reason": "Cloudflare integrates its consent-aware Real User Monitoring tool into Cloudflare Zaraz.",
-   "summary": "Cloudflare is bringing its privacy-first Real User Monitoring (RUM) to Zaraz with built-in consent management for European visitors. This allows website operators to track core web vitals compliantly without custom beacon code.",
-   "vocab": [
-    {
-     "word": "jurisdictions",
-     "thai": "เขตอำนาจศาลหรือพื้นที่กฎหมาย",
-     "level": "C1",
-     "example": "In some jurisdictions, that access alone requires consent, even when no cookies or personal data are involved."
-    },
-    {
-     "word": "responsiveness",
-     "thai": "ความสามารถในการตอบสนอง",
-     "level": "B2",
-     "example": "Interaction to Next Paint measures responsiveness for user interactions."
-    },
-    {
-     "word": "complement",
-     "thai": "เติมเต็ม",
-     "level": "B2",
-     "example": "Measurements from actual visits complement controlled tests by showing how variations affect visitors."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1788,
-   "ts": "2026-12-11T18:18:04.264464+07:00",
-   "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-   "link": "https://blog.cloudflare.com/freedom-on-the-net/",
-   "source": "Cloudflare Blog",
-   "score": 5,
-   "watch": false,
-   "reason": "Cloudflare announces a multi-year strategic partnership to sponsor Freedom House's Freedom on the Net report.",
-   "summary": "Cloudflare is becoming the lead sponsor of Freedom House's annual Freedom on the Net assessment starting in 2027. The partnership combines Cloudflare's global network telemetry with human rights research.",
-   "vocab": [
-    {
-     "word": "consecutive",
-     "thai": "ติดต่อกัน",
-     "level": "C1",
-     "example": "Freedom on the Net found that Internet freedom declined for the 16th consecutive year."
-    },
-    {
-     "word": "telemetry",
-     "thai": "การวัดและส่งข้อมูลทางไกล",
-     "level": "C1",
-     "example": "Cloudflare provides publicly available data on network anomalies and traffic shutdowns."
-    },
-    {
-     "word": "authoritarianism",
-     "thai": "ระบอบเผด็จการ",
-     "level": "C1",
-     "example": "Freedom House supports programs designed to protect democracy and resist the spread of authoritarianism."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
   {
    "id": 1789,
    "ts": "2026-12-12T11:44:29.929484+07:00",
@@ -16248,7 +15537,10 @@
    "impact": 4,
    "urgency": 3,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "extra_links": [
+    "https://codewithrails.com/blog/ruby-4-1-whats-new/"
+   ]
   },
   {
    "id": 2130,
@@ -16285,9 +15577,117 @@
    "urgency": 6,
    "scale": 5,
    "credibility": 6
+  },
+  {
+   "id": 2131,
+   "ts": "2026-12-26T01:03:16.398111+07:00",
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "link": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Official notice of a cloud vendor breach affecting up to 17.45M retail accounts in Japan, emphasizing third-party cloud data risks.",
+   "summary": "KFC Japan disclosed unauthorized access to a third-party cloud data analytics service that exposed up to 17.45 million app customer records. While payment passwords and credit card numbers were not stored, prepaid card numbers and personal details were exposed.",
+   "vocab": [
+    {
+     "word": "unauthorized",
+     "thai": "ไม่ได้รับอนุญาต",
+     "level": "B2",
+     "example": "A third party gained unauthorized access to the analytics service."
+    },
+    {
+     "word": "extraction",
+     "thai": "การดึงข้อมูลออกมา",
+     "level": "C1",
+     "example": "Unauthorized data extraction operations were performed on customer personal information."
+    },
+    {
+     "word": "prepaid",
+     "thai": "จ่ายล่วงหน้า",
+     "level": "B2",
+     "example": "The company disabled certain functions due to potential misuse of prepaid cards."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2132,
+   "ts": "2026-12-26T01:03:16.398157+07:00",
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Confirmed government breach of a national payment platform via a third-party vendor, leaking millions of transaction records.",
+   "summary": "France halted online traffic fine payments after cyber agency ANSSI confirmed a breach involving millions of records through an external payment contractor. A 6.31 GB database containing decades of penalty notices and partial card data was leaked on a criminal forum.",
+   "vocab": [
+    {
+     "word": "compromise",
+     "thai": "การถูกเจาะระบบ / ภาวะถูกละเมิดความปลอดภัย",
+     "level": "C1",
+     "example": "ANSSI confirmed a compromise of the system for paying fines."
+    },
+    {
+     "word": "distinction",
+     "thai": "ข้อแตกต่าง / การแยกแยะ",
+     "level": "B2",
+     "example": "The French Interior Ministry drew a distinction between the payment processor and the government agency."
+    },
+    {
+     "word": "masked",
+     "thai": "ที่ถูกปิดบังไว้บางส่วน",
+     "level": "B2",
+     "example": "Alongside the masked card numbers, records include card type and date of expiry."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2133,
+   "ts": "2026-12-26T01:04:23.622418+07:00",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "A high-profile crypto infrastructure exploit resulted in significant corporate asset theft.",
+   "summary": "Coinbase confirmed an attacker exploited a platform vulnerability to withdraw corporate funds reportedly valued around $80 million. The company announced the flaw has been patched and stated that customer assets remain completely safe.",
+   "vocab": [
+    {
+     "word": "custodial",
+     "thai": "เกี่ยวกับการดูแลรักษาทรัพย์สิน",
+     "level": "C1",
+     "example": "Customer custodial funds stood at 4.46 billion dollars."
+    },
+    {
+     "word": "liabilities",
+     "thai": "หนี้สินหรือภาระผูกพัน",
+     "level": "B2",
+     "example": "An equivalent amount was recorded as liabilities representing Coinbase's obligation."
+    },
+    {
+     "word": "characterized",
+     "thai": "ระบุลักษณะหรืออธิบายว่าเป็น",
+     "level": "B2",
+     "example": "Instead, it characterized the amount taken as a small portion of its corporate cash."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 2131,
+ "next_id": 2134,
  "vocab": [
   {
    "word": "deadline",
