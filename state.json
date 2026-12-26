@@ -17470,7 +17470,7 @@
    "thai": "นิ่ง / ไม่ไหลเวียน",
    "level": "B2",
    "example": "The guide specifies layouts without dead legs or stagnant zones.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17600,7 +17600,7 @@
    "thai": "หนาแน่น",
    "level": "B2",
    "example": "The platform delivers some of the densest high-performance compute available.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18110,7 +18110,7 @@
    "thai": "ระบบเก่าที่ยังใช้งานอยู่",
    "level": "B2",
    "example": "Talks cover modernizing legacy codebases and exploring emerging technologies.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18360,7 +18360,7 @@
    "thai": "ชุดผลิตภัณฑ์หรือบริการ",
    "level": "B2",
    "example": "The investment boosts manufacturing for its recently launched direct current portfolio.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19090,7 +19090,7 @@
    "thai": "การบันทึกค่าอย่างถาวร",
    "level": "C1",
    "example": "For persistence, copy the file to your firewall configuration directory.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20412,26 +20412,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6131954735831319410": {
-   "word": "blanket",
-   "correct": 2
-  },
-  "6131954735831319411": {
-   "word": "whistleblower",
-   "correct": 2
-  },
-  "6131954735831319412": {
-   "word": "origination",
-   "correct": 0
-  },
-  "6131954735831319413": {
-   "word": "quantization",
-   "correct": 0
-  },
-  "6131954735831319414": {
-   "word": "capacity",
-   "correct": 1
-  },
   "6134110916788094000": {
    "word": "exploitation",
    "correct": 0
@@ -20610,6 +20590,26 @@
   },
   "6159164629256766140": {
    "word": "creditworthiness",
+   "correct": 0
+  },
+  "6161298158556021792": {
+   "word": "stagnant",
+   "correct": 2
+  },
+  "6161298158556021793": {
+   "word": "portfolio",
+   "correct": 3
+  },
+  "6161298158556021794": {
+   "word": "persistence",
+   "correct": 0
+  },
+  "6161298158556021795": {
+   "word": "dense",
+   "correct": 3
+  },
+  "6161298158556021796": {
+   "word": "legacy",
    "correct": 0
   }
  },
