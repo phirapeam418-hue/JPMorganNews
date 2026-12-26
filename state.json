@@ -1,8 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.computerworld.dk/art/297226/digitaliseringsministeriet-har-i-al-stilhed-droppet-stort-anlagt-forsoeg-med-open-source-alternativ-til-microsoft",
-  "https://aardappel.github.io/goose/",
   "https://github.com/astroautomata/PySR",
   "https://stealmybitcoin.com/",
   "https://missileer.watch",
@@ -3000,7 +2998,9 @@
   "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
   "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
   "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+  "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+  "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
  ],
  "stories": [
   {
@@ -15185,9 +15185,45 @@
    "credibility": 8,
    "msg_id": 1492,
    "sent_ts": "2026-12-26T14:10:50.060299+07:00"
+  },
+  {
+   "id": 2136,
+   "ts": "2026-12-26T17:45:58.285841+07:00",
+   "title": "Happy Eyeballs v3 in Firefox",
+   "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Relevant to network engineers handling dual-stack edge traffic, though it primarily details client-side connection racing in web browsers.",
+   "summary": "Firefox is implementing Happy Eyeballs v3 to improve connection speed and reliability across IPv4, IPv6, and modern network protocols. This update helps infrastructure engineers understand how modern clients negotiate dual-stack connections to services.",
+   "vocab": [
+    {
+     "word": "latency",
+     "thai": "ความหน่วง",
+     "level": "B2",
+     "example": "The new protocol significantly reduces latency during connection setup."
+    },
+    {
+     "word": "fallback",
+     "thai": "กลไกสำรองเมื่อระบบหลักขัดข้อง",
+     "level": "B2",
+     "example": "The mechanism provides an automated fallback when IPv6 is unreachable."
+    },
+    {
+     "word": "interoperability",
+     "thai": "ความสามารถในการทำงานร่วมกันระหว่างระบบ",
+     "level": "C1",
+     "example": "Standards organizations focus on ensuring cross-platform interoperability."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 2136,
+ "next_id": 2137,
  "vocab": [
   {
    "word": "designate",
@@ -20399,7 +20435,7 @@
  },
  "fail": {
   "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 0,
+  "https://www.theregister.com/headlines.atom": 1,
   "telegram": 0
  },
  "level": "B2",
