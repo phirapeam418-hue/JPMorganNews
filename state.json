@@ -1,12 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.infoq.com/news/2026/10/tornadovm-7-gpu/",
-  "https://github.com/Zagitta/gpu-unlock",
-  "https://dreamlabs.ai/research/dream-1/",
-  "https://twitter.com/ID_AA_Carmack/status/2113704269274636568",
-  "https://arxiv.org/abs/2610.29162",
-  "https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector",
   "https://www.computerworld.dk/art/297226/digitaliseringsministeriet-har-i-al-stilhed-droppet-stort-anlagt-forsoeg-med-open-source-alternativ-til-microsoft",
   "https://aardappel.github.io/goose/",
   "https://github.com/astroautomata/PySR",
@@ -3000,7 +2994,13 @@
   "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
   "https://teletext.mb21.co.uk/",
   "https://heartofthelake.art/",
-  "https://github.com/italianconcerto/roguelm"
+  "https://github.com/italianconcerto/roguelm",
+  "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+  "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+  "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+  "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+  "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
  ],
  "stories": [
   {
@@ -15721,9 +15721,45 @@
    "urgency": 2,
    "scale": 5,
    "credibility": 9
+  },
+  {
+   "id": 2135,
+   "ts": "2026-12-26T10:52:20.081585+07:00",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Major LLM benchmark shifts directly influence token cost and compute efficiency for companies running AI workflows.",
+   "summary": "Anthropic launched Claude Opus 5.6, reaching the top spot on key intelligence benchmarks at lower operational token costs. The new model sets coding records while reducing cost per task compared to competing frontier models.",
+   "vocab": [
+    {
+     "word": "evaluation",
+     "thai": "การประเมินผล",
+     "level": "B2",
+     "example": "Claude Opus 5.6 leads 3 of 9 evaluations in the Intelligence Index."
+    },
+    {
+     "word": "predecessor",
+     "thai": "รุ่นก่อนหน้า, สิ่งที่มีมาก่อน",
+     "level": "B2",
+     "example": "Both models score below their predecessors on agentic knowledge tasks."
+    },
+    {
+     "word": "overshadowed",
+     "thai": "ถูกบดบังรัศมี, ด้อยกว่าเมื่อเปรียบเทียบ",
+     "level": "B2",
+     "example": "Sonnet 5.6 sits on the frontier, but at lower effort levels is overshadowed by competing models."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 8
   }
  ],
- "next_id": 2135,
+ "next_id": 2136,
  "vocab": [
   {
    "word": "deadline",
