@@ -1,18 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://github.com/astroautomata/PySR",
-  "https://stealmybitcoin.com/",
-  "https://missileer.watch",
-  "https://www.speedcrunch.org/",
-  "https://danluu.com/ambitious/",
-  "https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class",
-  "https://gopher.muffinlabs.com/sdf.org/users/nervtoji/phlog/001.txt",
-  "https://ratfactor.com/cards/pl-small",
-  "https://xingjianbai.com/reactive-optimizers/",
-  "https://rootkitlabs.com/2026/10/06/i-built-a-stereo-vision-board-for-hardware-hackers/",
-  "https://www.cambridge.org/core/journals/antiquity/article/social-dynamics-of-toxic-metal-industry-in-medieval-europe-peak-district-lead-production-ad-6001500/34A2A16AC99B1B12E3EB99CEA1DDB829",
-  "https://ratfactor.com/cards/limitations",
   "https://codeberg.org/Misom/FindMyWeb",
   "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
   "https://kottke.org/26/10/how-japanese-dried-bonito-is-made",
@@ -3000,7 +2988,19 @@
   "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
   "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
   "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-  "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+  "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+  "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "https://news.ycombinator.com/item?id=51061881",
+  "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+  "https://status.gem.com",
+  "https://namios.dev/",
+  "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+  "https://github.com/MaxGramser/homeassistant_espscreen",
+  "https://github.com/CyberTofue/Superintelligence-1",
+  "https://news.ycombinator.com/item?id=51061126",
+  "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+  "https://twitter.com/Ansleysgarden/status/2135831753877016946"
  ],
  "stories": [
   {
@@ -15221,9 +15221,189 @@
    "urgency": 2,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 2137,
+   "ts": "2026-12-27T00:06:26.845939+07:00",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Analysis of open-weight AI model trends affects planning for edge compute and local AI workload deployment.",
+   "summary": "Epoch AI reports that small open-weight AI models running on consumer hardware are now trailing closed frontier models by only eleven months. Techniques like sparse attention and layer looping allow these compact models to execute complex coding and reasoning tasks efficiently.",
+   "vocab": [
+    {
+     "word": "diverge",
+     "thai": "แตกต่างออกไป, เบี่ยงเบน",
+     "level": "C1",
+     "example": "Individual benchmark results diverge sharply from the overall performance trend."
+    },
+    {
+     "word": "parameter",
+     "thai": "พารามิเตอร์, ตัวแปรที่กำหนดคุณลักษณะ",
+     "level": "C1",
+     "example": "The report analyzed open-weight AI models with fewer than forty billion parameters."
+    },
+    {
+     "word": "practical",
+     "thai": "ที่ใช้งานได้จริง, เหมาะสมกับการใช้งาน",
+     "level": "B2",
+     "example": "They conducted tests to verify that these compact AI models are practical to run on laptops."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2138,
+   "ts": "2026-12-27T00:06:26.845975+07:00",
+   "title": "Global Blackboard service outage due to security incident",
+   "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": true,
+   "reason": "Reports a major active global cloud service outage stemming from a security incident.",
+   "summary": "Blackboard has taken its global learning management platform offline following a major security incident. Operations teams are working to remediate the issue and restore SaaS services safely.",
+   "vocab": [
+    {
+     "word": "remediate",
+     "thai": "แก้ไข, ปรับปรุงแก้ไขปัญหา",
+     "level": "C1",
+     "example": "The engineering team is actively investigating and remediating the security issue."
+    },
+    {
+     "word": "precaution",
+     "thai": "มาตรการป้องกันไว้ก่อน",
+     "level": "B2",
+     "example": "The platform was taken offline as a precaution while the security team investigated."
+    },
+    {
+     "word": "disrupt",
+     "thai": "รบกวน, ขัดจังหวะการทำงาน",
+     "level": "B2",
+     "example": "The unexpected cloud platform outage continues to disrupt daily operations worldwide."
+    }
+   ],
+   "status": "night",
+   "impact": 6,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2139,
+   "ts": "2026-12-27T00:06:26.845992+07:00",
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "link": "https://status.gem.com",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Reports a security breach leading to a total system and API shutdown of a cloud platform.",
+   "summary": "Recruiting platform Gem has suffered a security incident that forced a complete shutdown of its web apps, APIs, and third-party integrations. The company revoked active user sessions and API credentials to contain the breach.",
+   "vocab": [
+    {
+     "word": "revoke",
+     "thai": "เพิกถอน, ยกเลิก",
+     "level": "C1",
+     "example": "Security teams revoked all API credentials following the incident."
+    },
+    {
+     "word": "degraded",
+     "thai": "ลดประสิทธิภาพลง, เสื่อมสภาพ",
+     "level": "B2",
+     "example": "The monitoring status page indicated degraded performance before the full service outage."
+    },
+    {
+     "word": "session",
+     "thai": "เซสชัน, ช่วงเวลาการเชื่อมต่อใช้งานระบบ",
+     "level": "B2",
+     "example": "The platform ended all active user sessions to prevent unauthorized access."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 8,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2140,
+   "ts": "2026-12-27T00:06:26.846004+07:00",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "link": "https://namios.dev/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Relevant to sysadmins and DevOps engineers managing Linux and macOS packages and declarative environment configurations.",
+   "summary": "A new Rust-based package manager named nami offers a simple declarative alternative to Nix for Linux and macOS environments. It manages packages, dotfiles, and isolated project environments across multiple repositories using a single configuration file.",
+   "vocab": [
+    {
+     "word": "declarative",
+     "thai": "แบบประกาศ (กำหนดผลลัพธ์โดยไม่ต้องระบุขั้นตอน)",
+     "level": "C1",
+     "example": "The package manager uses a declarative file to define system dependencies."
+    },
+    {
+     "word": "atomic",
+     "thai": "แบบอะตอมมิก, ที่ทำสำเร็จทั้งหมดหรือยกเลิกทั้งหมดในขั้นตอนเดียว",
+     "level": "C1",
+     "example": "The tool supports atomic rollbacks to restore system configurations instantly."
+    },
+    {
+     "word": "isolated",
+     "thai": "ถูกแยกออกต่างหาก, เป็นอิสระจากกัน",
+     "level": "B2",
+     "example": "Packages are installed with isolated dependencies to prevent system conflicts."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2141,
+   "ts": "2026-12-27T00:07:13.652388+07:00",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "link": "https://github.com/CyberTofue/Superintelligence-1",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Presents an efficient AI model benchmark, relevant to AI infrastructure trends but offering no immediate operational impact.",
+   "summary": "Researchers introduced Superintelligence 1, a small 72.9M-parameter language model that outperforms much larger models on reasoning benchmarks. The release demonstrates progress in highly efficient AI architectures that require significantly fewer computational resources to run.",
+   "vocab": [
+    {
+     "word": "outperform",
+     "thai": "ทำผลงานได้ดีกว่า",
+     "level": "B2",
+     "example": "It sets the SOTA reasoning frontier, outperforming billion-parameter models."
+    },
+    {
+     "word": "benchmark",
+     "thai": "เกณฑ์มาตรฐาน",
+     "level": "B2",
+     "example": "The model achieved top scores across every major reasoning benchmark."
+    },
+    {
+     "word": "parameter",
+     "thai": "พารามิเตอร์หรือตัวแปรควบคุม",
+     "level": "C1",
+     "example": "Superintelligence 1 is a 72.9M-parameter frontier reasoning language model."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 8
   }
  ],
- "next_id": 2137,
+ "next_id": 2142,
  "vocab": [
   {
    "word": "designate",
@@ -20435,7 +20615,7 @@
  },
  "fail": {
   "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 1,
+  "https://www.theregister.com/headlines.atom": 0,
   "telegram": 0
  },
  "level": "B2",
