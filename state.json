@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://codeberg.org/Misom/FindMyWeb",
-  "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
-  "https://kottke.org/26/10/how-japanese-dried-bonito-is-made",
-  "https://www.datacenterdynamics.com/en/opinions/the-power-behind-ai-data-centers-drive-the-demand-for-qualified-electricians/",
-  "https://www.theregister.com/public-sector/2026/10/25/want-to-build-a-uk-datacenter-please-hold-while-whitehall-transfers-you/5304956",
-  "https://www.theregister.com/offbeat/2026/10/25/reg-readers-land-on-binface-as-name-for-uk-space-cleanup-mission/5305144",
-  "https://loeffelholz-codex.org/en/",
-  "https://github.com/ihhub/fheroes2",
-  "https://blog.alxgsv.com/challenge-is-gone/",
-  "https://github.com/winnin/farol",
-  "https://twitter.com/mike64_t/status/2114150399406202896",
   "https://polygonjs.com/blog/why-i-rewrote-polygon-from-scratch",
   "https://www.techspot.com/news/114171-nikon-photography-contest-winner-loses-title-after-scientists.html",
   "https://www.lego.com/en-us/categories/adults-welcome/article/daft-punk",
@@ -3000,7 +2989,18 @@
   "https://github.com/CyberTofue/Superintelligence-1",
   "https://news.ycombinator.com/item?id=51061126",
   "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-  "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+  "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+  "https://ukpirateradio.co.uk/",
+  "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+  "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+  "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+  "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+  "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+  "https://roughlyhere.com/",
+  "https://github.com/bazelbuild/bazel/issues/32824",
+  "https://arxiv.org/abs/1507.05724",
+  "https://en.wikipedia.org/wiki/Logic_Theorist",
+  "https://moonotype.jross.dev/"
  ],
  "stories": [
   {
@@ -15401,9 +15401,81 @@
    "urgency": 3,
    "scale": 4,
    "credibility": 8
+  },
+  {
+   "id": 2142,
+   "ts": "2026-12-27T04:12:03.057500+07:00",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Critical vulnerability allowing root host takeover on Proxmox VE servers from container consoles.",
+   "summary": "A critical integer overflow bug in Proxmox VE allows container console users to achieve root code execution directly on the host server. System administrators must patch spiceterm immediately to version 3.4.3 on Proxmox VE 9.",
+   "vocab": [
+    {
+     "word": "corrupt",
+     "thai": "ทำให้เสียหาย (ข้อมูลหรือหน่วยความจำ)",
+     "level": "B2",
+     "example": "An attacker can send an oversized screen size to corrupt its memory."
+    },
+    {
+     "word": "reproduce",
+     "thai": "จำลองซ้ำ / ทำซ้ำ",
+     "level": "B2",
+     "example": "We reproduced the memory corruption and confirmed that the fix stops it."
+    },
+    {
+     "word": "allocate",
+     "thai": "จัดสรร (ทรัพยากร/หน่วยความจำ)",
+     "level": "B2",
+     "example": "The function calculates buffer sizes and allocates memory for character cells."
+    }
+   ],
+   "status": "night",
+   "impact": 9,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2143,
+   "ts": "2026-12-27T04:12:03.057625+07:00",
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "link": "https://github.com/bazelbuild/bazel/issues/32824",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Major DevOps and build infrastructure news regarding Google's incremental rewrite of Bazel into Rust.",
+   "summary": "Google announced Project Skymetal to incrementally rewrite the Bazel build tool from Java into Rust to overcome JVM memory overheads. This long-term project aims to cut peak RSS memory usage by over 50% on massive monorepo builds.",
+   "vocab": [
+    {
+     "word": "transient",
+     "thai": "ชั่วคราว / เกิดขึ้นเพียงครู่เดียว",
+     "level": "C1",
+     "example": "Large builds generate hundreds of gigabytes of transient allocations per build."
+    },
+    {
+     "word": "deterministic",
+     "thai": "ที่กำหนดไว้แน่นอน / คาดเดาผลลัพธ์ได้อย่างแม่นยำ",
+     "level": "C1",
+     "example": "Rust gives us deterministic memory reclamation and compile-time thread safety."
+    },
+    {
+     "word": "cohesive",
+     "thai": "ที่เกาะเกี่ยวกันเป็นกลุ่มก้อนอย่างดี",
+     "level": "C1",
+     "example": "We should move cohesive slices together to avoid expensive ping-pong across boundaries."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
   }
  ],
- "next_id": 2142,
+ "next_id": 2144,
  "vocab": [
   {
    "word": "designate",
