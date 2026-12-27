@@ -1,23 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://gp-64.com/swr/",
-  "https://bigwhalehunting.com/workforce/",
-  "https://www.youtube.com/watch?v=46wxttvq9qY",
-  "https://www.tylerhogge.com/blog/a-few-thoughts-on-intensity/",
-  "https://scabshack.lol/posts/bring-back-the-cool-save-file-screens",
-  "https://twitter.com/log4j/status/2113014142600953868?s=46",
-  "https://www.theatlantic.com/ideas/2026/10/ai-math-human-future/689133/",
-  "https://techbronerd.substack.com/p/openai-and-anthropic-wanted-to-replace",
-  "https://imaginationlibrary.com/",
-  "https://lynchlab.net/llm-skin-cancer",
-  "https://talkweb.eu/openweb/4558/",
-  "https://theintercept.com/2026/10/01/oregon-police-misconduct-public-records-cost-fee/",
-  "https://github.com/JetBrains/thinkrail",
-  "https://armincat.com/articles/eunice-is-almost-here",
-  "https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html",
-  "https://www.dreamhoststatus.com/",
-  "https://www.alfie.wtf/programming/why-i-am-a-programmer.html",
   "https://arcadedb.com/route-planning.html",
   "https://huggingface.co/destined/hurston-1",
   "https://www.raspberrypi.com/news/recreate-the-apollo-guidance-computer/",
@@ -3000,161 +2983,26 @@
   "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
   "https://rysana.com/ftlc",
   "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-  "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/"
+  "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+  "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+  "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+  "https://eprint.iacr.org/2026/3595",
+  "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "https://tinyapps.org/",
+  "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+  "https://sylvestre.dev/blog/human-mouse-movement",
+  "https://github.com/LewisOrton/tailremote",
+  "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+  "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+  "https://news.ycombinator.com/item?id=51073273",
+  "https://www.nippon.com/en/articles/-/58275",
+  "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+  "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+  "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+  "https://news.ycombinator.com/item?id=51073954",
+  "https://dither-lang.netlify.app/"
  ],
  "stories": [
-  {
-   "id": 1810,
-   "ts": "2026-12-13T16:22:44.055261+07:00",
-   "title": "Memory safe C and C++, checked at compile time",
-   "link": "https://safe-c-project.github.io/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Memory safety static analysis in C/C++ affects systems software and security engineering, though not an immediate operational emergency.",
-   "summary": "Safe C and Safe C++ provide compile-time memory safety enforcement using a formal subset of ISO standards without requiring Rust rewrites. This enables development teams to eliminate pointer math and memory corruption bugs incrementally in CI pipelines.",
-   "vocab": [
-    {
-     "word": "footguns",
-     "thai": "ฟีเจอร์หรือคำสั่งที่เสี่ยงสร้างความเสียหายให้โค้ดของตนเองโดยไม่ตั้งใจ",
-     "level": "C2",
-     "example": "The footguns are gone: raw new and delete, pointer math, unchecked casts."
-    },
-    {
-     "word": "annotations",
-     "thai": "คำอธิบายประกอบหรือสัญกรณ์ระบุคุณลักษณะในโค้ด",
-     "level": "B2",
-     "example": "safecc checks C with ownership annotations like _Owned and __counted_by."
-    },
-    {
-     "word": "bounds",
-     "thai": "ขอบเขตหรือขีดจำกัดของอาร์เรย์หรือหน่วยความจำ",
-     "level": "B2",
-     "example": "At run time there are only the bounds checks the compiler can't prove away."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8,
-   "msg_id": 1259,
-   "sent_ts": "2026-12-13T21:21:47.280130+07:00"
-  },
-  {
-   "id": 1811,
-   "ts": "2026-12-13T16:22:44.055330+07:00",
-   "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-   "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Relevant deep-dive on troubleshooting production Linux database workloads using eBPF and debug info.",
-   "summary": "The author demonstrates how to trace optimized production PostgreSQL binaries using eBPF uprobes combined with DWARF debug data. This approach lets database and systems engineers inspect lock contention without compiling custom unoptimized debug builds.",
-   "vocab": [
-    {
-     "word": "internals",
-     "thai": "โครงสร้างหรือกลไกการทำงานภายในระบบ",
-     "level": "B2",
-     "example": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database."
-    },
-    {
-     "word": "breakpoint",
-     "thai": "จุดหยุดชั่วคราวในการประมวลผลโค้ดเพื่อตรวจสอบการทำงาน",
-     "level": "B2",
-     "example": "Uprobes and uretprobes use a breakpoint instruction to trigger the eBPF program."
-    },
-    {
-     "word": "instruction",
-     "thai": "คำสั่งระดับภาษาเครื่องหรือโปรเซสเซอร์",
-     "level": "B2",
-     "example": "A uprobe can be attached to any instruction of a user-space binary."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9,
-   "msg_id": 1260,
-   "sent_ts": "2026-12-13T21:21:47.940097+07:00"
-  },
-  {
-   "id": 1812,
-   "ts": "2026-12-13T16:23:05.428044+07:00",
-   "title": "Discord is ditching Electron for a new Rust-based client",
-   "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-   "source": "Ars Technica",
-   "score": 6,
-   "watch": false,
-   "reason": "Noteworthy client engineering shift from Electron to Rust at massive consumer scale, relevant to software performance and resource usage.",
-   "summary": "Discord has started testing a rewritten desktop and mobile client named Phoenix, replacing Electron with Rust. The change aims to reduce memory consumption and CPU usage while eliminating garbage collection pauses.",
-   "vocab": [
-    {
-     "word": "parity",
-     "thai": "ความทัดเทียมหรือความเสมอภาคกัน",
-     "level": "C1",
-     "example": "The company promises that Phoenix will offer improved parity across different operating systems."
-    },
-    {
-     "word": "bleeding edge",
-     "thai": "เทคโนโลยีที่ล้ำสมัยที่สุดแต่ยังมีความเสี่ยงสูง",
-     "level": "C1",
-     "example": "We do not mind dealing with the inherent difficulties and instability of the bleeding edge."
-    },
-    {
-     "word": "inherent",
-     "thai": "ที่มีอยู่โดยธรรมชาติหรือฝังอยู่ในตัว",
-     "level": "C1",
-     "example": "Engineering teams must manage the inherent instability of experimental platforms."
-    }
-   ],
-   "status": "sent",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1261,
-   "sent_ts": "2026-12-13T21:21:48.594166+07:00"
-  },
-  {
-   "id": 1813,
-   "ts": "2026-12-13T16:24:28.667932+07:00",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "source": "Ars Technica",
-   "score": 8,
-   "watch": false,
-   "reason": "Broadcom's restriction of VMware KB articles directly affects daily enterprise troubleshooting and operational response for sysadmins.",
-   "summary": "Broadcom has restricted access to VMware Knowledge Base articles, requiring verified paid entitlements to view troubleshooting and product documentation. This policy significantly complicates routine support and issue remediation for data center and infrastructure administrators.",
-   "vocab": [
-    {
-     "word": "entitlement",
-     "thai": "สิทธิ์ในการเข้าถึงหรือใช้งานตามข้อตกลง",
-     "level": "C1",
-     "example": "Broadcom now requires authenticated, entitlement-verified logins for Knowledge Base articles."
-    },
-    {
-     "word": "repository",
-     "thai": "คลังเก็บข้อมูลหรือแหล่งเก็บรวบรวม",
-     "level": "B2",
-     "example": "For decades, VMware KB has served as a centralized repository of articles for teaching VMware users."
-    },
-    {
-     "word": "proprietary",
-     "thai": "ที่มีกรรมสิทธิ์เฉพาะ หรือเป็นความลับทางการค้า",
-     "level": "C1",
-     "example": "Broadcom claimed killing open access protects proprietary product information."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1253,
-   "sent_ts": "2026-12-13T16:24:29.293276+07:00"
-  },
   {
    "id": 1814,
    "ts": "2026-12-14T08:28:09.508124+07:00",
@@ -15337,9 +15185,264 @@
    "credibility": 6,
    "msg_id": 1509,
    "sent_ts": "2026-12-27T14:02:58.019783+07:00"
+  },
+  {
+   "id": 2145,
+   "ts": "2026-12-27T22:04:30.452475+07:00",
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Includes critical operational items like an unpatched Windows SMB vulnerability mitigation and AI supply chain expansion.",
+   "summary": "This news roundup highlights an unpatched Windows SMB vulnerability alongside SK Hynix investing $10 billion in AI memory expansion. Infrastructure teams should review SMB mitigations while keeping an eye on long-term server hardware supply chains.",
+   "vocab": [
+    {
+     "word": "capricious",
+     "thai": "ที่เปลี่ยนแปลงง่าย",
+     "level": "C2",
+     "example": "Europe grows wary as tech companies face unpredictable, capricious policies."
+    },
+    {
+     "word": "graft",
+     "thai": "งานหนักที่น่าเบื่อ",
+     "level": "C1",
+     "example": "AI bots can assist programmers by tackling unglamorous graft."
+    },
+    {
+     "word": "mitigation",
+     "thai": "การบรรเทาผลกระทบ",
+     "level": "B2",
+     "example": "System administrators should apply mitigations for the unpatched SMB bug."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9,
+   "extra_links": [
+    "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276"
+   ]
+  },
+  {
+   "id": 2146,
+   "ts": "2026-12-27T22:04:30.452515+07:00",
+   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "link": "https://eprint.iacr.org/2026/3595",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Presents practical collision attacks on reduced-step SHA-512, which is important cryptanalysis but does not break full SHA-512.",
+   "summary": "Researchers presented the first practical collision attacks against 37-step and 38-step reduced versions of SHA-512. While full 80-step SHA-512 remains secure, this cryptanalysis shrinks the theoretical security margin of the hash family.",
+   "vocab": [
+    {
+     "word": "collision",
+     "thai": "การชนกันของข้อมูลแฮช",
+     "level": "B2",
+     "example": "Researchers demonstrated new collision attacks on step-reduced SHA-512."
+    },
+    {
+     "word": "complexity",
+     "thai": "ความซับซ้อนในการคำนวณ",
+     "level": "B2",
+     "example": "The new algorithm significantly reduces the search complexity for hash matches."
+    },
+    {
+     "word": "precomputation",
+     "thai": "การคำนวณล่วงหน้า",
+     "level": "C1",
+     "example": "The attack achieves low memory requirements with zero precomputation."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2147,
+   "ts": "2026-12-27T22:04:30.452560+07:00",
+   "title": "Dav1d 1.6.0 Concorde",
+   "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Covers a client video decoding library release; high multithreading gains are interesting but tangential to server ops.",
+   "summary": "VideoLAN released dav1d 1.6.0 featuring a redesigned lock-free thread scheduler for AV1 video decoding. The update dramatically reduces context switches and improves multi-core throughput on high core-count processors.",
+   "vocab": [
+    {
+     "word": "bottleneck",
+     "thai": "คอขวดหรือจุดที่ทำให้ช้า",
+     "level": "B2",
+     "example": "Serial entropy decoding was the main performance bottleneck."
+    },
+    {
+     "word": "scheduler",
+     "thai": "ระบบจัดลำดับงาน",
+     "level": "C1",
+     "example": "The author reworked the thread scheduler to be mostly lock-free."
+    },
+    {
+     "word": "explicit",
+     "thai": "ที่ระบุไว้ชัดเจน",
+     "level": "B2",
+     "example": "Memory ordering is explicit throughout the updated code base."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 10
+  },
+  {
+   "id": 2148,
+   "ts": "2026-12-27T22:04:30.452588+07:00",
+   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "link": "https://github.com/LewisOrton/tailremote",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Presents a lightweight remote desktop server tool integrated with WireGuard/Tailscale for system administration.",
+   "summary": "TailRemote is a tiny 0.5 MB peer-to-peer remote desktop tool built to stream high-framerate video over Tailscale and LAN networks. It eliminates heavy desktop client apps by leveraging native browser WebRTC and WireGuard encryption.",
+   "vocab": [
+    {
+     "word": "ephemeral",
+     "thai": "ที่เกิดขึ้นเพียงชั่วคราว",
+     "level": "C1",
+     "example": "WebRTC media connections rely on ephemeral peer-to-peer UDP ports."
+    },
+    {
+     "word": "restrictive",
+     "thai": "ที่เข้มงวดหรือจำกัดสิทธิ์",
+     "level": "B2",
+     "example": "Strict firewalls create a restrictive environment for peer-to-peer traffic."
+    },
+    {
+     "word": "leverage",
+     "thai": "ใช้ประโยชน์จาก",
+     "level": "B2",
+     "example": "Modern streaming applications leverage hardware acceleration to maintain low latency."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 2149,
+   "ts": "2026-12-27T22:06:37.099357+07:00",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "This article covers cultural reactions to AI job displacement, which interests tech workers but does not directly impact infrastructure engineering.",
+   "summary": "A Japanese dictionary publisher chose a slang term describing job loss to AI as its word of the year. The selection highlights growing anxieties among professionals about automation and artificial intelligence.",
+   "vocab": [
+    {
+     "word": "obsolete",
+     "thai": "ล้าสมัย, เลิกใช้",
+     "level": "B2",
+     "example": "No matter how much programming you learn, AI is still going to make you obsolete."
+    },
+    {
+     "word": "anticipate",
+     "thai": "คาดการณ์, มุ่งหวัง",
+     "level": "B2",
+     "example": "Search for something online, and it anticipates users’ needs."
+    },
+    {
+     "word": "nuance",
+     "thai": "ความหมายปลีกย่อย, รายละเอียดเล็กน้อย",
+     "level": "C1",
+     "example": "Could today’s AI really weigh all those nuances and capture them in a short phrase?"
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2150,
+   "ts": "2026-12-27T22:06:37.099412+07:00",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "This interview discusses server security, vulnerability disclosure, and hardware side-channel attacks, directly matching the reader's interest in security vulnerabilities and infrastructure operations.",
+   "summary": "Veteran security engineer Colin Percival discusses the challenges of coordinated vulnerability disclosure and maintaining secure software. He emphasizes that researchers can inform others of risks, but ultimately cannot force organizations to fix flaws.",
+   "vocab": [
+    {
+     "word": "obligation",
+     "thai": "ภาระผูกพัน, หน้าที่",
+     "level": "B2",
+     "example": "The obvious follow-up is where that obligation stops."
+    },
+    {
+     "word": "ambiguous",
+     "thai": "คลุมเครือ, กำกวม",
+     "level": "C1",
+     "example": "For something which is more serious or has more ambiguous ownership, you will need confirmation."
+    },
+    {
+     "word": "discharge",
+     "thai": "ปฏิบัติหน้าที่ให้ลุล่วง, ปลดปล่อย",
+     "level": "C1",
+     "example": "There is definitely a point where the duty has been discharged."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2151,
+   "ts": "2026-12-27T22:06:37.099428+07:00",
+   "title": "Ask HN: What software is made by humans?",
+   "link": "https://news.ycombinator.com/item?id=51073954",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "This discussion thread about human-written versus AI-generated software touches on developer tooling, though it is primarily conversational.",
+   "summary": "Hacker News users are discussing how to identify and list software projects built entirely without AI assistance. Commentators debate whether avoiding AI-generated code is a meaningful protest or an impractical restriction.",
+   "vocab": [
+    {
+     "word": "contingent",
+     "thai": "กลุ่มคน, ส่วนที่เป็นไปตามเงื่อนไข",
+     "level": "C1",
+     "example": "Is there really a strong contingent advocating for literally no AI?"
+    },
+    {
+     "word": "incentive",
+     "thai": "สิ่งจูงใจ",
+     "level": "B2",
+     "example": "The incentive to use some AI for code review and debugging is just too strong."
+    },
+    {
+     "word": "paranoid",
+     "thai": "หวาดระแวง",
+     "level": "C1",
+     "example": "And in front of you, see this vast ocean of paranoid people?"
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 7
   }
  ],
- "next_id": 2145,
+ "next_id": 2152,
  "vocab": [
   {
    "word": "inflection point",
