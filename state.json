@@ -1,15 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://arcadedb.com/route-planning.html",
-  "https://huggingface.co/destined/hurston-1",
-  "https://www.raspberrypi.com/news/recreate-the-apollo-guidance-computer/",
-  "https://unicode.org/reports/tr39/",
-  "https://charliegerard.dev/blog/overgrown-extension/",
-  "https://www.disneyanimation.com/process/",
-  "https://www.dbreunig.com/2026/10/24/the-state-of-context-engineering.html",
-  "https://www.reuters.com/world/europe/serbia-votes-students-seek-unseat-vucic-snap-election-2026-10-25/",
-  "https://minimaxir.com/2026/10/cheap-llms/",
   "https://blog.simone.computer/reverse-beyblade-launch-tracker",
   "https://www.getty.edu/news/buddha-head-of-merv-turkmenistan-conservation/",
   "https://iosiflazaridis.github.io/battles-of-the-romans/",
@@ -3000,7 +2991,16 @@
   "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
   "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
   "https://news.ycombinator.com/item?id=51073954",
-  "https://dither-lang.netlify.app/"
+  "https://dither-lang.netlify.app/",
+  "http://chunkofcoal.com/posts/gpu-json/",
+  "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+  "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "https://events.ccc.de/congress/2026/infos/startpage.html",
+  "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+  "https://hexrat.cc/pages/blog/2026_12_23",
+  "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+  "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country"
  ],
  "stories": [
   {
@@ -15440,9 +15440,45 @@
    "urgency": 3,
    "scale": 5,
    "credibility": 7
+  },
+  {
+   "id": 2152,
+   "ts": "2026-12-28T03:19:38.408070+07:00",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Semiconductor manufacturing capacity directly impacts GPU availability, pricing, and planning for AI data centers.",
+   "summary": "A research study reveals that Nvidia AI chips now consume up to nine percent of the world's advanced EUV chipmaking capacity. This heavy reliance highlights how tightly hardware availability and AI data center growth are constrained by global supply chains.",
+   "vocab": [
+    {
+     "word": "flagship",
+     "thai": "ผลิตภัณฑ์หลักหรือชั้นนำ",
+     "level": "B2",
+     "example": "The chart shows the estimated share needed to make Nvidia's flagship AI chips."
+    },
+    {
+     "word": "guidance",
+     "thai": "การคาดการณ์แนวโน้มธุรกิจล่วงหน้า",
+     "level": "B2",
+     "example": "The sales forecast for 2027 is based on Nvidia's guidance of about 75% revenue growth."
+    },
+    {
+     "word": "lithography",
+     "thai": "กระบวนการพิมพ์ลายวงจรซิลิคอนด้วยแสง",
+     "level": "C1",
+     "example": "The chart shows the estimated share of the world's EUV lithography capacity that was needed."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 2,
+   "scale": 8,
+   "credibility": 8
   }
  ],
- "next_id": 2152,
+ "next_id": 2153,
  "vocab": [
   {
    "word": "inflection point",
