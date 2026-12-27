@@ -15026,11 +15026,13 @@
      "example": "Standards organizations focus on ensuring cross-platform interoperability."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1506,
+   "sent_ts": "2026-12-27T14:02:56.531465+07:00"
   },
   {
    "id": 2137,
@@ -15062,11 +15064,13 @@
      "example": "They conducted tests to verify that these compact AI models are practical to run on laptops."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1504,
+   "sent_ts": "2026-12-27T14:02:55.586517+07:00"
   },
   {
    "id": 2138,
@@ -15136,11 +15140,13 @@
      "example": "The platform ended all active user sessions to prevent unauthorized access."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 8,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1503,
+   "sent_ts": "2026-12-27T14:02:55.113701+07:00"
   },
   {
    "id": 2140,
@@ -15172,11 +15178,13 @@
      "example": "Packages are installed with isolated dependencies to prevent system conflicts."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1507,
+   "sent_ts": "2026-12-27T14:02:57.039537+07:00"
   },
   {
    "id": 2141,
@@ -15208,11 +15216,13 @@
      "example": "Superintelligence 1 is a 72.9M-parameter frontier reasoning language model."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 3,
    "scale": 4,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1508,
+   "sent_ts": "2026-12-27T14:02:57.542144+07:00"
   },
   {
    "id": 2142,
@@ -15282,11 +15292,13 @@
      "example": "We should move cohesive slices together to avoid expensive ping-pong across boundaries."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1505,
+   "sent_ts": "2026-12-27T14:02:56.064885+07:00"
   },
   {
    "id": 2144,
@@ -15318,175 +15330,17 @@
      "example": "Faster to build, faster to run, smaller to ship."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 4,
-   "credibility": 6
+   "credibility": 6,
+   "msg_id": 1509,
+   "sent_ts": "2026-12-27T14:02:58.019783+07:00"
   }
  ],
  "next_id": 2145,
  "vocab": [
-  {
-   "word": "redundant",
-   "thai": "ซ้ำซ้อนเพื่อเป็นระบบสำรอง",
-   "level": "B2",
-   "example": "The connection is provisioned by default across two physically diverse locations with four redundant links.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "provision",
-   "thai": "จัดสรร, จัดเตรียมระบบ",
-   "level": "B2",
-   "example": "Network administrators can click a button to provision bandwidth in the same physical circuit.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "latency",
-   "thai": "ความหน่วงเวลาในการส่งข้อมูล",
-   "level": "B2",
-   "example": "They may add more PoP locations to enhance the latency between some of the last miles in the regions.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "parallel",
-   "thai": "ดำเนินการไปพร้อมกัน, ขนานกัน",
-   "level": "B2",
-   "example": "Millions of hours of engineering work are happening in parallel to the data centers being built.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "monolithic",
-   "thai": "เป็นชิ้นเดียวขนาดใหญ่ที่เปลี่ยนแปลงยาก",
-   "level": "C1",
-   "example": "You have all tried to build big monolithic systems that you push out once a year.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "arbitrary",
-   "thai": "ตามอำเภอใจ, ไร้หลักเกณฑ์ที่แน่นอน",
-   "level": "B2",
-   "example": "The CEO argued that this is a baseless, arbitrary decision by the government.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "detrimental",
-   "thai": "ที่ก่อให้เกิดความเสียหาย, เป็นผลร้าย",
-   "level": "B2",
-   "example": "The company emphasized the detrimental impact of the decision on customers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "intermediate",
-   "thai": "ตัวกลาง / ระดับกลาง",
-   "level": "B2",
-   "example": "Google announced that root and intermediate CA certificates would not be accepted.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "prudent",
-   "thai": "รอบคอบและระมัดระวัง",
-   "level": "C1",
-   "example": "The timeline of 'next three months' seems prudent.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stop-gap",
-   "thai": "มาตรการแก้ขัดชั่วคราว",
-   "level": "C1",
-   "example": "Having an RSA-4096 key is a decent stop-gap at this point until you can upgrade to a quantum-safe key.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "commit",
-   "thai": "การบันทึกการเปลี่ยนแปลงรหัสต้นฉบับลงระบบควบคุมเวอร์ชัน",
-   "level": "B2",
-   "example": "Repository navigation shows commit details for the project.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "switch",
-   "thai": "สลับหรือเปลี่ยนไปใช้อีกสิ่งหนึ่ง",
-   "level": "B2",
-   "example": "Switch default key type generated to ECDSA NISTP384.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "dismiss",
-   "thai": "ปิดทิ้ง หรือเพิกเฉย",
-   "level": "B2",
-   "example": "You can dismiss alert notifications on the web page.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "advisory",
-   "thai": "คำเตือนหรือประกาศแจ้งเตือนอย่างเป็นทางการ",
-   "level": "B2",
-   "example": "The advisory came after AI labs privately disclosed discoveries affecting current algorithms.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "omission",
-   "thai": "การละเว้น / สิ่งที่ถูกตัดออกไป",
-   "level": "C1",
-   "example": "The advisory points at your curves by omission.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "warranted",
-   "thai": "สมควรแก่เหตุ / มีเหตุผลอันควร",
-   "level": "C1",
-   "example": "He does not think the panic is warranted, but agrees the discovery is real and important.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "inflection point",
    "thai": "จุดเปลี่ยนสำคัญ",
@@ -20322,6 +20176,166 @@
    "thai": "จัดสรร (ทรัพยากร/หน่วยความจำ)",
    "level": "B2",
    "example": "The function calculates buffer sizes and allocates memory for character cells.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "degraded",
+   "thai": "ลดประสิทธิภาพลง, เสื่อมสภาพ",
+   "level": "B2",
+   "example": "The monitoring status page indicated degraded performance before the full service outage.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "session",
+   "thai": "เซสชัน, ช่วงเวลาการเชื่อมต่อใช้งานระบบ",
+   "level": "B2",
+   "example": "The platform ended all active user sessions to prevent unauthorized access.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "diverge",
+   "thai": "แตกต่างออกไป, เบี่ยงเบน",
+   "level": "C1",
+   "example": "Individual benchmark results diverge sharply from the overall performance trend.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "parameter",
+   "thai": "พารามิเตอร์, ตัวแปรที่กำหนดคุณลักษณะ",
+   "level": "C1",
+   "example": "The report analyzed open-weight AI models with fewer than forty billion parameters.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "practical",
+   "thai": "ที่ใช้งานได้จริง, เหมาะสมกับการใช้งาน",
+   "level": "B2",
+   "example": "They conducted tests to verify that these compact AI models are practical to run on laptops.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "transient",
+   "thai": "ชั่วคราว / เกิดขึ้นเพียงครู่เดียว",
+   "level": "C1",
+   "example": "Large builds generate hundreds of gigabytes of transient allocations per build.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "cohesive",
+   "thai": "ที่เกาะเกี่ยวกันเป็นกลุ่มก้อนอย่างดี",
+   "level": "C1",
+   "example": "We should move cohesive slices together to avoid expensive ping-pong across boundaries.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "fallback",
+   "thai": "กลไกสำรองเมื่อระบบหลักขัดข้อง",
+   "level": "B2",
+   "example": "The mechanism provides an automated fallback when IPv6 is unreachable.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interoperability",
+   "thai": "ความสามารถในการทำงานร่วมกันระหว่างระบบ",
+   "level": "C1",
+   "example": "Standards organizations focus on ensuring cross-platform interoperability.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "declarative",
+   "thai": "แบบประกาศ (กำหนดผลลัพธ์โดยไม่ต้องระบุขั้นตอน)",
+   "level": "C1",
+   "example": "The package manager uses a declarative file to define system dependencies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "atomic",
+   "thai": "แบบอะตอมมิก, ที่ทำสำเร็จทั้งหมดหรือยกเลิกทั้งหมดในขั้นตอนเดียว",
+   "level": "C1",
+   "example": "The tool supports atomic rollbacks to restore system configurations instantly.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "isolated",
+   "thai": "ถูกแยกออกต่างหาก, เป็นอิสระจากกัน",
+   "level": "B2",
+   "example": "Packages are installed with isolated dependencies to prevent system conflicts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "outperform",
+   "thai": "ทำผลงานได้ดีกว่า",
+   "level": "B2",
+   "example": "It sets the SOTA reasoning frontier, outperforming billion-parameter models.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "benchmark",
+   "thai": "เกณฑ์มาตรฐาน",
+   "level": "B2",
+   "example": "The model achieved top scores across every major reasoning benchmark.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "optimization",
+   "thai": "การทำให้เหมาะสมที่สุด",
+   "level": "C1",
+   "example": "Highly reliable, much faster production builds of C and C++, with better optimization and smaller binaries.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "binary",
+   "thai": "ไฟล์ไบนารี, รหัสคอมพิวเตอร์",
+   "level": "B2",
+   "example": "Faster to build, faster to run, smaller to ship.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
