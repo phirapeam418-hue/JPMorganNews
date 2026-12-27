@@ -15669,7 +15669,7 @@
    "thai": "วิธีใช้, คำแนะนำการใช้งาน",
    "level": "B2",
    "example": "The utility prints the standard usage command when run with incorrect parameters.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16999,7 +16999,7 @@
    "thai": "อินเทอร์เน็ตความเร็วสูง",
    "level": "B2",
    "example": "The middle-mile project gives local providers the foundation needed to extend broadband connectivity.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18559,7 +18559,7 @@
    "thai": "แบบหมุนเวียน",
    "level": "B2",
    "example": "The project is designed to be a self-sustaining, circular industrial ecosystem.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18859,7 +18859,7 @@
    "thai": "การติดตามข้อมูลพฤติกรรม",
    "level": "B2",
    "example": "Many users try to block online tracking to protect their personal privacy.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20329,7 +20329,7 @@
    "thai": "ที่ใช้งานได้จริง, เหมาะสมกับการใช้งาน",
    "level": "B2",
    "example": "They conducted tests to verify that these compact AI models are practical to run on laptops.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20451,26 +20451,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6134110916788094000": {
-   "word": "exploitation",
-   "correct": 0
-  },
-  "6134110916788094001": {
-   "word": "remedy",
-   "correct": 0
-  },
-  "6134110916788094002": {
-   "word": "collaboration",
-   "correct": 0
-  },
-  "6134110916788094003": {
-   "word": "streamline",
-   "correct": 3
-  },
-  "6134110916788094004": {
-   "word": "wary",
-   "correct": 3
-  },
   "6138614516415464176": {
    "word": "stepping stone",
    "correct": 3
@@ -20649,6 +20629,26 @@
   },
   "6161298158556021796": {
    "word": "legacy",
+   "correct": 0
+  },
+  "6165801758183392530": {
+   "word": "tracking",
+   "correct": 0
+  },
+  "6165801758183392531": {
+   "word": "usage",
+   "correct": 0
+  },
+  "6165801758183392532": {
+   "word": "practical",
+   "correct": 3
+  },
+  "6165801758183392533": {
+   "word": "circular",
+   "correct": 2
+  },
+  "6165801758183392534": {
+   "word": "broadband",
    "correct": 0
   }
  },
