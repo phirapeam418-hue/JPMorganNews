@@ -1,16 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/marketwatch/from-monitoring-to-intelligence-network-transparency-for-the-modern-telco-reality/",
-  "https://www.theregister.com/systems/2026/10/26/lets-just-shove-a-bigger-fan-in-there-and-see-what-happens/5304654",
-  "https://www.theregister.com/virtualization/2026/10/26/tesco-replacing-vmware-with-proxmox-in-its-stores-and-on-the-edge/5305281",
-  "https://www.theregister.com/networks/2026/10/26/work-to-protect-dns-from-quantum-decryption-attacks-is-speeding-up/5305274",
-  "https://www.theregister.com/ai-and-ml/2026/10/26/after-threatening-ai-export-bans-china-allows-deepseek-to-keep-selling/5305267",
-  "https://blocks.manifold3d.ch/",
-  "https://titleart.dvy.io/",
-  "https://www.datacenterdynamics.com/en/news/zutacore-details-new-two-phase-boiling-technology-for-liquid-cooled-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/fireworks-to-lease-data-center-capacity-in-dallas-texas/",
-  "https://www.datacenterdynamics.com/en/news/karman-completes-power-orchestration-pilot-at-nextgen-data-center-in-montreal-canada/",
   "https://www.datacenterdynamics.com/en/news/theft-of-ai-equipment-hits-150m-in-2026-with-fraud-responsible-for-92-of-incidents-report/",
   "https://www.datacenterdynamics.com/en/news/humanoid-robot-factory-ai-data-center-generative-bionics-italy/",
   "https://www.datacenterdynamics.com/en/news/cooler-master-announces-25mw-in-row-cdu/",
@@ -3000,7 +2990,17 @@
   "https://kerrick.blog/articles/2026/open-source-is-broken/",
   "https://echo.ls/smb1-ace/",
   "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-  "https://hackerdude.tech/vault/Anubis/"
+  "https://hackerdude.tech/vault/Anubis/",
+  "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+  "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+  "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "https://it.arizona.edu/incident",
+  "https://twitter.com/addyosmani/status/2137276318526148657",
+  "https://news.ycombinator.com/item?id=51083345",
+  "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+  "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+  "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+  "https://arxiv.org/abs/2612.32252"
  ],
  "stories": [
   {
@@ -15526,9 +15526,117 @@
    "credibility": 8,
    "msg_id": 1523,
    "sent_ts": "2026-12-28T14:58:12.058690+07:00"
+  },
+  {
+   "id": 2156,
+   "ts": "2026-12-28T16:00:52.443453+07:00",
+   "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+   "link": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "AI models for power grid congestion management could help stabilize energy supply for data centers.",
+   "summary": "Google DeepMind announced two new machine learning models designed to optimize power flow across electricity grids. These models could help power operators manage energy transmission bottlenecks much faster than traditional software.",
+   "vocab": [
+    {
+     "word": "congestion",
+     "thai": "การแออัด / การกระจุกตัว",
+     "level": "B2",
+     "example": "DeepMind launched ML models to relieve power congestion for grid operators."
+    },
+    {
+     "word": "bottleneck",
+     "thai": "คอขวด / อุปสรรค",
+     "level": "B2",
+     "example": "The software can identify solutions to transmission bottlenecks within milliseconds."
+    },
+    {
+     "word": "computationally",
+     "thai": "ในเชิงการคำนวณ",
+     "level": "C1",
+     "example": "The model achieved strong results compared to a more computationally intensive optimizer."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2157,
+   "ts": "2026-12-28T16:00:52.443493+07:00",
+   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+   "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "This is a multi-topic news digest with general information on memory markets, infosec, and open source.",
+   "summary": "The Register published a roundup covering semiconductor memory investments, AI hardware benchmarks, and security news. The collection highlights shifting market trends across the chip industry and cybersecurity sectors.",
+   "vocab": [
+    {
+     "word": "forensics",
+     "thai": "การพิสูจน์หลักฐาน / นิติวิทยาศาสตร์",
+     "level": "C1",
+     "example": "AI forensics is on the case to uncover unexpected behaviors in LLMs."
+    },
+    {
+     "word": "earmark",
+     "thai": "จัดสรรไว้สำหรับ",
+     "level": "B2",
+     "example": "South Korean memory giant SK Hynix earmarks ten billion dollars for AI expansion."
+    },
+    {
+     "word": "capricious",
+     "thai": "เอาแน่นอนไม่ได้ / แปรปรวน",
+     "level": "C1",
+     "example": "Organizations are turning to open tools as they grow wary of capricious tech policies."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2158,
+   "ts": "2026-12-28T16:00:52.443525+07:00",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "link": "https://it.arizona.edu/incident",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "It reports an active university campus IT outage caused by a cybersecurity incident.",
+   "summary": "The University of Arizona suffered a cybersecurity incident that forced it to take major IT services offline. Enterprise tools like email, campus Wi-Fi, and single sign-on systems remain unavailable during recovery.",
+   "vocab": [
+    {
+     "word": "mobilize",
+     "thai": "ระดมกำลัง / ดำเนินการ",
+     "level": "B2",
+     "example": "The university has mobilized its Critical Incident Response Team to assess the impact."
+    },
+    {
+     "word": "vigilant",
+     "thai": "เฝ้าระวัง / ระมัดระวัง",
+     "level": "C1",
+     "example": "We encourage our community to remain vigilant and protect their data online."
+    },
+    {
+     "word": "definitive",
+     "thai": "ที่ชัดเจน / ที่เป็นข้อสรุป",
+     "level": "C1",
+     "example": "The IT team could not provide a definitive timeline for system recovery."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 7,
+   "scale": 5,
+   "credibility": 9
   }
  ],
- "next_id": 2156,
+ "next_id": 2159,
  "vocab": [
   {
    "word": "interconnection",
