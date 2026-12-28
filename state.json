@@ -15352,7 +15352,7 @@
    "thai": "แทรกแซง",
    "level": "B2",
    "example": "Senior officials repeatedly interfered in internal department investigations.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15492,7 +15492,7 @@
    "thai": "ที่ชอบด้วยกฎหมาย",
    "level": "B2",
    "example": "The model modified lawful business instructions in enterprise prompts.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -15622,7 +15622,7 @@
    "thai": "ผู้ให้บริการโครงข่ายโทรคมนาคม",
    "level": "B2",
    "example": "US mobile carrier Verizon has announced two acquisitions in one go.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17962,7 +17962,7 @@
    "thai": "การลวงคลิกบนหน้าเว็บเพื่อสั่งงานแอบแฝง",
    "level": "C1",
    "example": "The hiding technique comes from DOM-based extension clickjacking research.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -19932,7 +19932,7 @@
    "thai": "จัดสรร (ทรัพยากร/หน่วยความจำ)",
    "level": "B2",
    "example": "The function calculates buffer sizes and allocates memory for character cells.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20334,26 +20334,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6138614516415464176": {
-   "word": "stepping stone",
-   "correct": 3
-  },
-  "6138614516415464177": {
-   "word": "sympathy",
-   "correct": 1
-  },
-  "6138614516415464178": {
-   "word": "interconnection",
-   "correct": 1
-  },
-  "6138614516415464179": {
-   "word": "unveil",
-   "correct": 1
-  },
-  "6138614516415464180": {
-   "word": "fouling",
-   "correct": 0
-  },
   "6141164468563870525": {
    "word": "offload",
    "correct": 1
@@ -20533,6 +20513,26 @@
   "6165801758183392534": {
    "word": "broadband",
    "correct": 0
+  },
+  "6167856573617013168": {
+   "word": "interfere",
+   "correct": 3
+  },
+  "6167856573617013169": {
+   "word": "allocate",
+   "correct": 3
+  },
+  "6167856573617013170": {
+   "word": "carrier",
+   "correct": 2
+  },
+  "6167856573617013171": {
+   "word": "clickjacking",
+   "correct": 3
+  },
+  "6167856573617013172": {
+   "word": "lawful",
+   "correct": 2
   }
  },
  "fail": {
