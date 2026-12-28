@@ -1,14 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://blog.simone.computer/reverse-beyblade-launch-tracker",
-  "https://www.getty.edu/news/buddha-head-of-merv-turkmenistan-conservation/",
-  "https://iosiflazaridis.github.io/battles-of-the-romans/",
-  "https://oligarchwatch.substack.com/p/amazons-digital-pacifier-for-toddlers",
-  "https://hypnotize.works/gdx-3ds/postmortem/index.html",
-  "https://arxiv.org/abs/2512.19428",
-  "https://www.reuters.com/live/brazil-election-live-lula-bolsonaro-face-off-presidential-runoff-2026-10-25/",
-  "https://www.datacenterdynamics.com/en/product-news/belimo-strengthens-global-data-center-strategy-with-new-experience-center-in-the-americas/",
   "https://www.datacenterdynamics.com/en/marketwatch/from-monitoring-to-intelligence-network-transparency-for-the-modern-telco-reality/",
   "https://www.theregister.com/systems/2026/10/26/lets-just-shove-a-bigger-fan-in-there-and-see-what-happens/5304654",
   "https://www.theregister.com/virtualization/2026/10/26/tesco-replacing-vmware-with-proxmox-in-its-stores-and-on-the-edge/5305281",
@@ -3000,85 +2992,17 @@
   "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
   "https://hexrat.cc/pages/blog/2026_12_23",
   "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-  "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country"
+  "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+  "https://axxzywastaken.github.io/aurora-feed/",
+  "https://status.ansible.community",
+  "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+  "https://news.ycombinator.com/item?id=51080177",
+  "https://kerrick.blog/articles/2026/open-source-is-broken/",
+  "https://echo.ls/smb1-ace/",
+  "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+  "https://hackerdude.tech/vault/Anubis/"
  ],
  "stories": [
-  {
-   "id": 1814,
-   "ts": "2026-12-14T08:28:09.508124+07:00",
-   "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-   "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Microsoft Azure storage outage directly disrupts downstream cloud services and enterprise infrastructure operations.",
-   "summary": "Microsoft suffered a significant cloud outage impacting Azure storage and dozens of dependent services. This disruption directly threatens availability for systems and workloads hosted on Azure.",
-   "vocab": [
-    {
-     "word": "downstream",
-     "thai": "ปลายน้ำ หรือระบบที่รับผลกระทบต่อเนื่อง",
-     "level": "B2",
-     "example": "Azure storage failure affected a dozen downstream services."
-    },
-    {
-     "word": "disgruntled",
-     "thai": "ไม่พอใจ ขุ่นเคือง",
-     "level": "C1",
-     "example": "A disgruntled Claude user gins up a benchmark to test AI performance."
-    },
-    {
-     "word": "gag",
-     "thai": "คำสั่งห้ามพูดหรือห้ามเปิดเผยข้อมูล",
-     "level": "C1",
-     "example": "Researchers say the prevalence of benchmark gag clauses has surged."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 8,
-   "scale": 9,
-   "credibility": 8,
-   "msg_id": 1263,
-   "sent_ts": "2026-12-14T08:28:10.360821+07:00"
-  },
-  {
-   "id": 1815,
-   "ts": "2026-12-14T08:28:10.361020+07:00",
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Timing leak vulnerability in Dropbear SSH can lead to private key theft on embedded and lightweight servers.",
-   "summary": "A timing leak vulnerability designated CVE-2026-146431 in Dropbear SSH allows attackers to extract ECDSA private keys. Infrastructure engineers running lightweight SSH daemons should monitor for patches and assess exposure.",
-   "vocab": [
-    {
-     "word": "leak",
-     "thai": "การรั่วไหล",
-     "level": "B2",
-     "example": "A timing leak allows extraction of ECDSA private keys."
-    },
-    {
-     "word": "extraction",
-     "thai": "การสกัดหรือดึงเอาออกมา",
-     "level": "B2",
-     "example": "The vulnerability allows key extraction under specific conditions."
-    },
-    {
-     "word": "timing",
-     "thai": "การจับเวลาหรือจังหวะเวลา",
-     "level": "B2",
-     "example": "Timing differences in cryptographic calculations revealed the secret key."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 6,
-   "credibility": 7,
-   "msg_id": 1271,
-   "sent_ts": "2026-12-14T22:30:59.258015+07:00"
-  },
   {
    "id": 1816,
    "ts": "2026-12-14T23:38:49.813831+07:00",
@@ -15476,40 +15400,120 @@
    "urgency": 2,
    "scale": 8,
    "credibility": 8
+  },
+  {
+   "id": 2153,
+   "ts": "2026-12-28T08:49:50.136273+07:00",
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "link": "https://status.ansible.community",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Ansible Galaxy is a major DevOps role registry, and an ongoing outage directly affects deployment pipelines.",
+   "summary": "Ansible Galaxy has been experiencing an unplanned outage lasting over 24 hours without an estimated recovery time. This downtime directly impacts DevOps teams and automated CI/CD pipelines that rely on community roles.",
+   "vocab": [
+    {
+     "word": "outage",
+     "thai": "การหยุดให้บริการ",
+     "level": "B2",
+     "example": "Ansible Galaxy is currently suffering an extended service outage."
+    },
+    {
+     "word": "unplanned",
+     "thai": "ที่ไม่ได้วางแผนไว้",
+     "level": "B2",
+     "example": "The infrastructure team was forced to respond to an unplanned downtime event."
+    },
+    {
+     "word": "recovery",
+     "thai": "การฟื้นตัวกลับมาใช้งานได้",
+     "level": "B2",
+     "example": "There is currently no estimated time for full system recovery."
+    }
+   ],
+   "status": "sent",
+   "impact": 7,
+   "urgency": 8,
+   "scale": 7,
+   "credibility": 9,
+   "msg_id": 1517,
+   "sent_ts": "2026-12-28T08:49:50.906326+07:00"
+  },
+  {
+   "id": 2154,
+   "ts": "2026-12-28T08:49:50.906509+07:00",
+   "title": "Open Source Is Broken",
+   "link": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Discusses how AI-generated pull request spam is affecting open-source tool maintainers and changing project workflows.",
+   "summary": "The author argues that low-quality AI-generated contributions are overwhelming open-source maintainers and damaging developer communities. To counter this spam, the author proposes moving contribution workflows back to self-managed mailing lists using git patches.",
+   "vocab": [
+    {
+     "word": "fracture",
+     "thai": "แตกแยก",
+     "level": "C1",
+     "example": "Communities fractured over intense debates regarding AI usage in open source."
+    },
+    {
+     "word": "prohibit",
+     "thai": "ห้าม",
+     "level": "B2",
+     "example": "The maintainer prohibited AI agents from filing issues without failing test cases."
+    },
+    {
+     "word": "calibrate",
+     "thai": "ปรับให้เหมาะสม",
+     "level": "C1",
+     "example": "Using email patches ensures the barrier to entry is properly calibrated against spam."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 7
+  },
+  {
+   "id": 2155,
+   "ts": "2026-12-28T08:49:50.906551+07:00",
+   "title": "Everything Wrong With Anubis's default configuration",
+   "link": "https://hackerdude.tech/vault/Anubis/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Critiques default settings of a self-hosted bot protection tool (Anubis), highlighting security and operational flaws relevant to sysadmins.",
+   "summary": "A technical analysis shows that default configurations in Anubis, an open-source anti-scraper tool, fail to block scrapers while burdening real visitors. Infrastructure teams hosting the security tool are urged to reconfigure proof-of-work and user-agent rules to remain effective.",
+   "vocab": [
+    {
+     "word": "inconvenience",
+     "thai": "ก่อความไม่สะดวก",
+     "level": "B2",
+     "example": "The default configuration inconveniences human visitors more than automated scrapers."
+    },
+    {
+     "word": "prevalent",
+     "thai": "ที่แพร่หลาย",
+     "level": "C1",
+     "example": "Modern scrapers run full browser engines because client-side rendering is so prevalent."
+    },
+    {
+     "word": "trivial",
+     "thai": "ง่ายดาย/ไม่มีความซับซ้อน",
+     "level": "B2",
+     "example": "The default proof of work challenge is trivial for dedicated scrapers to solve."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 5,
+   "credibility": 8
   }
  ],
- "next_id": 2153,
+ "next_id": 2156,
  "vocab": [
-  {
-   "word": "inflection point",
-   "thai": "จุดเปลี่ยนสำคัญ",
-   "level": "B2",
-   "example": "Data center power needs are at an inflection point.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "simultaneously",
-   "thai": "ในเวลาเดียวกัน, พร้อมกัน",
-   "level": "B2",
-   "example": "Operators are being asked to juggle all of these power architectures simultaneously.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "escalate",
-   "thai": "เพิ่มสูงขึ้นอย่างรวดเร็ว",
-   "level": "B2",
-   "example": "For operators moving into AI model training, that figure can escalate substantially.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "entropy",
    "thai": "ความไม่แน่นอนหรือความสุ่มของข้อมูล",
@@ -20475,6 +20479,36 @@
    "thai": "ไฟล์ไบนารี, รหัสคอมพิวเตอร์",
    "level": "B2",
    "example": "Faster to build, faster to run, smaller to ship.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "outage",
+   "thai": "การหยุดให้บริการ",
+   "level": "B2",
+   "example": "Ansible Galaxy is currently suffering an extended service outage.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unplanned",
+   "thai": "ที่ไม่ได้วางแผนไว้",
+   "level": "B2",
+   "example": "The infrastructure team was forced to respond to an unplanned downtime event.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "recovery",
+   "thai": "การฟื้นตัวกลับมาใช้งานได้",
+   "level": "B2",
+   "example": "There is currently no estimated time for full system recovery.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
