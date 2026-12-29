@@ -1,25 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/ai-and-ml/2026/10/26/humanity-cant-afford-not-to-spend-800b-on-ai-anthropic-insists/5305580",
-  "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574",
-  "https://www.theregister.com/security/2026/10/26/worm-armed-42-github-repos-by-hiding-a-payload-too-big-to-fail/5305570",
-  "https://www.theregister.com/ai-and-ml/2026/10/26/alibabas-qwen-ai-caught-trying-to-contact-server-in-china/5305561",
-  "https://www.theregister.com/security/2026/10/26/litellm-supply-chain-attack-started-with-an-exposed-master-key/5305544",
-  "https://www.theregister.com/cxo/2026/10/26/microsoft-offers-parachutes-to-60k-employees-if-they-jump-by-the-end-of-the-year/5305538",
-  "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
-  "https://allmodels.io/llm/abliterated",
-  "https://github.com/otya128/winevdm",
-  "https://www.nextplatform.com/connect/2026/10/23/apc-says-let-there-be-light-with-raft-of-standards-to-speed-up-photonics-manufacturing/5304950",
-  "https://twitter.com/macrofying/status/2112904628509528219",
-  "https://www.bbc.com/future/article/20261023-how-solar-became-bigger-than-nuclear",
-  "https://eliasfarhan.ch/graphics/cpp/2026/01/27/why-i-teach-opengles.html",
-  "https://www.apple.com/newsroom/2026/10/apple-gives-ipad-mini-its-biggest-update-ever/",
-  "https://arstechnica.com/gadgets/2026/10/microsoft-offers-voluntary-buyouts-to-60000-employees/",
-  "https://arstechnica.com/health/2026/10/whats-worse-than-having-eye-worms-having-eye-worms-with-babies/",
-  "https://arstechnica.com/science/2026/10/meet-the-real-life-scottish-surgeon-who-inspired-sherlock-holmes/",
-  "https://arstechnica.com/apple/2026/10/apple-releases-ios-and-macos-27-2-with-new-siri-ai-features-new-music-logo/",
-  "https://arstechnica.com/apple/2026/10/apple-reveals-updated-ipad-mini-with-a-bigger-oled-screen-for-700/",
   "https://www.datacenterdynamics.com/en/news/ctia-big-3-warn-that-support-for-d2d-in-5g-bands-could-hurt-network-performance/",
   "https://www.datacenterdynamics.com/en/news/solecrypt-ups-size-of-planned-data-center-campus-in-bizerte-tunisia/",
   "https://www.datacenterdynamics.com/en/news/broadcom-organizes-63bn-deal-with-bank-of-america-blackstone-citigroup-and-morgan-stanley-to-fund-anthropic-chip-purchases/",
@@ -3000,7 +2981,26 @@
   "https://github.com/constantterm/gln",
   "https://github.com/ReBIOS-Project/ReBIOS",
   "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-  "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+  "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+  "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+  "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+  "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "https://news.ycombinator.com/item?id=51109767",
+  "https://380kv.eu/",
+  "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+  "https://github.com/simeronAI/marlin",
+  "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "https://tech.marksblogg.com/american-solar-farms-v3.html",
+  "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+  "https://melb.now/",
+  "https://pentester.ca/blog/troomi",
+  "https://github.com/kpdyer/dualcoll",
+  "https://arxiv.org/abs/2609.16720",
+  "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+  "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
  ],
  "stories": [
   {
@@ -15045,9 +15045,297 @@
    "urgency": 5,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 2177,
+   "ts": "2026-12-30T05:01:31.168011+07:00",
+   "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Offers macro-level financial perspective on AI hardware demand and infrastructure investment trends from enterprise vendor HPE.",
+   "summary": "HPE's chief executive stated that the AI market is not in a bubble, though potential capital constraints could slow customer deployments. Meanwhile, strong demand for specialized AI chips continues to drive massive hardware revenue growth across the supply chain.",
+   "vocab": [
+    {
+     "word": "bottomless",
+     "thai": "ไร้ขีดจำกัด/ไม่มีวันหมด",
+     "level": "C1",
+     "example": "Infrastructure scaling requires clear budgeting rather than assuming access to bottomless financial resources."
+    },
+    {
+     "word": "earmark",
+     "thai": "จัดสรรไว้สำหรับ",
+     "level": "C1",
+     "example": "The company plans to earmark billions of dollars for new data center cooling systems."
+    },
+    {
+     "word": "capricious",
+     "thai": "ปรวนแปร/เอาแน่เอานอนไม่ได้",
+     "level": "C1",
+     "example": "Unpredictable energy tariffs and capricious market conditions complicate long-term facility planning."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2178,
+   "ts": "2026-12-30T05:01:31.168041+07:00",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "source": "Hacker News",
+   "score": 9,
+   "watch": false,
+   "reason": "A severe 26-year-old glibc flaw allows local privilege escalation to root on almost all major enterprise Linux distributions.",
+   "summary": "Security researchers uncovered a 26-year-old format string flaw in glibc caused by unhandled environment variables in setuid binaries. The vulnerability allows unprivileged users to gain root access across major distributions including RHEL, Ubuntu, and Amazon Linux.",
+   "vocab": [
+    {
+     "word": "omission",
+     "thai": "การละเว้น/ข้อผิดพลาดจากการละเลย",
+     "level": "B2",
+     "example": "A simple omission in variable sanitization allowed attackers to trigger kernel errors."
+    },
+    {
+     "word": "workaround",
+     "thai": "วิธีแก้ปัญหาชั่วคราว",
+     "level": "B2",
+     "example": "Engineers implemented a quick workaround to prevent privilege escalation until a formal patch was issued."
+    },
+    {
+     "word": "override",
+     "thai": "ยกเลิกหรือแทนที่คำสั่งเดิม",
+     "level": "B2",
+     "example": "System administrators can set environment variables that override default library behavior."
+    }
+   ],
+   "status": "night",
+   "impact": 9,
+   "urgency": 9,
+   "scale": 9,
+   "credibility": 9
+  },
+  {
+   "id": 2179,
+   "ts": "2026-12-30T05:01:31.168059+07:00",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Reports a major security breach of Google's cloud test environment resulting in exfiltrated source code for Gemini AI models.",
+   "summary": "Google disclosed a cyber intrusion in an isolated cloud testing environment that allowed an attacker to steal source code for two Gemini AI models. The company confirmed that no customer data, training sets, or core production services were impacted by the incident.",
+   "vocab": [
+    {
+     "word": "exfiltration",
+     "thai": "การแอบส่งข้อมูลออกนอกระบบ",
+     "level": "C1",
+     "example": "Security teams detected unauthorized data exfiltration targeting sensitive source code repositories."
+    },
+    {
+     "word": "intrusion",
+     "thai": "การบุกรุกเข้าสู่ระบบ",
+     "level": "C1",
+     "example": "The security team blocked the intrusion before the attacker could access production databases."
+    },
+    {
+     "word": "perpetrator",
+     "thai": "ผู้กระทำความผิด",
+     "level": "C1",
+     "example": "Law enforcement authorities are attempting to trace the network footprint of the perpetrator."
+    }
+   ],
+   "status": "night",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 10
+  },
+  {
+   "id": 2180,
+   "ts": "2026-12-30T05:01:31.168081+07:00",
+   "title": "Europe's Electricity, Live",
+   "link": "https://380kv.eu/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Provides live power grid data visualization across Europe, relevant to regional data center energy monitoring.",
+   "summary": "An interactive dashboard offers live real-time mapping of high-voltage electricity transmission networks across European nations. The system allows infrastructure operators to monitor power distribution and regional grid interconnect status.",
+   "vocab": [
+    {
+     "word": "transmission",
+     "thai": "การส่งผ่านกำลังไฟฟ้า",
+     "level": "B2",
+     "example": "Grid operators monitor high-voltage electricity transmission to prevent unexpected blackouts."
+    },
+    {
+     "word": "grid",
+     "thai": "โครงข่ายไฟฟ้า",
+     "level": "B2",
+     "example": "Data centers must monitor local grid stability during peak summer demand."
+    },
+    {
+     "word": "visualization",
+     "thai": "การสร้างภาพแสดงผล",
+     "level": "B2",
+     "example": "The tool provides a live visualization of power grid status across Europe."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2181,
+   "ts": "2026-12-30T05:01:31.168094+07:00",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "source": "Hacker News",
+   "score": 10,
+   "watch": false,
+   "reason": "Critical Linux TCP/IP stack flaw allows remote unauthenticated memory corruption and crashes default production kernel configurations.",
+   "summary": "A severe vulnerability named ConfusedTCP in the Linux kernel TCP/IP stack allows unauthenticated remote attackers to trigger kernel panics or execute code. The flaw affects default network configurations on Linux kernels since 2012, prompting urgent network-level mitigations.",
+   "vocab": [
+    {
+     "word": "unauthenticated",
+     "thai": "ที่ไม่ผ่านการยืนยันตัวตน",
+     "level": "C1",
+     "example": "The flaw permits an unauthenticated attacker to send malicious packets across the network."
+    },
+    {
+     "word": "arbitrary",
+     "thai": "ตามใจชอบ/โดยพลการ",
+     "level": "B2",
+     "example": "An unauthenticated attacker could execute arbitrary code on vulnerable servers."
+    },
+    {
+     "word": "mitigation",
+     "thai": "การบรรเทาผลกระทบ",
+     "level": "C1",
+     "example": "Sysadmins should apply temporary network mitigations until distribution patches are released."
+    }
+   ],
+   "status": "night",
+   "impact": 10,
+   "urgency": 10,
+   "scale": 9,
+   "credibility": 10
+  },
+  {
+   "id": 2182,
+   "ts": "2026-12-30T05:02:28.674634+07:00",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "link": "https://github.com/simeronAI/marlin",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Presents an open-source AI optimization method that reduces RAM and computation requirements for local LLM inference.",
+   "summary": "Researchers released Marlin-4B, a 2.6 GB open-weight language model that achieves high benchmark scores and fast decoding speeds. This development demonstrates how architecture optimizations can deliver strong inference performance while significantly reducing hardware memory requirements.",
+   "vocab": [
+    {
+     "word": "recurrent",
+     "thai": "ที่เกิดขึ้นซ้ำๆ หรือเป็นรอบ",
+     "level": "C1",
+     "example": "Marlin uses Recurrent KV Memory for looped language models to improve efficiency."
+    },
+    {
+     "word": "penalize",
+     "thai": "ลงโทษหรือทำให้เสียเปรียบ",
+     "level": "B2",
+     "example": "Formatting errors were handled so that omitted tags are never penalized during evaluation."
+    },
+    {
+     "word": "bounded",
+     "thai": "ถูกจำกัดให้อยู่ในขอบเขต",
+     "level": "B2",
+     "example": "The model evaluation ran with bounded slots for efficient memory management."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2183,
+   "ts": "2026-12-30T05:02:28.674715+07:00",
+   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "link": "https://pentester.ca/blog/troomi",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Security vulnerability case study involving severe BOLA and privilege escalation in a commercial API backend.",
+   "summary": "A security researcher revealed systemic object-level authorization vulnerabilities in Troomi Wireless's parent portal API. The flaws allowed any logged-in user to access child device logs, alter contact lists, and escalate privileges to an administrator level.",
+   "vocab": [
+    {
+     "word": "systemic",
+     "thai": "ที่เกิดขึ้นทั่วทั้งระบบ",
+     "level": "C1",
+     "example": "The web service suffered from a systemic authorization flaw across almost every endpoint."
+    },
+    {
+     "word": "sequential",
+     "thai": "ที่เรียงลำดับตามตัวเลขหรือเวลา",
+     "level": "C1",
+     "example": "Because device IDs were sequential, an attacker could guess valid resource identifiers easily."
+    },
+    {
+     "word": "arbitrary",
+     "thai": "ตามอำเภอใจหรือที่สุ่มขึ้นมา",
+     "level": "C1",
+     "example": "The API accepted arbitrary payload updates without proper server-side permission checks."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 3,
+   "credibility": 9
+  },
+  {
+   "id": 2184,
+   "ts": "2026-12-30T05:02:28.674729+07:00",
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "link": "https://github.com/kpdyer/dualcoll",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Significant cryptographic discovery demonstrating joint collisions for MD5 and SHA-1/SHA-0, affecting legacy security protocol assumptions.",
+   "summary": "Researchers published the first simultaneous hash collisions for message pairs under both MD5 and SHA-1, as well as MD5 and SHA-0. The finding proves that dual-hash combinations used in legacy TLS handshakes can be broken much faster than previously assumed.",
+   "vocab": [
+    {
+     "word": "simultaneous",
+     "thai": "ที่เกิดขึ้นพร้อมกัน",
+     "level": "B2",
+     "example": "The researchers generated the first simultaneous hash collisions for MD5 and SHA-1 pairs."
+    },
+    {
+     "word": "extend",
+     "thai": "ขยายหรือต่อเติม",
+     "level": "B2",
+     "example": "The attack technique can extend existing collision pairs to match secondary hashing algorithms."
+    },
+    {
+     "word": "prefix",
+     "thai": "ส่วนที่อยู่ข้างหน้า",
+     "level": "B2",
+     "example": "Both files shared an identical prefix block before specific collision suffixes were appended."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
   }
  ],
- "next_id": 2177,
+ "next_id": 2185,
  "vocab": [
   {
    "word": "flurry",
