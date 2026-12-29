@@ -1,20 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/news/verizon-signs-2bn-aws-ai-infrastructure-deal/",
-  "https://www.datacenterdynamics.com/en/opinions/the-next-evolution-of-data-center-backup-power/",
-  "https://www.datacenterdynamics.com/en/news/anthropic-files-s-1-for-ipo-with-417bn-in-compute-commitments/",
-  "https://www.datacenterdynamics.com/en/news/aws-capacity-largely-sold-out-in-2027-amazon-ceo-claims/",
-  "https://www.theregister.com/security/2026/10/26/microsoft-releases-emergency-net-security-fixes-for-google-brotli-bug/5305515",
-  "https://www.theregister.com/offbeat/2026/10/26/open-source-keyboard-lets-you-swap-parts-like-magnetic-lego-bricks/5305470",
-  "https://www.theregister.com/software/2026/10/26/reddits-r/opensource-bans-ai-slop-and-quite-a-few-humans-for-good-measure/5305392",
-  "https://www.theregister.com/security/2026/10/26/britain-bets-big-on-ai-to-defend-against-the-threats-ai-is-helping-create/5305319",
-  "https://www.theregister.com/ai-and-ml/2026/10/26/euro-open-source-specialist-proposes-llm-gateway-to-ease-token-bills/5305170",
-  "https://www.theregister.com/columnists/2026/10/26/php2shell-is-a-warning-shot-for-vulnerability-disclosure/5304918",
-  "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
-  "https://github.com/microsoft/pylance-release/blob/main/docs/tsp/type-server-protocol.md",
-  "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
-  "https://magazine.sebastianraschka.com/p/building-reasoning-models",
   "https://css-tricks.com/css-tricks-has-a-new-owner/",
   "https://blog.enlyth.com/posts/oldest-windows-gui-app-win-11/",
   "https://github.com/DilawarShafiq/nietzschian-debugger",
@@ -3000,7 +2986,21 @@
   "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
   "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
   "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-  "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+  "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+  "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+  "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+  "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+  "https://de-claude.net/",
+  "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+  "https://www.yanirnulman.com/humane",
+  "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "https://openuncensored.com",
+  "https://github.com/LayoutXML/Umber-Finch-check",
+  "https://github.com/TheWhiteAmbit/dos64smp",
+  "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+  "https://inference.coop/",
+  "https://github.com/swipt-automation/Swipterm",
+  "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
  ],
  "stories": [
   {
@@ -15102,11 +15102,13 @@
      "example": "The team will adjust their release cadence to get bugfixes into users' hands more quickly."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 7,
    "scale": 10,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1533,
+   "sent_ts": "2026-12-29T11:03:47.132171+07:00"
   },
   {
    "id": 2162,
@@ -15142,7 +15144,10 @@
    "impact": 6,
    "urgency": 4,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "extra_links": [
+    "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+   ]
   },
   {
    "id": 2163,
@@ -15323,40 +15328,190 @@
    "urgency": 5,
    "scale": 7,
    "credibility": 8
+  },
+  {
+   "id": 2168,
+   "ts": "2026-12-29T11:07:54.750672+07:00",
+   "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+   "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "Directly impacts cloud infrastructure budgets and enterprise contract pricing for high-end AI GPU instances.",
+   "summary": "AWS quietly added new Nvidia GPU Capacity Blocks to its list of services excluded from enterprise discount agreements. This move prevents customers from applying negotiated private pricing discounts to high-demand AI compute resources.",
+   "vocab": [
+    {
+     "word": "arcane",
+     "thai": "ลึกลับเข้าใจยาก",
+     "level": "C2",
+     "example": "For years now, as someone with arcane hobbies, I've watched a number of websites for changes."
+    },
+    {
+     "word": "addenda",
+     "thai": "ภาคผนวกหรือข้อกำหนดเพิ่มเติมของสัญญา",
+     "level": "C2",
+     "example": "AWS private pricing addenda are interesting contracts."
+    },
+    {
+     "word": "accrue",
+     "thai": "สะสมหรือเพิ่มพูนขึ้นตามเวลา",
+     "level": "C1",
+     "example": "Although you don't get discounts on these services, they generally do accrue toward the amount you've committed to spend."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2169,
+   "ts": "2026-12-29T11:07:54.750784+07:00",
+   "title": "Time to DeClaude",
+   "link": "https://de-claude.net/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Details developer backlash and policy changes surrounding Claude model restrictions and privacy terms.",
+   "summary": "Developers and AI researchers are organizing an initiative to migrate away from Anthropic models following strict content restrictions and data retention debates. The campaign highlights growing frustration with sudden service refusals and oversight policies.",
+   "vocab": [
+    {
+     "word": "refusal",
+     "thai": "การปฏิเสธไม่ปฏิบัติตามคำสั่ง",
+     "level": "B2",
+     "example": "A legal AI research lab operator reported testing the model and encountering a refusal."
+    },
+    {
+     "word": "retention",
+     "thai": "การเก็บรักษาข้อมูลไว้",
+     "level": "C1",
+     "example": "Anthropic says companies can request zero data retention through its portal."
+    },
+    {
+     "word": "thesis",
+     "thai": "วิทยานิพนธ์",
+     "level": "B2",
+     "example": "A separate thesis student described a similar interruption during speech research."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 7
+  },
+  {
+   "id": 2170,
+   "ts": "2026-12-29T11:07:54.750855+07:00",
+   "title": "OpenRouter for Uncensored Models",
+   "link": "https://openuncensored.com",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Covers a new commercial routing API for uncensored open-weights AI models, impacting API hosting and inference pipelines.",
+   "summary": "A new API routing service called OpenUncensored launched, offering low-latency access to abliterated open-source models like DeepSeek and GLM. The platform evaluates models on agent stability and drift to prevent common breakage seen in modified model weights.",
+   "vocab": [
+    {
+     "word": "drift",
+     "thai": "การเบี่ยงเบนหรือการคลาดเคลื่อนไปจากเดิม",
+     "level": "C1",
+     "example": "The platform measures intelligence and drift, tracking how far answers move from the original."
+    },
+    {
+     "word": "deterministic",
+     "thai": "ที่ให้ผลลัพธ์แน่นอนตามเงื่อนไขที่กำหนด",
+     "level": "C1",
+     "example": "They tested five deterministic multi-turn tool tasks with crash detection."
+    },
+    {
+     "word": "legitimate",
+     "thai": "ที่ถูกต้องตามกฎหมายหรือสมเหตุสมผล",
+     "level": "B2",
+     "example": "The benchmark includes thirty-six edgy but legitimate requests from security research."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 7
+  },
+  {
+   "id": 2171,
+   "ts": "2026-12-29T11:10:13.990965+07:00",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Anthropic's Claude Desktop app briefly bundled hidden telemetry/fingerprinting code, raising security and privacy concerns across client endpoints.",
+   "summary": "Security researchers discovered an encrypted telemetry module called Umber Finch in several recent Claude Desktop releases before Anthropic removed it. A new open-source inspection script allows users and system administrators to check logs and local files to see if their devices were scanned.",
+   "vocab": [
+    {
+     "word": "attestation",
+     "thai": "การรับรองความถูกต้อง",
+     "level": "C1",
+     "example": "At the Apple attestation step, after the server has sent the key (macOS)."
+    },
+    {
+     "word": "reseller",
+     "thai": "ผู้ขายต่อ",
+     "level": "B2",
+     "example": "An Anthropic engineer said it was a test on some accounts to catch account farms and resellers."
+    },
+    {
+     "word": "telemetry",
+     "thai": "การส่งข้อมูลการวัดระยะไกลหรือการตรวจวัดข้อมูลระบบ",
+     "level": "C1",
+     "example": "The app keeps small records in its data folder to track remote checks."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2172,
+   "ts": "2026-12-29T11:10:13.991072+07:00",
+   "title": "Trump's attempts to prop up coal aren't working",
+   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "source": "Ars Technica",
+   "score": 6,
+   "watch": false,
+   "reason": "Provides vital US power grid data showing a 3% demand surge driven by computing and electrification, relevant to data center capacity planning.",
+   "summary": "A new US EIA report shows electricity demand grew 3% through late 2026, with extra consumption supplied almost entirely by natural gas and solar power. Despite political efforts to revive coal, its share of total grid generation continued to fall, dropping to 15 percent.",
+   "vocab": [
+    {
+     "word": "integer",
+     "thai": "จำนวนเต็ม",
+     "level": "B2",
+     "example": "Differences were due to rounding to the nearest integer."
+    },
+    {
+     "word": "remainder",
+     "thai": "ส่วนที่เหลือ",
+     "level": "B2",
+     "example": "The remainder was mostly accounted for by wind power."
+    },
+    {
+     "word": "generation",
+     "thai": "การผลิต (กระแสไฟฟ้า)",
+     "level": "B2",
+     "example": "Coal dropped to just 15 percent of the overall generation."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 2,
+   "scale": 8,
+   "credibility": 9
   }
  ],
- "next_id": 2168,
+ "next_id": 2173,
  "vocab": [
-  {
-   "word": "interconnection",
-   "thai": "การเชื่อมต่อโครงข่ายเข้าด้วยกัน",
-   "level": "B2",
-   "example": "Grid interconnection queues are lengthening, often now measured in years rather than months.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "underwriting",
-   "thai": "การประเมินและยอมรับความเสี่ยงทางการเงิน",
-   "level": "C2",
-   "example": "Queue timing and regulatory approvals carry costs that force more conservative underwriting.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "interfere",
-   "thai": "แทรกแซง",
-   "level": "B2",
-   "example": "Senior officials repeatedly interfered in internal department investigations.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "implicate",
    "thai": "พัวพัน / ทำให้เห็นว่าเกี่ยวข้อง",
@@ -20322,6 +20477,36 @@
    "thai": "ความหมายปลีกย่อย, รายละเอียดเล็กน้อย",
    "level": "C1",
    "example": "Could today’s AI really weigh all those nuances and capture them in a short phrase?",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "triage",
+   "thai": "การคัดกรองและจัดลำดับความสำคัญของปัญหา",
+   "level": "C1",
+   "example": "We welcome these reports, especially when combined with human triage, analysis, and test-cases.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "deprecation",
+   "thai": "การเตรียมยกเลิกการใช้งาน (ในทางซอฟต์แวร์)",
+   "level": "C1",
+   "example": "A future release will begin the deprecation and removal of compression support.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "cadence",
+   "thai": "จังหวะความถี่หรือรอบการทำงาน",
+   "level": "C2",
+   "example": "The team will adjust their release cadence to get bugfixes into users' hands more quickly.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
