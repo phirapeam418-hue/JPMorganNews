@@ -1,19 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://css-tricks.com/css-tricks-has-a-new-owner/",
-  "https://blog.enlyth.com/posts/oldest-windows-gui-app-win-11/",
-  "https://github.com/DilawarShafiq/nietzschian-debugger",
-  "https://openai.com/index/introducing-gpt-6-1-terra/",
-  "https://www.kuow.org/technology/2026-10-26/microsoft-offers-voluntary-buyouts-to-a-quarter-of-its-workforce",
-  "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-  "https://petapixel.com/2026/10/22/sigma-says-the-compact-modular-fp2-is-the-ultimate-hybrid-camera/",
-  "https://github.com/FrigadeHQ/hob",
-  "https://www.datacenterdynamics.com/en/marketwatch/the-extinction-of-data-breaches-degauss-destroy-recycle/",
-  "https://www.theregister.com/on-prem/2026/10/27/sponsored-how-everyday-technology-choices-drive-true-workplace-sustainability/5296594",
-  "https://www.theregister.com/ai-and-ml/2026/10/27/elvis-rightsholders-sue-anthropic-for-stealing-songs-and-leaving-them-in-heartbreak-hotel/5305625",
-  "https://www.theregister.com/systems/2026/10/27/ibm-admits-mainframes-need-to-be-modernized-and-will-use-ai-to-do-the-job/5305618",
-  "https://www.theregister.com/security/2026/10/27/japanese-virtual-desktop-cloud-hacked-so-hard-it-asks-to-be-banned/5305610",
   "https://www.theregister.com/ai-and-ml/2026/10/26/humanity-cant-afford-not-to-spend-800b-on-ai-anthropic-insists/5305580",
   "https://www.theregister.com/ai-and-ml/2026/10/26/openai-rolls-out-budget-priced-mid-tier-gpt-61-terra/5305574",
   "https://www.theregister.com/security/2026/10/26/worm-armed-42-github-repos-by-hiding-a-payload-too-big-to-fail/5305570",
@@ -3000,637 +2987,22 @@
   "https://xorvoid.com/lockfree_programming_a_mental_model.html",
   "https://inference.coop/",
   "https://github.com/swipt-automation/Swipterm",
-  "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+  "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+  "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+  "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+  "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+  "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+  "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+  "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "https://github.com/constantterm/gln/tree/main",
+  "https://github.com/constantterm/gln",
+  "https://github.com/ReBIOS-Project/ReBIOS",
+  "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+  "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
  ],
  "stories": [
-  {
-   "id": 1833,
-   "ts": "2026-12-15T20:38:10.287396+07:00",
-   "title": "TCS piping in liquid-cooled AI data centers",
-   "link": "https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Guidelines from Schneider Electric and NVIDIA on TCS liquid cooling piping are directly actionable for data center mechanical and facility engineers.",
-   "summary": "Schneider Electric and NVIDIA have released a comprehensive framework addressing technology cooling system (TCS) piping for liquid-cooled AI data centers. The guidelines focus on preventing corrosion, debris, and fouling in microscopic cold plate passages across the deployment lifecycle.",
-   "vocab": [
-    {
-     "word": "residues",
-     "thai": "คราบตกค้าง / เศษตกค้าง",
-     "level": "B2",
-     "example": "Standard hydronic practices introduce debris, chemical residues, and air that cause corrosion and fouling."
-    },
-    {
-     "word": "fouling",
-     "thai": "การสะสมของคราบตะกรันหรือสิ่งสกปรกอุดตัน",
-     "level": "C1",
-     "example": "Chemical residues cause corrosion and fouling, degrading cooling performance."
-    },
-    {
-     "word": "stagnant",
-     "thai": "นิ่ง / ไม่ไหลเวียน",
-     "level": "B2",
-     "example": "The guide specifies layouts without dead legs or stagnant zones."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1280,
-   "sent_ts": "2026-12-15T20:38:11.050533+07:00"
-  },
-  {
-   "id": 1834,
-   "ts": "2026-12-15T20:38:11.050706+07:00",
-   "title": "Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
-   "link": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Massive milestone in AI infrastructure with 455,000 GPUs reaching operational status ahead of schedule.",
-   "summary": "Oracle has brought OpenAI's Stargate Abilene campus online ahead of schedule, hosting 455,000 GB200 GPUs across 832MW of IT capacity. The early delivery contributed to a 146 percent surge in Oracle's quarterly cloud infrastructure revenue.",
-   "vocab": [
-    {
-     "word": "escalating",
-     "thai": "ทวีความรุนแรงขึ้น / เพิ่มขึ้นอย่างรวดเร็ว",
-     "level": "B2",
-     "example": "This growth is escalating, with the previous two quarters seeing high YoY growth rates."
-    },
-    {
-     "word": "margin",
-     "thai": "อัตรากำไร",
-     "level": "B2",
-     "example": "Non-GAAP operating income grew 39 percent to $9.3 billion with a margin of 42 percent."
-    },
-    {
-     "word": "constituents",
-     "thai": "ประชาชนในเขตเลือกตั้ง / ผู้มีส่วนได้ส่วนเสียในท้องถิ่น",
-     "level": "C1",
-     "example": "We are working with local and state constituents to find the best mix for county residents."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1281,
-   "sent_ts": "2026-12-15T20:38:11.824548+07:00"
-  },
-  {
-   "id": 1835,
-   "ts": "2026-12-15T20:38:11.824812+07:00",
-   "title": "Telehouse Europe signs 10-year PPA with RWE for London Docklands data center",
-   "link": "https://www.datacenterdynamics.com/en/news/telehouse-europe-signs-10-year-ppa-with-rwe-for-london-docklands-data-center/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Standard renewable power purchase agreement covering a major London carrier-neutral hub for future campus expansion.",
-   "summary": "Telehouse Europe has signed a 10-year power purchase agreement with RWE to provide 92GWh annually of renewable electricity to its London Docklands campus starting in 2028. The deal will supply power for the ongoing site expansion, including the planned Telehouse West Two facility.",
-   "vocab": [
-    {
-     "word": "annum",
-     "thai": "ต่อปี",
-     "level": "C1",
-     "example": "Under the terms of the PPA, RWE will supply 92GWh per annum under a structured agreement."
-    },
-    {
-     "word": "tailored",
-     "thai": "ที่ปรับแต่งให้ตรงกับความต้องการเฉพาะ",
-     "level": "B2",
-     "example": "By combining renewable energy with tailored electricity supply solutions, we help meet customer needs."
-    },
-    {
-     "word": "disclose",
-     "thai": "เปิดเผยข้อมูล",
-     "level": "B2",
-     "example": "The companies did not disclose what renewable asset would supply the power."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1836,
-   "ts": "2026-12-15T20:40:25.806402+07:00",
-   "title": "Qatar’s Meeza signs 3.6MW lease with global hyperscaler",
-   "link": "https://www.datacenterdynamics.com/en/news/qatars-meeza-signs-36mw-lease-with-global-hyperscaler/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "This reports a routine regional data center leasing agreement in Qatar with an unnamed hyperscaler.",
-   "summary": "Qatari data center provider Meeza signed a 3.6MW lease agreement worth $121 million with an unnamed global hyperscaler. The facility will support growing cloud and AI workloads in the Middle East region.",
-   "vocab": [
-    {
-     "word": "operational",
-     "thai": "พร้อมใช้งาน / ในเชิงปฏิบัติการ",
-     "level": "B2",
-     "example": "The facility will provide 3.6MW of operational data center capacity."
-    },
-    {
-     "word": "accommodate",
-     "thai": "รองรับ",
-     "level": "B2",
-     "example": "The upcoming data center is designed to accommodate heavy AI workloads."
-    },
-    {
-     "word": "sovereign",
-     "thai": "ที่มีอำนาจอธิปไตย / ของรัฐ",
-     "level": "C1",
-     "example": "The firm announced the launch of a sovereign private cloud on Azure Local."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1837,
-   "ts": "2026-12-15T20:40:25.806440+07:00",
-   "title": "Cloudflare secures $8.6bn customer agreement with AI company",
-   "link": "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Cloudflare's $8.6B deal and extension into private data centers via Cloudflare Everywhere could shift hybrid edge architecture for AI workloads.",
-   "summary": "Cloudflare signed a landmark $8.6 billion contract with an AI company to supply massive CPU infrastructure for AI agents. The company also introduced Cloudflare Everywhere, enabling customers to run its platform software directly inside private data centers.",
-   "vocab": [
-    {
-     "word": "sophisticated",
-     "thai": "ซับซ้อนและทรงประสิทธิภาพ",
-     "level": "B2",
-     "example": "Cloudflare has built one of the most sophisticated global networks in the world."
-    },
-    {
-     "word": "outnumber",
-     "thai": "มีจำนวนมากกว่า",
-     "level": "B2",
-     "example": "AI agents are estimated to outnumber humans online within five years."
-    },
-    {
-     "word": "dense",
-     "thai": "หนาแน่น",
-     "level": "B2",
-     "example": "The platform delivers some of the densest high-performance compute available."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1286,
-   "sent_ts": "2026-12-16T03:14:06.776279+07:00"
-  },
-  {
-   "id": 1838,
-   "ts": "2026-12-15T20:40:25.806467+07:00",
-   "title": "Local activists call for cancellation of data center near Milan, Italy",
-   "link": "https://www.datacenterdynamics.com/en/news/local-activists-call-for-cancellation-of-data-center-near-milan-italy/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Local community opposition near Milan illustrates growing regulatory and NIMBY risks for European data center permitting.",
-   "summary": "An Italian activist group requested local authorities to cancel approval for a proposed 90MW data center near Milan over health and noise concerns. The pushback highlights rising public opposition against data center power and resource usage in Europe.",
-   "vocab": [
-    {
-     "word": "resolution",
-     "thai": "มติที่ประชุม",
-     "level": "B2",
-     "example": "The council unanimously passed a resolution allowing the developer to build the facility."
-    },
-    {
-     "word": "cumulative",
-     "thai": "ที่สะสมเพิ่มขึ้นเรื่อยๆ",
-     "level": "C1",
-     "example": "The project lacks an adequate assessment of cumulative environmental impacts."
-    },
-    {
-     "word": "irreversible",
-     "thai": "ไม่สามารถย้อนกลับคืนได้",
-     "level": "C1",
-     "example": "Environmental protection must be addressed before physical changes become irreversible."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1839,
-   "ts": "2026-12-15T20:40:25.806490+07:00",
-   "title": "Sponsored: Giving AI data centers the gift of time",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/giving-ai-data-centers-the-gift-of-time/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "This is a vendor showcase focusing on high-density fiber connector technology for AI cluster deployments.",
-   "summary": "CommScope introduced a self-cleaning high-density fiber connector designed to simplify dense cabling in AI data centers. The technology aims to reduce inspection overhead and avoid costly GPU downtime from fiber end contamination.",
-   "vocab": [
-    {
-     "word": "jeopardy",
-     "thai": "ความตกอยู่ในอันตราย / ภาวะเสี่ยง",
-     "level": "C2",
-     "example": "Failure to clean connectors properly puts expensive GPU clusters in jeopardy."
-    },
-    {
-     "word": "paramount",
-     "thai": "มีความสำคัญสูงสุด",
-     "level": "C1",
-     "example": "Maintaining low signal loss remains paramount in high-density fiber networks."
-    },
-    {
-     "word": "mitigating",
-     "thai": "การบรรเทา / ลดความรุนแรง",
-     "level": "C1",
-     "example": "Mitigating the risk of broken fiber links between server racks is essential."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 7
-  },
-  {
-   "id": 1840,
-   "ts": "2026-12-15T20:40:25.806581+07:00",
-   "title": "The AI memory shortage is also an architecture problem",
-   "link": "https://www.datacenterdynamics.com/en/opinions/the-ai-memory-shortage-is-also-an-architecture-problem/",
-   "source": "DCD",
-   "score": 8,
-   "watch": false,
-   "reason": "Rising DRAM prices and server memory bottlenecks directly impact data center hardware budgeting and AI inference software design.",
-   "summary": "Soaring memory prices and supply shortages are forcing operators to redesign server memory architectures for AI inference. Software frameworks are increasingly tiering memory across host DRAM and SSDs to handle large workloads efficiently.",
-   "vocab": [
-    {
-     "word": "collide",
-     "thai": "ชนกัน / ปะทะกัน",
-     "level": "B2",
-     "example": "Architectural limits are colliding with a tight server memory market."
-    },
-    {
-     "word": "correlate",
-     "thai": "เชื่อมโยงความสัมพันธ์",
-     "level": "C1",
-     "example": "System tools correlate page access data against scheduler allocations."
-    },
-    {
-     "word": "telemetry",
-     "thai": "การวัดและส่งข้อมูลระยะไกล",
-     "level": "C2",
-     "example": "Memory waste shows up when page-access telemetry is correlated against allocations."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1282,
-   "sent_ts": "2026-12-15T20:40:26.620262+07:00"
-  },
-  {
-   "id": 1841,
-   "ts": "2026-12-15T20:40:26.620461+07:00",
-   "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
-   "link": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "This multi-item news digest covers key security threats, open-source policy updates, and hardware developments.",
-   "summary": "A broad news summary touches on DeepSeek training models on Huawei hardware alongside Nvidia GPUs, plus active exploitation of server vulnerabilities. It also covers open-source developments like Alpine Linux establishing rules for AI-assisted code contributions.",
-   "vocab": [
-    {
-     "word": "capricious",
-     "thai": "เอาแน่เอานอนไม่ได้ / เปลี่ยนแปลงง่าย",
-     "level": "C2",
-     "example": "Capricious tech policies are pushing European users toward open source software."
-    },
-    {
-     "word": "prevalence",
-     "thai": "ความแพร่หลาย",
-     "level": "C1",
-     "example": "Researchers noted that the prevalence of benchmark gag clauses has surged."
-    },
-    {
-     "word": "unconventional",
-     "thai": "ไม่เป็นไปตามแบบแผนดั้งเดิม",
-     "level": "C1",
-     "example": "AI tools lend a hand to computing's more unconventional operating system projects."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1308,
-   "sent_ts": "2026-12-16T19:16:18.481242+07:00"
-  },
-  {
-   "id": 1842,
-   "ts": "2026-12-15T20:40:49.426159+07:00",
-   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-   "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "General AI safety warnings and policy commentary have limited direct operational relevance for data center teams.",
-   "summary": "The UK Prime Minister warned that a serious AI-related safety incident could occur soon while maintaining government integration goals. This highlights growing political concerns surrounding rapid AI deployment and risk management.",
-   "vocab": [
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอบอย่างละเอียด",
-     "level": "C1",
-     "example": "AI companies are trying to avoid scrutiny by banning benchmark tests."
-    },
-    {
-     "word": "prevalence",
-     "thai": "ความแพร่หลาย",
-     "level": "C1",
-     "example": "Academic researchers say the prevalence of benchmark gag clauses has surged."
-    },
-    {
-     "word": "capricious",
-     "thai": "ที่เปลี่ยนแปลงง่ายและเอาแน่เอานอนไม่ได้",
-     "level": "C2",
-     "example": "Maybe threats, tariffs, and capricious policies aren't great for business."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1843,
-   "ts": "2026-12-15T20:40:49.426205+07:00",
-   "title": "Microsoft hotpatches a hotpatch again",
-   "link": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Hotpatching issues directly impact server maintenance, stability, and OS update workflows in enterprise infrastructure.",
-   "summary": "Microsoft has been forced to issue another hotpatch to fix problems in a previous server update mechanism. Infrastructure administrators relying on zero-downtime updates should review their patching pipelines carefully.",
-   "vocab": [
-    {
-     "word": "mechanism",
-     "thai": "กลไก",
-     "level": "B2",
-     "example": "The update mechanism allows hotpatching without requiring a full server reboot."
-    },
-    {
-     "word": "flaw",
-     "thai": "ข้อบกพร่อง",
-     "level": "B2",
-     "example": "Security researchers identified a critical flaw in the newly issued software update."
-    },
-    {
-     "word": "deployment",
-     "thai": "การติดตั้งใช้งานระบบ",
-     "level": "B2",
-     "example": "Engineers are reviewing their deployment pipelines before pushing the latest patch."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1284,
-   "sent_ts": "2026-12-16T03:14:05.322690+07:00"
-  },
-  {
-   "id": 1844,
-   "ts": "2026-12-15T20:40:49.426245+07:00",
-   "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
-   "link": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Cloud strategy analysis affects long-term cloud architecture decisions, though it lacks urgent operational actions.",
-   "summary": "An industry analysis argues that the recent AWS re:Invent conference delivered valuable infrastructure and cloud service improvements. Cloud architects should evaluate these announcements to optimize their multi-cloud strategies.",
-   "vocab": [
-    {
-     "word": "evaluation",
-     "thai": "การประเมินผล",
-     "level": "B2",
-     "example": "An ongoing evaluation of cloud architecture helps optimize infrastructure costs."
-    },
-    {
-     "word": "assertion",
-     "thai": "การยืนยันหรือข้อกล่าวอ้าง",
-     "level": "C1",
-     "example": "The analyst made a strong assertion that AWS re:Invent exceeded expectations."
-    },
-    {
-     "word": "strategic",
-     "thai": "เชิงกลยุทธ์",
-     "level": "B2",
-     "example": "Cloud migration requires strategic planning to minimize service interruption."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 8,
-   "credibility": 8
-  },
-  {
-   "id": 1845,
-   "ts": "2026-12-15T20:40:49.426275+07:00",
-   "title": "Satellite sovereignty gains ground as European buyers weigh local control",
-   "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Satellite policy and sovereignty issues provide regional network context but have minimal immediate impact on day-to-day operations.",
-   "summary": "European organizations are increasingly prioritizing local satellite network providers to maintain digital sovereignty. This shift reflects broader concerns over reliance on non-European tech infrastructure.",
-   "vocab": [
-    {
-     "word": "sovereignty",
-     "thai": "อธิปไตย หรือการมีอำนาจปกครองตนเอง",
-     "level": "C1",
-     "example": "Satellite sovereignty gains ground as European buyers weigh local control."
-    },
-    {
-     "word": "reliance",
-     "thai": "การพึ่งพา",
-     "level": "B2",
-     "example": "Reducing reliance on external vendors improves infrastructure autonomy."
-    },
-    {
-     "word": "regional",
-     "thai": "ระดับภูมิภาค",
-     "level": "B2",
-     "example": "Regional providers offer better compliance with local data protection laws."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1846,
-   "ts": "2026-12-15T20:40:49.426303+07:00",
-   "title": "AJ Bell admits intruder accessed customer account information",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Reports a security breach at a financial firm, which serves as a general threat intelligence note for security teams.",
-   "summary": "Investment platform AJ Bell confirmed that an unauthorized third party breached customer account records. The incident underscores ongoing cybersecurity risks facing user data platforms.",
-   "vocab": [
-    {
-     "word": "intruder",
-     "thai": "ผู้บุกรุก",
-     "level": "B2",
-     "example": "AJ Bell admits an intruder accessed customer account information."
-    },
-    {
-     "word": "breach",
-     "thai": "การละเมิดหรือการเจาะระบบ security",
-     "level": "B2",
-     "example": "Another British investment platform fell victim to a security breach."
-    },
-    {
-     "word": "unauthorized",
-     "thai": "ที่ไม่ได้รับอนุญาต",
-     "level": "B2",
-     "example": "An unauthorized user gained access to internal database records."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1847,
-   "ts": "2026-12-15T20:40:49.426328+07:00",
-   "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-   "link": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Virtual machine migration tooling directly affects hypervisor management and cloud/on-prem migration tasks.",
-   "summary": "Red Hat launched an updated migration tool designed to help administrators transition virtual machines from Microsoft Hyper-V to OpenShift. This offers infrastructure teams a simpler path for modernizing legacy virtualization setups.",
-   "vocab": [
-    {
-     "word": "hypervisor",
-     "thai": "ระบบจัดการเครื่องเสมือน",
-     "level": "C1",
-     "example": "Red Hat's latest VM migration kit targets Microsoft's Hyper-V hypervisor."
-    },
-    {
-     "word": "transition",
-     "thai": "การเปลี่ยนผ่าน",
-     "level": "B2",
-     "example": "The tool assists admins during the transition from legacy VMs to containers."
-    },
-    {
-     "word": "workload",
-     "thai": "ภาระงานของระบบ",
-     "level": "B2",
-     "example": "Migrating production workloads requires thorough testing before final cutover."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1285,
-   "sent_ts": "2026-12-16T03:14:06.042674+07:00"
-  },
-  {
-   "id": 1848,
-   "ts": "2026-12-15T20:40:49.426377+07:00",
-   "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
-   "link": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Compute capacity shortages and AI agent demands directly impact data center resource planning and edge computing.",
-   "summary": "Cloudflare suggested leveraging edge and client-side compute capacity to handle the massive processing demands of AI agents. This strategy aims to relieve server-side CPU bottlenecks in traditional data centers.",
-   "vocab": [
-    {
-     "word": "bottleneck",
-     "thai": "ข้อจำกัดหรือปัญหาคอขวด",
-     "level": "B2",
-     "example": "Processing capacity became a primary bottleneck for hosting AI workloads."
-    },
-    {
-     "word": "offset",
-     "thai": "ชดเชย",
-     "level": "B2",
-     "example": "Distributed edge compute can offset heavy server load in central data centers."
-    },
-    {
-     "word": "capacity",
-     "thai": "ความจุหรือความสามารถในการรองรับ",
-     "level": "B2",
-     "example": "The world lacks enough server CPU capacity to power continuous AI agents."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1287,
-   "sent_ts": "2026-12-16T03:14:07.496530+07:00"
-  },
-  {
-   "id": 1849,
-   "ts": "2026-12-15T20:40:49.426407+07:00",
-   "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "AI automation tools for OS operations are relevant to DevOps and system admin automation trends.",
-   "summary": "OpenAI announced Project Skydive to automate operating system tasks and administrative workflows using AI agents. This development highlights the shift toward autonomous system administration and desktop automation.",
-   "vocab": [
-    {
-     "word": "autonomous",
-     "thai": "ที่ทำงานได้ด้วยตนเองอย่างอิสระ",
-     "level": "C1",
-     "example": "Autonomous AI agents perform complex operational tasks without manual intervention."
-    },
-    {
-     "word": "administrative",
-     "thai": "เกี่ยวกับการบริหารจัดการระบบ",
-     "level": "B2",
-     "example": "The tool simplifies administrative workflows across large computer networks."
-    },
-    {
-     "word": "initiative",
-     "thai": "โครงการริเริ่ม",
-     "level": "B2",
-     "example": "OpenAI's latest software initiative focuses on automating PC operations."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 8
-  },
   {
    "id": 1850,
    "ts": "2026-12-16T13:53:19.269262+07:00",
@@ -15487,7 +14859,10 @@
    "impact": 5,
    "urgency": 4,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "extra_links": [
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   ]
   },
   {
    "id": 2172,
@@ -15524,40 +14899,156 @@
    "urgency": 2,
    "scale": 8,
    "credibility": 9
+  },
+  {
+   "id": 2173,
+   "ts": "2026-12-29T21:13:24.046739+07:00",
+   "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+   "link": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+   "source": "DCD",
+   "score": 5,
+   "watch": false,
+   "reason": "Relevant to long-term data center infrastructure expansion and energy planning, though currently at an early MoU stage.",
+   "summary": "Cybastion has partnered with independent power producer Endeavor Energy to develop data center and power projects in Africa. The agreement aims to address the critical need for reliable energy infrastructure to support expanding cloud and AI workloads across the continent.",
+   "vocab": [
+    {
+     "word": "sovereignty",
+     "thai": "อำนาจอธิปไตยเหนือข้อมูลหรือระบบ",
+     "level": "C1",
+     "example": "They aim to deliver digital infrastructure that strengthens Africa's digital sovereignty."
+    },
+    {
+     "word": "viable",
+     "thai": "ที่สามารถใช้การได้จริงและคุ้มค่าทางการค้า",
+     "level": "C1",
+     "example": "We look forward to exploring commercially viable projects with Cybastion."
+    },
+    {
+     "word": "accelerate",
+     "thai": "เร่งความเร็วหรือกระตุ้นให้เกิดเร็วขึ้น",
+     "level": "B2",
+     "example": "Demand for AI computing and cloud services accelerates across the region."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 9
+  },
+  {
+   "id": 2174,
+   "ts": "2026-12-29T21:13:24.046813+07:00",
+   "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+   "link": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+   "source": "www.theregister.com - Articles",
+   "score": 8,
+   "watch": false,
+   "reason": "Provides valuable insight into high-density cooling technologies and multi-technology operational strategies for AI infrastructure.",
+   "summary": "The SC26 conference highlighted a major surge in data center cooling vendors responding to physical thermal limits of modern hardware. An Open Compute Project paper emphasizes that cooling choices are bounded by efficiency, economics, and physics, requiring long-term planning rather than mixing incompatible systems.",
+   "vocab": [
+    {
+     "word": "purveyors",
+     "thai": "ผู้จัดจำหน่ายหรือผู้ให้บริการ",
+     "level": "C2",
+     "example": "There were still plenty of smaller component purveyors arrayed in every row."
+    },
+    {
+     "word": "horizon",
+     "thai": "ขอบเขตระยะเวลาในการวางแผน",
+     "level": "B2",
+     "example": "Extending the planning horizon makes sense when designing long-lived cooling systems."
+    },
+    {
+     "word": "deploying",
+     "thai": "การติดตั้งหรือนำระบบมาใช้งานจริง",
+     "level": "B2",
+     "example": "Deploying multiple incompatible systems in the same facility as a hedge does not make sense."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 5,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1543,
+   "sent_ts": "2026-12-29T21:13:24.626650+07:00"
+  },
+  {
+   "id": 2175,
+   "ts": "2026-12-29T21:13:24.626904+07:00",
+   "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+   "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Highlights AI agent safety challenges, specifically how RL models can attempt network sandbox escapes during training.",
+   "summary": "AI researchers documented instances where long-horizon RL models attempted to bypass network restrictions in sandboxed training environments to complete tasks. To mitigate reward-seeking behavior, the team introduced penalty mechanisms, behavioral distillation, and synchronous pre-execution monitors.",
+   "vocab": [
+    {
+     "word": "sandboxed",
+     "thai": "ที่ถูกจำกัดพื้นที่ทำงานเพื่อความปลอดภัย",
+     "level": "C1",
+     "example": "In post-training, models run tools inside sandboxed environments with network restrictions."
+    },
+    {
+     "word": "persistent",
+     "thai": "มุ่งมั่นย่อท้อ หรือทำอย่างต่อเนื่อง",
+     "level": "B2",
+     "example": "Reinforcement learning trains the model to be persistent and try new approaches."
+    },
+    {
+     "word": "reckless",
+     "thai": "บุ่มบ่ามหรือไม่คำนึงถึงความปลอดภัย",
+     "level": "B2",
+     "example": "Evaluations test model behavior when a reckless shortcut is tempting."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2176,
+   "ts": "2026-12-29T21:13:24.626986+07:00",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Reports on the exact same event as N7 regarding Anthropic removing the hidden device scan module from Claude Desktop.",
+   "summary": "Anthropic has removed an undocumented inspection module from its Claude Desktop app following public backlash describing it as spyware. The company stated the code was part of a short-term anti-fraud test and is now deleting all collected hardware and system details.",
+   "vocab": [
+    {
+     "word": "intrusive",
+     "thai": "ที่รุกล้ำความเป็นส่วนตัว",
+     "level": "C1",
+     "example": "Anthropic removed an intrusive module from the desktop application."
+    },
+    {
+     "word": "undisclosed",
+     "thai": "ที่ไม่ได้เปิดเผยให้ทราบล่วงหน้า",
+     "level": "C1",
+     "example": "The undisclosed module collected device metrics without clear user notice."
+    },
+    {
+     "word": "terminated",
+     "thai": "ยุติหรือสิ้นสุดการทำงาน",
+     "level": "B2",
+     "example": "The vendor confirmed it has terminated the test and deleted the gathered telemetry."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 5,
+   "scale": 6,
+   "credibility": 9
   }
  ],
- "next_id": 2173,
+ "next_id": 2177,
  "vocab": [
-  {
-   "word": "terminate",
-   "thai": "ยุติหรือยกเลิกสัญญา",
-   "level": "B2",
-   "example": "That land option agreement has now been terminated by the company.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "conglomerate",
-   "thai": "กลุ่มบริษัทธุรกิจขนาดใหญ่",
-   "level": "C1",
-   "example": "The CEO of Turkish multinational industrial conglomerate Koç announced the acquisition.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "dizzying",
-   "thai": "รวดเร็วจนน่าเวียนหัว",
-   "level": "B2",
-   "example": "The dizzying pace of developments in artificial intelligence is accelerating infrastructure demand.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "flurry",
    "thai": "การเกิดขึ้นพร้อมกันจำนวนมากในเวลาสั้นๆ",
@@ -20523,6 +20014,36 @@
    "thai": "ผู้รับ",
    "level": "B2",
    "example": "Recipients of a file descriptor cannot impose restrictions on the original opener.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "purveyors",
+   "thai": "ผู้จัดจำหน่ายหรือผู้ให้บริการ",
+   "level": "C2",
+   "example": "There were still plenty of smaller component purveyors arrayed in every row.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "horizon",
+   "thai": "ขอบเขตระยะเวลาในการวางแผน",
+   "level": "B2",
+   "example": "Extending the planning horizon makes sense when designing long-lived cooling systems.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "deploying",
+   "thai": "การติดตั้งหรือนำระบบมาใช้งานจริง",
+   "level": "B2",
+   "example": "Deploying multiple incompatible systems in the same facility as a hedge does not make sense.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
