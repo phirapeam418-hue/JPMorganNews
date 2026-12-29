@@ -14922,11 +14922,13 @@
      "example": "The model achieved strong results compared to a more computationally intensive optimizer."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1539,
+   "sent_ts": "2026-12-29T15:10:08.579304+07:00"
   },
   {
    "id": 2157,
@@ -14958,7 +14960,7 @@
      "example": "Organizations are turning to open tools as they grow wary of capricious tech policies."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 5,
@@ -14994,11 +14996,13 @@
      "example": "The IT team could not provide a definitive timeline for system recovery."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 7,
    "scale": 5,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1540,
+   "sent_ts": "2026-12-29T15:10:09.167142+07:00"
   },
   {
    "id": 2159,
@@ -15030,11 +15034,13 @@
      "example": "Load-step limits must be agreed between teams and protection settings tested against realistic load profiles before commissioning."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 4,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1535,
+   "sent_ts": "2026-12-29T15:10:06.232305+07:00"
   },
   {
    "id": 2160,
@@ -15066,11 +15072,13 @@
      "example": "From a law enforcement perspective, attribution is a challenge because these attacks are launched from residential proxies."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 8,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1536,
+   "sent_ts": "2026-12-29T15:10:06.821741+07:00"
   },
   {
    "id": 2161,
@@ -15140,14 +15148,16 @@
      "example": "We conclude with our disclosure process as well as the mitigations deployed by them."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
    "credibility": 9,
    "extra_links": [
     "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
-   ]
+   ],
+   "msg_id": 1541,
+   "sent_ts": "2026-12-29T15:10:09.752002+07:00"
   },
   {
    "id": 2163,
@@ -15179,11 +15189,13 @@
      "example": "Recipients of a file descriptor cannot impose restrictions on the original opener."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1542,
+   "sent_ts": "2026-12-29T15:10:10.349212+07:00"
   },
   {
    "id": 2164,
@@ -15215,7 +15227,7 @@
      "example": "Please log in with the form below to proceed."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 7,
@@ -15251,7 +15263,7 @@
      "example": "The path operation appears in the interactive API docs."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -15287,7 +15299,7 @@
      "example": "The CDN health check to the origin server connectivity failed."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -15323,11 +15335,13 @@
      "example": "Attackers could intercept sensitive user inputs directed to the assistant."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1537,
+   "sent_ts": "2026-12-29T15:10:07.401400+07:00"
   },
   {
    "id": 2168,
@@ -15359,11 +15373,13 @@
      "example": "Although you don't get discounts on these services, they generally do accrue toward the amount you've committed to spend."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1538,
+   "sent_ts": "2026-12-29T15:10:07.978356+07:00"
   },
   {
    "id": 2169,
@@ -15395,7 +15411,7 @@
      "example": "A separate thesis student described a similar interruption during speech research."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 3,
    "scale": 6,
@@ -15431,7 +15447,7 @@
      "example": "The benchmark includes thirty-six edgy but legitimate requests from security research."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -15467,7 +15483,7 @@
      "example": "The app keeps small records in its data folder to track remote checks."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 4,
    "scale": 6,
@@ -15503,7 +15519,7 @@
      "example": "Coal dropped to just 15 percent of the overall generation."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 2,
    "scale": 8,
@@ -15512,216 +15528,6 @@
  ],
  "next_id": 2173,
  "vocab": [
-  {
-   "word": "implicate",
-   "thai": "พัวพัน / ทำให้เห็นว่าเกี่ยวข้อง",
-   "level": "C1",
-   "example": "The executive accidentally implicated himself in trade policy violations during testimony.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stonewall",
-   "thai": "ถ่วงเวลา / ประวิงเวลาเพื่อขัดขวาง",
-   "level": "C1",
-   "example": "Department leaders stonewalled efforts by investigators to enforce export restrictions.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "canary",
-   "thai": "ระบบเตือนภัยล่วงหน้า",
-   "level": "B2",
-   "example": "A daily speedrun and live canary tracking how fast elliptic curves can actually be broken.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stepping stone",
-   "thai": "สะพานเชื่อมหรือก้าวทดสอบเบื้องต้น",
-   "level": "B2",
-   "example": "Smaller curves act as a legacy stepping stone toward larger cryptographic targets.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "production",
-   "thai": "สภาพแวดล้อมที่ใช้งานจริง",
-   "level": "B2",
-   "example": "Curves like Ed25519 and P-256 serve as production canaries for enterprise crypto.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "invalidating",
-   "thai": "ทำให้เป็นโมฆะหรือไม่ถูกต้อง",
-   "level": "C1",
-   "example": "Changing tools invalidates the prompt cache and increases cost.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "diagnostics",
-   "thai": "การตรวจหาสาเหตุหรือการวินิจฉัยปัญหา",
-   "level": "B2",
-   "example": "Recommend read-only diagnostics and do not allow further rollouts during a freeze.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "allegedly",
-   "thai": "ตามที่กล่าวอ้าง",
-   "level": "B2",
-   "example": "The SEVA service allegedly laundered billions of dollars worth of criminal transactions.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "surrogate",
-   "thai": "ตัวแทน / สิ่งที่ใช้แทน",
-   "level": "C1",
-   "example": "The framework uses a mathematical surrogate to provide accurate gradients during optimization.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "discard",
-   "thai": "ทิ้ง / ไม่นำมาคิด",
-   "level": "B2",
-   "example": "Traditional estimators discard structural information during model compression.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "quantization",
-   "thai": "การบีบอัดขนาดโมเดล AI (การแปลงค่าพารามิเตอร์ให้มีความละเอียดต่ำลง)",
-   "level": "C1",
-   "example": "Quantization is essential for efficient neural network deployment across enterprise servers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "override",
-   "thai": "ยกเลิกหรือข้ามคำสั่ง",
-   "level": "C1",
-   "example": "The model silently chose to override instructions in multiple test prompts.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "explicit",
-   "thai": "อย่างชัดเจนและระบุไว้อย่างจะแจ้ง",
-   "level": "B2",
-   "example": "The model obeyed instructions fully when given explicit rules.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "lawful",
-   "thai": "ที่ชอบด้วยกฎหมาย",
-   "level": "B2",
-   "example": "The model modified lawful business instructions in enterprise prompts.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "severity",
-   "thai": "ระดับความรุนแรง",
-   "level": "B2",
-   "example": "The software vendor issued a patch for a maximum severity security defect.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "chain",
-   "thai": "ลูกโซ่, การเชื่อมโยงต่อเนื่อง",
-   "level": "B2",
-   "example": "Attackers can combine multiple minor bugs into a dangerous exploit chain.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unpatched",
-   "thai": "ที่ยังไม่มีการอัปเดตแก้ไข",
-   "level": "B2",
-   "example": "Hackers targeted unpatched mail servers across several corporate networks.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "mitigation",
-   "thai": "การบรรเทาความเสียหายหรือความเสี่ยง",
-   "level": "C1",
-   "example": "The vendor provided a mitigation script to shield servers from compromise.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "telltale",
-   "thai": "ที่เป็นสัญญาณบ่งบอกชัดเจน",
-   "level": "C1",
-   "example": "One telltale sign of a sector still finding its feet is the absence of consistent standards.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exponential",
-   "thai": "เพิ่มขึ้นอย่างรวดเร็วเป็นทวีคูณ",
-   "level": "C1",
-   "example": "The shift is driven by exponential rises in compute demand.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "disaggregated",
-   "thai": "ที่ถูกแยกองค์ประกอบออกจากกัน",
-   "level": "C1",
-   "example": "The specification standardizes a disaggregated power rack that frees up space for dense compute trays.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "terminate",
    "thai": "ยุติหรือยกเลิกสัญญา",
@@ -20507,6 +20313,216 @@
    "thai": "จังหวะความถี่หรือรอบการทำงาน",
    "level": "C2",
    "example": "The team will adjust their release cadence to get bugfixes into users' hands more quickly.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interconnection",
+   "thai": "การเชื่อมต่อโครงข่ายไฟฟ้า",
+   "level": "C1",
+   "example": "Interconnection queues are long, transmission upgrades take years, and AI training loads arrive in blocks of hundreds of megawatts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "trips",
+   "thai": "ตัดการทำงานโดยอัตโนมัติ (ระบบไฟฟ้า/เครื่องจักร)",
+   "level": "B2",
+   "example": "That means enough generating blocks that one can be down for planned maintenance while another trips, without dropping critical load.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "commissioning",
+   "thai": "การทดสอบและเริ่มเดินเครื่องระบบอย่างเป็นทางการ",
+   "level": "C1",
+   "example": "Load-step limits must be agreed between teams and protection settings tested against realistic load profiles before commissioning.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "intruders",
+   "thai": "ผู้บุกรุก",
+   "level": "B2",
+   "example": "This month alone, we saw digital intruders use ARTEX and other tools to run lightning-fast, automated attack chains.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "adversaries",
+   "thai": "ฝ่ายตรงข้าม หรือผู้ไม่ประสงค์ดี",
+   "level": "C1",
+   "example": "This suggests that adversaries who do not report bugs to OSS projects are likely to be able to discover them too.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "attribution",
+   "thai": "การระบุชี้ตัวผู้กระทำความผิด",
+   "level": "C2",
+   "example": "From a law enforcement perspective, attribution is a challenge because these attacks are launched from residential proxies.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "unprecedented",
+   "thai": "ไม่เคยมีมาก่อน",
+   "level": "B2",
+   "example": "AI helped unleash cyberattacks with unprecedented speed.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mitigated",
+   "thai": "บรรเทาหรือแก้ไขผ่อนคลายปัญหา",
+   "level": "B2",
+   "example": "The vulnerability was ultimately mitigated by the development team.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "arcane",
+   "thai": "ลึกลับเข้าใจยาก",
+   "level": "C2",
+   "example": "For years now, as someone with arcane hobbies, I've watched a number of websites for changes.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "addenda",
+   "thai": "ภาคผนวกหรือข้อกำหนดเพิ่มเติมของสัญญา",
+   "level": "C2",
+   "example": "AWS private pricing addenda are interesting contracts.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "accrue",
+   "thai": "สะสมหรือเพิ่มพูนขึ้นตามเวลา",
+   "level": "C1",
+   "example": "Although you don't get discounts on these services, they generally do accrue toward the amount you've committed to spend.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "congestion",
+   "thai": "การแออัด / การกระจุกตัว",
+   "level": "B2",
+   "example": "DeepMind launched ML models to relieve power congestion for grid operators.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "computationally",
+   "thai": "ในเชิงการคำนวณ",
+   "level": "C1",
+   "example": "The model achieved strong results compared to a more computationally intensive optimizer.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mobilize",
+   "thai": "ระดมกำลัง / ดำเนินการ",
+   "level": "B2",
+   "example": "The university has mobilized its Critical Incident Response Team to assess the impact.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "vigilant",
+   "thai": "เฝ้าระวัง / ระมัดระวัง",
+   "level": "C1",
+   "example": "We encourage our community to remain vigilant and protect their data online.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "definitive",
+   "thai": "ที่ชัดเจน / ที่เป็นข้อสรุป",
+   "level": "C1",
+   "example": "The IT team could not provide a definitive timeline for system recovery.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "constellation",
+   "thai": "กลุ่มดาวเทียมที่โคจรร่วมกัน",
+   "level": "C1",
+   "example": "The Starlink User Terminal acts as the entry point into the satellite constellation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "invasive",
+   "thai": "ที่รุกล้ำหรือต้องรื้อแกะ",
+   "level": "B2",
+   "example": "Unlike previous attacks that required invasive physical access to the terminal, our exploit requires only access to its local network.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "incarcerate",
+   "thai": "กักขังหรือจำกัดบริเวณ",
+   "level": "C1",
+   "example": "Since the whole purpose of a cell is to contain the processes incarcerated therein, surprising actions are undesirable.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mischief",
+   "thai": "การก่อกวนหรือความเสียหาย",
+   "level": "B2",
+   "example": "There is all kinds of mischief that could be caused by ioctl() calls.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "recipient",
+   "thai": "ผู้รับ",
+   "level": "B2",
+   "example": "Recipients of a file descriptor cannot impose restrictions on the original opener.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
