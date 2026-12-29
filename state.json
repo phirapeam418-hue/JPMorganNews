@@ -16504,7 +16504,7 @@
    "thai": "ระบบจัดการเครื่องเสมือน",
    "level": "C1",
    "example": "Red Hat's latest VM migration kit targets Microsoft's Hyper-V hypervisor.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16514,7 +16514,7 @@
    "thai": "ภาระงานของระบบ",
    "level": "B2",
    "example": "Migrating production workloads requires thorough testing before final cutover.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16724,7 +16724,7 @@
    "thai": "ติดตั้งใหม่อีกครั้ง",
    "level": "B2",
    "example": "Mailbird tells Windows users to reinstall OS after malware found in official downloads.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17164,7 +17164,7 @@
    "thai": "ลบล้าง/ทำให้ไร้ผล",
    "level": "B2",
    "example": "This behavior defeats the fix implemented for a previous security issue.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17594,7 +17594,7 @@
    "thai": "การยึดครอง",
    "level": "B2",
    "example": "The vulnerability could lead to a full account takeover.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -20056,26 +20056,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6141164468563870525": {
-   "word": "offload",
-   "correct": 1
-  },
-  "6141164468563870526": {
-   "word": "posture",
-   "correct": 3
-  },
-  "6141164468563870527": {
-   "word": "advisories",
-   "correct": 1
-  },
-  "6141164468563870528": {
-   "word": "stalemate",
-   "correct": 1
-  },
-  "6141164468563870529": {
-   "word": "lateral",
-   "correct": 3
-  },
   "6143266365428990892": {
    "word": "trades",
    "correct": 0
@@ -20255,6 +20235,26 @@
   "6167856573617013172": {
    "word": "lawful",
    "correct": 2
+  },
+  "6170065458117477432": {
+   "word": "reinstall",
+   "correct": 2
+  },
+  "6170065458117477433": {
+   "word": "takeover",
+   "correct": 0
+  },
+  "6170065458117477434": {
+   "word": "defeats",
+   "correct": 0
+  },
+  "6170065458117477435": {
+   "word": "workload",
+   "correct": 1
+  },
+  "6170065458117477436": {
+   "word": "hypervisor",
+   "correct": 0
   }
  },
  "fail": {
