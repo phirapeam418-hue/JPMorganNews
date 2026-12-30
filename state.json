@@ -1,13 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/news/ctia-big-3-warn-that-support-for-d2d-in-5g-bands-could-hurt-network-performance/",
-  "https://www.datacenterdynamics.com/en/news/solecrypt-ups-size-of-planned-data-center-campus-in-bizerte-tunisia/",
-  "https://www.datacenterdynamics.com/en/news/broadcom-organizes-63bn-deal-with-bank-of-america-blackstone-citigroup-and-morgan-stanley-to-fund-anthropic-chip-purchases/",
-  "https://www.datacenterdynamics.com/en/news/sttgdc-secures-590m-green-loan-for-tokyo-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/first-building-at-project-jupiter-data-center-campus-in-new-mexico-topped-out/",
-  "https://www.datacenterdynamics.com/en/news/airtrunk-secures-au425-billion-green-loan-for-sydney-data-center-campus/",
-  "https://www.datacenterdynamics.com/en/videos/dcd-studio-building-data-centers-in-the-us-with-jan-jenisch-amrize/",
   "https://www.datacenterdynamics.com/en/videos/dcd-studio-who-decides-the-future-of-ai-compute-with-piotr-tomasik-tensorwave/",
   "https://www.datacenterdynamics.com/en/news/crypto-exchange-binance-to-close-bitcoin-mining-pool-next-month/",
   "https://www.datacenterdynamics.com/en/news/nvidia-to-invest-3bn-in-metas-975bn-equity-offering-as-social-media-giant-plans-to-deploy-more-nvidia-hardware/",
@@ -3000,7 +2993,14 @@
   "https://github.com/kpdyer/dualcoll",
   "https://arxiv.org/abs/2609.16720",
   "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-  "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+  "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+  "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+  "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+  "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+  "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
  ],
  "stories": [
   {
@@ -15112,11 +15112,13 @@
      "example": "System administrators can set environment variables that override default library behavior."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 9,
    "urgency": 9,
    "scale": 9,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1550,
+   "sent_ts": "2026-12-30T09:23:17.043161+07:00"
   },
   {
    "id": 2179,
@@ -15148,11 +15150,16 @@
      "example": "Law enforcement authorities are attempting to trace the network footprint of the perpetrator."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 7,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1551,
+   "sent_ts": "2026-12-30T09:23:17.559451+07:00",
+   "extra_links": [
+    "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+   ]
   },
   {
    "id": 2180,
@@ -15220,11 +15227,13 @@
      "example": "Sysadmins should apply temporary network mitigations until distribution patches are released."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 10,
    "urgency": 10,
    "scale": 9,
-   "credibility": 10
+   "credibility": 10,
+   "msg_id": 1552,
+   "sent_ts": "2026-12-30T09:23:18.047219+07:00"
   },
   {
    "id": 2182,
@@ -15333,60 +15342,46 @@
    "urgency": 3,
    "scale": 6,
    "credibility": 9
+  },
+  {
+   "id": 2185,
+   "ts": "2026-12-30T09:25:27.601570+07:00",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "An annual retrospective from KrebsOnSecurity covering residential proxy botnets, supply-chain hacks, and cloud credential leaks.",
+   "summary": "KrebsOnSecurity marked its seventeenth anniversary with a review of major cybersecurity threats from 2026, such as widespread IoT botnets and supply chain attacks. The retrospective also highlighted critical cloud credential leaks affecting government AWS accounts.",
+   "vocab": [
+    {
+     "word": "tumultuous",
+     "thai": "วุ่นวาย โกลาหล หรือเต็มไปด้วยความผันผวน",
+     "level": "C1",
+     "example": "Congratulations on making it through a rather tumultuous year in security."
+    },
+    {
+     "word": "conduit",
+     "thai": "ช่องทางหรือตัวกลางในการส่งผ่าน",
+     "level": "C1",
+     "example": "Cybercriminals favored proxy services as a conduit for anonymizing Internet traffic."
+    },
+    {
+     "word": "extort",
+     "thai": "ขู่กรรโชกหรือรีดไถ",
+     "level": "C1",
+     "example": "The group embedded malicious code into open-source software and started extorting victims."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 2,
+   "scale": 7,
+   "credibility": 9
   }
  ],
- "next_id": 2185,
+ "next_id": 2186,
  "vocab": [
-  {
-   "word": "flurry",
-   "thai": "การเกิดขึ้นพร้อมกันจำนวนมากในเวลาสั้นๆ",
-   "level": "B2",
-   "example": "The deal comes amid a flurry of acquisitions in the data center cooling space.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "acquisition",
-   "thai": "การเข้าซื้อกิจการ",
-   "level": "B2",
-   "example": "Verizon's acquisition of Fidium supports the carrier's fiber expansion plans.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "carrier",
-   "thai": "ผู้ให้บริการโครงข่ายโทรคมนาคม",
-   "level": "B2",
-   "example": "US mobile carrier Verizon has announced two acquisitions in one go.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "convergence",
-   "thai": "การผสานรวมเข้าด้วยกัน",
-   "level": "C1",
-   "example": "The deal will give us scale in high-demand regions and create a powerful engine for convergence.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "disarray",
-   "thai": "ความสับสนวุ่นวาย, ความระส่ำระสาย",
-   "level": "C1",
-   "example": "Plans for a data center in Norway have been thrown into disarray after planning permission was withdrawn.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "setback",
    "thai": "อุปสรรค, ความล่าช้าที่เกิดขึ้น",
@@ -20332,6 +20327,56 @@
    "thai": "การติดตั้งหรือนำระบบมาใช้งานจริง",
    "level": "B2",
    "example": "Deploying multiple incompatible systems in the same facility as a hedge does not make sense.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "omission",
+   "thai": "การละเว้น/ข้อผิดพลาดจากการละเลย",
+   "level": "B2",
+   "example": "A simple omission in variable sanitization allowed attackers to trigger kernel errors.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "override",
+   "thai": "ยกเลิกหรือแทนที่คำสั่งเดิม",
+   "level": "B2",
+   "example": "System administrators can set environment variables that override default library behavior.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "perpetrator",
+   "thai": "ผู้กระทำความผิด",
+   "level": "C1",
+   "example": "Law enforcement authorities are attempting to trace the network footprint of the perpetrator.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "arbitrary",
+   "thai": "ตามใจชอบ/โดยพลการ",
+   "level": "B2",
+   "example": "An unauthenticated attacker could execute arbitrary code on vulnerable servers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "mitigation",
+   "thai": "การบรรเทาผลกระทบ",
+   "level": "C1",
+   "example": "Sysadmins should apply temporary network mitigations until distribution patches are released.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
