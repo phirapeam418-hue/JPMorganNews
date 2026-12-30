@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/videos/dcd-studio-who-decides-the-future-of-ai-compute-with-piotr-tomasik-tensorwave/",
-  "https://www.datacenterdynamics.com/en/news/crypto-exchange-binance-to-close-bitcoin-mining-pool-next-month/",
-  "https://www.datacenterdynamics.com/en/news/nvidia-to-invest-3bn-in-metas-975bn-equity-offering-as-social-media-giant-plans-to-deploy-more-nvidia-hardware/",
-  "https://www.datacenterdynamics.com/en/news/intel-acquires-quantum-software-firm-classiq-for-22bn/",
-  "https://www.datacenterdynamics.com/en/whitepapers/an-education-on-transfer-switch-neutral-options/",
-  "https://www.datacenterdynamics.com/en/news/vodafone-ukraine-to-install-solar-arrays-across-400-base-stations/",
-  "https://www.datacenterdynamics.com/en/news/microcapsules-in-the-walls-of-data-centers-could-help-absorb-server-heat/",
-  "https://www.datacenterdynamics.com/en/news/520mw-data-center-planned-in-eatonton-georgia/",
-  "https://www.theregister.com/cyber-crime/2026/10/27/cisa-confirms-php2shell-under-attack-as-researchers-clock-successful-exploits/5305681",
-  "https://www.theregister.com/ai-and-ml/2026/10/27/a-whopping-3-of-boardroom-execs-spy-productivity-and-costs-savings-from-ai/5305675",
-  "https://www.theregister.com/personal-tech/2026/10/27/apples-foldable-phone-has-a-crease-in-its-reputation/5305669",
   "https://www.theregister.com/storage/2026/10/27/sponsored-when-file-infrastructure-becomes-the-bottleneck/5305523",
   "https://www.theregister.com/security/2026/10/27/microsoft-releases-out-of-band-windows-fixes-with-certificate-updates/5305637",
   "https://www.theregister.com/cyber-crime/2026/10/27/attack-on-email-hosting-provider-for-german-far-right-party-afd-exposed-345k-accounts/5305660",
@@ -3000,7 +2989,18 @@
   "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
   "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
   "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-  "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
+  "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+  "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+  "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+  "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+  "https://news.ycombinator.com/item?id=51090202",
+  "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+  "https://arxiv.org/abs/2612.42643",
+  "https://trinkle23897.github.io/beating-neural-nets/",
+  "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "https://ttf.wtf/",
+  "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+  "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/"
  ],
  "stories": [
   {
@@ -14666,9 +14666,153 @@
    "credibility": 9,
    "msg_id": 1557,
    "sent_ts": "2026-12-30T14:49:50.990687+07:00"
+  },
+  {
+   "id": 2186,
+   "ts": "2026-12-30T18:29:32.090403+07:00",
+   "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+   "link": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Directly relates to regulatory hurdles and environmental scrutiny facing on-site gas turbine power generation for a planned $24B data center campus.",
+   "summary": "Texas officials and environmental groups are scrutinizing permits for 129 gas turbines tied to SpaceX's planned data center and power campus. The dispute highlights growing regulatory and public friction over fast-tracked fossil fuel generation built specifically to power compute facilities.",
+   "vocab": [
+    {
+     "word": "scrutiny",
+     "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
+     "level": "C1",
+     "example": "The state regulator is under scrutiny for fast-tracking environmental reviews for the turbines."
+    },
+    {
+     "word": "expedite",
+     "thai": "เร่งรัดหรือทำให้เร็วขึ้น",
+     "level": "C1",
+     "example": "Advocates argued that regulators permitted the applicant to expedite the public consultation period."
+    },
+    {
+     "word": "portable",
+     "thai": "ที่สามารถเคลื่อนย้ายได้",
+     "level": "B2",
+     "example": "Groups voiced concerns regarding the designation of the turbines as portable equipment."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 5,
+   "credibility": 9
+  },
+  {
+   "id": 2187,
+   "ts": "2026-12-30T18:29:32.090464+07:00",
+   "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+   "link": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "Explores capacity bottlenecks and allocation dynamics for massive public supercomputers and GPU clusters.",
+   "summary": "Public supercomputers like Frontier face computing requests three to five times higher than their physical capacity. Allocating these scarce GPU nodes requires rigorous technical vetting to ensure workloads can scale efficiently across public and private research teams.",
+   "vocab": [
+    {
+     "word": "allocation",
+     "thai": "การจัดสรรส่วนแบ่งหรือทรัพยากร",
+     "level": "C1",
+     "example": "Getting a public allocation is not just a matter of having a clever research question."
+    },
+    {
+     "word": "simulate",
+     "thai": "จำลองสถานการณ์หรือระบบ",
+     "level": "B2",
+     "example": "University researchers want to simulate everything from complex molecules to the universe."
+    },
+    {
+     "word": "eligibility",
+     "thai": "คุณสมบัติที่เหมาะสมหรือสิทธิในการเข้าร่วม",
+     "level": "C1",
+     "example": "Smaller computing requests undergo rigorous eligibility and technical readiness checks."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2188,
+   "ts": "2026-12-30T18:29:32.090489+07:00",
+   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers a growing operational SecOps trend where critical public and corporate web portals are shut down during low-staff holiday periods.",
+   "summary": "Nearly 100 organizations across Europe intentionally took portals offline or geoblocked traffic over the holidays to mitigate cyberattack risks. The trend highlights an operational strategy to reduce attack surfaces when IT and security teams are operating with minimal staffing.",
+   "vocab": [
+    {
+     "word": "quantify",
+     "thai": "วัดปริมาณหรือระบุค่าเป็นตัวเลข",
+     "level": "C1",
+     "example": "The researcher started building an index to quantify how many services went dark over the break."
+    },
+    {
+     "word": "municipal",
+     "thai": "เกี่ยวกับเทศบาลหรือองค์กรปกครองส่วนท้องถิ่น",
+     "level": "B2",
+     "example": "The city turned off its whole municipal network, including incoming staff email."
+    },
+    {
+     "word": "restricted",
+     "thai": "ถูกจำกัดหรือควบคุมการเข้าถึง",
+     "level": "B2",
+     "example": "Public online services were restricted solely to visitors connecting from within Switzerland."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2189,
+   "ts": "2026-12-30T18:29:32.090501+07:00",
+   "title": "A fast, formally verified, and trustworthy Wasm compiler",
+   "link": "https://arxiv.org/abs/2612.42643",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Relevant to container, serverless, and cloud edge sandbox isolation technologies using WebAssembly.",
+   "summary": "Researchers introduced Unute, the first formally verified WebAssembly compiler, designed to prevent memory safety bugs in isolation runtimes. The development aims to eliminate the constant stream of security vulnerabilities affecting cloud edge platforms like Akamai and serverless engines.",
+   "vocab": [
+    {
+     "word": "verified",
+     "thai": "ได้รับการตรวจสอบและพิสูจน์ความถูกต้องแล้ว",
+     "level": "B2",
+     "example": "The project represents the first formally verified compiler built specifically for the Wasm spec."
+    },
+    {
+     "word": "untrusted",
+     "thai": "ที่ไม่น่าไว้วางใจหรือไม่ผ่านการรับรอง",
+     "level": "B2",
+     "example": "Edge serverless architectures compile untrusted code down to WebAssembly for secure isolation."
+    },
+    {
+     "word": "flurry",
+     "thai": "การหลั่งไหลเข้ามาอย่างรวดเร็วหรือความโกลาหล",
+     "level": "C1",
+     "example": "The runtime ecosystem has faced a recent flurry of automated vulnerability reports."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
+   "credibility": 8
   }
  ],
- "next_id": 2186,
+ "next_id": 2190,
  "vocab": [
   {
    "word": "breadth",
