@@ -1,20 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-preussenelektra-to-explore-deployment-of-ai-data-centers-at-former-nuclear-sites-in-germany/",
-  "https://www.datacenterdynamics.com/en/marketwatch/i-dont-see-the-grid-in-your-future/",
-  "https://www.theregister.com/on-prem/2026/10/28/microsoft-faces-potential-vote-shareholders-curious-about-its-plans-to-tackle-emissions/5305953",
-  "https://www.theregister.com/offbeat/2026/10/28/chinas-spaceplane-bears-striking-resemblance-to-americas-x-37b/5305983",
-  "https://www.theregister.com/systems/2026/10/28/intel-gets-tax-breaks-while-local-authorities-lose-revenue-claims-policy-org/5305902",
-  "https://www.theregister.com/security/2026/10/28/cisco-open-sources-tool-for-detecting-ai-agents-on-hacking-sprees/5305867",
-  "https://www.theregister.com/cyber-crime/2026/10/28/123-reg-discloses-ai-cyberattack-on-customer-data-suspects-china-nexus/5305936",
-  "https://www.theregister.com/networks/2026/10/28/open-cosmos-steps-up-europes-space-sovereignty-game-shows-off-connectedcosmos-satellites/5305479",
-  "https://www.theregister.com/offbeat/2026/10/28/man-spends-35-years-collecting-corporate-waffle-turns-it-into-an-app/5305765",
-  "https://www.theregister.com/ai-and-ml/2026/10/28/neocloud-thinks-ai-agents-not-meatbags-will-be-its-main-customers/5305496",
-  "https://www.theregister.com/personal-tech/2026/10/28/partner-content-why-roaming-packages-have-become-an-anachronism-in-the-age-of-app-first-travel/5303347",
-  "https://www.datacenterdynamics.com/en/news/tata-communications-to-invest-450m-into-10000km-of-ai-ready-fiber-to-support-data-center-connectivity-in-india/",
-  "https://www.datacenterdynamics.com/en/news/kbra-assigns-preliminary-ratings-to-up-to-525m-in-us-signal-notes-secured-against-ten-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/vertiv-shares-jump-14-percent-as-data-center-earnings-beat-expectations/",
   "https://www.datacenterdynamics.com/en/opinions/oracle-ai-world-takeaways-making-nvidia-envious-and-storage-sexy/",
   "https://www.datacenterdynamics.com/en/news/uk-budget-grid-connection-incentives-for-data-centers-under-new-covenant/",
   "https://www.datacenterdynamics.com/en/news/former-new-zealand-pulp-mill-eyed-for-storage-focused-data-center/",
@@ -3000,7 +2986,21 @@
   "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
   "https://github.com/pgmesa/raxis",
   "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-  "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+  "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+  "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+  "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+  "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+  "https://river.ai/river-1-base",
+  "https://historyproblems.com/about",
+  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "https://spacexsi.com/news/grok-5",
+  "https://alexalejandre.com/interviews/doug-moen/",
+  "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+  "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+  "https://twitter.com/thdxr/status/2138493207973376212",
+  "https://orlp.net/blog/anchorsort/",
+  "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+  "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
  ],
  "stories": [
   {
@@ -13008,9 +13008,117 @@
    "urgency": 3,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 2207,
+   "ts": "2027-01-01T05:58:02.062042+07:00",
+   "title": "US to set 15% tariff on refined copper imports",
+   "link": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+   "source": "DCD",
+   "score": 8,
+   "watch": false,
+   "reason": "Higher tariffs on refined copper directly drive up data center construction and electrical infrastructure costs.",
+   "summary": "The US government announced a 15 percent tariff on refined copper imports to take effect on January 1, with plans to double it later. This policy is expected to significantly increase costs for electrical equipment and ongoing data center expansion projects globally.",
+   "vocab": [
+    {
+     "word": "stockpiling",
+     "thai": "การกักตุนสินค้า",
+     "level": "B2",
+     "example": "Many traders had prepared for the increased costs by stockpiling copper in the US."
+    },
+    {
+     "word": "imposed",
+     "thai": "กำหนดหรือบังคับใช้",
+     "level": "B2",
+     "example": "The government has imposed a 15 percent tariff on refined copper imports."
+    },
+    {
+     "word": "uncertainty",
+     "thai": "ความไม่แน่นอน",
+     "level": "B2",
+     "example": "Copper prices fell alongside broader market uncertainty."
+    }
+   ],
+   "status": "night",
+   "impact": 7,
+   "urgency": 7,
+   "scale": 8,
+   "credibility": 9
+  },
+  {
+   "id": 2208,
+   "ts": "2027-01-01T05:58:02.062129+07:00",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "link": "https://river.ai/river-1-base",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "This article details novel AI infrastructure pretraining methods and GPU compute efficiency achievements on NVIDIA Blackwell racks.",
+   "summary": "AI researchers released River-1-Base, a 2.66-trillion parameter open-weight model that achieves high sparsity and hardware efficiency. The breakthrough demonstrates how optimizing pretraining stacks can dramatically reduce the compute costs of frontier AI models.",
+   "vocab": [
+    {
+     "word": "sustained",
+     "thai": "รักษาไว้อย่างต่อเนื่อง",
+     "level": "B2",
+     "example": "Their pretraining stack sustained high GPU utilization across thousands of chips."
+    },
+    {
+     "word": "paramount",
+     "thai": "สำคัญที่สุด",
+     "level": "C1",
+     "example": "Cost efficiency is paramount for building a profitable infrastructure business."
+    },
+    {
+     "word": "diffusion",
+     "thai": "การแพร่กระจาย",
+     "level": "C1",
+     "example": "The company aims to power the broad diffusion of user-owned models."
+    }
+   ],
+   "status": "queued",
+   "impact": 8,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2209,
+   "ts": "2027-01-01T05:58:02.062189+07:00",
+   "title": "Grok 5",
+   "link": "https://spacexsi.com/news/grok-5",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "The release of Grok 5 introduces a new frontier AI model optimized for complex engineering, coding, and system simulation.",
+   "summary": "xAI announced Grok 5 in beta, featuring strong performance on real-world engineering benchmarks and code generation tasks. The model uses an agent framework to handle complex workflows across engineering and computer use cases.",
+   "vocab": [
+    {
+     "word": "orchestrates",
+     "thai": "ประสานงานหรือจัดการ",
+     "level": "C1",
+     "example": "The main agent orchestrates work across many specialized helpers."
+    },
+    {
+     "word": "convention",
+     "thai": "ธรรมเนียมปฏิบัติหรือข้อตกลง",
+     "level": "B2",
+     "example": "Code changes have to fit cleanly into existing codebase conventions."
+    },
+    {
+     "word": "fundamental",
+     "thai": "พื้นฐาน",
+     "level": "B2",
+     "example": "The model was trained on navigation and control fundamentals."
+    }
+   ],
+   "status": "night",
+   "impact": 7,
+   "urgency": 6,
+   "scale": 8,
+   "credibility": 9
   }
  ],
- "next_id": 2207,
+ "next_id": 2210,
  "vocab": [
   {
    "word": "ratepayer",
