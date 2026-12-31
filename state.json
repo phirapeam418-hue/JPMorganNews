@@ -3004,558 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1921,
-   "ts": "2026-12-18T03:10:35.026026+07:00",
-   "title": "US Pentagon seeks $50bn additional budget for compute - report",
-   "link": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Massive military compute funding request could further tighten the availability of high-end data center hardware and power.",
-   "summary": "The US Department of Defense is seeking an additional $50 billion to purchase AI compute and construct classified data centers. This effort aims to integrate AI into military operations but faces severe shortages in hardware and power infrastructure.",
-   "vocab": [
-    {
-     "word": "classified",
-     "thai": "ที่เป็นความลับทางราชการ",
-     "level": "B2",
-     "example": "The funding includes the costs associated with setting up AI data centers that meet classified requirements."
-    },
-    {
-     "word": "impose",
-     "thai": "กำหนด, บังคับใช้",
-     "level": "B2",
-     "example": "The US government imposes regulations and restrictions on design and security."
-    },
-    {
-     "word": "combat",
-     "thai": "การสู้รบ, การรบ",
-     "level": "B2",
-     "example": "The funding would mainly be used to cover compute power needed for AI to help in combat contexts."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 7
-  },
-  {
-   "id": 1922,
-   "ts": "2026-12-18T03:10:35.026073+07:00",
-   "title": "Mistral AI secures €229m in state-backed debt funding",
-   "link": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Notable European AI funding deal expanding regional data center capacity and sovereign compute infrastructure.",
-   "summary": "Mistral AI has obtained €229 million in state-backed debt funding to expand its server clusters south of Paris. The financing supports Mistral's broader target of reaching 200MW of compute across Europe by 2027.",
-   "vocab": [
-    {
-     "word": "sovereign",
-     "thai": "ที่มีอำนาจอธิปไตย, ของตนเองโดยอิสระ",
-     "level": "C1",
-     "example": "This cluster brings more sovereign compute in Europe."
-    },
-    {
-     "word": "passive",
-     "thai": "อยู่เฉยๆ, ที่เป็นฝ่ายรับ",
-     "level": "B2",
-     "example": "Europe cannot afford to be a passive consumer of AI built elsewhere."
-    },
-    {
-     "word": "debt",
-     "thai": "หนี้สิน, เงินกู้ยืม",
-     "level": "B2",
-     "example": "Mistral AI has secured €229 million in debt funding to expand its AI compute capacity."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1923,
-   "ts": "2026-12-18T03:10:35.026096+07:00",
-   "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
-   "link": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Clarifies unverified reports of custom AI chip design, carrying low immediate impact for operations engineers.",
-   "summary": "Elon Musk has denied media reports claiming that SpaceX is collaborating with Broadcom to develop custom AI processors. While major tech companies frequently design proprietary silicon, SpaceX stated the partnership claims are inaccurate.",
-   "vocab": [
-    {
-     "word": "orbital",
-     "thai": "เกี่ยวกับวงโคจร",
-     "level": "B2",
-     "example": "The chips were not destined for the orbital data centers that the company has continued to promote."
-    },
-    {
-     "word": "span",
-     "thai": "ครอบคลุม, แผ่ขยาย",
-     "level": "B2",
-     "example": "Musk claimed the facility would span more than 100 million square feet of manufacturing space."
-    },
-    {
-     "word": "custom",
-     "thai": "ที่สั่งทำขึ้นเฉพาะ",
-     "level": "B2",
-     "example": "Broadcom has been offering custom AI accelerators developed in collaboration with major hyperscalers."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 7
-  },
-  {
-   "id": 1924,
-   "ts": "2026-12-18T03:10:35.026118+07:00",
-   "title": "Boldyn Networks to build shared 5G mobile network across London Heathrow Airport",
-   "link": "https://www.datacenterdynamics.com/en/news/boldyn-networks-to-build-shared-5g-mobile-network-across-london-heathrow-airport/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Airport wireless infrastructure project with little relevance to server and data center facilities.",
-   "summary": "Boldyn Networks signed a contract to construct and manage a shared 5G network across passenger terminals at Heathrow Airport. The distributed antenna project aims to boost connectivity for travelers but does not impact core data center systems.",
-   "vocab": [
-    {
-     "word": "modernization",
-     "thai": "การปรับปรุงให้ทันสมัย",
-     "level": "B2",
-     "example": "Boldyn will build the network as part of the airport's network modernization plans."
-    },
-    {
-     "word": "duplication",
-     "thai": "การทำซ้ำซ้อน",
-     "level": "B2",
-     "example": "The shared infrastructure is designed to reduce equipment duplication."
-    },
-    {
-     "word": "sustainable",
-     "thai": "ที่ยั่งยืน",
-     "level": "B2",
-     "example": "The shared architecture helps support a more sustainable deployment."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 9
-  },
-  {
-   "id": 1925,
-   "ts": "2026-12-18T03:10:35.026134+07:00",
-   "title": "Eaton launches NeoCore medium-voltage solid state transformer system",
-   "link": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Directly impacts data center power distribution by delivering solid-state transformer equipment tailored for high-density AI racks.",
-   "summary": "Eaton has launched its NeoCore solid-state transformer system to convert medium-voltage power directly for AI-focused data centers. This equipment supports direct current distribution architectures to reduce conversion losses in high-density facilities.",
-   "vocab": [
-    {
-     "word": "tailored",
-     "thai": "ที่ปรับให้เหมาะสมเฉพาะ",
-     "level": "B2",
-     "example": "Eaton has launched its medium-voltage solid-state transformer system tailored to the AI data center sector."
-    },
-    {
-     "word": "commercial",
-     "thai": "เชิงพาณิชย์",
-     "level": "B2",
-     "example": "The company announced the commercial launch of its NeoCore system."
-    },
-    {
-     "word": "conversion",
-     "thai": "การแปลงสภาพ, การเปลี่ยน",
-     "level": "B2",
-     "example": "DC power architectures can simplify the electrical infrastructure and reduce conversion steps."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1343,
-   "sent_ts": "2026-12-18T13:27:41.120545+07:00"
-  },
-  {
-   "id": 1926,
-   "ts": "2026-12-18T03:10:35.026153+07:00",
-   "title": "ABB to invest $200m to bolster European production capacity of critical power infrastructure, including new Infinitus DC portfolio",
-   "link": "https://www.datacenterdynamics.com/en/news/abb-to-invest-200m-to-bolster-european-production-capacity-of-critical-power-infrastructure-including-new-infinitus-dc-portfolio/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "Major manufacturing investment addressing supply chain backlogs for essential data center electrical components.",
-   "summary": "ABB is investing $200 million across Europe to expand the manufacturing of critical power gear, including switchgear and UPS systems. The expansion will help ease supply chain constraints as data centers demand more electrification hardware for AI workloads.",
-   "vocab": [
-    {
-     "word": "bolster",
-     "thai": "เสริมกำลัง, สนับสนุน",
-     "level": "C1",
-     "example": "ABB will invest $200m to bolster European production capacity of critical power infrastructure."
-    },
-    {
-     "word": "portfolio",
-     "thai": "ชุดผลิตภัณฑ์หรือบริการ",
-     "level": "B2",
-     "example": "The investment boosts manufacturing for its recently launched direct current portfolio."
-    },
-    {
-     "word": "reliability",
-     "thai": "ความน่าเชื่อถือ, ความมั่นคง",
-     "level": "B2",
-     "example": "We are providing the long-term supply reliability our customers depend on."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1344,
-   "sent_ts": "2026-12-18T13:27:41.863153+07:00"
-  },
-  {
-   "id": 1927,
-   "ts": "2026-12-18T03:11:22.390365+07:00",
-   "title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
-   "link": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Loudoun County zoning decisions directly control power substation availability for major Northern Virginia data centers.",
-   "summary": "Loudoun County supervisors rejected a proposed 300MW electrical substation intended to power Stack Infrastructure's planned 144MW data center campus. Stack has responded by filing a lawsuit to overturn the denial and secure site approval.",
-   "vocab": [
-    {
-     "word": "limbo",
-     "thai": "ภาวะค้างคาหรือไม่แน่นอน",
-     "level": "C1",
-     "example": "The decision leaves Stack’s planned Brambleton Shreveport South data center development in limbo."
-    },
-    {
-     "word": "proximity",
-     "thai": "ความใกล้ชิดหรือระยะใกล้",
-     "level": "B2",
-     "example": "The primary concerns about the substation were its proximity to residential properties."
-    },
-    {
-     "word": "conditional",
-     "thai": "มีเงื่อนไข",
-     "level": "B2",
-     "example": "The project was halted despite the data center itself receiving conditional site plan approval."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1928,
-   "ts": "2026-12-18T03:11:22.390405+07:00",
-   "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
-   "link": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Grid instability and potential blackouts pose severe operational risks to data center uptime and emergency power readiness.",
-   "summary": "A US power grid operator has warned that surging electricity demand from data centers could trigger rolling blackouts next summer. Operators will need to review backup generation capacity and demand-response capabilities to prevent service interruptions.",
-   "vocab": [
-    {
-     "word": "blackout",
-     "thai": "ภาวะไฟฟ้าดับเป็นวงกว้าง",
-     "level": "B2",
-     "example": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand."
-    },
-    {
-     "word": "appetite",
-     "thai": "ความต้องการอย่างมาก",
-     "level": "B2",
-     "example": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities."
-    },
-    {
-     "word": "shortage",
-     "thai": "การขาดแคลน",
-     "level": "B2",
-     "example": "Backblaze says AI hard disk shortage limits its choice of drives."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 7,
-   "msg_id": 1345,
-   "sent_ts": "2026-12-18T13:27:42.548961+07:00"
-  },
-  {
-   "id": 1929,
-   "ts": "2026-12-18T03:11:22.390425+07:00",
-   "title": "Oracle squashes critical database bug that's been lurking since 2002",
-   "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Unauthenticated remote code execution flaws in enterprise database servers demand immediate operational patching.",
-   "summary": "Oracle addressed a critical vulnerability present since 2002 that enables attackers to execute code without valid user credentials. Enterprise infrastructure administrators should apply patches urgently because security authorities warn exploitation is probable.",
-   "vocab": [
-    {
-     "word": "squash",
-     "thai": "กำจัดหรือบดขยี้",
-     "level": "B2",
-     "example": "Oracle squashes critical database bug that's been lurking since 2002."
-    },
-    {
-     "word": "lurking",
-     "thai": "แอบแฝงหรือซุ่มซ่อน",
-     "level": "B2",
-     "example": "The security team fixed a database bug that had been lurking undetected for years."
-    },
-    {
-     "word": "credentials",
-     "thai": "ข้อมูลประจำตัวหรือข้อมูลการเข้าสู่ระบบ",
-     "level": "B2",
-     "example": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 8,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1346,
-   "sent_ts": "2026-12-18T13:27:43.272171+07:00"
-  },
-  {
-   "id": 1930,
-   "ts": "2026-12-18T03:11:22.390446+07:00",
-   "title": "OVHcloud workers turn up the heat over sweltering datacenters",
-   "link": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Data center thermal conditions affect server hardware reliability as well as onsite operational staff welfare.",
-   "summary": "Workers at European cloud provider OVHcloud are raising concerns over excessively high temperatures inside operational data centers. The dispute highlights thermal management challenges as high-density computing loads strain facility cooling systems.",
-   "vocab": [
-    {
-     "word": "sweltering",
-     "thai": "ร้อนอบอ้าว",
-     "level": "C1",
-     "example": "OVHcloud workers turn up the heat over sweltering datacenters."
-    },
-    {
-     "word": "pounce",
-     "thai": "จู่โจมหรือฉวยโอกาสอย่างรวดเร็ว",
-     "level": "B2",
-     "example": "Experts reckon attackers will soon only need an hour to pounce."
-    },
-    {
-     "word": "downstream",
-     "thai": "ปลายน้ำหรือส่วนที่ต่อเนื่องกัน",
-     "level": "B2",
-     "example": "New contribution policy bars chatbot credits while downstream projects maintain bans."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 4,
-   "credibility": 7
-  },
-  {
-   "id": 1931,
-   "ts": "2026-12-18T03:11:22.390482+07:00",
-   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Compromised alerting infrastructure demonstrates supply chain risks and AI-driven attack methodologies against public sector systems.",
-   "summary": "The US Department of Justice took an alert system offline following an AI-assisted intrusion that exposed personnel contact details. The breach underscores the vulnerability of unmaintained notification systems to automated scanning tools.",
-   "vocab": [
-    {
-     "word": "spree",
-     "thai": "การกระทำอย่างต่อเนื่องบ้าคลั่ง",
-     "level": "C1",
-     "example": "The Justice Department was caught up in an AI-powered hacking spree."
-    },
-    {
-     "word": "exemption",
-     "thai": "การยกเว้น",
-     "level": "B2",
-     "example": "The administrator requested temporary exemptions for certain service mailboxes."
-    },
-    {
-     "word": "wary",
-     "thai": "ระมัดระวังหรือไม่ไว้วางใจ",
-     "level": "B2",
-     "example": "Downloads surge as organizations grow wary of relying on foreign technology providers."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1932,
-   "ts": "2026-12-18T03:11:22.390503+07:00",
-   "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-   "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "Disabling basic SMTP auth will break automated server alerts, monitoring scripts, and legacy appliance notifications unless updated.",
-   "summary": "Microsoft is preparing to block SMTP Basic Authentication across Exchange Online starting in January. System administrators must transition alerting tools and infrastructure scripts to modern authentication to avoid failed notifications.",
-   "vocab": [
-    {
-     "word": "sympathy",
-     "thai": "ความเห็นใจ",
-     "level": "B2",
-     "example": "The company offered temporary exemptions but no sympathy for blocked automated mail."
-    },
-    {
-     "word": "destined",
-     "thai": "ถูกกำหนดเป้าหมายไว้",
-     "level": "B2",
-     "example": "A developer recreated companion tools destined for retirement."
-    },
-    {
-     "word": "scrapheap",
-     "thai": "กองขยะหรือการปลดระวางทิ้ง",
-     "level": "C1",
-     "example": "Older companion applications were sent to the scrapheap after their official retirement."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 8,
-   "scale": 8,
-   "credibility": 8,
-   "msg_id": 1348,
-   "sent_ts": "2026-12-18T14:29:02.040573+07:00"
-  },
-  {
-   "id": 1933,
-   "ts": "2026-12-18T03:12:01.058358+07:00",
-   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-   "link": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "This is a news digest newsletter covering multiple industry items like AI hardware shortages, database patches, and Linux ecosystem news.",
-   "summary": "The Register published a roundup covering stolen AI chips, enterprise AI security alarms, and storage hardware shortages driven by hyperscalers. It also highlights several open-source software shifts and ongoing database vulnerabilities.",
-   "vocab": [
-    {
-     "word": "appetite",
-     "thai": "ความต้องการหรือความอยากได้",
-     "level": "B2",
-     "example": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities."
-    },
-    {
-     "word": "capricious",
-     "thai": "เอาแน่เอานอนไม่ได้ หรือเปลี่ยนแปลงง่าย",
-     "level": "C2",
-     "example": "Maybe threats, tariffs, and capricious policies aren't great for business."
-    },
-    {
-     "word": "swamp",
-     "thai": "ท่วมท้น หรือประดังเข้ามาอย่างหนัก",
-     "level": "B2",
-     "example": "Creator turns to coding assistants as AI-generated bug reports swamp small team."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1934,
-   "ts": "2026-12-18T03:12:01.058392+07:00",
-   "title": "Mistral 5 Nano and Flash",
-   "link": "https://mistral.ai/news/mistral-5/",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Announces new compact open-weight AI models optimized for cyber defense and efficient private infrastructure hosting.",
-   "summary": "Mistral AI released preview versions of Mistral 5 Nano and Flash, built with Nvidia to provide high-efficiency open weights. These models target lower token inference costs and strong cyber defense capabilities for on-prem or VPC deployments.",
-   "vocab": [
-    {
-     "word": "refusal",
-     "thai": "การปฏิเสธ",
-     "level": "B2",
-     "example": "Nano also performs well while exhibiting the industry's highest refusal rates for malicious tasks."
-    },
-    {
-     "word": "behemoth",
-     "thai": "สิ่งที่มีขนาดมหึมาหรือทรงอิทธิพลมาก",
-     "level": "C2",
-     "example": "The current leaders in general intelligence are behemoths at sizes over 1 trillion parameters."
-    },
-    {
-     "word": "heir",
-     "thai": "ทายาทหรือผู้สืบทอด",
-     "level": "B2",
-     "example": "Three years ago Mistral 7B proved small models work; Nano is its proud heir."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 9
-  },
-  {
-   "id": 1935,
-   "ts": "2026-12-18T03:12:01.058431+07:00",
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Highlights an actively exploitable side-channel vulnerability in a ubiquitous enterprise password manager extension.",
-   "summary": "Security researchers demonstrated that the 1Password browser extension leaks user names, saved card numbers, and email addresses to websites via hidden autofill menus. While card digits and names have been patched in recent builds, emails can still leak under default extension configurations.",
-   "vocab": [
-    {
-     "word": "brute force",
-     "thai": "การลองสุ่มโจมตีทุกรูปแบบซ้ำๆ",
-     "level": "B2",
-     "example": "The page writes a guess and checks if the menu is still there in a simple brute force."
-    },
-    {
-     "word": "clickjacking",
-     "thai": "การลวงคลิกบนหน้าเว็บเพื่อสั่งงานแอบแฝง",
-     "level": "C1",
-     "example": "The hiding technique comes from DOM-based extension clickjacking research."
-    },
-    {
-     "word": "drop-down",
-     "thai": "เมนูแบบเลื่อนลง",
-     "level": "B2",
-     "example": "The inline menu is the drop-down the browser extension shows under a name field."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 7,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1349,
-   "sent_ts": "2026-12-18T14:29:02.572068+07:00"
-  },
-  {
    "id": 1936,
    "ts": "2026-12-18T14:33:45.259791+07:00",
    "title": "Three critical VMware vulns allow attackers to execute code on the host",
@@ -13899,7 +13347,7 @@
    "thai": "ที่ถูกต้องตามกฎหมายหรือมีเหตุผลอันสมควร",
    "level": "B2",
    "example": "New limits hinder legitimate security research, signatories say in an open letter.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -16059,7 +15507,7 @@
    "thai": "วิธีการแก้ไขชั่วคราว",
    "level": "B2",
    "example": "For ten years, developers relied on complex workarounds to import non-code files.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17329,7 +16777,7 @@
    "thai": "รุ่นก่อนหน้า, สิ่งที่มีมาก่อน",
    "level": "B2",
    "example": "Both models score below their predecessors on agentic knowledge tasks.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -17899,7 +17347,7 @@
    "thai": "บรรเทาหรือแก้ไขผ่อนคลายปัญหา",
    "level": "B2",
    "example": "The vulnerability was ultimately mitigated by the development team.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18129,7 +17577,7 @@
    "thai": "มุ่งมั่นย่อท้อ หรือทำอย่างต่อเนื่อง",
    "level": "B2",
    "example": "Reinforcement learning trains the model to be persistent and try new approaches.",
-   "quizzed": 0,
+   "quizzed": 1,
    "wrong": 0,
    "streak": 0,
    "mastered": false
@@ -18571,26 +18019,6 @@
  },
  "tg_offset": 57700441,
  "polls": {
-  "6147769965056361525": {
-   "word": "migration",
-   "correct": 3
-  },
-  "6147769965056361526": {
-   "word": "colloquial",
-   "correct": 2
-  },
-  "6147769965056361527": {
-   "word": "reserved",
-   "correct": 2
-  },
-  "6147769965056361528": {
-   "word": "substituting",
-   "correct": 0
-  },
-  "6147769965056361529": {
-   "word": "logistics",
-   "correct": 1
-  },
   "6150163296927351636": {
    "word": "threshold",
    "correct": 3
@@ -18770,6 +18198,26 @@
   "6174569057744847785": {
    "word": "unabated",
    "correct": 0
+  },
+  "6177184366410597162": {
+   "word": "persistent",
+   "correct": 1
+  },
+  "6177184366410597163": {
+   "word": "predecessor",
+   "correct": 2
+  },
+  "6177184366410597164": {
+   "word": "workaround",
+   "correct": 0
+  },
+  "6177184366410597165": {
+   "word": "mitigated",
+   "correct": 1
+  },
+  "6177184366410597166": {
+   "word": "legitimate",
+   "correct": 2
   }
  },
  "fail": {
