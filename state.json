@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/ai-and-ml/2026/10/27/anthropic-now-lets-claude-users-jump-out-of-plane-without-parachute/5305807",
-  "https://www.theregister.com/security/2026/10/27/ai-hacker-finds-4-severe-bugs-in-popular-industrial-control-software-in-under-4-hours/5305811",
-  "https://www.theregister.com/personal-tech/2026/10/27/apple-takes-powerful-m6-chip-to-the-macbook-pro-imac/5305797",
-  "https://ghostty.org/docs/install/release-notes/1-4-0",
-  "https://tailscale.com/ssh-investigation-update",
-  "https://www.anthropic.com/research/early-progress-drug-development",
-  "https://www.bettascore.ai/research/reliability-reviewers-vs-owners",
-  "https://www.brangus.io/survival-llm",
-  "https://github.com/ZhongGheart/china-policy-data",
-  "https://bret.dk/raspberry-pi-zero-3-w-pi-4-model-a/",
-  "https://www.apple.com/in/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
   "https://journaloflostspecies.org/index.php/jls/article/view/37/33",
   "https://gracefulliberty.com/articles/four-months-of-zig/",
   "https://spelk.press/gb/products/81-jokes-for-the-zx81",
@@ -3000,272 +2989,20 @@
   "https://rgsilva.com/blog/ps2-nt/",
   "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
   "https://twitter.com/Scott_Helme/status/2138230239595503641",
-  "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+  "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+  "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+  "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+  "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+  "https://computerplease.dev/",
+  "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+  "https://blog.ofdisorder.de/blogs/006.html",
+  "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
+  "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+  "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+  "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
  ],
  "stories": [
-  {
-   "id": 1902,
-   "ts": "2026-12-17T14:55:05.561520+07:00",
-   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-   "link": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Enterprise cloud hypervisor migrations away from VMware are relevant to data center ops, though this specific case is localized to one Japanese provider.",
-   "summary": "Japanese cloud service provider iNet has migrated off VMware infrastructure in favor of HPE solutions. This highlights the ongoing enterprise shift away from Broadcom-owned VMware due to licensing cost concerns.",
-   "vocab": [
-    {
-     "word": "displaces",
-     "thai": "เข้าแทนที่",
-     "level": "B2",
-     "example": "HPE displaces VMware at Japanese managed cloud provider iNet."
-    },
-    {
-     "word": "managed",
-     "thai": "ที่มีการบริหารจัดการดูแล",
-     "level": "B2",
-     "example": "The deployment was completed at a Japanese managed cloud provider."
-    },
-    {
-     "word": "appetite",
-     "thai": "ความต้องการอย่างมาก",
-     "level": "C1",
-     "example": "Hyperscaler appetite for smaller models pushes storage firms toward higher capacities."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1903,
-   "ts": "2026-12-17T14:55:05.561574+07:00",
-   "title": "FreeBSD 15.2",
-   "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Official OS release for FreeBSD, which runs many appliances, firewalls, and server infrastructures, detailing numerous kernel security patches.",
-   "summary": "The FreeBSD project has released version 15.2, bringing updates across the 15-STABLE branch. It bundles numerous important security advisories addressing kernel use-after-free, privilege escalation, and network stack bugs.",
-   "vocab": [
-    {
-     "word": "advisories",
-     "thai": "ประกาศแจ้งเตือนอย่างเป็นทางการ",
-     "level": "C1",
-     "example": "This section lists the Security Advisories and Errata Notices since the last release."
-    },
-    {
-     "word": "consult",
-     "thai": "เปิดอ่านดูข้อมูล/ปรึกษา",
-     "level": "B2",
-     "example": "All readers are encouraged to consult the errata before installation."
-    },
-    {
-     "word": "arbitrary",
-     "thai": "ตามอำเภอใจ/โดยพลการ",
-     "level": "B2",
-     "example": "The vulnerability allows arbitrary file overwrite via the network path."
-    }
-   ],
-   "status": "sent",
-   "impact": 6,
-   "urgency": 5,
-   "scale": 6,
-   "credibility": 10,
-   "msg_id": 1340,
-   "sent_ts": "2026-12-18T13:27:38.843779+07:00"
-  },
-  {
-   "id": 1904,
-   "ts": "2026-12-17T14:55:05.561599+07:00",
-   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-   "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-   "source": "Hacker News",
-   "score": 9,
-   "watch": false,
-   "reason": "Extremely critical authentication bypass and cross-tenant execution flaws in a ubiquitous database connection pooler requiring immediate patching.",
-   "summary": "PgBouncer has issued version 1.26.2 to resolve ten security vulnerabilities, including an auth bypass where users without passwords could log in with 'md5'. Other vulnerabilities permitted cross-user query execution and credential confusion across connection pools.",
-   "vocab": [
-    {
-     "word": "unauthenticated",
-     "thai": "ซึ่งไม่ผ่านการยืนยันตัวตน",
-     "level": "C1",
-     "example": "An unauthenticated attacker could log in using a default password."
-    },
-    {
-     "word": "defeats",
-     "thai": "ลบล้าง/ทำให้ไร้ผล",
-     "level": "B2",
-     "example": "This behavior defeats the fix implemented for a previous security issue."
-    },
-    {
-     "word": "unlinking",
-     "thai": "การยกเลิกการเชื่อมโยง",
-     "level": "C1",
-     "example": "It resumed the login of a client before unlinking it from the server connection."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 9,
-   "scale": 8,
-   "credibility": 10,
-   "msg_id": 1329,
-   "sent_ts": "2026-12-17T14:55:06.177642+07:00"
-  },
-  {
-   "id": 1905,
-   "ts": "2026-12-17T14:57:01.558800+07:00",
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "source": "Ars Technica",
-   "score": 5,
-   "watch": false,
-   "reason": "This story focuses on consumer privacy regulations and legal settlements rather than cloud or data center operations.",
-   "summary": "Google agreed to pay a one-billion-dollar FTC fine for improperly collecting data from children through its AI features. The settlement forces Google to let schools and parents turn off AI search modes for kids under 13.",
-   "vocab": [
-    {
-     "word": "settlement",
-     "thai": "การประนีประนอมยอมความ",
-     "level": "B2",
-     "example": "Google agreed to pay $1 billion to resolve Federal Trade Commission claims in a settlement."
-    },
-    {
-     "word": "moratorium",
-     "thai": "การสั่งระงับชั่วคราว",
-     "level": "C2",
-     "example": "There were calls for AI moratoriums in public schools in major cities."
-    },
-    {
-     "word": "reversal",
-     "thai": "การกลับคำ/การพลิกผัน",
-     "level": "C1",
-     "example": "Amid public pressure, the FTC deal forced a complete reversal from Google."
-    }
-   ],
-   "status": "skipped",
-   "impact": 2,
-   "urgency": 3,
-   "scale": 5,
-   "credibility": 9,
-   "extra_links": [
-    "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278"
-   ]
-  },
-  {
-   "id": 1906,
-   "ts": "2026-12-17T14:57:01.558840+07:00",
-   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-   "source": "Ars Technica",
-   "score": 6,
-   "watch": false,
-   "reason": "While chip trade policy affects semiconductor supply, this geopolitical update lacks technical infrastructure details for operators.",
-   "summary": "Leaders from the US and China reportedly discussed potential cooperation on semiconductor exports during a G20 dinner. However, US lawmakers continue to scrutinize chip sales and alleged smuggling to Chinese companies.",
-   "vocab": [
-    {
-     "word": "scrutiny",
-     "thai": "การตรวจสอบอย่างละเอียด",
-     "level": "C1",
-     "example": "Congress has stepped up scrutiny of China's efforts to gain illegal access to chips."
-    },
-    {
-     "word": "allegedly",
-     "thai": "ตามที่ถูกกล่าวหา",
-     "level": "B2",
-     "example": "The executive worked at a company that allegedly acquired chips for customers in China."
-    },
-    {
-     "word": "sovereignty",
-     "thai": "อำนาจอธิปไตย",
-     "level": "C1",
-     "example": "China claims sovereignty over Taiwan and opposes local independence ideas."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 7,
-   "msg_id": 1347,
-   "sent_ts": "2026-12-18T13:27:44.015863+07:00"
-  },
-  {
-   "id": 1907,
-   "ts": "2026-12-17T14:57:01.558954+07:00",
-   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-   "source": "Ars Technica",
-   "score": 7,
-   "watch": false,
-   "reason": "Hardware cost spikes and web scraping loads directly impact hardware procurement, capacity planning, and server operations.",
-   "summary": "The Wikimedia Foundation reported that its server hardware purchasing costs tripled due to intense competition for chips from AI data centers. At the same time, aggressive automated scraping by AI companies is putting significant strain on its infrastructure.",
-   "vocab": [
-    {
-     "word": "grappling",
-     "thai": "การพยายามแก้ไขปัญหายากๆ",
-     "level": "C1",
-     "example": "Wikipedia's publisher is grappling with significantly higher hardware costs."
-    },
-    {
-     "word": "soaring",
-     "thai": "พุ่งสูงขึ้นอย่างรวดเร็ว",
-     "level": "B2",
-     "example": "The organization reported its annual hardware purchases soaring from $5 million to $13 million."
-    },
-    {
-     "word": "strain",
-     "thai": "สร้างความเครียดหรือภาระหนัก",
-     "level": "B2",
-     "example": "Aggressive web scraping by automated tools continues to strain Wikipedia's server infrastructure."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1341,
-   "sent_ts": "2026-12-18T13:27:39.593224+07:00"
-  },
-  {
-   "id": 1908,
-   "ts": "2026-12-17T14:58:37.503387+07:00",
-   "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-   "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-   "source": "Ars Technica",
-   "score": 5,
-   "watch": false,
-   "reason": "Global climate report on Arctic environmental changes without direct implications for data center management.",
-   "summary": "The 2026 Arctic Report Card highlights record tundra greening and severe ocean acidification caused by greenhouse gas emissions. While environmentally significant, the report does not directly affect data center power or cooling systems.",
-   "vocab": [
-    {
-     "word": "acidification",
-     "thai": "การเปลี่ยนเป็นกรด",
-     "level": "C1",
-     "example": "The Arctic faces worsening ocean acidification due to carbon emissions."
-    },
-    {
-     "word": "tundra",
-     "thai": "เขตทุนดรา",
-     "level": "C1",
-     "example": "Tundra plants are now colonizing what was bare rock only a few decades ago."
-    },
-    {
-     "word": "corrosive",
-     "thai": "กัดกร่อน",
-     "level": "C1",
-     "example": "Crabs struggle to survive in the most corrosive waters."
-    }
-   ],
-   "status": "skipped",
-   "impact": 1,
-   "urgency": 1,
-   "scale": 8,
-   "credibility": 10
-  },
   {
    "id": 1909,
    "ts": "2026-12-17T21:47:26.441101+07:00",
@@ -13858,9 +13595,153 @@
    "urgency": 2,
    "scale": 5,
    "credibility": 8
+  },
+  {
+   "id": 2196,
+   "ts": "2026-12-31T15:50:16.113627+07:00",
+   "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+   "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers privacy and metadata concerns in a major consumer messaging app, which is relevant for corporate device policies but not direct infra ops.",
+   "summary": "Reverse-engineering research revealed that WhatsApp's Mac client gathers extensive behavioral metadata including typing events and audio levels despite message encryption. This metadata allows detailed profiling of user interactions without accessing message payloads directly.",
+   "vocab": [
+    {
+     "word": "undermines",
+     "thai": "บั่นทอน, ทำลายความน่าเชื่อถือหรือประสิทธิภาพ",
+     "level": "B2",
+     "example": "WhatsApp's metadata collection undermines end-to-end encryption."
+    },
+    {
+     "word": "abandoned",
+     "thai": "ละทิ้ง, ยกเลิกกลางคัน",
+     "level": "B2",
+     "example": "Clearing the box alone doesn't prove you abandoned the reply."
+    },
+    {
+     "word": "transcription",
+     "thai": "การถอดเสียงเป็นข้อความ",
+     "level": "B2",
+     "example": "The playback and transcription records can carry the same message identifier."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 3,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 2197,
+   "ts": "2026-12-31T15:50:16.113663+07:00",
+   "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+   "link": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Covers global weather and climate phenomena, with only indirect long-term implications for general cooling and grid power.",
+   "summary": "NASA satellite imagery indicates that the current El Niño event is the strongest on record and will influence global weather patterns significantly. The phenomenon is likely to exacerbate droughts and push global temperatures higher over the coming years.",
+   "vocab": [
+    {
+     "word": "profound",
+     "thai": "ลึกซึ้ง, รุนแรงอย่างมาก",
+     "level": "B2",
+     "example": "The impacts of El Niño are so profound that they can be seen in satellite imagery."
+    },
+    {
+     "word": "phenomenon",
+     "thai": "ปรากฏการณ์",
+     "level": "B2",
+     "example": "Scientists say the climate phenomenon will continue to shape weather across the globe."
+    },
+    {
+     "word": "vulnerable",
+     "thai": "เปราะบาง, เสี่ยงต่ออันตราย",
+     "level": "B2",
+     "example": "Changing patterns are expected to leave millions more people in vulnerable countries without food."
+    }
+   ],
+   "status": "queued",
+   "impact": 2,
+   "urgency": 2,
+   "scale": 9,
+   "credibility": 9
+  },
+  {
+   "id": 2198,
+   "ts": "2026-12-31T15:50:16.113703+07:00",
+   "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+   "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "source": "Hacker News",
+   "score": 7,
+   "watch": false,
+   "reason": "Imposes strict legal liability and watermarking mandates on AI hosting platforms like Hugging Face, affecting AI model deployment pipelines.",
+   "summary": "California legislation mandates that platforms hosting generative AI models ensure outputs contain permanent disclosures or metadata watermarks. This requirement applies broadly to open-source models, imposing significant legal penalties on hosting services that fail to comply.",
+   "vocab": [
+    {
+     "word": "tamper",
+     "thai": "ดัดแปลงแก้ไขโดยไม่ได้รับอนุญาต",
+     "level": "C1",
+     "example": "The mark has to be permanent or extraordinarily difficult to remove or tamper with."
+    },
+    {
+     "word": "infancy",
+     "thai": "ระยะเริ่มต้น, ช่วงตั้งไข่",
+     "level": "B2",
+     "example": "As a technology, watermarking is in its infancy."
+    },
+    {
+     "word": "adversarial",
+     "thai": "เกี่ยวกับการโจมตีหรือการเป็นปรปักษ์",
+     "level": "C1",
+     "example": "Some methods aren't yet robust enough to withstand adversarial exploitation."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 6,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2199,
+   "ts": "2026-12-31T15:50:16.113739+07:00",
+   "title": "Before orbit: turning Kubernetes telemetry into certification evidence",
+   "link": "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Provides a useful architectural case study of multi-tenant Kubernetes, OpenTelemetry, and GitOps applicable to DevOps and platform engineers.",
+   "summary": "Researchers built a multi-tenant Kubernetes platform using OpenTelemetry, GitOps, and OIDC to automate the collection of certification evidence for distributed services. The setup validates how telemetry and uncertain network states can be handled continuously before deploying critical workloads.",
+   "vocab": [
+    {
+     "word": "testbed",
+     "thai": "สภาพแวดล้อมหรือระบบสำหรับการทดสอบ",
+     "level": "B2",
+     "example": "How a multi-tenant research cluster became a testbed for OpenTelemetry-driven certification."
+    },
+    {
+     "word": "reproducible",
+     "thai": "ทำซ้ำได้, ให้ผลเหมือนเดิมทุกครั้ง",
+     "level": "B2",
+     "example": "The Kubernetes stack gives a research lab self-service namespaces and reproducible deployments."
+    },
+    {
+     "word": "intermittent",
+     "thai": "เป็นระยะๆ, ไม่ต่อเนื่อง",
+     "level": "C1",
+     "example": "Prediction profiles let continuous certification survive intermittent connectivity."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 4,
+   "credibility": 8
   }
  ],
- "next_id": 2196,
+ "next_id": 2200,
  "vocab": [
   {
    "word": "ratepayer",
