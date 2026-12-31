@@ -1,30 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://journaloflostspecies.org/index.php/jls/article/view/37/33",
-  "https://gracefulliberty.com/articles/four-months-of-zig/",
-  "https://spelk.press/gb/products/81-jokes-for-the-zx81",
-  "https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c/",
-  "https://news.vt.edu/articles/2026/10/cmi-monarchs.html",
-  "https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup",
-  "https://arstechnica.com/apple/2026/10/apple-refreshes-the-imac-entry-level-macbook-pro-with-the-m6-chip/",
-  "https://arstechnica.com/health/2026/10/domestic-travel-poses-growing-risk-for-measles-and-a-new-challenge-for-states/",
-  "https://arstechnica.com/space/2026/10/chinas-top-secret-spaceplane-cant-hide-in-low-earth-orbit/",
-  "https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/",
-  "https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity/",
-  "https://www.datacenterdynamics.com/en/news/gigawatt-scale-off-grid-data-center-campus-proposed-in-western-australia/",
-  "https://www.datacenterdynamics.com/en/news/microsoft-signs-two-ppas-with-macquarie-backed-blueleaf-energy-in-japan/",
-  "https://www.datacenterdynamics.com/en/news/us-signal-acquires-data-center-in-hillsboro-oregon/",
-  "https://www.datacenterdynamics.com/en/analysis/a-taxonomy-of-american-data-center-opposition-the-neighbors/",
-  "https://www.datacenterdynamics.com/en/news/nxere-singapore-signs-mou-with-sembcorp-for-the-supply-of-low-carbon-power-in-singapore/",
-  "https://www.datacenterdynamics.com/en/news/us-broadband-provider-riverstreet-files-for-chapter-11-enters-asset-purchase-agreement-with-oaktree-capital-management/",
-  "https://www.datacenterdynamics.com/en/news/nip-group-agrees-273m-bitcoin-mining-hardware-deal/",
-  "https://www.datacenterdynamics.com/en/news/fcc-approves-amazon-leos-115bn-acquisition-of-globalstar/",
-  "https://www.datacenterdynamics.com/en/news/gigawatt-scale-data-center-and-energy-project-proposed-outside-adelaide-australia/",
-  "https://www.datacenterdynamics.com/en/videos/dcd-studio-hiring-in-the-age-of-ai-with-taylor-stockton-us-department-of-labor/",
-  "https://www.datacenterdynamics.com/en/videos/dcd-studio-the-physical-constraints-of-ai-scaling-with-sean-james-nvidia/",
-  "https://www.datacenterdynamics.com/en/whitepapers/readiness-checklist-project-plan-workbook/",
-  "https://www.datacenterdynamics.com/en/news/cowboy-space-shows-big-iron-the-15-ton-payload-rocket-that-turns-into-a-data-center/",
   "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-preussenelektra-to-explore-deployment-of-ai-data-centers-at-former-nuclear-sites-in-germany/",
   "https://www.datacenterdynamics.com/en/marketwatch/i-dont-see-the-grid-in-your-future/",
   "https://www.theregister.com/on-prem/2026/10/28/microsoft-faces-potential-vote-shareholders-curious-about-its-plans-to-tackle-emissions/5305953",
@@ -3000,443 +2976,33 @@
   "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
   "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
   "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-  "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+  "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+  "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+  "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+  "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+  "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+  "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+  "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
+  "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+  "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+  "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+  "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
+  "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "https://awfulaitools.com/blog",
+  "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "https://nimony.org/version_6_0_0.html",
+  "https://lwn.net/Articles/1117144/",
+  "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+  "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "https://news.ycombinator.com/item?id=51130763",
+  "https://ghuntley.com/quine/",
+  "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+  "https://github.com/pgmesa/raxis",
+  "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
  ],
  "stories": [
-  {
-   "id": 1909,
-   "ts": "2026-12-17T21:47:26.441101+07:00",
-   "title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
-   "link": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
-   "source": "DCD",
-   "score": 7,
-   "watch": false,
-   "reason": "This is a massive power generation approval directly enabling Meta's 5GW hyperscale data center campus.",
-   "summary": "Regulators have approved seven natural gas power plants generating 5.2GW of energy for Meta's planned campus in Louisiana. Meta will cover all construction costs to secure dedicated electricity for its expanding artificial intelligence infrastructure.",
-   "vocab": [
-    {
-     "word": "ratepayers",
-     "thai": "ผู้จ่ายค่าสาธารณูปโภค (เช่น ค่าไฟฟ้า)",
-     "level": "C1",
-     "example": "Entergy claims the deal will save other ratepayers more than $2bn over 20 years."
-    },
-    {
-     "word": "hardship",
-     "thai": "ความยากลำบากทางเศรษฐกิจหรือการเงิน",
-     "level": "B2",
-     "example": "The program provides bill assistance to vulnerable customers and families facing financial hardship."
-    },
-    {
-     "word": "transformational",
-     "thai": "ที่ก่อให้เกิดการเปลี่ยนแปลงครั้งใหญ่",
-     "level": "C1",
-     "example": "This demonstrates that Louisiana can attract transformational economic development."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1342,
-   "sent_ts": "2026-12-18T13:27:40.354302+07:00"
-  },
-  {
-   "id": 1910,
-   "ts": "2026-12-17T21:47:26.441138+07:00",
-   "title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
-   "link": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Nuclear SMR partnerships represent an important long-term power generation strategy for large-scale data center campuses.",
-   "summary": "Data center land developer Tract has partnered with X-energy to explore building two 960MW small modular reactor sites in the western US. These high-temperature gas-cooled nuclear plants aim to deliver reliable baseload energy directly to industrial tech hubs.",
-   "vocab": [
-    {
-     "word": "sophistication",
-     "thai": "ความซับซ้อนและก้าวหน้าทางเทคโนโลยี",
-     "level": "C1",
-     "example": "The partnership is exciting because of X-energy's scale and technical sophistication."
-    },
-    {
-     "word": "versatility",
-     "thai": "ความคล่องตัวและประโยชน์รอบด้าน",
-     "level": "C1",
-     "example": "Our agreements are an opportunity to demonstrate the unique versatility of the Xe-100 reactor."
-    },
-    {
-     "word": "stakeholders",
-     "thai": "ผู้มีส่วนได้ส่วนเสีย",
-     "level": "B2",
-     "example": "The partner understands the importance of working with local stakeholders across the project lifecycle."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 2,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1911,
-   "ts": "2026-12-17T21:47:26.441158+07:00",
-   "title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
-   "link": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Large renewable power procurement deals are vital for operating gigawatt-scale data center facilities sustainably.",
-   "summary": "AirTrunk has partnered with European Energy to back 650MW of renewable generation and battery storage in Victoria, Australia. The agreement provides clean energy matching certificates for AirTrunk's planned 1GW data center campus near Melbourne.",
-   "vocab": [
-    {
-     "word": "comprise",
-     "thai": "ประกอบด้วย",
-     "level": "B2",
-     "example": "The planned campus is expected to comprise seven data center buildings."
-    },
-    {
-     "word": "pipeline",
-     "thai": "โครงการหรือแผนงานที่เตรียมดำเนินการอย่างต่อเนื่อง",
-     "level": "C1",
-     "example": "AirTrunk is working to help progress proposed generation in European Energy Australia's pipeline."
-    },
-    {
-     "word": "energized",
-     "thai": "เปิดจ่ายกระแสไฟฟ้าเข้าระบบ",
-     "level": "C1",
-     "example": "Also included in the broader deal is the recently energized 31MW Mulwala Solar Farm."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 8
-  },
-  {
-   "id": 1912,
-   "ts": "2026-12-17T21:47:26.441175+07:00",
-   "title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
-   "link": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Semiconductor fab expansion strengthens the US supply chain for next-generation AI and server processors.",
-   "summary": "Samsung has announced plans to expand its semiconductor investment in Texas to $133 billion by constructing three more fabrication plants. The new facilities will manufacture advanced 2nm chips for commercial customers, including Tesla.",
-   "vocab": [
-    {
-     "word": "plagued",
-     "thai": "ประสบปัญหาหรืออุปสรรคซ้ำซาก",
-     "level": "C1",
-     "example": "The project has been plagued by delays since it was first announced."
-    },
-    {
-     "word": "foundry",
-     "thai": "โรงงานรับจ้างผลิตชิปเซมิคอนดักเตอร์",
-     "level": "C1",
-     "example": "Samsung halted work to upgrade the foundry process from 4nm to 2nm."
-    },
-    {
-     "word": "forthcoming",
-     "thai": "ที่กำลังจะเปิดตัวหรือออกจำหน่ายในเร็วๆ นี้",
-     "level": "B2",
-     "example": "The facility will manufacture the electric car maker's forthcoming AI6 chip."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 8,
-   "credibility": 9
-  },
-  {
-   "id": 1913,
-   "ts": "2026-12-17T21:47:26.441191+07:00",
-   "title": "TeraWulf completes 168MW data center building at New York campus",
-   "link": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "The rapid commissioning of a 168MW facility highlights operational execution for high-density AI clusters.",
-   "summary": "TeraWulf has completed a 168MW data center building at its Lake Mariner facility in Western New York in under 12 months. All four data halls are now energized and generating revenue by running artificial intelligence workloads for Anthropic.",
-   "vocab": [
-    {
-     "word": "rigorous",
-     "thai": "เข้มงวดและละเอียดรอบคอบ",
-     "level": "C1",
-     "example": "We maintain rigorous controls at every stage of engineering, procurement, and construction."
-    },
-    {
-     "word": "accommodating",
-     "thai": "การปรับให้เข้ากับหรือรองรับความต้องการ",
-     "level": "B2",
-     "example": "The team managed to control costs while accommodating evolving customer requirements."
-    },
-    {
-     "word": "parameters",
-     "thai": "ขอบเขตหรือเกณฑ์กำหนด",
-     "level": "C1",
-     "example": "We developed infrastructure within the timeframes and cost parameters we established."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1914,
-   "ts": "2026-12-17T21:47:26.441207+07:00",
-   "title": "AT&T progresses Open RAN push, with 70% of network traffic running on \"open-capable\" platforms",
-   "link": "https://www.datacenterdynamics.com/en/news/att-progresses-open-ran-push-with-70-of-network-traffic-running-on-open-capable-platforms/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "A major telecom operator transitioning most traffic to Open RAN impacts networking architectures and carrier operations.",
-   "summary": "AT&T announced that 70 percent of its wireless network traffic is now running on open-capable network platforms. This development marks a major step forward in replacing proprietary telecommunications equipment with open, software-driven systems.",
-   "vocab": [
-    {
-     "word": "milestone",
-     "thai": "เป้าหมายหรือความสำเร็จที่สำคัญ",
-     "level": "B2",
-     "example": "This milestone has been supported through AT&T's agreement with Ericsson."
-    },
-    {
-     "word": "ambitious",
-     "thai": "ที่มีความทะเยอทะยานและท้าทายสูง",
-     "level": "B2",
-     "example": "Three years ago, we set an ambitious goal to change how we build our wireless network."
-    },
-    {
-     "word": "hints",
-     "thai": "บอกเป็นนัยหรือส่งสัญญาณล่วงหน้า",
-     "level": "B2",
-     "example": "The company hints it could turn to other radio suppliers for future rollouts."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 2,
-   "scale": 8,
-   "credibility": 9
-  },
-  {
-   "id": 1915,
-   "ts": "2026-12-17T21:47:26.441221+07:00",
-   "title": "Microsoft data centers in New Jersey and France face lawsuits",
-   "link": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Legal battles over generator noise and environmental permits pose real operational and compliance risks to data center sites.",
-   "summary": "Microsoft and its partners face a class-action lawsuit over noisy backup generators in New Jersey alongside environmental legal challenges in France. These disputes emphasize the growing community and regulatory resistance facing large data center installations.",
-   "vocab": [
-    {
-     "word": "plaintiffs",
-     "thai": "โจทก์ (ผู้ยื่นฟ้องร้องต่อศาล)",
-     "level": "C1",
-     "example": "The plaintiffs state that a persistent and intrusive noise emanates from the site."
-    },
-    {
-     "word": "intrusive",
-     "thai": "ที่รบกวนหรือไม่พึงประสงค์",
-     "level": "C1",
-     "example": "Residents complained of persistent and intrusive noise day and night."
-    },
-    {
-     "word": "pervasive",
-     "thai": "ที่แพร่กระจายแทรกซึมไปทั่วทุกแห่ง",
-     "level": "C1",
-     "example": "The presence of this continuous noise is pervasive and inescapable."
-    }
-   ],
-   "status": "skipped",
-   "impact": 7,
-   "urgency": 4,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1916,
-   "ts": "2026-12-17T21:51:18.342789+07:00",
-   "title": "Samsung to support KDDI's AI-RAN adoption across Japan",
-   "link": "https://www.datacenterdynamics.com/en/news/samsung-to-support-kddis-ai-ran-adoption-across-japan/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Highlights a major nationwide telecom partnership integrating AI and Open RAN basebands across Japanese cellular infrastructure.",
-   "summary": "Japanese carrier KDDI has expanded its partnership with Samsung to deploy AI-enabled Open RAN across its mobile network. The project introduces new outdoor-rated baseband units using Intel processors to support AI and preparation for 6G.",
-   "vocab": [
-    {
-     "word": "modernization",
-     "thai": "การปรับปรุงให้ทันสมัย",
-     "level": "B2",
-     "example": "Samsung will support KDDI's network modernization efforts ahead of the build-up to 6G."
-    },
-    {
-     "word": "off-the-shelf",
-     "thai": "สำเร็จรูปและมีจำหน่ายทั่วไป",
-     "level": "B2",
-     "example": "The unit sits between a traditional BBU and vRAN that runs on third-party off-the-shelf servers."
-    },
-    {
-     "word": "ruggedized",
-     "thai": "ถูกออกแบบให้ทนทานต่อสภาพแวดล้อมสมบุกสมบัน",
-     "level": "C1",
-     "example": "It is ruggedized and outdoor rated for sites where you do not have a cabinet or shelter."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1917,
-   "ts": "2026-12-17T21:51:18.342825+07:00",
-   "title": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
-   "link": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/",
-   "source": "DCD",
-   "score": 6,
-   "watch": false,
-   "reason": "Directly addresses data center power grid bottlenecks through software-driven flexible interconnection across a 35GW pipeline.",
-   "summary": "Camus Energy has expanded its partnership with US utility PPL to deploy real-time grid orchestration software across four states. The technology enables data centers to secure earlier grid connections using flexible power agreements instead of waiting for long physical upgrades.",
-   "vocab": [
-    {
-     "word": "orchestration",
-     "thai": "การจัดการและประสานงานระบบที่ซับซ้อน",
-     "level": "C1",
-     "example": "The companies first partnered in 2022, initially focusing on grid orchestration software."
-    },
-    {
-     "word": "footprint",
-     "thai": "ขอบเขตพื้นที่ให้บริการหรือการดำเนินงาน",
-     "level": "B2",
-     "example": "Camus will deploy its technology across the utility's footprint, covering more than three million customers."
-    },
-    {
-     "word": "upfront",
-     "thai": "ล่วงหน้าหรือตั้งแต่เริ่มแรก",
-     "level": "B2",
-     "example": "The partnership is expected to enable earlier connections without requiring extensive upfront infrastructure upgrades."
-    }
-   ],
-   "status": "skipped",
-   "impact": 6,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9
-  },
-  {
-   "id": 1918,
-   "ts": "2026-12-17T21:51:18.342839+07:00",
-   "title": "AI clouds Roman AI and Featherless launch",
-   "link": "https://www.datacenterdynamics.com/en/news/ai-clouds-roman-ai-and-featherless-launch/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Introduces new specialized AI cloud providers that offer alternative GPU billing models and non-Nvidia hardware architectures.",
-   "summary": "Two cloud startups, Featherless and Roman AI, have launched platforms designed to reduce AI compute and power expenses. Featherless offers AMD GPU clusters billed by the second, while Roman AI pairs GPUs with SambaNova chips to optimize inference workloads.",
-   "vocab": [
-    {
-     "word": "accruing",
-     "thai": "การเพิ่มพูนขึ้นเรื่อย ๆ หรือพอกพูน",
-     "level": "C1",
-     "example": "Development teams often find themselves accruing very large bills before they even go into production."
-    },
-    {
-     "word": "headroom",
-     "thai": "ขีดความสามารถหรือทรัพยากรส่วนเผื่อสำหรับขยายงาน",
-     "level": "C1",
-     "example": "By working closely with AMD hardware, we give engineers the headroom to work on their toughest challenges."
-    },
-    {
-     "word": "idle",
-     "thai": "อยู่นิ่ง ไม่ได้ใช้งาน",
-     "level": "B2",
-     "example": "Teams lose money renting oversized clusters that sit idle between jobs."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 8
-  },
-  {
-   "id": 1919,
-   "ts": "2026-12-17T21:51:18.342856+07:00",
-   "title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
-   "link": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Describes an early-stage regional partnership to build hyperscale data centers in Japan over the coming decade.",
-   "summary": "Bain-backed Bridge Data Centres has signed a non-binding memorandum with Itochu to explore data center projects in Japan. The companies plan to develop several hundred megawatts of capacity over the next five to ten years.",
-   "vocab": [
-    {
-     "word": "non-binding",
-     "thai": "ไม่มีผลผูกพันตามกฎหมาย",
-     "level": "B2",
-     "example": "The operator has signed a non-binding Memorandum of Understanding with Japanese investment firm Itochu."
-    },
-    {
-     "word": "subsidiary",
-     "thai": "บริษัทย่อย",
-     "level": "B2",
-     "example": "Itochu's IT subsidiary previously owned a number of data centers in Japan."
-    },
-    {
-     "word": "deepening",
-     "thai": "การกระชับความสัมพันธ์หรือทำให้ลึกซึ้งยิ่งขึ้น",
-     "level": "B2",
-     "example": "The signing of this agreement marks an important step towards deepening our strategic partnership."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 2,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1920,
-   "ts": "2026-12-17T21:51:18.342870+07:00",
-   "title": "Colt DCS data center in London reaches ready for service",
-   "link": "https://www.datacenterdynamics.com/en/news/colt-dcs-data-center-in-london-reaches-ready-for-service/",
-   "source": "DCD",
-   "score": 5,
-   "watch": false,
-   "reason": "Announces that a new 31MW facility has reached ready-for-service status in a critical European data center market.",
-   "summary": "Colt Data Centre Services has brought the first phase of its London 4 facility into operational service in Hayes. The 31MW facility is completely pre-leased and marks the first of five planned buildings on the campus.",
-   "vocab": [
-    {
-     "word": "milestone",
-     "thai": "หมุดหมายหรือขั้นตอนสำคัญ",
-     "level": "B2",
-     "example": "The first phase has reached its Ready for Service milestone, marking an important step in development."
-    },
-    {
-     "word": "liquidation",
-     "thai": "การชำระบัญชีเพื่อเลิกกิจการ",
-     "level": "C1",
-     "example": "The company went into liquidation around 2015 after a lengthy legal battle."
-    },
-    {
-     "word": "demolished",
-     "thai": "ถูกรื้อถอนหรือทำลายลง",
-     "level": "B2",
-     "example": "The old facility was demolished and replaced with Colt's new purpose-built data center."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 9
-  },
   {
    "id": 1921,
    "ts": "2026-12-18T03:10:35.026026+07:00",
@@ -13520,7 +13086,10 @@
    "scale": 9,
    "credibility": 10,
    "msg_id": 1568,
-   "sent_ts": "2026-12-31T07:47:31.274795+07:00"
+   "sent_ts": "2026-12-31T07:47:31.274795+07:00",
+   "extra_links": [
+    "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+   ]
   },
   {
    "id": 2194,
@@ -13739,9 +13308,261 @@
    "urgency": 3,
    "scale": 4,
    "credibility": 8
+  },
+  {
+   "id": 2200,
+   "ts": "2027-01-01T00:38:06.139556+07:00",
+   "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+   "link": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+   "source": "DCD",
+   "score": 6,
+   "watch": false,
+   "reason": "Massive 4.4GW utility deal shows the staggering scale of energy infrastructure being built for AI and hyperscale data centers.",
+   "summary": "US utility Xcel Energy announced a 20-year agreement with an unnamed hyperscaler for 4.4GW of power requiring $8 billion in capital investment. This highlights how massive hyperscale power demands are fundamentally reshaping regional grid planning and utility investments.",
+   "vocab": [
+    {
+     "word": "incremental",
+     "thai": "ที่เพิ่มขึ้นทีละน้อย หรือส่วนที่เพิ่มเข้ามา",
+     "level": "C1",
+     "example": "The 4.4GW supply will require an incremental capital investment of approximately $8 billion."
+    },
+    {
+     "word": "regulatory",
+     "thai": "เกี่ยวกับการกำกับดูแลตามกฎหมาย",
+     "level": "B2",
+     "example": "Xcel revealed the deal in an SEC filing, which said it expected to seek regulatory approval."
+    },
+    {
+     "word": "disclose",
+     "thai": "เปิดเผย",
+     "level": "B2",
+     "example": "The company did not disclose the service area of the 4.4GW data center."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2201,
+   "ts": "2027-01-01T00:38:06.139724+07:00",
+   "title": "Microsoft Windows woefully behind the times at keeping time",
+   "link": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "Time synchronization is critical in infrastructure; Windows NTP drift and single-source issues can cause severe certificate failures and outages.",
+   "summary": "Researchers discovered that default Microsoft Windows time services frequently rely on a single IP address that can drift out of sync by dozens of milliseconds without detection. This poses reliability risks for critical systems, as demonstrated by past telecom outages caused by bad NTP servers.",
+   "vocab": [
+    {
+     "word": "deficiencies",
+     "thai": "ข้อบกพร่อง, ความไม่สมบูรณ์",
+     "level": "C1",
+     "example": "Microsoft, Apple, and Google all have deficiencies in timekeeping, the researchers note."
+    },
+    {
+     "word": "drift",
+     "thai": "เบี่ยงเบนออกไปอย่างช้าๆ",
+     "level": "B2",
+     "example": "Single-sourcing time information can also cause clocks to more quickly drift and become inaccurate."
+    },
+    {
+     "word": "propagated",
+     "thai": "แพร่กระจายหรือส่งต่อออกไป",
+     "level": "C1",
+     "example": "The change propagated downstream, causing multiple servers to reject certificates."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 5,
+   "scale": 9,
+   "credibility": 8
+  },
+  {
+   "id": 2202,
+   "ts": "2027-01-01T00:42:47.758481+07:00",
+   "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+   "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "Airbus shifting workloads toward European sovereign cloud reflects ongoing multi-cloud and data sovereignty trends.",
+   "summary": "Airbus is moving portions of its infrastructure to French sovereign cloud services while retaining major enterprise workloads on AWS. This demonstrates the operational reality of managing hybrid environments to meet regional compliance standards.",
+   "vocab": [
+    {
+     "word": "sovereignty",
+     "thai": "อำนาจอธิปไตย",
+     "level": "B2",
+     "example": "European organizations are increasingly investing in digital sovereignty to reduce reliance on foreign providers."
+    },
+    {
+     "word": "capricious",
+     "thai": "เปลี่ยนแปลงง่ายและคาดเดาไม่ได้",
+     "level": "C2",
+     "example": "Companies worry about capricious policy changes affecting international cloud contracts."
+    },
+    {
+     "word": "unconventional",
+     "thai": "ไม่เป็นไปตามแบบแผนดั้งเดิม",
+     "level": "B2",
+     "example": "The team adopted an unconventional architecture to satisfy both performance and strict privacy rules."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 5,
+   "credibility": 8
+  },
+  {
+   "id": 2203,
+   "ts": "2027-01-01T00:42:47.758540+07:00",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "Critical privacy and security issue where developer desktop software leaks local source code and secret files despite user opt-outs.",
+   "summary": "Researchers discovered that ChatGPT Desktop transmits uncommitted Git changes and untracked secret files even when training and analytics are disabled. This creates an immediate data exfiltration risk for organizations handling sensitive source code and credentials.",
+   "vocab": [
+    {
+     "word": "proprietary",
+     "thai": "เป็นกรรมสิทธิ์เฉพาะหรือมีลิขสิทธิ์",
+     "level": "B2",
+     "example": "Developers must avoid pasting proprietary code into external tools without authorization."
+    },
+    {
+     "word": "interception",
+     "thai": "การดักสกัดหรือดักจับข้อมูล",
+     "level": "C1",
+     "example": "Traffic interception in a test environment revealed hidden telemetry payloads."
+    },
+    {
+     "word": "redaction",
+     "thai": "การปกปิดหรือเซนเซอร์ข้อมูลสำคัญ",
+     "level": "C1",
+     "example": "The client software failed to perform secret redaction before transmitting the diffs."
+    }
+   ],
+   "status": "night",
+   "impact": 8,
+   "urgency": 8,
+   "scale": 8,
+   "credibility": 8
+  },
+  {
+   "id": 2204,
+   "ts": "2027-01-01T00:42:47.758567+07:00",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "link": "https://awfulaitools.com/blog",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "Highlights broader privacy concerns and hardware fingerprinting across multiple developer AI tools.",
+   "summary": "An analysis shows that multiple popular AI developer environments retain persistent device IDs even after telemetry opt-outs. IT managers should be aware of these tracking behaviors when defining workstation privacy policies.",
+   "vocab": [
+    {
+     "word": "condone",
+     "thai": "ยินยอมหรือมองข้ามการกระทำที่ผิด",
+     "level": "C1",
+     "example": "Security teams cannot condone unapproved tracking tools running on corporate laptops."
+    },
+    {
+     "word": "infringe",
+     "thai": "ละเมิดสิทธิ์หรือกฎเกณฑ์",
+     "level": "C1",
+     "example": "Excessive telemetry collection can infringe on regional data privacy mandates."
+    },
+    {
+     "word": "dispossessed",
+     "thai": "ผู้ถูกพรากสิทธิ์หรือทรัพย์สิน",
+     "level": "C2",
+     "example": "The author argued that aggressive platform controls leave end users dispossessed of their own data."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 6
+  },
+  {
+   "id": 2205,
+   "ts": "2027-01-01T00:42:47.758585+07:00",
+   "title": "Claude Sift Beacon Evidence",
+   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Empirical proof of client-side tracking and chat title leakage in Claude Desktop, relevant to workstation security audits.",
+   "summary": "Technical cache evidence confirmed that Claude Desktop sends chat titles and device identifiers to a third-party tracking vendor. Organizations with strict confidentiality policies need to evaluate this exposure on employee machines.",
+   "vocab": [
+    {
+     "word": "illustrative",
+     "thai": "เพื่อแสดงให้เห็นเป็นตัวอย่าง",
+     "level": "C1",
+     "example": "The researcher shared an illustrative log to demonstrate how titles were leaked."
+    },
+    {
+     "word": "decompress",
+     "thai": "คลายการบีบอัด",
+     "level": "B2",
+     "example": "You must decompress the network payload before inspecting the embedded JavaScript."
+    },
+    {
+     "word": "scrub",
+     "thai": "ลบล้างหรือกำจัดข้อมูลลับออก",
+     "level": "B2",
+     "example": "Always scrub personal identifiers and authentication tokens before publishing system logs."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2206,
+   "ts": "2027-01-01T00:43:10.851067+07:00",
+   "title": "Performance Prompts",
+   "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Discusses AI-driven continuous profiling and automated performance optimization workflows relevant to DevOps and SREs.",
+   "summary": "Engineers are moving toward automated performance tuning where AI prompts analyze CPU profiles and generate ready-to-test patches. This shifts SRE work from manual bottleneck triage to managing automated speedrun optimizations.",
+   "vocab": [
+    {
+     "word": "trade-offs",
+     "thai": "การยอมแลกบางอย่างเพื่อให้ได้อีกอย่างหนึ่ง",
+     "level": "B2",
+     "example": "Include a column for trade-offs and downsides in the optimization table."
+    },
+    {
+     "word": "slammed",
+     "thai": "ยุ่งมากหรืองานล้นมืออย่างหนัก",
+     "level": "C1",
+     "example": "The developer may be slammed with work and unable to review the request."
+    },
+    {
+     "word": "regressions",
+     "thai": "การถดถอยของประสิทธิภาพหรือฟังก์ชันการทำงาน",
+     "level": "C1",
+     "example": "We need to get ahead of the weekly new regressions in code."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 2200,
+ "next_id": 2207,
  "vocab": [
   {
    "word": "ratepayer",
