@@ -3004,516 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1936,
-   "ts": "2026-12-18T14:33:45.259791+07:00",
-   "title": "Three critical VMware vulns allow attackers to execute code on the host",
-   "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-   "source": "www.theregister.com - Articles",
-   "score": 9,
-   "watch": false,
-   "reason": "Critical VMware host vulnerabilities including a VM escape directly threaten enterprise server hypervisors.",
-   "summary": "VMware released patches addressing three critical vulnerabilities that allow attackers to execute code on host systems, including a VM escape flaw. Administrators should patch affected hypervisors immediately to protect core server infrastructure.",
-   "vocab": [
-    {
-     "word": "hypervisor",
-     "thai": "ไฮเปอร์ไวเซอร์ (ซอฟต์แวร์จัดการระบบเสมือน)",
-     "level": "C1",
-     "example": "An administrator must patch the hypervisor to protect host servers."
-    },
-    {
-     "word": "execute",
-     "thai": "ประมวลผลหรือรันคำสั่ง",
-     "level": "B2",
-     "example": "Attackers can execute code on the host system."
-    },
-    {
-     "word": "compromise",
-     "thai": "ทำให้ตกอยู่ในอันตรายหรือสร้างความเสียหายต่อระบบ",
-     "level": "B2",
-     "example": "The vulnerability could compromise the security of the host server."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 9,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1350,
-   "sent_ts": "2026-12-18T14:33:45.796402+07:00"
-  },
-  {
-   "id": 1937,
-   "ts": "2026-12-18T14:33:45.796604+07:00",
-   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-   "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-   "source": "www.theregister.com - Articles",
-   "score": 8,
-   "watch": false,
-   "reason": "DRAM memory shortages and rising prices directly impact server hardware procurement budgets and expansion plans.",
-   "summary": "Micron announced that DRAM memory prices will continue to escalate while overall supply tightens further. The vendor revealed it has already sold out its high-bandwidth memory supply for next year due to heavy AI hardware demand.",
-   "vocab": [
-    {
-     "word": "escalate",
-     "thai": "เพิ่มสูงขึ้นอย่างรวดเร็ว",
-     "level": "B2",
-     "example": "Memory prices will continue to escalate over the coming quarters."
-    },
-    {
-     "word": "procurement",
-     "thai": "การจัดซื้อจัดหา",
-     "level": "C1",
-     "example": "Data center operators face higher hardware procurement costs."
-    },
-    {
-     "word": "bottleneck",
-     "thai": "คอขวดหรืออุปสรรคที่ทำให้กระบวนการล่าช้า",
-     "level": "B2",
-     "example": "DRAM shortages are creating a severe supply chain bottleneck."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1351,
-   "sent_ts": "2026-12-18T14:33:46.332723+07:00"
-  },
-  {
-   "id": 1938,
-   "ts": "2026-12-18T14:33:46.332896+07:00",
-   "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-   "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "This is a sponsored promotional explainer about automated patching technology rather than breaking operational news.",
-   "summary": "Palo Alto Networks introduced a feature called Frontier Virtual Patching that uses AI to mitigate security vulnerabilities proactively. The software aims to shield cloud workloads before official vendor patches are deployed.",
-   "vocab": [
-    {
-     "word": "mitigate",
-     "thai": "บรรเทาหรือลดความรุนแรง",
-     "level": "B2",
-     "example": "Virtual patching helps mitigate security risks before vendors release updates."
-    },
-    {
-     "word": "proactive",
-     "thai": "เชิงรุก",
-     "level": "B2",
-     "example": "Security teams need a proactive strategy to protect cloud infrastructure."
-    },
-    {
-     "word": "persistent",
-     "thai": "ที่เกิดขึ้นต่อเนื่องหรือไม่ย่อท้อ",
-     "level": "B2",
-     "example": "The system offers persistent defense against incoming threats."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 6
-  },
-  {
-   "id": 1939,
-   "ts": "2026-12-18T14:33:46.332960+07:00",
-   "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
-   "source": "www.theregister.com - Articles",
-   "score": 7,
-   "watch": false,
-   "reason": "Details extreme power and liquid cooling requirements for new NVIDIA AI hardware racks, directly relevant to data center engineering.",
-   "summary": "ASUS detailed its liquid-cooled server racks designed for NVIDIA's Vera Rubin NVL72 platform to support intense AI demands. The systems consume up to 227 kilowatts per rack, requiring data center operators to significantly modify power and cooling facilities.",
-   "vocab": [
-    {
-     "word": "dense",
-     "thai": "หนาแน่นหรือเข้มข้นสูง",
-     "level": "B2",
-     "example": "Modern AI clusters require dense compute configurations with liquid cooling."
-    },
-    {
-     "word": "compound",
-     "thai": "ทวีคูณหรือสั่งสมความรุนแรงมากขึ้น",
-     "level": "B2",
-     "example": "Any latency delay in the AI pipeline compounds across multiple reasoning steps."
-    },
-    {
-     "word": "state",
-     "thai": "สถานะข้อมูลของระบบ",
-     "level": "B2",
-     "example": "Maintaining state places heavy demands on GPU memory capacity."
-    }
-   ],
-   "status": "sent",
-   "impact": 8,
-   "urgency": 5,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1366,
-   "sent_ts": "2026-12-19T13:05:21.513796+07:00"
-  },
-  {
-   "id": 1940,
-   "ts": "2026-12-18T14:33:46.333032+07:00",
-   "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-   "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "Sponsored explainer article discussing software firewalls for containerized and hybrid cloud workloads.",
-   "summary": "This article explains how legacy hardware firewalls struggle to handle machine-speed AI workloads and containerized internal network traffic. It presents software-defined firewalls as a solution for unified visibility across hybrid environments.",
-   "vocab": [
-    {
-     "word": "baseline",
-     "thai": "ระดับพื้นฐานสำหรับเปรียบเทียบ",
-     "level": "B2",
-     "example": "AI workloads push baseline network capacity far beyond legacy limits."
-    },
-    {
-     "word": "dynamic",
-     "thai": "ที่มีการเปลี่ยนแปลงและเคลื่อนไหวตลอดเวลา",
-     "level": "B2",
-     "example": "Dynamic cloud environments require firewalls that adapt to changing workloads."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 6
-  },
-  {
-   "id": 1941,
-   "ts": "2026-12-18T14:33:46.333055+07:00",
-   "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-   "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-   "source": "www.theregister.com - Articles",
-   "score": 9,
-   "watch": false,
-   "reason": "A critical CVSS 10.0 Cisco firewall vulnerability is actively being exploited to gain full root access.",
-   "summary": "Cisco confirmed that a maximum-severity firewall vulnerability rated 10.0 is currently being actively exploited in the wild. The security flaw allows remote unauthenticated attackers to acquire root access and fully compromise target appliances.",
-   "vocab": [
-    {
-     "word": "rampant",
-     "thai": "แพร่ระบาดอย่างรวดเร็วโดยไม่สามารถควบคุมได้",
-     "level": "C1",
-     "example": "The firewall flaw allows attackers to gain root and run rampant across the network."
-    },
-    {
-     "word": "maximum",
-     "thai": "สูงสุด",
-     "level": "B2",
-     "example": "The vulnerability received a maximum severity rating of 10.0 on the CVSS scale."
-    },
-    {
-     "word": "appliance",
-     "thai": "อุปกรณ์เฉพาะทาง (เช่น อุปกรณ์ฮาร์ดแวร์เครือข่าย)",
-     "level": "B2",
-     "example": "Attackers can take full control of vulnerable network security appliances."
-    }
-   ],
-   "status": "sent",
-   "impact": 9,
-   "urgency": 10,
-   "scale": 9,
-   "credibility": 9,
-   "msg_id": 1352,
-   "sent_ts": "2026-12-18T14:33:46.867447+07:00"
-  },
-  {
-   "id": 1942,
-   "ts": "2026-12-18T14:35:22.679210+07:00",
-   "title": "Inception joins the ARTEX hacking party",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "Palo Alto Unit 42 detected extortion group Inception leveraging the ARTEX AI framework to target organizations.",
-   "summary": "Security researchers found that the Inception extortion group is using the ARTEX AI framework to automate cyberattacks against organizations. This highlights the growing trend of threat actors adopting artificial intelligence to increase the efficiency and scale of their operations.",
-   "vocab": [
-    {
-     "word": "extortionist",
-     "thai": "ผู้กรรโชกทรัพย์",
-     "level": "C1",
-     "example": "Unit 42 spotted the extortionists using the AI framework to target organizations."
-    },
-    {
-     "word": "framework",
-     "thai": "กรอบการทำงานหรือระบบ",
-     "level": "B2",
-     "example": "The hackers utilized an open-source AI framework to automate their attacks."
-    },
-    {
-     "word": "leverage",
-     "thai": "ใช้ประโยชน์จาก",
-     "level": "C1",
-     "example": "Cybercriminals leverage new technologies to increase the speed of their intrusion."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 5,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1943,
-   "ts": "2026-12-18T14:35:22.679252+07:00",
-   "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
-   "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-   "source": "www.theregister.com - Articles",
-   "score": 5,
-   "watch": false,
-   "reason": "A spyware vendor developed a zero-click exploit targeting WeChat users, posing client-side mobile security risks.",
-   "summary": "Cybersecurity researchers discovered a zero-click exploit in WeChat developed by a commercial spyware vendor to compromise mobile devices silently. While primarily affecting mobile messaging users, it highlights vulnerabilities in widespread communication software.",
-   "vocab": [
-    {
-     "word": "stealthy",
-     "thai": "แนบเนียนหรือแอบแฝง",
-     "level": "C1",
-     "example": "Spyware creators rely on stealthy techniques to infect devices without user action."
-    },
-    {
-     "word": "compromise",
-     "thai": "ทำให้ระบบหรือความปลอดภัยถูกบุกรุก",
-     "level": "B2",
-     "example": "A zero-click exploit can compromise a smartphone without any interaction from the victim."
-    },
-    {
-     "word": "vendor",
-     "thai": "ผู้จำหน่ายสินค้าหรือบริการ",
-     "level": "B2",
-     "example": "The spyware maker operated as a commercial vendor selling targeted surveillance tools."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 4,
-   "scale": 5,
-   "credibility": 8
-  },
-  {
-   "id": 1944,
-   "ts": "2026-12-18T14:35:22.679340+07:00",
-   "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
-   "link": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
-   "source": "www.theregister.com - Articles",
-   "score": 6,
-   "watch": false,
-   "reason": "US policy discussions regarding export restrictions on older-generation AI hardware affect global compute availability and supply chains.",
-   "summary": "US officials suggested that China may eventually be permitted to purchase older generation AI hardware once Western firms have upgraded. This policy position highlights ongoing trade tensions and strategic controls over global semiconductor supply chains.",
-   "vocab": [
-    {
-     "word": "restriction",
-     "thai": "ข้อจำกัดหรือการควบคุม",
-     "level": "B2",
-     "example": "Export restrictions determine which countries can purchase advanced processing chips."
-    },
-    {
-     "word": "semiconductor",
-     "thai": "สารกึ่งตัวนำ (ชิป)",
-     "level": "B2",
-     "example": "Governments strictly monitor semiconductor trade to maintain technological advantages."
-    },
-    {
-     "word": "policy",
-     "thai": "นโยบาย",
-     "level": "B2",
-     "example": "The agency released a updated policy outline regarding international tech hardware sales."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 8
-  },
-  {
-   "id": 1945,
-   "ts": "2026-12-18T14:35:22.679376+07:00",
-   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "link": "https://github.com/jonathanmuller/NoModem",
-   "source": "Hacker News",
-   "score": 5,
-   "watch": false,
-   "reason": "An open-source project demonstrates running an LTE stack directly on ESP32-S3 hardware via software-defined radio, useful for edge IoT.",
-   "summary": "The open-source project NoModem turns a cheap ESP32-S3 microcontroller into an LTE radio using software-defined radio techniques without a hardware cellular modem. This innovation enables low-cost cellular connectivity experiments for embedded and edge systems.",
-   "vocab": [
-    {
-     "word": "transmitter",
-     "thai": "เครื่องส่งสัญญาณ",
-     "level": "B2",
-     "example": "The code sends calculated samples directly out of the microchip transmitter."
-    },
-    {
-     "word": "broadcast",
-     "thai": "การแพร่สัญญาณกระจายเสียง/ภาพ",
-     "level": "B2",
-     "example": "Receiving the cell broadcast signal allows the board to scan local cell towers."
-    },
-    {
-     "word": "dedicated",
-     "thai": "ที่ออกแบบมาเฉพาะทาง",
-     "level": "B2",
-     "example": "The board functions as a mobile radio without requiring a dedicated modem chip."
-    }
-   ],
-   "status": "skipped",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 4,
-   "credibility": 9
-  },
-  {
-   "id": 1946,
-   "ts": "2026-12-18T14:38:18.006578+07:00",
-   "title": "Gmail \"Send as\" for third-party accounts is staying",
-   "link": "https://support.google.com/mail/answer/17101213?hl=en",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "This update concerns end-user Gmail settings rather than enterprise cloud or server infrastructure operations.",
-   "summary": "Google announced it will keep the 'Send as' feature in Gmail for third-party email addresses following user feedback. However, web support for fetching external email via POP and Gmailify will still end in January 2027.",
-   "vocab": [
-    {
-     "word": "alias",
-     "thai": "นามแฝงหรือชื่ออีเมลสำรอง",
-     "level": "B2",
-     "example": "Learn how to send emails from a different address or alias."
-    },
-    {
-     "word": "external",
-     "thai": "ภายนอก",
-     "level": "B2",
-     "example": "The account was configured using an external mail server."
-    },
-    {
-     "word": "timeline",
-     "thai": "กรอบเวลาหรือลำดับเวลา",
-     "level": "B2",
-     "example": "The company released a timeline of upcoming service changes."
-    }
-   ],
-   "status": "skipped",
-   "impact": 3,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 10
-  },
-  {
-   "id": 1947,
-   "ts": "2026-12-18T14:38:18.006623+07:00",
-   "title": "Keycloak authentication bypass/account takeover vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "Keycloak is widely used for enterprise identity and access management in server infrastructure, making auth bypass bugs critical.",
-   "summary": "A security flaw in the Keycloak authentication platform allows attackers to bypass login checks and take over accounts. Server administrators using Keycloak should review their installations and apply patches promptly.",
-   "vocab": [
-    {
-     "word": "bypass",
-     "thai": "การข้ามขั้นตอนหรือระบบความปลอดภัย",
-     "level": "C1",
-     "example": "An authentication bypass allowed unauthorized users to log in."
-    },
-    {
-     "word": "takeover",
-     "thai": "การยึดครอง",
-     "level": "B2",
-     "example": "The vulnerability could lead to a full account takeover."
-    },
-    {
-     "word": "vulnerability",
-     "thai": "ช่องโหว่ด้านความปลอดภัย",
-     "level": "B2",
-     "example": "The team discovered a critical security vulnerability in the system."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 8,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1365,
-   "sent_ts": "2026-12-19T13:05:20.781512+07:00"
-  },
-  {
-   "id": 1948,
-   "ts": "2026-12-18T14:38:18.006657+07:00",
-   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-   "link": "https://arxiv.org/abs/2612.26424",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Formal verification of security code at the machine level is relevant to cryptographic server security, though it remains specialized research.",
-   "summary": "Researchers used AI agents to formally verify the machine code of Signal's encryption library using the Lean proof assistant. This marks the first time AI has mathematically proven security properties for compiled, production cryptographic code.",
-   "vocab": [
-    {
-     "word": "rigorous",
-     "thai": "ที่เข้มงวดและแม่นยำ",
-     "level": "C1",
-     "example": "Formal verification provides rigorous mathematical guarantees for software."
-    },
-    {
-     "word": "autonomous",
-     "thai": "ที่ทำงานได้ด้วยตนเอง",
-     "level": "C1",
-     "example": "Autonomous AI agents wrote machine-checked proofs."
-    },
-    {
-     "word": "semantics",
-     "thai": "ความหมายเชิงโครงสร้างหรือระบบ",
-     "level": "C1",
-     "example": "The team formalized the semantics of Arm machine code."
-    }
-   ],
-   "status": "skipped",
-   "impact": 5,
-   "urgency": 3,
-   "scale": 6,
-   "credibility": 9
-  },
-  {
-   "id": 1949,
-   "ts": "2026-12-18T14:38:18.006687+07:00",
-   "title": "Magnolia, a free post-quantum CA operated in Europe",
-   "link": "https://blog.magnolia-ca.eu/hello/",
-   "source": "Hacker News",
-   "score": 7,
-   "watch": false,
-   "reason": "Post-quantum TLS and ACME certificate authorities directly impact modern web server security and identity infrastructure management.",
-   "summary": "Geomys launched Magnolia, a free European certificate authority designed to issue post-quantum Merkle Tree Certificates via ACME. This initiative aims to reduce certificate bandwidth overhead as web infrastructure transitions to post-quantum encryption.",
-   "vocab": [
-    {
-     "word": "counterpart",
-     "thai": "สิ่งที่มีหน้าที่หรือลักษณะสอดคล้องกัน",
-     "level": "C1",
-     "example": "Post-quantum signatures are much larger than their classical counterparts."
-    },
-    {
-     "word": "substituting",
-     "thai": "การแทนที่",
-     "level": "B2",
-     "example": "Simply substituting old keys with post-quantum keys increases bandwidth costs."
-    },
-    {
-     "word": "drastic",
-     "thai": "ที่รุนแรงหรืออย่างมาก",
-     "level": "B2",
-     "example": "The cryptographic transition follows drastic progress in code-breaking."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1367,
-   "sent_ts": "2026-12-19T13:05:22.234501+07:00"
-  },
-  {
    "id": 1950,
    "ts": "2026-12-18T21:30:58.393083+07:00",
    "title": "Apple files to build second data center in Waukee, Iowa",
@@ -12643,11 +12133,13 @@
      "example": "The playback and transcription records can carry the same message identifier."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 3,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1593,
+   "sent_ts": "2027-01-01T15:05:08.235378+07:00"
   },
   {
    "id": 2197,
@@ -12679,11 +12171,13 @@
      "example": "Changing patterns are expected to leave millions more people in vulnerable countries without food."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 2,
    "urgency": 2,
    "scale": 9,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1594,
+   "sent_ts": "2027-01-01T15:05:09.084539+07:00"
   },
   {
    "id": 2198,
@@ -12715,11 +12209,13 @@
      "example": "Some methods aren't yet robust enough to withstand adversarial exploitation."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 6,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1589,
+   "sent_ts": "2027-01-01T15:05:05.412370+07:00"
   },
   {
    "id": 2199,
@@ -12751,7 +12247,7 @@
      "example": "Prediction profiles let continuous certification survive intermittent connectivity."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 4,
@@ -12787,11 +12283,13 @@
      "example": "The company did not disclose the service area of the 4.4GW data center."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 2,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1595,
+   "sent_ts": "2027-01-01T15:05:09.767083+07:00"
   },
   {
    "id": 2201,
@@ -12823,11 +12321,13 @@
      "example": "The change propagated downstream, causing multiple servers to reject certificates."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 5,
    "scale": 9,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1590,
+   "sent_ts": "2027-01-01T15:05:06.097048+07:00"
   },
   {
    "id": 2202,
@@ -12859,7 +12359,7 @@
      "example": "The team adopted an unconventional architecture to satisfy both performance and strict privacy rules."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 4,
    "urgency": 2,
    "scale": 5,
@@ -12933,7 +12433,7 @@
      "example": "The author argued that aggressive platform controls leave end users dispossessed of their own data."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
@@ -12969,11 +12469,13 @@
      "example": "Always scrub personal identifiers and authentication tokens before publishing system logs."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1596,
+   "sent_ts": "2027-01-01T15:05:10.455164+07:00"
   },
   {
    "id": 2206,
@@ -13005,7 +12507,7 @@
      "example": "We need to get ahead of the weekly new regressions in code."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 6,
@@ -13079,11 +12581,13 @@
      "example": "The company aims to power the broad diffusion of user-owned models."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 8,
    "urgency": 5,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1591,
+   "sent_ts": "2027-01-01T15:05:06.785326+07:00"
   },
   {
    "id": 2209,
@@ -13153,11 +12657,13 @@
      "example": "The provider was one of the first neoclouds to embrace optical switching technology."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 5,
    "scale": 7,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1592,
+   "sent_ts": "2027-01-01T15:05:07.479221+07:00"
   },
   {
    "id": 2211,
@@ -13227,7 +12733,7 @@
      "example": "In pink noise, the higher frequencies are significantly attenuated."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 6,
    "urgency": 3,
    "scale": 6,
@@ -13263,7 +12769,7 @@
      "example": "The operating system project retired old thirty-two-bit hardware platforms."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 3,
    "scale": 5,
@@ -13272,226 +12778,6 @@
  ],
  "next_id": 2214,
  "vocab": [
-  {
-   "word": "approved",
-   "thai": "อนุมัติ",
-   "level": "B2",
-   "example": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "standard",
-   "thai": "มาตรฐาน",
-   "level": "B2",
-   "example": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "terabit",
-   "thai": "เตราบิต",
-   "level": "C1",
-   "example": "P802.3dj standard spins Ethernet to 1.6 terabits per second.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "distribution",
-   "thai": "การกระจาย",
-   "level": "B2",
-   "example": "Nvidia will ship entire systems it owns instead.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "disruption",
-   "thai": "การขัดจำหรือติดขัด",
-   "level": "B2",
-   "example": "Such routing disruptions impact global internet traffic flow.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "connectivity",
-   "thai": "การเกิดการเชี่ยมโยง",
-   "level": "C1",
-   "example": "Carrier bans can severely affect regional network connectivity.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "retroactively",
-   "thai": "ย้อนหลัง",
-   "level": "C1",
-   "example": "Most cloud security tools detect misconfigurations after deployment, leaving issues for security teams to fix retroactively.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "guardrails",
-   "thai": "กฎเกณฑ์หรือมาตรการควบคุมความปลอดภัย",
-   "level": "B2",
-   "example": "It evaluates the API calls made by developers against your defined guardrails.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "remediate",
-   "thai": "แก้ไขปัญหา",
-   "level": "C1",
-   "example": "The misconfigured cluster is never deployed publicly, so there is no exposed resource to remediate.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "feasible",
-   "thai": "ที่เป็นไปได้และปฏิบัติได้จริง",
-   "level": "B2",
-   "example": "A full audit of a typical service costs about $15 to $100 in model spend, so it is feasible to do it even on large codebases.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "invariant",
-   "thai": "คุณสมบัติที่ไม่เปลี่ยนแปลง",
-   "level": "C2",
-   "example": "So what you want to fix is the invariant, not just the bug.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "exploitation",
-   "thai": "การใช้ประโยชน์จากช่องโหว่",
-   "level": "C1",
-   "example": "We see AI-driven exploitation in our own bug bounty reports, and we know we are not the only ones.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "transmission",
-   "thai": "การส่งจ่ายกระแสไฟฟ้าแรงสูง",
-   "level": "B2",
-   "example": "The capacity is split across 373 projects, of which 58.3GW is located within the transmission queue.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "commenced",
-   "thai": "เริ่มต้นขึ้น",
-   "level": "C1",
-   "example": "Of the 373 projects in the queue, only eight with a combined capacity of 1.7GW have commenced construction.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "migration",
-   "thai": "การย่ายย่าอย",
-   "level": "B2",
-   "example": "Developers relying on the framework must plan for future migration paths.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "framework",
-   "thai": "เรืองงาน, โครงงานหลัก",
-   "level": "B2",
-   "example": "Google is stopping active development on TensorFlow framework.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "enforcement",
-   "thai": "การบังคับใช้กฎหมาย",
-   "level": "C1",
-   "example": "Rather than play copyright cop and local enforcement.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "monorepo",
-   "thai": "ที่เก็บโค้ดรวมเป็นชุดเดียว",
-   "level": "C1",
-   "example": "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "isolation",
-   "thai": "การแยกออกจากกัน",
-   "level": "B2",
-   "example": "Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories with strict isolation between every repo.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "consultation",
-   "thai": "การปรึกษาหารือ / กระบวนการรับฟังความคิดเห็น",
-   "level": "B2",
-   "example": "Scotland opens consultation on rules to limit large-scale data centers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "supplement",
-   "thai": "ส่วนเพิ่มเติม / ค่าธรรมเนียมเพิ่มเติม",
-   "level": "B2",
-   "example": "Next year the government will consult on a non-domestic electricity rates supplement.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "indigenous",
-   "thai": "ท้องถิ่น / ที่มีต้นกำเนิดในพื้นที่",
-   "level": "C1",
-   "example": "DataVita is an indigenous Scottish business running local data centers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "uplift",
    "thai": "การยกระดับหรือการเพิ่มขึ้น",
@@ -18267,6 +17553,226 @@
    "thai": "ถูกบุกรุกหรือถูกละเมิดความปลอดภัย",
    "level": "B2",
    "example": "Private keys on a laptop can be exfiltrated by a compromised build script.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tamper",
+   "thai": "ดัดแปลงแก้ไขโดยไม่ได้รับอนุญาต",
+   "level": "C1",
+   "example": "The mark has to be permanent or extraordinarily difficult to remove or tamper with.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "infancy",
+   "thai": "ระยะเริ่มต้น, ช่วงตั้งไข่",
+   "level": "B2",
+   "example": "As a technology, watermarking is in its infancy.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "adversarial",
+   "thai": "เกี่ยวกับการโจมตีหรือการเป็นปรปักษ์",
+   "level": "C1",
+   "example": "Some methods aren't yet robust enough to withstand adversarial exploitation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "deficiencies",
+   "thai": "ข้อบกพร่อง, ความไม่สมบูรณ์",
+   "level": "C1",
+   "example": "Microsoft, Apple, and Google all have deficiencies in timekeeping, the researchers note.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "drift",
+   "thai": "เบี่ยงเบนออกไปอย่างช้าๆ",
+   "level": "B2",
+   "example": "Single-sourcing time information can also cause clocks to more quickly drift and become inaccurate.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "propagated",
+   "thai": "แพร่กระจายหรือส่งต่อออกไป",
+   "level": "C1",
+   "example": "The change propagated downstream, causing multiple servers to reject certificates.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "sustained",
+   "thai": "รักษาไว้อย่างต่อเนื่อง",
+   "level": "B2",
+   "example": "Their pretraining stack sustained high GPU utilization across thousands of chips.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "paramount",
+   "thai": "สำคัญที่สุด",
+   "level": "C1",
+   "example": "Cost efficiency is paramount for building a profitable infrastructure business.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "diffusion",
+   "thai": "การแพร่กระจาย",
+   "level": "C1",
+   "example": "The company aims to power the broad diffusion of user-owned models.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "forensics",
+   "thai": "นิติวิทยาศาสตร์ดิจิทัล",
+   "level": "C1",
+   "example": "AI forensics is on the case to trace how complex models work internally.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "capricious",
+   "thai": "เอาแน่เอานอนไม่ได้",
+   "level": "C1",
+   "example": "Capricious policies and sudden tariffs can be bad for global tech businesses.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "embrace",
+   "thai": "นำมาใช้หรือยอมรับ",
+   "level": "B2",
+   "example": "The provider was one of the first neoclouds to embrace optical switching technology.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "undermines",
+   "thai": "บั่นทอน, ทำลายความน่าเชื่อถือหรือประสิทธิภาพ",
+   "level": "B2",
+   "example": "WhatsApp's metadata collection undermines end-to-end encryption.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "abandoned",
+   "thai": "ละทิ้ง, ยกเลิกกลางคัน",
+   "level": "B2",
+   "example": "Clearing the box alone doesn't prove you abandoned the reply.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "transcription",
+   "thai": "การถอดเสียงเป็นข้อความ",
+   "level": "B2",
+   "example": "The playback and transcription records can carry the same message identifier.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "profound",
+   "thai": "ลึกซึ้ง, รุนแรงอย่างมาก",
+   "level": "B2",
+   "example": "The impacts of El Niño are so profound that they can be seen in satellite imagery.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "phenomenon",
+   "thai": "ปรากฏการณ์",
+   "level": "B2",
+   "example": "Scientists say the climate phenomenon will continue to shape weather across the globe.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "vulnerable",
+   "thai": "เปราะบาง, เสี่ยงต่ออันตราย",
+   "level": "B2",
+   "example": "Changing patterns are expected to leave millions more people in vulnerable countries without food.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "incremental",
+   "thai": "ที่เพิ่มขึ้นทีละน้อย หรือส่วนที่เพิ่มเข้ามา",
+   "level": "C1",
+   "example": "The 4.4GW supply will require an incremental capital investment of approximately $8 billion.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "illustrative",
+   "thai": "เพื่อแสดงให้เห็นเป็นตัวอย่าง",
+   "level": "C1",
+   "example": "The researcher shared an illustrative log to demonstrate how titles were leaked.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "decompress",
+   "thai": "คลายการบีบอัด",
+   "level": "B2",
+   "example": "You must decompress the network payload before inspecting the embedded JavaScript.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scrub",
+   "thai": "ลบล้างหรือกำจัดข้อมูลลับออก",
+   "level": "B2",
+   "example": "Always scrub personal identifiers and authentication tokens before publishing system logs.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
