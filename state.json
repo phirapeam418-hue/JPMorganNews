@@ -1,17 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.datacenterdynamics.com/en/opinions/oracle-ai-world-takeaways-making-nvidia-envious-and-storage-sexy/",
-  "https://www.datacenterdynamics.com/en/news/uk-budget-grid-connection-incentives-for-data-centers-under-new-covenant/",
-  "https://www.datacenterdynamics.com/en/news/former-new-zealand-pulp-mill-eyed-for-storage-focused-data-center/",
-  "https://www.datacenterdynamics.com/en/news/mike-sievert-steps-down-from-t-mobile-us-board/",
-  "https://www.datacenterdynamics.com/en/news/blockchain-and-crypto-firm-blockmate-ventures-enters-neocloud-market-with-purchase-of-nvidia-b200-cluster/",
-  "https://www.datacenterdynamics.com/en/news/genius-group-looks-to-pivot-to-data-centers-partners-with-fingermotion-and-blueflare-for-project-in-canada/",
-  "https://www.datacenterdynamics.com/en/news/virgin-media-o2-kicks-off-2gbps-broadband-rollout-in-uk/",
-  "https://www.datacenterdynamics.com/en/news/enphase-and-infineon-deploy-900v-gan-switches-in-solid-state-transformers-designed-for-ai-data-centers/",
-  "https://www.datacenterdynamics.com/en/news/neocloud-general-compute-raises-100m-in-series-a-funding-round/",
-  "https://www.datacenterdynamics.com/en/news/tpg-eyes-uk-data-center-firm-ark-report/",
-  "https://www.theregister.com/ai-and-ml/2026/10/28/amazon-tells-tokenmaxxing-devs-to-slow-their-ai-roll/5306090",
   "https://www.theregister.com/ai-and-ml/2026/10/28/github-powering-up-four-million-extra-cores-to-stop-its-service-going-down/5305863",
   "https://www.theregister.com/cyber-crime/2026/10/28/serial-ransomware-crook-gets-70-months-behind-bars-for-nefilim-hive-roles/5306050",
   "https://www.theregister.com/devops/2026/10/28/how-google-fumbled-the-frontend-with-angular-2/5306030",
@@ -3000,7 +2989,18 @@
   "https://twitter.com/thdxr/status/2138493207973376212",
   "https://orlp.net/blog/anchorsort/",
   "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-  "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+  "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+  "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+  "https://news.ycombinator.com/item?id=51139671",
+  "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+  "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+  "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+  "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+  "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+  "https://blog.coredump.cx/p/the-rest-is-noise",
+  "https://fil-c.org/forks",
+  "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+  "https://vivianvoss.net/blog/freebsd-2038"
  ],
  "stories": [
   {
@@ -12895,11 +12895,13 @@
      "example": "The client software failed to perform secret redaction before transmitting the diffs."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 8,
    "urgency": 8,
    "scale": 8,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1584,
+   "sent_ts": "2027-01-01T11:31:08.578759+07:00"
   },
   {
    "id": 2204,
@@ -13039,11 +13041,13 @@
      "example": "Copper prices fell alongside broader market uncertainty."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 7,
    "urgency": 7,
    "scale": 8,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1585,
+   "sent_ts": "2027-01-01T11:31:09.103058+07:00"
   },
   {
    "id": 2208,
@@ -13111,115 +13115,163 @@
      "example": "The model was trained on navigation and control fundamentals."
     }
    ],
-   "status": "night",
+   "status": "sent",
    "impact": 7,
    "urgency": 6,
    "scale": 8,
+   "credibility": 9,
+   "msg_id": 1586,
+   "sent_ts": "2027-01-01T11:31:09.588562+07:00"
+  },
+  {
+   "id": 2210,
+   "ts": "2027-01-01T11:33:41.292935+07:00",
+   "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+   "link": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+   "source": "www.theregister.com - Articles",
+   "score": 7,
+   "watch": false,
+   "reason": "This hardware and security news roundup highlights SK Hynix's AI memory investments and urgent cryptographic updates relevant to server infrastructure.",
+   "summary": "This news roundup covers SK Hynix's ten-billion-dollar AI memory expansion and hardware advances like co-packaged optical switching. It also highlights urgent cryptographic algorithm updates that security teams must plan for due to AI developments.",
+   "vocab": [
+    {
+     "word": "forensics",
+     "thai": "นิติวิทยาศาสตร์ดิจิทัล",
+     "level": "C1",
+     "example": "AI forensics is on the case to trace how complex models work internally."
+    },
+    {
+     "word": "capricious",
+     "thai": "เอาแน่เอานอนไม่ได้",
+     "level": "C1",
+     "example": "Capricious policies and sudden tariffs can be bad for global tech businesses."
+    },
+    {
+     "word": "embrace",
+     "thai": "นำมาใช้หรือยอมรับ",
+     "level": "B2",
+     "example": "The provider was one of the first neoclouds to embrace optical switching technology."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 5,
+   "scale": 7,
+   "credibility": 9
+  },
+  {
+   "id": 2211,
+   "ts": "2027-01-01T11:33:41.293025+07:00",
+   "title": "Keeping SSH keys off my laptop",
+   "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "source": "Hacker News",
+   "score": 8,
+   "watch": false,
+   "reason": "This technical article addresses critical server SSH authentication security and post-quantum migration strategies following official government advisories.",
+   "summary": "The author outlines a system for isolating SSH private keys inside hardware security chips like the iPhone Secure Enclave to protect against stolen credentials. This approach directly responds to recent government security warnings calling for a transition to post-quantum algorithms.",
+   "vocab": [
+    {
+     "word": "primitive",
+     "thai": "องค์ประกอบพื้นฐานด้านอักขรวิทยา",
+     "level": "C1",
+     "example": "The security audit reviewed every local signing primitive used on the developer laptop."
+    },
+    {
+     "word": "guidance",
+     "thai": "แนวทางปฏิบัติหรือคำแนะนำอย่างเป็นทางการ",
+     "level": "B2",
+     "example": "Official government guidance urges organizations to move away from legacy encryption curves."
+    },
+    {
+     "word": "compromised",
+     "thai": "ถูกบุกรุกหรือถูกละเมิดความปลอดภัย",
+     "level": "B2",
+     "example": "Private keys on a laptop can be exfiltrated by a compromised build script."
+    }
+   ],
+   "status": "sent",
+   "impact": 8,
+   "urgency": 7,
+   "scale": 8,
+   "credibility": 9,
+   "msg_id": 1587,
+   "sent_ts": "2027-01-01T11:33:41.805827+07:00"
+  },
+  {
+   "id": 2212,
+   "ts": "2027-01-01T11:33:41.806004+07:00",
+   "title": "The Rest Is Noise",
+   "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Understanding physical hardware noise generation is important for entropy collection and cryptographic operations in headless server environments.",
+   "summary": "This article explains how hardware components leverage physical analog fluctuations to generate reliable true random numbers. This physical entropy generation is essential for data centers, which lack human input events like mouse movements to drive cryptographic seeds.",
+   "vocab": [
+    {
+     "word": "deterministic",
+     "thai": "ซึ่งเป็นไปตาม กฎเกณฑ์ที่แน่นอน",
+     "level": "C1",
+     "example": "Standard software computation is deterministic and cannot generate true random values alone."
+    },
+    {
+     "word": "entropy",
+     "thai": "ค่าเอนโทรปีหรือความสุ่ม",
+     "level": "C1",
+     "example": "Datacenters require specialized hardware circuits to collect sufficient environmental entropy."
+    },
+    {
+     "word": "attenuated",
+     "thai": "ถูกลดทอนหรือทำให้อ่อนลง",
+     "level": "C2",
+     "example": "In pink noise, the higher frequencies are significantly attenuated."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2213,
+   "ts": "2027-01-01T11:34:04.668723+07:00",
+   "title": "FreeBSD Is Ready for 2038",
+   "link": "https://vivianvoss.net/blog/freebsd-2038",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Explains how FreeBSD updated its OS architecture to mitigate the Year 2038 time counter overflow, which is valuable background for Unix sysadmins and infrastructure teams.",
+   "summary": "FreeBSD has successfully updated its kernel and base system libraries to use 64-bit time counters across supported architectures, preventing the Year 2038 system clock overflow. This structural update ensures long-term system stability for legacy and embedded hardware running the operating system.",
+   "vocab": [
+    {
+     "word": "downstream",
+     "thai": "ที่เกิดขึ้นในขั้นตอนถัดไป",
+     "level": "C1",
+     "example": "Every program downstream of the time library must agree on the new clock width."
+    },
+    {
+     "word": "architecture",
+     "thai": "สถาปัตยกรรมระบบ",
+     "level": "B2",
+     "example": "FreeBSD manual pages state that time is eight bytes on all supported architectures."
+    },
+    {
+     "word": "retire",
+     "thai": "ยกเลิกการใช้งาน",
+     "level": "B2",
+     "example": "The operating system project retired old thirty-two-bit hardware platforms."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 5,
    "credibility": 9
   }
  ],
- "next_id": 2210,
+ "next_id": 2214,
  "vocab": [
-  {
-   "word": "ratepayer",
-   "thai": "ผู้เสียค่าธรรมเนียมสาธารณูปโภค (เช่น ค่าไฟหรือค่าน้ำ)",
-   "level": "C1",
-   "example": "Operators will fund the grid infrastructure rather than passing costs on to residential ratepayers.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "initiative",
-   "thai": "โครงการริเริ่ม",
-   "level": "B2",
-   "example": "The company partnered with several companies on the initiative.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "stalemate",
-   "thai": "ภาวะชะงักงัน (ไม่มีฝ่ายใดรุกคืบได้)",
-   "level": "C1",
-   "example": "The conflict is currently in a tense stalemate marked by naval blockades.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "blockade",
-   "thai": "การปิดล้อมทางทหาร",
-   "level": "B2",
-   "example": "Tensions escalated during a naval blockade in the surrounding waters.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "patently",
-   "thai": "อย่างชัดเจนอย่างยิ่ง (มักใช้กับการปฏิเสธ)",
-   "level": "C2",
-   "example": "The company rejected the media report, calling it patently false.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "shrink",
-   "thai": "หดตัวลง หรือทำให้สั้นลง/เล็กลง",
-   "level": "B2",
-   "example": "OpenWrt shrinks security support window, citing its small and part-time team.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "statutory",
-   "thai": "ตามที่กฎหมายบัญญัติ",
-   "level": "C1",
-   "example": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "unveil",
-   "thai": "เปิดตัวหรือเผยโฉม",
-   "level": "B2",
-   "example": "In a ceremony, the company unveiled the data center as its first self-built AI facility outside mainland China.",
-   "quizzed": 1,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "query",
-   "thai": "คำร้องขอหรือข้อซักถามข้อมูล",
-   "level": "B2",
-   "example": "The facility runs a business model that processes AI queries from foreign users.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "sabotaging",
-   "thai": "การบ่อนทำลาย / ก่อวินาศกรรม",
-   "level": "C1",
-   "example": "Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "approved",
    "thai": "อนุมัติ",
@@ -18115,6 +18167,106 @@
    "thai": "การปรับเทียบมาตรฐาน",
    "level": "C1",
    "example": "This reversal exposes a blind spot in model evaluation and a target for calibration.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "proprietary",
+   "thai": "เป็นกรรมสิทธิ์เฉพาะหรือมีลิขสิทธิ์",
+   "level": "B2",
+   "example": "Developers must avoid pasting proprietary code into external tools without authorization.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "interception",
+   "thai": "การดักสกัดหรือดักจับข้อมูล",
+   "level": "C1",
+   "example": "Traffic interception in a test environment revealed hidden telemetry payloads.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "redaction",
+   "thai": "การปกปิดหรือเซนเซอร์ข้อมูลสำคัญ",
+   "level": "C1",
+   "example": "The client software failed to perform secret redaction before transmitting the diffs.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "stockpiling",
+   "thai": "การกักตุนสินค้า",
+   "level": "B2",
+   "example": "Many traders had prepared for the increased costs by stockpiling copper in the US.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "imposed",
+   "thai": "กำหนดหรือบังคับใช้",
+   "level": "B2",
+   "example": "The government has imposed a 15 percent tariff on refined copper imports.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "uncertainty",
+   "thai": "ความไม่แน่นอน",
+   "level": "B2",
+   "example": "Copper prices fell alongside broader market uncertainty.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "orchestrates",
+   "thai": "ประสานงานหรือจัดการ",
+   "level": "C1",
+   "example": "The main agent orchestrates work across many specialized helpers.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "convention",
+   "thai": "ธรรมเนียมปฏิบัติหรือข้อตกลง",
+   "level": "B2",
+   "example": "Code changes have to fit cleanly into existing codebase conventions.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "fundamental",
+   "thai": "พื้นฐาน",
+   "level": "B2",
+   "example": "The model was trained on navigation and control fundamentals.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "compromised",
+   "thai": "ถูกบุกรุกหรือถูกละเมิดความปลอดภัย",
+   "level": "B2",
+   "example": "Private keys on a laptop can be exfiltrated by a compromised build script.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
