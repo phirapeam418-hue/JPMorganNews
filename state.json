@@ -1,21 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.theregister.com/ai-and-ml/2026/10/28/github-powering-up-four-million-extra-cores-to-stop-its-service-going-down/5305863",
-  "https://www.theregister.com/cyber-crime/2026/10/28/serial-ransomware-crook-gets-70-months-behind-bars-for-nefilim-hive-roles/5306050",
-  "https://www.theregister.com/devops/2026/10/28/how-google-fumbled-the-frontend-with-angular-2/5306030",
-  "https://www.theregister.com/systems/2026/10/28/sk-hynix-says-memory-shortages-to-persist-until-2030/5305887",
-  "https://www.theregister.com/channel/2026/10/28/ai-slows-growth-for-infosys-and-keeps-it-afloat-at-the-same-time/5305879",
-  "https://nullpt.rs/fingerprinting-bioweapons",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-  "https://carmelitegothic.com/cnc-stone-carving/",
-  "https://www.apple.com/macbook-pro/proled-xdr-display/",
-  "https://surgehq.ai/blog/dayjob-tax",
-  "https://www.datacenterdynamics.com/en/opinions/building-liquid-cooling-systems-that-last-the-critical-role-of-sustaining-engineering/",
-  "https://www.theregister.com/offbeat/2026/10/28/please-state-the-nature-of-the-medical-emergency-google-is-building-a-robot-medic-for-nasa/5306130",
-  "https://www.theregister.com/ai-and-ml/2026/10/28/anthropic-engineer-declares-the-coding-interview-dead/5306115",
-  "https://www.theregister.com/security/2026/10/28/oracle-celebrates-end-of-cybersecurity-awareness-month-with-quadruple-trouble/5306121",
-  "https://www.theregister.com/offbeat/2026/10/28/man-spends-35-years-collecting-corporatespeak-turns-it-into-an-app/5305765",
   "https://divagr.com/blog/qwenputer",
   "https://alpinelinux.org/posts/GitLab-security-incident-CVE-2026-97229.html",
   "https://www.niemanlab.org/2026/10/the-new-york-times-is-adding-more-ai-features-to-its-cooking-app-and-users-arent-thrilled/",
@@ -3000,7 +2985,22 @@
   "https://blog.coredump.cx/p/the-rest-is-noise",
   "https://fil-c.org/forks",
   "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-  "https://vivianvoss.net/blog/freebsd-2038"
+  "https://vivianvoss.net/blog/freebsd-2038",
+  "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+  "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "https://github.com/openai/codex/issues/71902",
+  "https://thelastshelf.org/",
+  "https://news.ycombinator.com/item?id=51145835",
+  "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+  "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+  "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+  "https://explainextended.com/2025/12/31/happy-new-year-17/",
+  "https://www.henrikkarlsson.xyz/p/boredom",
+  "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+  "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+  "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+  "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
  ],
  "stories": [
   {
@@ -12401,7 +12401,10 @@
    "scale": 8,
    "credibility": 8,
    "msg_id": 1584,
-   "sent_ts": "2027-01-01T11:31:08.578759+07:00"
+   "sent_ts": "2027-01-01T11:31:08.578759+07:00",
+   "extra_links": [
+    "https://github.com/openai/codex/issues/71902"
+   ]
   },
   {
    "id": 2204,
@@ -12774,9 +12777,117 @@
    "urgency": 3,
    "scale": 5,
    "credibility": 9
+  },
+  {
+   "id": 2214,
+   "ts": "2027-01-01T21:09:40.933369+07:00",
+   "title": "The rise of the alt AI accelerators",
+   "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+   "source": "www.theregister.com - Articles",
+   "score": 5,
+   "watch": false,
+   "reason": "A newsletter roundup of diverse IT headlines; individual stories like CPO switching and infosec patches are relevant, but this is a broad index.",
+   "summary": "The Register published a roundup of major tech news covering AI hardware investments, crypto algorithm transitions, and open-source updates. It gives infrastructure teams a high-level view of emerging hardware trends and security risks.",
+   "vocab": [
+    {
+     "word": "roundup",
+     "thai": "การสรุปข่าวหรือข้อมูล",
+     "level": "B2",
+     "example": "The newsletter provides a weekly roundup of major infrastructure announcements."
+    },
+    {
+     "word": "accountable",
+     "thai": "มีความรับผิดชอบที่ตรวจสอบได้",
+     "level": "B2",
+     "example": "MariaDB wants human contributors to remain accountable for committed code."
+    },
+    {
+     "word": "sovereignty",
+     "thai": "อำนาจอธิปไตย (ในบริบทไอทีคือการควบคุมระบบและข้อมูลตนเอง)",
+     "level": "C1",
+     "example": "Organizations are increasingly prioritizing digital sovereignty over foreign cloud vendors."
+    }
+   ],
+   "status": "queued",
+   "impact": 4,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 8
+  },
+  {
+   "id": 2215,
+   "ts": "2027-01-01T21:09:40.933406+07:00",
+   "title": "localhost has automatic subdomains",
+   "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "source": "Hacker News",
+   "score": 5,
+   "watch": false,
+   "reason": "A neat networking/DNS tip for local web development, but offers minimal operational or data center impact.",
+   "summary": "Subdomains of localhost automatically resolve to the loopback address without requiring edits to the hosts file. Modern browsers also treat these subdomains as secure origins, simplifying multi-domain local testing.",
+   "vocab": [
+    {
+     "word": "tinker",
+     "thai": "ซ่อมแซมหรือปรับแต่งทีละเล็กละน้อย",
+     "level": "B2",
+     "example": "Engineers often tinker with network configurations during local testing."
+    },
+    {
+     "word": "nested",
+     "thai": "ที่ซ้อนกันเป็นชั้นๆ",
+     "level": "B2",
+     "example": "Developers can create multiple nested subdomains for staging environments."
+    },
+    {
+     "word": "non-trivial",
+     "thai": "ไม่ง่าย, มีความซับซ้อนพอสมควร",
+     "level": "C1",
+     "example": "Building non-trivial web systems requires robust routing architecture."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 1,
+   "scale": 6,
+   "credibility": 9
+  },
+  {
+   "id": 2216,
+   "ts": "2027-01-01T21:13:58.658599+07:00",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source": "Ars Technica",
+   "score": 5,
+   "watch": false,
+   "reason": "Broad analytical overview of autonomous robotics and drone scaling, with peripheral connection to edge AI and warehouse automation.",
+   "summary": "Autonomous physical AI systems and robotic fleets expanded significantly across logistics and military theaters, though real-world unpredictability remains a bottleneck. The industry faces head winds such as onboard compute limits, battery life, and high training costs heading into the coming year.",
+   "vocab": [
+    {
+     "word": "unprecedented",
+     "thai": "ที่ไม่เคยเกิดขึ้นมาก่อน",
+     "level": "B2",
+     "example": "Robots and drones became far more commonplace through unprecedented deployments."
+    },
+    {
+     "word": "autonomous",
+     "thai": "ที่ทำงานได้โดยอัตโนมัติ/เป็นอิสระ",
+     "level": "B2",
+     "example": "Many of these robots and drones have become increasingly autonomous."
+    },
+    {
+     "word": "emulate",
+     "thai": "เลียนแบบ",
+     "level": "C1",
+     "example": "Humanoid robots feature physical bodies often designed to emulate the human form."
+    }
+   ],
+   "status": "queued",
+   "impact": 3,
+   "urgency": 2,
+   "scale": 6,
+   "credibility": 8
   }
  ],
- "next_id": 2214,
+ "next_id": 2217,
  "vocab": [
   {
    "word": "uplift",
