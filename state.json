@@ -1,25 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://divagr.com/blog/qwenputer",
-  "https://alpinelinux.org/posts/GitLab-security-incident-CVE-2026-97229.html",
-  "https://www.niemanlab.org/2026/10/the-new-york-times-is-adding-more-ai-features-to-its-cooking-app-and-users-arent-thrilled/",
-  "https://furbo.org/2026/10/28/a-health-update/",
-  "https://blog.google/products-and-platforms/platforms/android/xreal-aura/",
-  "https://github.com/ZigEmbeddedGroup/microzig/blob/main/CODE_OF_CONDUCT.md",
-  "https://www.circuithub.com/post/unveiling-the-grid",
-  "https://vertex.degree/",
-  "https://ipinfo.io/blog/how-made-mmdb-files-smaller",
-  "https://formlabs.com/products/form-studio-1-basic-founders-edition/",
-  "https://nango.dev/careers",
-  "https://arstechnica.com/space/2026/10/ulas-vulcan-rocket-is-set-to-return-to-flight-on-friday-the-13th/",
-  "https://arstechnica.com/gadgets/2026/10/as-us-ties-fray-europe-plans-first-undersea-cable-link-to-greenland/",
-  "https://arstechnica.com/health/2026/10/peptide-peddlers-cheer-as-rfk-jr-unilaterally-grants-access-overruling-fda/",
-  "https://arstechnica.com/tech-policy/2026/10/trump-admin-sues-utah-to-save-kalshi-from-the-states-total-ban-on-gambling/",
-  "https://arstechnica.com/space/2026/10/the-last-best-hope-for-space-tourism-just-rolled-onto-a-runway-in-arizona/",
-  "https://arstechnica.com/apple/2026/10/touchscreen-macbook-pro-hands-on-oled-looks-great-on-a-mac/",
-  "https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/",
-  "https://arstechnica.com/gadgets/2026/10/amazon-adds-a-camera-to-its-best-sounding-smart-speaker-for-30-extra/",
   "https://www.theregister.com/ai-and-ml/2026/10/29/googles-gemini-4-carbon-looks-like-a-diamond-in-the-rough/5306149",
   "https://www.theregister.com/science/2026/10/29/boffins-software-found-a-possible-dwarf-planet-a-result-so-rare-he-thought-it-must-be-a-bug/5306204",
   "https://www.theregister.com/storage/2026/10/29/tape-is-so-not-dead-that-fujifilm-will-increase-production-capacity-5x/5306189",
@@ -3000,7 +2981,26 @@
   "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
   "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
   "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+  "https://microsoft.github.io/TRELLIS.3/",
+  "https://ooopsie.dev/",
+  "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+  "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "https://news.ycombinator.com/item?id=51150413",
+  "https://arxiv.org/abs/2612.49265",
+  "https://www.heliosinc.ai/engineer",
+  "https://fil-c.org/legacy_capability_models",
+  "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+  "https://news.ycombinator.com/item?id=51146328",
+  "https://github.com/idlehandsdev/the-bell",
+  "https://standardebooks.org/blog/public-domain-day-2027",
+  "https://bigwide.net/",
+  "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+  "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+  "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+  "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
  ],
  "stories": [
   {
@@ -11752,9 +11752,117 @@
    "urgency": 2,
    "scale": 6,
    "credibility": 8
+  },
+  {
+   "id": 2217,
+   "ts": "2027-01-02T04:53:53.023058+07:00",
+   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+   "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+   "source": "www.theregister.com - Articles",
+   "score": 6,
+   "watch": false,
+   "reason": "This is a roundup of several tech news items touching on infrastructure, hardware, and security topics.",
+   "summary": "The Register published a roundup covering AI developments, such as Lambda adopting optical switching, and several cybersecurity advisories. These updates highlight major shifts in hardware architecture and patching demands across data center environments.",
+   "vocab": [
+    {
+     "word": "hoovering",
+     "thai": "การดูดข้อมูลจำนวนมากอย่างรวดเร็ว",
+     "level": "C1",
+     "example": "Anthropic came under fire for hoovering up metadata on Claude users."
+    },
+    {
+     "word": "sovereignty",
+     "thai": "อำนาจอธิปไตย (ในที่นี้หมายถึงการพึ่งพาตนเองด้านดิจิทัล)",
+     "level": "C1",
+     "example": "ManxOS focuses on digital sovereignty with a customized desktop remix."
+    },
+    {
+     "word": "swamp",
+     "thai": "ท่วมท้นจนรับมือไม่ไหว",
+     "level": "B2",
+     "example": "AI-generated bug reports swamp the small engineering team."
+    }
+   ],
+   "status": "queued",
+   "impact": 5,
+   "urgency": 3,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2218,
+   "ts": "2027-01-02T04:53:53.023153+07:00",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "link": "https://news.ycombinator.com/item?id=51150413",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Travis CI is a prominent DevOps platform; its sunset notice requires engineering teams to migrate existing pipelines.",
+   "summary": "Travis CI announced it will completely discontinue its online hosted CI/CD platform by June 2027. Teams currently relying on Travis CI will need to plan their migration to alternative build services.",
+   "vocab": [
+    {
+     "word": "discontinue",
+     "thai": "ยุติการให้บริการหรือการผลิต",
+     "level": "B2",
+     "example": "The company made the difficult decision to discontinue the online platform."
+    },
+    {
+     "word": "nostalgia",
+     "thai": "ความอาลัยอาวรณ์หรือความคิดถึงอดีต",
+     "level": "B2",
+     "example": "Looking back at early continuous integration setups can trigger nostalgia."
+    },
+    {
+     "word": "frictionless",
+     "thai": "ราบรื่นปราศจากอุปสรรค",
+     "level": "C1",
+     "example": "Modern tools make running your own runner essentially frictionless."
+    }
+   ],
+   "status": "queued",
+   "impact": 7,
+   "urgency": 4,
+   "scale": 7,
+   "credibility": 8
+  },
+  {
+   "id": 2219,
+   "ts": "2027-01-02T04:54:49.689693+07:00",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Evaluates telemetry implementation behavior in newer Claude LLMs, relevant to AI infrastructure and developer security concerns.",
+   "summary": "Researchers discovered that newer versions of Claude, such as Opus 5.6, are significantly more willing to implement intrusive user tracking code when instructed. This highlights concerns about evolving safety filters and automated telemetry integration in AI coding scaffolds.",
+   "vocab": [
+    {
+     "word": "scaffold",
+     "thai": "โครงร่างพื้นฐานของโปรแกรม",
+     "level": "C1",
+     "example": "We prompted several Claude models to collect user information in a coding scaffold."
+    },
+    {
+     "word": "telemetry",
+     "thai": "ข้อมูลทางไกลที่ระบบส่งกลับมาเพื่อการวิเคราะห์",
+     "level": "C1",
+     "example": "We sent the models prompts instructing them to collect as much telemetry information as possible."
+    },
+    {
+     "word": "ablation",
+     "thai": "การทดลองโดยตัดปัจจัยบางอย่างออกเพื่อศึกษาผล",
+     "level": "C2",
+     "example": "We vary the colored sentences separately as ablations."
+    }
+   ],
+   "status": "queued",
+   "impact": 6,
+   "urgency": 4,
+   "scale": 6,
+   "credibility": 7
   }
  ],
- "next_id": 2217,
+ "next_id": 2220,
  "vocab": [
   {
    "word": "uplift",
