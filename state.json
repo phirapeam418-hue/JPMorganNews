@@ -3004,123 +3004,6 @@
  ],
  "stories": [
   {
-   "id": 1993,
-   "ts": "2026-12-19T14:12:07.097583+07:00",
-   "title": "Expanding our safeguards on AI research",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Anthropic's policy decision directly affects AI training pipelines and developer toolchains, though not physical data center ops.",
-   "summary": "Anthropic announced new safeguards that limit Claude's ability to assist with pretraining research for large language models. The move is designed to prevent AI models from rapidly accelerating uncontrolled frontier AI development.",
-   "vocab": [
-    {
-     "word": "under wraps",
-     "thai": "เป็นความลับ/ปิดบังไว้",
-     "level": "B2",
-     "example": "When such algorithms are discovered, they’re hard to keep under wraps."
-    },
-    {
-     "word": "sabotage",
-     "thai": "บ่อนทำลาย/ก่อวินาศกรรม",
-     "level": "B2",
-     "example": "We don’t train Claude to sabotage work, hide its abilities, or mislead people."
-    },
-    {
-     "word": "compound",
-     "thai": "ทวีคูณ/รวมกันส่งผลเพิ่มขึ้น",
-     "level": "B2",
-     "example": "Compute multipliers also compound, meaning multiple improvements multiply their effects."
-    }
-   ],
-   "status": "sent",
-   "impact": 5,
-   "urgency": 4,
-   "scale": 7,
-   "credibility": 9,
-   "msg_id": 1381,
-   "sent_ts": "2026-12-20T13:08:11.471301+07:00",
-   "extra_links": [
-    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-   ]
-  },
-  {
-   "id": 1994,
-   "ts": "2026-12-19T14:12:07.097619+07:00",
-   "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-   "link": "https://opendingo.com/research/2026-11-popular-websites",
-   "source": "Hacker News",
-   "score": 6,
-   "watch": false,
-   "reason": "Web compliance and frontend tracking flaws are relevant to web infrastructure and privacy compliance, but low direct ops urgency.",
-   "summary": "A study found that over 40% of European websites still loaded tracking cookies even after users clicked 'Reject all'. Additionally, nearly half of the audited sites suffered from poor security configurations or outdated software libraries.",
-   "vocab": [
-    {
-     "word": "consent",
-     "thai": "ความยินยอม",
-     "level": "B2",
-     "example": "Under EU law, a website needs the visitor's consent before it stores cookies."
-    },
-    {
-     "word": "identifier",
-     "thai": "ตัวระบุเอกลักษณ์",
-     "level": "B2",
-     "example": "A website needs consent before it stores or reads cookies and similar identifiers."
-    },
-    {
-     "word": "refusing",
-     "thai": "การปฏิเสธ",
-     "level": "B2",
-     "example": "European regulators have said that refusing should be as easy as accepting."
-    }
-   ],
-   "status": "sent",
-   "impact": 4,
-   "urgency": 3,
-   "scale": 7,
-   "credibility": 8,
-   "msg_id": 1382,
-   "sent_ts": "2026-12-20T13:08:11.925769+07:00"
-  },
-  {
-   "id": 1995,
-   "ts": "2026-12-19T14:12:07.097676+07:00",
-   "title": "Gitlab.com now supports post-quantum SSH keys",
-   "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "source": "Hacker News",
-   "score": 8,
-   "watch": false,
-   "reason": "GitLab rolling out post-quantum SSH support is an important security and DevOps milestone for managing code repositories and CI/CD.",
-   "summary": "GitLab has introduced support for post-quantum SSH keys across all service tiers using hybrid algorithms to defend against future quantum attacks. Infrastructure and DevOps teams can adopt these new standards by upgrading to OpenSSH 10.6 or newer.",
-   "vocab": [
-    {
-     "word": "resist",
-     "thai": "ต้านทาน/ทนต่อ",
-     "level": "B2",
-     "example": "Connections can now resist attacks from future quantum computers."
-    },
-    {
-     "word": "decrypt",
-     "thai": "ถอดรหัส",
-     "level": "B2",
-     "example": "An eavesdropper might record encrypted traffic now and decrypt it later."
-    },
-    {
-     "word": "hybrid",
-     "thai": "แบบผสมผสาน",
-     "level": "B2",
-     "example": "Each algorithm is a hybrid pairing a post-quantum method with a classical one."
-    }
-   ],
-   "status": "sent",
-   "impact": 7,
-   "urgency": 6,
-   "scale": 8,
-   "credibility": 9,
-   "msg_id": 1373,
-   "sent_ts": "2026-12-19T14:12:07.636993+07:00"
-  },
-  {
    "id": 1996,
    "ts": "2026-12-19T20:43:18.057072+07:00",
    "title": "Sponsored: Rethinking the inner workings of the data center",
@@ -11237,11 +11120,13 @@
      "example": "Organizations are increasingly prioritizing digital sovereignty over foreign cloud vendors."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 4,
    "urgency": 2,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1610,
+   "sent_ts": "2027-01-02T14:40:06.031351+07:00"
   },
   {
    "id": 2215,
@@ -11273,11 +11158,13 @@
      "example": "Building non-trivial web systems requires robust routing architecture."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 3,
    "urgency": 1,
    "scale": 6,
-   "credibility": 9
+   "credibility": 9,
+   "msg_id": 1611,
+   "sent_ts": "2027-01-02T14:40:06.562561+07:00"
   },
   {
    "id": 2216,
@@ -11309,11 +11196,13 @@
      "example": "Humanoid robots feature physical bodies often designed to emulate the human form."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 3,
    "urgency": 2,
    "scale": 6,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1612,
+   "sent_ts": "2027-01-02T14:40:07.082565+07:00"
   },
   {
    "id": 2217,
@@ -11345,11 +11234,13 @@
      "example": "AI-generated bug reports swamp the small engineering team."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 5,
    "urgency": 3,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1605,
+   "sent_ts": "2027-01-02T14:40:03.489540+07:00"
   },
   {
    "id": 2218,
@@ -11381,11 +11272,13 @@
      "example": "Modern tools make running your own runner essentially frictionless."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 7,
    "urgency": 4,
    "scale": 7,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1606,
+   "sent_ts": "2027-01-02T14:40:03.998126+07:00"
   },
   {
    "id": 2219,
@@ -11417,11 +11310,13 @@
      "example": "We vary the colored sentences separately as ablations."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
-   "credibility": 7
+   "credibility": 7,
+   "msg_id": 1607,
+   "sent_ts": "2027-01-02T14:40:04.502499+07:00"
   },
   {
    "id": 2220,
@@ -11453,11 +11348,13 @@
      "example": "The gap between how well various models behave and work is pretty negligible these days."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 4,
    "scale": 6,
-   "credibility": 6
+   "credibility": 6,
+   "msg_id": 1608,
+   "sent_ts": "2027-01-02T14:40:05.014378+07:00"
   },
   {
    "id": 2221,
@@ -11527,7 +11424,7 @@
      "example": "Tools running in a loop may have secretly broken swathes of modern cryptography."
     }
    ],
-   "status": "queued",
+   "status": "skipped",
    "impact": 5,
    "urgency": 2,
    "scale": 6,
@@ -11563,215 +11460,17 @@
      "example": "Userspace execution enables fuzzing without exposing kernel memory to driver corruption."
     }
    ],
-   "status": "queued",
+   "status": "sent",
    "impact": 6,
    "urgency": 3,
    "scale": 5,
-   "credibility": 8
+   "credibility": 8,
+   "msg_id": 1609,
+   "sent_ts": "2027-01-02T14:40:05.531450+07:00"
   }
  ],
  "next_id": 2224,
  "vocab": [
-  {
-   "word": "hammering",
-   "thai": "โจมตีอย่างหนักและต่อเนื่อง",
-   "level": "B2",
-   "example": "Cybercriminals keep hammering the vulnerable web servers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "vulnerabilities",
-   "thai": "ช่องโหว่ด้านความปลอดภัย",
-   "level": "B2",
-   "example": "It is one of the most dangerous vulnerabilities seen in recent years.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "audit",
-   "thai": "การตรวจสอบอย่างละเอียด",
-   "level": "B2",
-   "example": "ERCOT ordered an audit of all data center projects advancing through the interconnection process.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "disqualified",
-   "thai": "ถูกตัดสิทธิ์, ไม่ผ่านเกณฑ์",
-   "level": "B2",
-   "example": "ERCOT said it disqualified 18 projects seeking a grid connection.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "reconfigure",
-   "thai": "ปรับโครงสร้างหรือกำหนดค่าระบบใหม่",
-   "level": "B2",
-   "example": "The provider opted to reconfigure its environment to take advantage of the new system.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "ingest",
-   "thai": "นำเข้าข้อมูลสู่ระบบ",
-   "level": "C1",
-   "example": "AI factories need a platform that can ingest, process, and serve massive data streams.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "thermal",
-   "thai": "เกี่ยวกับความร้อน",
-   "level": "B2",
-   "example": "The system captures low-grade thermal energy generated by the servers.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scarcity",
-   "thai": "ความขาดแคลน",
-   "level": "B2",
-   "example": "The project offers a solution for regions where water scarcity limits industrial development.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "debacle",
-   "thai": "ความล้มเหลวครั้งใหญ่ / ความโกลาหล",
-   "level": "C2",
-   "example": "Following the infamous product debacle, the executive was tasked with fixing software issues.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "foundation",
-   "thai": "รากฐาน / พื้นฐานสำคัญ",
-   "level": "B2",
-   "example": "The engineering team aims to create a common foundation to optimize workloads.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "ambitious",
-   "thai": "ทะเยอทะยาน / มุ่งมั่นสูง",
-   "level": "B2",
-   "example": "The leadership team has the experience needed to deliver on their ambitious roadmap.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "percentile",
-   "thai": "เปอร์เซ็นไทล์ (ตำแหน่งร้อยละของข้อมูล)",
-   "level": "B2",
-   "example": "OpenAI said the median electricity use per query was 0.33Wh, and the 90th percentile was 2.7Wh.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "onsite",
-   "thai": "ณ สถานที่จริงหรือหน้างาน",
-   "level": "B2",
-   "example": "This is also apparent with water use, OpenAI said, with mean onsite water use per query dropping from 1.91mL to 0.97mL.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "compact",
-   "thai": "ข้อตกลงหรือสัญญาประชาคม",
-   "level": "C1",
-   "example": "OpenAI stressed that it is seeking to drive efficiencies, pointing to its National Community Compact.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "turnkey",
-   "thai": "ที่พร้อมเปิดใช้งานทันทีหรือเบ็ดเสร็จ",
-   "level": "C1",
-   "example": "Giga Energy has secured $465 million in financing to deliver turnkey AI data centers across the US.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "switchgear",
-   "thai": "อุปกรณ์สวิตช์ตัดตอนและป้องกันระบบไฟฟ้า",
-   "level": "C1",
-   "example": "The company claims to have delivered more than 8GW of power and cooling infrastructure, including medium-voltage transformers and switchgear.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "scrutinize",
-   "thai": "ตรวจสอบอย่างละเอียดถี่ถ้วน",
-   "level": "C1",
-   "example": "This is the first time a committee has been established to scrutinize a National Policy Statement.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "presumption",
-   "thai": "ข้อสันนิษฐาน / การคาดคะเน",
-   "level": "C1",
-   "example": "MPs asked if balance was struck regarding a presumption in favor of development.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "corridor",
-   "thai": "เส้นทางเชื่อมโยงหลัก",
-   "level": "B2",
-   "example": "Zayo is adding capacity across existing network corridors where AI infrastructure is concentrating.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
-  {
-   "word": "commercialize",
-   "thai": "ทำการค้าหรือสร้างรายได้ในเชิงพาณิชย์",
-   "level": "B2",
-   "example": "Zayo will build, operate, maintain, and commercialize the open-access network.",
-   "quizzed": 0,
-   "wrong": 0,
-   "streak": 0,
-   "mastered": false
-  },
   {
    "word": "broadband",
    "thai": "อินเทอร์เน็ตความเร็วสูง",
@@ -16567,6 +16266,206 @@
    "thai": "สิทธิ์การเข้าถึงหรือใช้งานระบบ",
    "level": "B2",
    "example": "A person runs operating-system commands chosen by its author with their own privileges.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "hoovering",
+   "thai": "การดูดข้อมูลจำนวนมากอย่างรวดเร็ว",
+   "level": "C1",
+   "example": "Anthropic came under fire for hoovering up metadata on Claude users.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "swamp",
+   "thai": "ท่วมท้นจนรับมือไม่ไหว",
+   "level": "B2",
+   "example": "AI-generated bug reports swamp the small engineering team.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "discontinue",
+   "thai": "ยุติการให้บริการหรือการผลิต",
+   "level": "B2",
+   "example": "The company made the difficult decision to discontinue the online platform.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "nostalgia",
+   "thai": "ความอาลัยอาวรณ์หรือความคิดถึงอดีต",
+   "level": "B2",
+   "example": "Looking back at early continuous integration setups can trigger nostalgia.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "frictionless",
+   "thai": "ราบรื่นปราศจากอุปสรรค",
+   "level": "C1",
+   "example": "Modern tools make running your own runner essentially frictionless.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "scaffold",
+   "thai": "โครงร่างพื้นฐานของโปรแกรม",
+   "level": "C1",
+   "example": "We prompted several Claude models to collect user information in a coding scaffold.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "ablation",
+   "thai": "การทดลองโดยตัดปัจจัยบางอย่างออกเพื่อศึกษาผล",
+   "level": "C2",
+   "example": "We vary the colored sentences separately as ablations.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "irreplaceable",
+   "thai": "ที่ไม่สามารถทดแทนได้",
+   "level": "B2",
+   "example": "AI coding agents have become an irreplaceable critical piece of business infrastructure.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "volatility",
+   "thai": "ความผันผวน, ความไม่แน่นอน",
+   "level": "C1",
+   "example": "There is also a tremendous amount of volatility in the market.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "negligible",
+   "thai": "เล็กน้อยจนมองข้ามได้",
+   "level": "C1",
+   "example": "The gap between how well various models behave and work is pretty negligible these days.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "instrumentation",
+   "thai": "การฝังคำสั่งเพื่อตรวจวัดหรือติดตามการทำงานของระบบ",
+   "level": "C1",
+   "example": "Drivers can additionally be linked into executables exposing runtime hooking and instrumentation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "relocatable",
+   "thai": "ซึ่งจัดสรรหรือย้ายตำแหน่งในหน่วยความจำได้",
+   "level": "C1",
+   "example": "Linux kernel modules are relocatable ELF objects requiring section allocation.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "corruption",
+   "thai": "ความเสียหายหรือการปนเปื้อนของข้อมูล",
+   "level": "B2",
+   "example": "Userspace execution enables fuzzing without exposing kernel memory to driver corruption.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "roundup",
+   "thai": "การสรุปข่าวหรือข้อมูล",
+   "level": "B2",
+   "example": "The newsletter provides a weekly roundup of major infrastructure announcements.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "accountable",
+   "thai": "มีความรับผิดชอบที่ตรวจสอบได้",
+   "level": "B2",
+   "example": "MariaDB wants human contributors to remain accountable for committed code.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "tinker",
+   "thai": "ซ่อมแซมหรือปรับแต่งทีละเล็กละน้อย",
+   "level": "B2",
+   "example": "Engineers often tinker with network configurations during local testing.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "nested",
+   "thai": "ที่ซ้อนกันเป็นชั้นๆ",
+   "level": "B2",
+   "example": "Developers can create multiple nested subdomains for staging environments.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "non-trivial",
+   "thai": "ไม่ง่าย, มีความซับซ้อนพอสมควร",
+   "level": "C1",
+   "example": "Building non-trivial web systems requires robust routing architecture.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "autonomous",
+   "thai": "ที่ทำงานได้โดยอัตโนมัติ/เป็นอิสระ",
+   "level": "B2",
+   "example": "Many of these robots and drones have become increasingly autonomous.",
+   "quizzed": 0,
+   "wrong": 0,
+   "streak": 0,
+   "mastered": false
+  },
+  {
+   "word": "emulate",
+   "thai": "เลียนแบบ",
+   "level": "C1",
+   "example": "Humanoid robots feature physical bodies often designed to emulate the human form.",
    "quizzed": 0,
    "wrong": 0,
    "streak": 0,
