@@ -1,13 +1,6 @@
 {
  "started": true,
  "seen": [
-  "https://www.akamai.com/blog/security-research/tlp-is-not-a-suggestion",
-  "https://www.nature.com/articles/s41467-026-78272-8",
-  "https://arstechnica.com/cars/2026/10/cadillac-escalade-iq-review-4-tons-of-electric-american-luxury-on-wheels/",
-  "https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/",
-  "https://arstechnica.com/tech-policy/2026/10/florida-county-wont-investigate-sketchy-flock-cameras-removed-by-mystery-owners/",
-  "https://arstechnica.com/apple/2026/10/apple-announces-touchscreen-macbook-pro-with-oled-display/",
-  "https://arstechnica.com/culture/2026/10/buckle-up-for-more-body-swapping-hijinks-in-jumanji-open-world-trailer/",
   "https://arstechnica.com/science/2026/10/antarctic-sea-ice-loss-could-reshape-weather-far-beyond-the-pole/",
   "https://arstechnica.com/gadgets/2026/10/google-and-meta-subsea-cables-among-most-at-risk-from-sabotage-in-pacific/",
   "https://www.datacenterdynamics.com/en/news/700mw-data-center-project-proposed-outside-lansing-michigan/",
@@ -3000,7 +2993,14 @@
   "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
   "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
   "https://news.ycombinator.com/item?id=51144935",
-  "https://suvirbhargav.github.io/claymaid/"
+  "https://suvirbhargav.github.io/claymaid/",
+  "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+  "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+  "https://font.subf.dev/?v=8",
+  "https://ghost.hack.build",
+  "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+  "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+  "https://beala.substack.com/p/my-250-kilowatt-home-radar-system"
  ],
  "stories": [
   {
@@ -11467,9 +11467,45 @@
    "credibility": 8,
    "msg_id": 1609,
    "sent_ts": "2027-01-02T14:40:05.531450+07:00"
+  },
+  {
+   "id": 2224,
+   "ts": "2027-01-02T18:05:23.783559+07:00",
+   "title": "3D printing: How we print our own server parts",
+   "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+   "source": "Hacker News",
+   "score": 6,
+   "watch": false,
+   "reason": "Details how cloud host Hetzner uses in-house 3D printing to custom-build server air ducts and hardware parts for optimal data center cooling.",
+   "summary": "Hetzner revealed that it has manufactured over 100,000 3D-printed custom server parts, including air ducts and mounting brackets. This in-house hardware customization significantly improves server cooling efficiency and bypasses external supply chain delays.",
+   "vocab": [
+    {
+     "word": "dissipate",
+     "thai": "ระบาย/กระจายออก",
+     "level": "C1",
+     "example": "Servers constantly generate heat that needs to be dissipated efficiently."
+    },
+    {
+     "word": "eliminate",
+     "thai": "กำจัด/ขจัด",
+     "level": "B2",
+     "example": "3D printing custom parts eliminates long transport routes and supply chains."
+    },
+    {
+     "word": "priority",
+     "thai": "ลำดับความสำคัญสูง",
+     "level": "B2",
+     "example": "We place a high priority on efficiency when designing data center cooling."
+    }
+   ],
+   "status": "queued",
+   "impact": 8,
+   "urgency": 3,
+   "scale": 6,
+   "credibility": 9
   }
  ],
- "next_id": 2224,
+ "next_id": 2225,
  "vocab": [
   {
    "word": "broadband",
@@ -16681,7 +16717,7 @@
  },
  "fail": {
   "gemini": 0,
-  "https://www.theregister.com/headlines.atom": 0,
+  "https://www.theregister.com/headlines.atom": 1,
   "telegram": 0
  },
  "level": "B2",
